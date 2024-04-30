@@ -1,0 +1,3 @@
+# Mages
+
+Mages have magic!
