@@ -6,18 +6,18 @@ The world of Omniluxia is full of different races, each with their own cultures 
 ### Near Human
 * [Human Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Human)
 * [Kino Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kino)
-* [Helf ElfWiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Half Elf)
+* [Half Elf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Half_Elf)
 * [Halfling Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Halfling)
 
 ### Elven
-* [Forest Elf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Forest Elf)
-* [High Elf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/High Elf)
+* [Forest Elf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Forest_Elf)
+* [High Elf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/High_Elf)
 * [Drow Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Drow)
 
 ### Dwarven
-* [Copper Dwarf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Copper Dwarf)
-* [Silver Dwarf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver Dwarf)
-* [Gold Dwarf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gold Dwarf)
+* [Copper Dwarf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Copper_Dwarf)
+* [Silver Dwarf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver_Dwarf)
+* [Gold Dwarf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gold_Dwarf)
 
 ### Orcs
 * [Orc Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Orc)
@@ -27,8 +27,8 @@ The world of Omniluxia is full of different races, each with their own cultures 
 * [Hobgoblin Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Hobgoblin)
 
 ### Serpentkind
-* [Ular Pria Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Ular Pria)
-* [Sea Serpent Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Sea Serpent)
+* [Ular Pria Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Ular_Pria)
+* [Sea Serpent Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Sea_Serpent)
 
 ### Draconic
 * [Dragkhan Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Dragkhan)
