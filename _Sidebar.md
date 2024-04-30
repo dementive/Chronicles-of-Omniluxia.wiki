@@ -1,7 +1,35 @@
-- [History](History)
-- [Magic](Magic)
-- [Regions](Regions)
-- [Races](Races)
-- [Regions](Regions)
-- [Religion](Religion)
-- [Silver_Dwarf](Silver_Dwarf)
+<details>
+ <summary>History</summary>
+ <ul>
+    <li><a href="History">History</a></li>
+ </ul>
+</details>
+
+<details>
+ <summary>Magic</summary>
+ <ul>
+    <li><a href="Magic">Magic</a></li>
+ </ul>
+</details>
+
+<details>
+ <summary>Races</summary>
+ <ul>
+    <li><a href="Races">Races</a></li>
+    <li><a href="Silver_Dwarf">Silver Dwarf</a></li>
+ </ul>
+</details>
+
+<details>
+ <summary>Regions</summary>
+ <ul>
+    <li><a href="Regions">Regions</a></li>
+ </ul>
+</details>
+
+<details>
+ <summary>Religion</summary>
+ <ul>
+    <li><a href="Religion">Religion</a></li>
+ </ul>
+</details>
