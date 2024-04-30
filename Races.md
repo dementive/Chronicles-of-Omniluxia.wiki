@@ -4,50 +4,44 @@ The world of Omniluxia is full of different races, each with their own cultures 
 
 
 ### Near Human
-* [Magic Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Magic)
-* [Magic Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Magic)
-
+* [Human Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Human)
+* [Kino Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kino)
+* [Helf ElfWiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Half Elf)
+* [Halfling Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Halfling)
 
 ### Elven
+* [Forest Elf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Forest Elf)
+* [High Elf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/High Elf)
+* [Drow Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Drow)
 
 ### Dwarven
+* [Copper Dwarf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Copper Dwarf)
+* [Silver Dwarf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver Dwarf)
+* [Gold Dwarf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gold Dwarf)
 
 ### Orcs
+* [Orc Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Orc)
 
 ### Goblins
-
+* [Goblin Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Goblin)
+* [Hobgoblin Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Hobgoblin)
 
 ### Serpentkind
+* [Ular Pria Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Ular Pria)
+* [Sea Serpent Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Sea Serpent)
 
 ### Draconic
+* [Dragkhan Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Dragkhan)
+* [Dragon Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Dragon)
 
 ### Aramic
+* [Arame Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Arame)
 
 ### Eldritch
-
-
-
-Near Human
-Humans
-Kino
-Arteonian
-Half Elf
-Halflings
-Dwarves
-Copper Dwarf
-Gold Dwarf
-Silver Dwarf
-Arame
-Orcs
-Elf
-Forest Elf
-High Elf
-Goblins
-Hobgoblins
-Serpentkind
-Serpents
-Drow
-Wraith
-Dragon
-Dragons
-Dragkhans
+* [Wraith Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wraith)
+* [Zorg Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zorg)
+* [Fai Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Fai)
+* [Mega-Erpons Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Mega-Erpons)
+* [Primordial Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Primordial)
+* [Proto-Primordal Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Proto-Primordal)
+* [Kosmic Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kosmic)
