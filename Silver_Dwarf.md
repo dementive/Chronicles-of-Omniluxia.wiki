@@ -21,6 +21,7 @@ Overall, the Silver Dwarves are a hardy people whose bravery is only matched by 
 
 ### Magical Affinity & Development
 -[Type 3](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Magic): No Domestic Schools, Domestic Styles/Techniques Exist-
+
 Historically isolated from the outside world, the Silver Dwarves inherit the dwarven suspicion of magic combined with relatively low Mana stores. While the more open Galmar of the North are a bit more receptive to magic, the magical development of the Anvindr and Dolin is nigh nonexistent, with a token few sorcerers living as hermits in the mountains of the Green Valley, forced to create new unique styles and techniques.
 
 ### Cultures
