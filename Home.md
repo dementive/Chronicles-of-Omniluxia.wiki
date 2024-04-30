@@ -4,4 +4,10 @@
 Omniluxia is fantasy wow!
 
 
-## Header 2
+### Magic
+
+* [Magic Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Magic)
+
+### Races
+
+* Races Wiki
