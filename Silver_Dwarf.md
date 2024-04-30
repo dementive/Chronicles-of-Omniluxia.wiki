@@ -18,7 +18,43 @@ While not as ornate or skilled as their Gold Dwarven cousins, Silver Dwarven smi
 Overall, the Silver Dwarves are a hardy people whose bravery is only matched by their cunning and typical dwarven hot-headedness. Once accepting of an outsider, they are very friendly, and often treat friends as members of their family. While they may be superstitious and slightly backwards, their adaptation and innovativeness are astounding, seen with the Galmar who have become excellent traders in the north of [Morrigon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Morrigon).
 
 ### History
-## ksjdsd 
+* 23 Million BLC
+> The Stone Father creates the Three Dwarven Pairs, Htgarth and Ferja emerge from the Silver Caves and establish the semi-mythical Kingdom of Srrørum; Golden Age of the Dwarves
+* 18 Million BLC
+> Htgarth and Ferja die, and the Kingdom of Srrørum collapses into numerous smaller states; Elven settlers kick the Silver Dwarves out of the Gørrskkóen Forest (Now the Western Lungs Forest)
+* 65,000 BLC
+> Hobgoblins exterminate or expel remaining Silver Dwarves from the Dragon's Pass
+* 500 BLC
+> Galmar Silver Dwarves arrive in the Saptan Valley and found Saptabi
+* 550 LC
+> Saptan Golden Age, largest extent of its territory and decent relations with the Zani Empire
+* 602 LC
+> Hefdarr Duggmöggen ascends to the throne of the principality of Duggmannri; The Unification Wars of the Anvindr Silver Dwarves begins
+* 605 LC
+> Migration of Dolin Silver Dwarves to the Inner Dragon's Pass; founding of the city of Jarahabi
+* 607 LC
+> Signing of the Treaty of the Two Friends
+* 610 LC
+> Hefdarr “tö Tögg” declares the Second Kingdom of Srrørum
+* 614 LC
+> Construction of Gerrbaen begins
+* 615 LC
+> The first floors of Veddtunn are built in Veddabi
+* 618 LC
+> Zani expedition to Srrørum march from Rohevian Province; Zani Governor of Wegalia demands tribute from Saptarum, who reject their demands and the Zani Empire declares war on Saptarum
+* 618 LC
+> 
+* 618 LC
+> 
+* 618 LC
+> 
+
+619 LC Sack of Saptabi by Zani forces, the Saptans are turned into a Feudatory of the Empire
+620 LC Zani Invasion of Srrørum; Rohenoan and Rohevian client states rebel and stop paying tribute to the Zani Empire
+621 LC The Battle of Hlivikkabi, Zani retreat and never return to Srrørum; Vetalian client states rebel and stop paying tribute to the Zani Empire
+628 LC Order of Sennmo̞ggen established;
+654 LC Gerrbaen is at its largest extent
+669 LC Death of Hefdarr “to̞ To̞gg”, Second Kingdom of Srrørum dissolves into various kingdoms
 
 
 ### Magical Affinity & Development
