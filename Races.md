@@ -3,24 +3,27 @@
 The world of Omniluxia is full of different races, each with their own cultures and subcultures! This section provides information on the various intelligent species of Omniluxia!
 
 
-# Near Human
-
-# Elven
-
-# Dwarven
-
-# Orcs
-
-# Goblins
+### Near Human
+* [Magic Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Magic)
+* [Magic Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Magic)
 
 
-# Serpentkind
+### Elven
 
-# Draconic
+### Dwarven
 
-# Aramic
+### Orcs
 
-# Eldritch
+### Goblins
+
+
+### Serpentkind
+
+### Draconic
+
+### Aramic
+
+### Eldritch
 
 
 
