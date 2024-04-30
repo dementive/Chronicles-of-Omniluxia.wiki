@@ -18,6 +18,8 @@ While not as ornate or skilled as their Gold Dwarven cousins, Silver Dwarven smi
 Overall, the Silver Dwarves are a hardy people whose bravery is only matched by their cunning and typical dwarven hot-headedness. Once accepting of an outsider, they are very friendly, and often treat friends as members of their family. While they may be superstitious and slightly backwards, their adaptation and innovativeness are astounding, seen with the Galmar who have become excellent traders in the north of [Morrigon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Morrigon).
 
 ### History
+## ksjdsd 
+
 
 ### Magical Affinity & Development
 -[Type 3](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Magic): No Domestic Schools, Domestic Styles/Techniques Exist-
