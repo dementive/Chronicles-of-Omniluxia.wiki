@@ -42,20 +42,32 @@ Overall, the Silver Dwarves are a hardy people whose bravery is only matched by 
 > The first floors of Veddtunn are built in Veddabi
 * 618 LC
 > Zani expedition to Srrørum march from Rohevian Province; Zani Governor of Wegalia demands tribute from Saptarum, who reject their demands and the Zani Empire declares war on Saptarum
-* 618 LC
-> 
-* 618 LC
-> 
-* 618 LC
-> 
-
-619 LC Sack of Saptabi by Zani forces, the Saptans are turned into a Feudatory of the Empire
-620 LC Zani Invasion of Srrørum; Rohenoan and Rohevian client states rebel and stop paying tribute to the Zani Empire
-621 LC The Battle of Hlivikkabi, Zani retreat and never return to Srrørum; Vetalian client states rebel and stop paying tribute to the Zani Empire
-628 LC Order of Sennmo̞ggen established;
-654 LC Gerrbaen is at its largest extent
-669 LC Death of Hefdarr “to̞ To̞gg”, Second Kingdom of Srrørum dissolves into various kingdoms
-
+* 619 LC
+> Sack of Saptabi by Zani forces; the Saptans are turned into a Feudatory of the Empire and sent into decline
+* 620 LC
+> Zani Invasion of Srrørum
+* 621 LC
+> Battle of Hlivikkabi results in a decisive Silver Dwarven victory; the Zani retreat and never return to the Green Valley
+* 628 LC
+> Order of Sennmöggen established
+* 654 LC
+> Gerrbaen is at its largest pre-Hartbaltt extent
+* 669 LC
+> Death of Hefdarr “tö Tögg” with no official heirs; Second Kingdom of Srrørum dissolves into various kingdoms
+* 712 LC
+> Saptarum Declares Full Independence from the Nazani with little resistance
+* 760 LC
+> The Saptan Council of Elders is usurped by wealthy merchant families who establish an oligarchic republic
+* 848 LC
+> Hlffstten “tö Auffmögg” establishes the Hthgart Brewery
+* 954 LC
+> Hlffstten “tö Auffmögg” dies; Jórrvetali sent into decline
+* 996 LC
+> Saptarum buys surrounding lands from neighboring Borderlanders and establishes the autonomous city of Aspata
+* 998 LC
+> Ivarr Hrunn is crowned King of Jaraharum
+* 1000 LC
+> Hartbaltt I Talmöggen is crowned King of Duggmannrum
 
 ### Magical Affinity & Development
 -[Type 3](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Magic): No Domestic Schools, Domestic Styles/Techniques Exist-
