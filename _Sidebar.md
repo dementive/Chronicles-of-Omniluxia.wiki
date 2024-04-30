@@ -1,9 +1,4 @@
-<details>
- <summary>Omniluxia</summary>
- <ul>
-    <li><a href="Home">Omniluxia</a></li>
- </ul>
-</details>
+<a href="Home">Homepage</a>
 
 
 <details>
