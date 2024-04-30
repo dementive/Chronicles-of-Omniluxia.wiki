@@ -10,4 +10,4 @@ Omniluxia is fantasy wow!
 
 ### Races
 
-* Races Wiki
+* [Races Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Races)
