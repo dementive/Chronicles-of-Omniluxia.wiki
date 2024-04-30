@@ -1,4 +1,12 @@
 <details>
+ <summary>Omniluxia</summary>
+ <ul>
+    <li><a href="Home">Omniluxia</a></li>
+ </ul>
+</details>
+
+
+<details>
  <summary>History</summary>
  <ul>
     <li><a href="History">History</a></li>
