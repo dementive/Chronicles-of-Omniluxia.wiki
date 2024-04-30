@@ -1,5 +1,3 @@
-# Omniluxia Wiki
-
 <h4><a href="Home">Homepage</a></h4>
 
 <details>
