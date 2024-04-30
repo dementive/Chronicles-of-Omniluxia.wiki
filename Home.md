@@ -18,8 +18,8 @@ Omniluxia is fantasy wow!
 
 ### History
 
-* [Races Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/History)
+* [History Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/History)
 
 ### Religions
 
-* [Races Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Religions)
+* [Religions Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Religions)
