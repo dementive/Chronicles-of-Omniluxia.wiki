@@ -69,6 +69,7 @@ Overall, the Silver Dwarves are a hardy people whose bravery is only matched by 
 * 1000 LC
 > Hartbaltt I Talmöggen is crowned King of Duggmannrum
 
+
 ### Magical Affinity & Development
 -[Type 3](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Magic): No Domestic Schools, Domestic Styles/Techniques Exist-
 
