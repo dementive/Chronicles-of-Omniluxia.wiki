@@ -12,25 +12,11 @@ snids
 ### Magical Affinity & Development
 -[Level 3](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Development_Rankings) : 13.5 (4/3/3/3) Ranking-
 
-Historically isolated from the outside world, the Silver Dwarves inherit the dwarven suspicion of magic combined with relatively low Mana stores. While the more open Galmar of the North are a bit more receptive to magic, the magical development of the Anvindr and Dolin is nigh nonexistent, with a token few sorcerers living as hermits in the mountains of the Green Valley, forced to create new unique styles and techniques.
+Having naturally low [mana stores](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/mana_Rankings) comparable to the [Silver](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver_Dwarf) and [Gold Dwarves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gold_Dwarf), the Serpent People of [Austropetolian Isles](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Austropetolia) have a complicated relationship with [magic](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Magic). While their society is more focused on the physical, a few dedicated individuals have created a handful of secret schools and techniques that operate in the shadows of their larger society. Magicians are typically employed by kings or chiefs as soothsayers or to display their power, however very few magicians actually work for large governments, and instead prefer to stick to their own magical community that serves as a secret inter-island society.
 
 ### Cultures
-* Anvindr
-* Galmar
-* Dolin
+* ssszzzzzz
 
 ### Notable Figures
-* Htgarth
-* Ferja
-* Hefdarr Duggmöggen
-* Hartbaltt Talmöggen
-* Inarr Aspatta
-* Krstoff Aspatta
-* Ivarr Hrunn
+* szzzz
 
-
-
-### Magical Affinity & Development
--[Level 2](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Development_Rankings) : 7.5 (2/2/1/2) Ranking-
-
-Historically isolated from the outside world, the Silver Dwarves inherit the dwarven suspicion of magic combined with relatively low Mana stores. While the more open Galmar of the North are a bit more receptive to magic, the magical development of the Anvindr and Dolin is nigh nonexistent, with a token few sorcerers living as hermits in the mountains of the Green Valley, forced to create new unique styles and techniques.
