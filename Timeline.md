@@ -8,6 +8,15 @@ STARLORD NOTE
 -REFORMAT SO IT DOESNT LOOK LIKE :(
 
 
+Mythic Age : 300 Mil - Birth of Humanity
+Age of Wandering : Birth of Humanity - Humanity Discovers Agriculture
+Age of Cities : Humaity Discovers Agriculture to Foundation of the Zani Kingdom
+Zanic Age : Foundation of the Zani Kingdom to the Incident
+Post-Zanic Age : the Incident to the Jarenam Invasions
+High Changing Age : Jarenam Invasions to 
+
+
+
 
 300 - 200 mil BLC Age of Reptiles begins; Mega-Erpons reign
 
@@ -65,18 +74,16 @@ STARLORD NOTE
 
 65,000 BLC Hobgoblins exterminate Silver Dwarves and Goblins from the Dragon’s Pass (except Inner Dragon’s Pass)
 30,000 BLC Arteonian culture established
-
+15,000 BLC Humanity discovers agriculture
 20,000 BLC Hobgoblin Migration into the Dragon’s pass
 
 10,000 BLC first Human cities established
 
-9,000 BLC discovery of Copper Working by humans
+9,000 BLC Humanity discovers Copper Working
 
-8,650 BLC discovery of Bronze Working by humans
+8,650 BLC Humanity discovers Bronze Working
 
-1,000 BLC discovery of Iron Working by humans
-
-500 BLC Galmar Silver Dwarves arrive in the Sapta Valley and found the city of Saptabi
+500 BLC Galmar Silver Dwarves arrive in the Sapta Valley and found the city of Saptabi; Humanity discovers iron Working
 
 300 BLC First Zani settlements
 
