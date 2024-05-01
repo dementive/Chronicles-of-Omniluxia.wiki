@@ -1,5 +1,5 @@
 # The Emergence
-The Emergence ([Tö Komakkti : [Srrøskku](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/srroskku)) is a semi-mythical event meant to explain the beginning of the dwarven race. While each dwarven race has a different name and interpretation of the myth, the story itself remains relatively unchanged across all dwarven cultures.
+The Emergence (Tö Komakkti : [Srrøskku](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/srroskku)) is a semi-mythical event meant to explain the beginning of the dwarven race. While each dwarven race has a different name and interpretation of the myth, the story itself remains relatively unchanged across all dwarven cultures.
 
 ### The Myth
 By combining the most common reoccurring characters and plot points of the myth, the Chroniclers have been able to construct a version of the myth congruent with most oral and written retellings of it:
