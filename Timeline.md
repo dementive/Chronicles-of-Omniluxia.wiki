@@ -34,7 +34,7 @@ High Changing Age : Jarenam Invasions to
 
 33 mil BLC Mother Earth and the Stone Father fully develop
 
-28 mil BLC Ular-Pria Age of Heroes, as serpentine heroes try to emulate their World Serpent ancestors, forming what would become the Velkopic pantheon
+28 mil BLC Ular-Pria Age of Heroes, as serpentine demi-gods try to emulate their World Serpent ancestors, forming what would become the Proto-Velkopic pantheon
 
 27 mil BLC Wishteon (First of the Four Greats) fully develops
 
