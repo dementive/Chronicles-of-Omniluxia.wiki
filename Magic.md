@@ -4,12 +4,16 @@
 Magic is the practice of manipulating reality through the usage of one's mana. Magic is found all across Omniluxia, and nearly all sentient races are capable of learning and practicing magic. Those who frequently practice magic are often called Mages, Magicians, or Wizards.
 
 ### Mana
+Mana is the life-force of a creature and is required to practice magic. While there are mentions of mana in records from nearly every race, the term and concept itself was coined by the Zanic mage Magonis the Wise. Every sentient species has mana, which means that non-sentient creatures like deer, ducks, dogs, and so on are not naturally born with any mana. Some races are naturally born with higher mana stores than others, and individuals are occasionally born with higher mana levels either through chance, curses or spells, or genetics. Mana stores can be slowly expanded through training, where a magician exhausts their stores and gets their body accustomed to the stress of spellcasting in a manner similar to exercising. However there are those that speculate that demonic or possible fatal spells exist that can rapidly grow one's mana stores, spells hidden by certain occult groups.
 
-While documented records show that mana have existed since the dawn of Omniluxia, the term was first specified and coined by the Zanic MAge Magonis the Wise 
+When a mage casts spells, their mana stores deplete. If they keep casting even when their stores are empty, there is a high chance of spontaneous combustion. Mana is recovered through eating, as the body is able to turn parts of the food into magical energy. Scholars still debate over whether this ability is magical or biological, as most sentient creatures seem to be able to do it.
 
-to see mana rankings
+To see the rankings of racial mana stores, go to [Mana Rankings Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Mana_Rankings).
 
 ### Categories of Magic
+Magic is broadly split into three categories: Omni (Divine), Stonfornen (Physical), Spiritual/Psionic and Melodian (Demonic). Divine magic is the most powerful kind, dealing with creation and the manipulation of Ruh itself and very few techniques or styles are known by mortals. Earthly magic is the most common, and often involves manipulation of the elements and living creatures. Demonic mainly stems from sorcery derived from the Goddess Melodius’ power, and their unique techniques and styles require some help or sacrifice to her, and mainly focus on manipulating Ruh, life, as well as the body using demonic energy. Spiritual/Psionic magic is a lesser version of divine magic, focused on the spirits, souls, as well as its relationship to the Mind and Soul.
+
+In addition to that there are two main types of magic based on how they are organized: folk magic and studied magic. Folk magic is magic passed down through generations, inherited, or a local style or spell that a community utilizes. Studied magic are set styles that have tried and tested spells and techniques and are often taught to students at schools of magic.
 
 
 
