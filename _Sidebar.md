@@ -11,6 +11,8 @@
  <summary>Magic</summary>
  <ul>
     <li><a href="Magic">Magic</a></li>
+    <li><a href="Mana_Rankings">Mana Rankings</a></li>
+    <li><a href="Development_Rankings">Magical Development Rankings</a></li>
  </ul>
 </details>
 
