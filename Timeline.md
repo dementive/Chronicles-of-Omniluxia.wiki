@@ -34,6 +34,8 @@ High Changing Age : Jarenam Invasions to
 
 33 mil BLC Mother Earth and the Stone Father fully develop
 
+28 mil BLC Ular-Pria Age of Heroes, as serpentine heroes try to emulate their World Serpent ancestors, forming what would become the Velkopic pantheon
+
 27 mil BLC Wishteon (First of the Four Greats) fully develops
 
 25 mil BLC Mother Earth creates the elven race along with the World’s Lungs Forest
@@ -170,9 +172,9 @@ High Changing Age : Jarenam Invasions to
 
 669 LC Death of Hefdarr “to̞ To̞gg”, Second Kingdom of Srrørum dissolves into various kingdoms
 
-670LC The Incident; Northern mage destroys Petramonis in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests
+670 LC The Incident; Northern mage destroys Petramonis in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and create what is not Austropetolia and Arteplon out of Old Austrohua
 
-672 LC Northern United Empire collapses
+672 LC Northern United Empire collapses; survivors flee to Polaria
 
 673 LC Second Great Qhagan dies, his heirs and generals split the Second Great Dunyducreg Ulus into multiple tribes and kingdoms
 
