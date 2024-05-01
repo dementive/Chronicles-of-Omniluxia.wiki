@@ -1,6 +1,5 @@
 # Magic
-> "Magic at its core is a tool to create reality out of imagination. While Kings try to enforce their dreams on others, Mages choose their own reality."  
-- Magonis The Wise
+> "Magic at its core is a tool to create reality out of imagination. While Kings try to enforce their dreams on others, Mages choose their own reality." - Magonis The Wise
 
 Magic is the practice of manipulating reality through the usage of one's mana. Magic is found all across Omniluxia, and nearly all sentient races are capable of learning and practicing magic. Those who frequently practice magic are often called Mages, Magicians, or Wizards.
 
