@@ -19,6 +19,7 @@
  <ul>
     <li><a href="Races">Races</a></li>
     <li><a href="Silver_Dwarf">Silver Dwarf</a></li>
+    <li><a href="Ular_Pria">Ular Pria</a></li>
  </ul>
 </details>
 
