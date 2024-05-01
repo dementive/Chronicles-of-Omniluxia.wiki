@@ -12,13 +12,13 @@ Through meticulous research, the Chroniclers have been able to put together a ra
 > No Education / Backwards / No Schooling / No Mages
 
 In addition to this scale, each species receives an extra .5 to their ranking if they independently developed a domestic style/technique of their own. Adding together the points each race has scored, we can determine the level of their magical development:
-* 16-20
+* Level 4 : 16-20
 > Most developed and prestigious
-* 11-15
+* Level 3 : 11-15
 > Decently developed with prominent mages
-* 6-10
+* Level 2 : 6-10
 > Magic restricted to a scarce few
-* 0-5
+* Level 1 : 0-5
 > Undeveloped, species possibly not magical
 
 
