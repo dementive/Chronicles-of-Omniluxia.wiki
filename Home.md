@@ -1,7 +1,7 @@
 # Chronicles of Omniluxia
 
 
-Omniluxia is fantasy wow!
+Welcome to the Chronicles of Omniluxia Wiki! Here you can find all the lore and history of the world of Omniluxia!
 
 
 ### Magic
