@@ -1,11 +1,14 @@
 # Goblins
-Found deep in the caverns of Omniluxia, the Goblins are a mainly tribal people with an infamous reputation of bloodthirsty savages. Only gaining sentience relatively recently, Goblinic civilization isn't much greater than a few communities of small settlements, however their reputation as ruthless killers stems from their feral past. Goblins
+Found deep in the caverns of Omniluxia, the Goblins are a mainly tribal people with an infamous reputation of bloodthirsty savages. Only gaining sentience relatively recently, Goblinic civilization isn't much greater than a few communities of small settlements, however their reputation as ruthless killers stems from their feral past.
 
 ### Biology
-Short in stature with green skin, goblins have a much shorter lifespan than humans due to their pact with Melodius.
+Short in stature with green skin, goblins have a much shorter lifespan than humans due to their pact with Melodius. 
+
+A Goblin becomes feral when low mana. This means that 
 
 ### Society
 chariots a symbol of power, no cities, only huts and villages, tribal society. hold treaties as sacred due to their pact with melodius. like many demonic creatures
+often goblins with the most Man'a or Spiritual Life force or Mana are seen as the most prestigious and nobles often boast large mana reserves similar to dwarves.
 few feral goblins, suspected that there might be more in the deepest caverns of the Inner Dragon's Pass
 
 ### History
