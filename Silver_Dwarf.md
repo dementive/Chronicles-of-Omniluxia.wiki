@@ -83,8 +83,8 @@ Historically isolated from the outside world, the Silver Dwarves inherit the dwa
 ### Notable Figures
 * Htgarth
 * Ferja
-* Hefdarr Duggmöggen
-* Hartbaltt Talmöggen
+* [Hefdarr Duggmöggen](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Hefdarr)
+* [Hartbaltt Talmöggen](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Hartbaltt)
 * Inarr Aspatta
 * Krstoff Aspatta
 * Ivarr Hrunn
