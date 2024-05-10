@@ -8,4 +8,7 @@ The Wendaghan has been described as a hairy humanoid figure with no mouth, hollo
 ### Abilities
 Wendaghan are physically very strong, have a quick reaction time, and nearly indestructible fingernails they use as weapons against their victims. They can easily outrun a human and have a vertical jump of around five feet.
 
+### Chronicler's Notes
+> Personally, I haven't found any accounts of Wendaghans past 978 LC to be real, as their stories become less coherent past that point. Or maybe Wendaghans are getting stranger? Spooky. -S
+
 
