@@ -1,22 +1,27 @@
 # Timeline
 
-BLC = ???
-LC = ???
+### Ages
+BLC = Before Last
+LC = Last
 
-STARLORD NOTE
--MANY PARTS OF THIS ARE EITHER UNDER REVIEW OR OUTDATED
--REFORMAT SO IT DOESNT LOOK LIKE :(
+* Omnic Age ( CHANGE?)
+> 300 million BLC to 49 million BLC
+* Mythic Age
+> 49 million BLC to 1 million BLC
+* Wonder Age (CHANGE?)
+> 1 million BLC to 10,000 BLC
+* Human Age (CHANGE?)
+> 10,000 BLC to 140 BLC
+* Zanic Age
+> 140 BLC to 670 LC
+* Post-Zanic Age
+> 670 LC to the 957 LC
+* Middle (Changing) Age  (CHANGE?)
+> 957 LC to Revant Invasion
+* Age of Invasions
+> Revant Invasion
 
-
-Mythic Age : 300 Mil - Birth of Humanity
-Age of Wandering : Birth of Humanity - Humanity Discovers Agriculture
-Age of Cities : Humaity Discovers Agriculture to Foundation of the Zani Kingdom
-Zanic Age : Foundation of the Zani Kingdom to the Incident
-Post-Zanic Age : the Incident to the Jarenam Invasions
-High Changing Age : Jarenam Invasions to 
-
-
-
+### Timeline
 
 300 - 200 mil BLC Age of Reptiles begins; Mega-Erpons reign
 
@@ -252,4 +257,15 @@ High Changing Age : Jarenam Invasions to
 998 LC The House of Totrazi manages to seize control fo the empire under Qhagan Sakhir Totrazi, however the empire remains unstable with many of Jarenam’s generals, pretenders, and conquered peoples hostile
 
 999 LC Aonghullean Soveneria ascends to the throne seeking to remove corrupt officials and governors, who support his brother Zmetya; some tribes begin to slip out of the empire’s sphere as court politics engulf the nation
+
+
+
+
+
+
+
+
+STARLORD NOTE
+-MANY PARTS OF THIS ARE EITHER UNDER REVIEW OR OUTDATED
+-REFORMAT SO IT DOESNT LOOK LIKE :(
 
