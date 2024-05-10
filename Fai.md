@@ -1,4 +1,4 @@
-### Fai
+### The Fai
 
 Fai are woodland creatures that are transformed into terrifying monsters by filtered mana secreted from the Yaga Trees of Eldritch Forests. They hate anything bright and fade into the shadows easily. Inherently magical, these creatures make sure that no other race but the Forest Elves can sustainably live in the Eldritch Forests.
 
