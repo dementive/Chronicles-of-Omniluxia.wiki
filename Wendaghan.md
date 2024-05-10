@@ -5,6 +5,7 @@ Wendaghan are very rare [Fai](https://github.com/dementive/Chronicles-of-Omnilux
 ### Description
 The Wendaghan has been described as a hairy humanoid figure with no mouth, hollow eyes, and antlers, with three long fingers on each hand with razor sharp fingernails. Around seven feet tall, they're erratic creatures that might ignore terrified victims on a whim, while consuming other unsuspecting victims. They seem to be more sentient than most Fai and are often described as sadistic in nature. It's often said that the trademark of a Wendaghan attack are the entrails of the victim strung up around surrounding trees.
  
-### Powers
+### Abilities
 Wendaghan are physically very strong, have a quick reaction time, and nearly indestructible fingernails they use as weapons against their victims. They can easily outrun a human and have a vertical jump of around five feet.
+
 
