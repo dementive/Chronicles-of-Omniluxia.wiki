@@ -2,6 +2,7 @@
 
 ### Ages
 BLC = Before Last
+
 LC = Last
 
 * Omnic Age ( CHANGE?)
@@ -15,7 +16,7 @@ LC = Last
 * Zanic Age
 > 140 BLC to 670 LC
 * Post-Zanic Age
-> 670 LC to the 957 LC
+> 670 LC to 957 LC
 * Middle (Changing) Age  (CHANGE?)
 > 957 LC to Revant Invasion
 * Age of Invasions
@@ -23,13 +24,17 @@ LC = Last
 
 ### Timeline
 
-300 - 200 mil BLC Age of Reptiles begins; Mega-Erpons reign
+* 300 - 200 mil BLC 
+> Age of Reptiles begins; Mega-Erpons reign
 
-200 - 150 mil BLC World Serpents and Dragons evolve from Mega-Erpons
+* 200 - 150 mil BLC 
+> World Serpents and Dragons evolve from Mega-Erpons
 
-150 - 100 mil BLC Modern dragons evolve; first birds appear; Proto-Primordial beings begin to develop
+* 150 - 100 mil BLC 
+> Modern dragons evolve; first birds appear; Proto-Primordial beings begin to develop
 
-100 - 20 mil BLC Kosmonic beings decline; Primordial Beings begin to emerge and reign
+* 100 - 20 mil BLC 
+> Kosmonic beings decline; Primordial Beings begin to emerge and reign
 
 49 mil BLC Last World Serpent dies; continents become recognizable
 
