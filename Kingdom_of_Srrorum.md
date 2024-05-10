@@ -1,3 +1,3 @@
 # Srrørum
 
-The various Kingdoms of Srrørum represent a united polity of the 
+The various Kingdoms of Srrørum represent a united polity of the [Silver Dwarves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver_Dwarf) of the [Green Valley](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Green_Valley). In Silver Dwarven history there have only been three men that have claimed the title of "Tögg", or "King", of Srrørum: [Htgarth "tö Vernunghaltt”](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Htgarth), [Hefdarr Duggmöggen "tö Tögg"](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Hefdarr), and [Hartbaltt I Talmöggen "tö Wieddrmögg"](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Harbaltt).
