@@ -6,6 +6,7 @@
     <li><a href="History">History</a></li>
     <li><a href="Timeline">Timeline</a></li>
     <li><a href="Historical_Events">Historical Events</a></li>
+    <li><a href="Recent_Events">Recent Events</a></li>
  </ul>
 </details>
 
