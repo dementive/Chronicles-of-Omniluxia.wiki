@@ -4,6 +4,7 @@
  <summary>History</summary>
  <ul>
     <li><a href="History">History</a></li>
+    <li><a href="Timeline">Timeline</a></li>
  </ul>
 </details>
 
