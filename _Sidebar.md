@@ -23,6 +23,9 @@
     <li><a href="Silver_Dwarf">Silver Dwarf</a></li>
     <li><a href="Ular_Pria">Ular Pria</a></li>
     <li><a href="Goblin">Goblin</a></li>
+    <li><a href="Primordial">Primordials</a></li>
+    <li><a href="Omniscient">Omniscients</a></li>
+    <li><a href="Fai">Fai</a></li>
  </ul>
 </details>
 
