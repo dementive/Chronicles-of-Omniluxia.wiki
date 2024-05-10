@@ -61,23 +61,31 @@ LC = Last
 > Wielkopan (Second of the Four Greats) fully develops; sometime during this Millennia the Forest Elves create Weylls (Tapestries whose weaves record histories)
 
 * 23 mil BLC 
-> Stone Father creates the first dwarves, the three pairs emerge from their caves and establish the semi-mythical Kingdoms of Srrørum, Azaria, and Skyreach; Dwarven Donenforr (like Cuneform) is developed by the Copper Dwarves and is adopted widely amongst the dwarven people
+> Stone Father creates the first dwarves, the three pairs emerge from their caves and establish the semi-mythical Kingdoms of Srrørum, Mâhdad Sho-Tan'Mâat Mâ'Azarî, and Anempanso; Dwarven Donenforr (like Cuneform) is developed by the Copper Dwarves and is adopted widely amongst the dwarven people
 
-22 mil BLC Wishtheon’s first attempt at creating humans disfigured by Mother Earth in an attempt to protect her creations, instead Goblins are created and cast away into the caves of the world as demonic creatures
+* 22 mil BLC 
+> Wishtheon's first attempt at creating humans disfigured by Mother Earth in an attempt to protect her creations, instead Goblins are created and cast away into the caves of the world as demonic creatures
 
-20 mil BLC Melodius (Third of the Four Greats) fully develops
+* 20 mil BLC 
+> Melodius (Third of the Four Greats) fully develops
 
-19 mil BLC Na’thran (Fourth of the Four Greats) fully develops
+* 19 mil BLC 
+> Na’thran (Fourth of the Four Greats) fully develops
 
-18 mil BLC Mother Earth creates the Zerywani Twins; All three demigod dwarven pairs die, semi-mythical Kingdoms of Srrørum, Azaria, and Skyreach collapse; Elvish settlers help create the Southern Lungs Forest and the Western Lungs Forest; Silver Dwarves kicked out of the Farlands
+* 18 mil BLC 
+> Mother Earth creates the Zerywani Twins; All three demigod dwarven pairs die, semi-mythical Kingdoms of Srrørum, Azaria, and Skyreach collapse; Elvish settlers help create the Southern Lungs Forest and the Western Lungs Forest; Silver Dwarves kicked out of the Farlands
 
-11 mil BLC Orcish race emerges
+* 11 mil BLC 
+> Orcish race emerges
 
-9 mil BLC Modern Dragkhonic race develops from ancient Dragkhonics in the Dragon’s Pass, lead on a Grand Exodus across to the Zainddian Steppes by Udanalankar, the Last of the Dragons
+* 9 mil BLC 
+> Modern Dragkhonic race develops from ancient Dragkhonics in the Dragon’s Pass, lead on a Grand Exodus across to the Zainddian Steppes by Udanalankar, the Last of the Dragons
 
-8 mil BLC High Elves are enlightened/created and split off from Forest cousins
+* 8 mil BLC 
+> High Elves are enlightened/created and split off from Forest cousins
 
-5 mil BLC Zerywani Twins learn from mistakes of Wishteon and trick Mother Earth into helping them create proto-humans
+* 5 mil BLC 
+> Zerywani Twins learn from mistakes of Wishteon and trick Mother Earth into helping them create proto-humans
 
 4 mil BLC Arame race emerges
 
