@@ -36,23 +36,32 @@ LC = Last
 * 100 - 20 mil BLC 
 > Kosmonic beings decline; Primordial Beings begin to emerge and reign
 
-49 mil BLC Last World Serpent dies; continents become recognizable
+* 49 mil BLC 
+> Last World Serpent dies; continents become recognizable
 
-46 mil BLC First Serpents emerge
+* 46 mil BLC 
+> First Serpents emerge
 
-43 mil BLC First Drakhonics emerge from dragons
+* 43 mil BLC 
+> First Drakhonics emerge from dragons
 
-33 mil BLC Mother Earth and the Stone Father fully develop
+* 33 mil BLC 
+> Mother Earth and the Stone Father fully develop
 
-28 mil BLC Ular-Pria Age of Heroes, as serpentine demi-gods try to emulate their World Serpent ancestors, forming what would become the Proto-Velkopic pantheon
+* 28 mil BLC 
+> Ular-Pria Age of Heroes, as serpentine demi-gods try to emulate their World Serpent ancestors, forming what would become the Proto-Velkopic pantheon
 
-27 mil BLC Wishteon (First of the Four Greats) fully develops
+* 27 mil BLC 
+> Wishteon (First of the Four Greats) fully develops
 
-25 mil BLC Mother Earth creates the elven race along with the World’s Lungs Forest
+* 25 mil BLC 
+> Mother Earth creates the elven race along with the World’s Lungs Forest
 
-24 mil BLC Wielkopan (Second of the Four Greats) fully develops; sometime during this Millennia the Forest Elves create Weylls (Tapestries whose weaves record histories)
+* 24 mil BLC 
+> Wielkopan (Second of the Four Greats) fully develops; sometime during this Millennia the Forest Elves create Weylls (Tapestries whose weaves record histories)
 
-23 mil BLC Stone Father creates the first dwarves, the three pairs emerge from their caves and establish the semi-mythical Kingdoms of Srrørum, Azaria, and Skyreach; Dwarven Donenforr (like Cuneform) is developed by the Copper Dwarves and is adopted widely amongst the dwarven people
+* 23 mil BLC 
+> Stone Father creates the first dwarves, the three pairs emerge from their caves and establish the semi-mythical Kingdoms of Srrørum, Azaria, and Skyreach; Dwarven Donenforr (like Cuneform) is developed by the Copper Dwarves and is adopted widely amongst the dwarven people
 
 22 mil BLC Wishtheon’s first attempt at creating humans disfigured by Mother Earth in an attempt to protect her creations, instead Goblins are created and cast away into the caves of the world as demonic creatures
 
