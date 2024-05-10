@@ -41,7 +41,7 @@ The world of Omniluxia is full of different races, each with their own cultures 
 * [Wraith Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wraith)
 * [Zorg Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zorg)
 * [Fai Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Fai)
-* [Omniscents Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Omniscents)
+* [Omniscients Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Omniscients)
 * [Mega-Erpons Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Mega-Erpons)
 * [Primordial Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Primordial)
 * [Proto-Primordal Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Proto-Primordal)
