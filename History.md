@@ -4,7 +4,7 @@
 * [Timeline Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Timeline)
 
 ### Calendar
-* CALENDAR EXPLANATION
+* [Calendar Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Luxterran_Calendar)
 
 ### Important Historical Events
 * [Important Historical Events Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Historical_Events)
