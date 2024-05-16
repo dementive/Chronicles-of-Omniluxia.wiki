@@ -355,13 +355,13 @@ LC = Last
 > Jarenam the Formidable is born to as a slave to a noble Bhaxian family in Zemmairthia, he is educated to be trained as both a general and statesman; by this point the majority of administrative and military positions in Bhaxnmrechtem are held either directly or indirectly by enslaved Yarenamians as Bhaxian and Esquelian nobles become more corrupt and comfortable; the Marshlander coalition falls apart
 
 * 977 LC 
-> Jarenam the Formidable leads the Yarenamian slaves in revolt at Zemmairthia, slaughters the population, and begins his conquests of Luxterra, pushing back both the Razani and the loyal Esquelians, with many Etaredicans joining their forces to attack the occupying Razani; Esquelians are driven from their coastal home and flood the Etaredican homelands
+> Jarenam the Formidable leads the Yarenamian slaves in revolt at Zemmairthia, slaughters the population, and begins his conquests of Luxterra, pushing back both the Razani and the loyal Esquelians, with many Etaredicans joining their forces to attack the occupying Razani; Esquelians are driven from their coastal home and flood the Etaredican homelands; Orcish traders begin to move from Rendum to Mainland Morrigon and conquer some prominent Northern Morrigon Ports
 
 * 980 LC 
 > The Kaffarians under Kaffar the Cruel detach from the main force and go east, conquering the lands that would become the Kaffarian Kingdom
 
 * 985 LC 
-> The Jareni reach the lands of the Phanicians, the coastal people mainly surrender peacefully while the Mountain Kingdoms are crushed and slaughtered for putting up resistance; displaced Etaredicans migrate to the coasts of Bhaxnmrechtem where the Yarenamians grant them some lands; Orcish traders begin to move from Rendum to Mainland Morrigon and conquer some prominent Northern Morrigon Ports
+> The Jareni reach the lands of the Phanicians, the coastal people mainly surrender peacefully while the Mountain Kingdoms are crushed and slaughtered for putting up resistance; displaced Etaredicans migrate to the coasts of Bhaxnmrechtem where the Yarenamians grant them some lands
 
 * 987 LC 
 > Jarenam and his army reach the Baetep, where he conquers much of Lower Baetep; Unrest grows among the western Dragkhans of the Soventeir Empire as most Sovenerians have become farmers like the Kainaxari
