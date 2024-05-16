@@ -1,10 +1,7 @@
 # Timeline
+Below is the current timeline of the world of Omniluxia, based on the years before the Luxterran Calendar was introduces and after.
 
 ### Ages
-BLC = Before Last
-
-LC = Last
-
 * Omnic Age ( CHANGE?)
 > 300 million BLC to 49 million BLC
 * Mythic Age
