@@ -22,7 +22,7 @@ Meet the diverse races that populate the lands of Omniluxia.
 
 Explore the varied landscapes and territories of Omniluxia.
 
-### <a href="Countries">Countries</a> 🏴‍☠️
+### <a href="Countries">Countries</a> 🏳
 
 Delve into the unique nations that form the backbone of Omniluxian society.
 
