@@ -158,7 +158,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Tzunnenun the Cruel is killed by a mob that storm his palace after two years of his tyrannical reign. The nobles of the Kingdom decide to form an oligarchy rather than elect a new king right away; this period of instability has led to the loss of some Eagelian territory.
 
 * 41 LC 
-> After court intrigue leads to bloodshed between the noble families, they finally decide on Dbunnpun the Fat to be their puppet king; Zanis Zani "the Wanderer" returns to Eagelia after his semi-mythic travels
+> After court intrigue leads to bloodshed between the noble families, they finally decide on the Uzurne Dbunnpun the Fat to be their puppet king; Zanis Zani "the Wanderer" returns to Eagelia after his semi-mythic travels
 
 * 44 LC 
 > Death of the Last Eageli King, Dbunnpun the Fat, as Zanis Zani, who has built up the military and gained the favor of the citizenry, leads a coup that declares him Emperor of the Eagelians at 24 and the founder of the Zani Empire
