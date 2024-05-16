@@ -6,8 +6,6 @@ Here you can explore the rich lore and history of the world of Omniluxia. Dive i
 
 Each section below offers a deep dive into the unique elements of Omniluxia's world. Click on the links to discover more about magic, the races that inhabit the land, the different regions they call home, the history that has shaped them, and the religions that guide their lives.
 
-<!-- NOTE: Everything below this should be copy pasted between here and the sidebar to stay consistent. -->
-
 <details>
  <summary>History</summary>
  <ul>
@@ -46,6 +44,13 @@ Each section below offers a deep dive into the unique elements of Omniluxia's wo
  <ul>
     <li><a href="Regions">Regions</a></li>
     <li><a href="Green_Valley">Green Valley</a></li>
+ </ul>
+</details>
+
+<details>
+ <summary><a href="Countries">Countries</a></summary>
+ <ul>
+    <li><a href="Kingdom_of_Srrorum">Kingdom of Srrorum</a></li>
  </ul>
 </details>
 
