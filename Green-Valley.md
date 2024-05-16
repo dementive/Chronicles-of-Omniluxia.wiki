@@ -13,5 +13,5 @@ The Green Valley, known in [Srrøskku](https://github.com/dementive/Chronicles-o
 * Anvindr : Silver Dwarf
 
 _The Green Valley at the start of 1001 LC_
-![Thumbnail](https://github.com/dementive/Chronicles-of-Omniluxia/blob/dev/assets/polgreen.png)
 ![Thumbnail](https://github.com/dementive/Chronicles-of-Omniluxia/blob/dev/assets/tergreen.png)
+![Thumbnail](https://github.com/dementive/Chronicles-of-Omniluxia/blob/dev/assets/polgreen.png)
