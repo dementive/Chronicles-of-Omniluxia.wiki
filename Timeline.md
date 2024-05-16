@@ -1,5 +1,5 @@
 # Timeline
-Below is the current timeline of the world of Omniluxia, based on the years before the Luxterran Calendar was introduces and after.
+Below is the current timeline of the world of Omniluxia, based on the years before the [Luxterran Calendar](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Luxterran_Calendar) was introduces and after.
 
 ### Ages
 * Omnic Age ( CHANGE?)
