@@ -314,6 +314,9 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 760 LC 
 > The Saptan Council of Elders is usurped by wealthy merchant families who establish their own council
 
+* 792 LC
+> Orcish traders begin to move from Rendum to Mainland Morrigon and conquer some prominent Northern Morrigon Ports
+
 * 795 LC 
 > After years of warring, the Nazani cut off contact with all colonies south of the Marshlands, allowing the Qhan of the Sovenerians to conquer most of Nazani-controlled Southern Morrigon
 
@@ -352,7 +355,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Jarenam the Formidable is born to as a slave to a noble Bhaxian family in Zemmairthia, he is educated to be trained as both a general and statesman; by this point the majority of administrative and military positions in Bhaxnmrechtem are held either directly or indirectly by enslaved Yarenamians as Bhaxian and Esquelian nobles become more corrupt and comfortable; the Marshlander coalition falls apart
 
 * 977 LC 
-> Jarenam the Formidable leads the Yarenamian slaves in revolt at Zemmairthia, slaughters the population, and begins his conquests of Luxterra, pushing back both the Razani and the loyal Esquelians, with many Etaredicans joining their forces to attack the occupying Razani; Esquelians are driven from their coastal home and flood the Etaredican homelands; Orcish traders begin to move from Rendum to Mainland Morrigon and conquer some prominent Northern Morrigon Ports
+> Jarenam the Formidable leads the Yarenamian slaves in revolt at Zemmairthia, slaughters the population, and begins his conquests of Luxterra, pushing back both the Razani and the loyal Esquelians, with many Etaredicans joining their forces to attack the occupying Razani; Esquelians are driven from their coastal home and flood the Etaredican homelands
 
 * 980 LC 
 > The Kaffarians under Kaffar the Cruel detach from the main force and go east, conquering the lands that would become the Kaffarian Kingdom
