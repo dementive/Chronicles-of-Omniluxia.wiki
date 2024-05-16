@@ -43,6 +43,6 @@
 <details>
  <summary>Religion</summary>
  <ul>
-    <li><a href="Religions">Religion</a></li>
+    <li><a href="Religions">Religions</a></li>
  </ul>
 </details>
