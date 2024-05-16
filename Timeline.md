@@ -1,5 +1,5 @@
 # Timeline
-Below is the current timeline of the world of Omniluxia, based on the years before the [Luxterran Calendar](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Luxterran_Calendar) was introduces and after.
+Below is the current timeline of the world of Omniluxia, based on the years before the [Luxterran Calendar](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Luxterran_Calendar) was introduced and after.
 
 ### Ages
 * Omnic Age ( CHANGE?)
@@ -137,13 +137,13 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
  
 -Zanic Age-
 * 140 BLC 
-> Foundation of the Zani Confederacy
+> Foundation of the Geallian Confederacy
 
 * 1 LC 
-> Foundation of the Zani Kingdom
+> Foundation of the Sumunian Kingdom (Eageli Kingdom); Founder and first King of Sumunian Kingdom, Sumun the Great adopts the Luxterran Calendar as the official calendar of his kingdom
 
 * 44 LC 
-> Death of the Last King and the foundation of the Zani Empire
+> Death of the Last Eageli King and the foundation of the Zani Empire
 
 * 95 LC 
 > Great Migrations of Dragkhan tribes
