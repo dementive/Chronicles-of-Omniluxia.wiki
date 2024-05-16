@@ -146,10 +146,64 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Foundation of the Sumunian Kingdom (Eagelian Kingdom); Founder and first King of Sumunian Kingdom, Sumun the Great, adopts the Luxterran Calendar as the official calendar of his kingdom
 
 * 34 LC 
-> Death of Sumun the Great, throne passes to 
+> Death of Sumun the Great, throne passes to his son Punnun the Sickly
+
+* 35 LC 
+> Death of Punnun the Sickly, throne passes to his younger brother O-Unnun the Young
+
+* 37 LC 
+> O-Unnun the Young is assasinated at 15 years old before he can ascend the throne as nobles attempt to put their own candidates on the throne. Finally, Tzunnenun the Cruel is placed on the throne.
+
+* 39 LC 
+> Tzunnenun the Cruel is killed by a mob that storm his palace after two years of his tyrannical reign. The nobles of the Kingdom decide to form an oligarchy rather than elect a new king right away; this period of instability has led to the loss of some Eagelian territory.
+
+* 41 LC 
+> After court intrigue leads to bloodshed between the noble families, they finally decide on Dbunnpun the Fat to be their puppet king; Zanis Zani "the Wanderer" returns to Eagelia after his semi-mythic travels
 
 * 44 LC 
-> Death of the Last Eageli King and the foundation of the Zani Empire
+> Death of the Last Eageli King, Dbunnpun the Fat, as Zanis Zani, who has built up the military and gained the favor of the citizenry, leads a coup that declares him Emperor of the Eagelians at 24 and the founder of the Zani Empire
+
+* 49 LC 
+> Zanis Zani has conquered or vassalized all of the Geallians except for the Ytalians; the Zanic-Ytalian War begins
+
+* 55 LC
+> The Ytalians are subjugated by Zanis, who declares himself Emperor of the Geallians; an assassination attempt is made on his life by his guards, but Cyrogelos the Loyal saves him, and is promoted to second in command of his legions
+
+* 58 LC
+> Zanis conquers the Baetep, putting the Sertem Family in charge of its administration
+
+* 61 LC
+> Zanis vassalizes the Phanician city-states as well as conquering neighboring Gold Dwarf kingdoms, and he begins to push into Weagelia 40
+
+* 65 LC
+> Zanis conquers Weagelia, setting up Geallian colonies to maintain his hold over it as his empire is overextended
+
+* 69 LC
+> The Arcanians begin raiding Eagelian territory, so Zanis marches his army to Eagelia while crushing smaller rebellions
+
+* 71 LC
+> First Zani-Intermarenican Wars begin
+
+* 75 LC
+> Zanis conquers most of the West of Intermarenica; as a reward for his service, he grants Cyrogelos the Loyal the title of king of Ytalia, and the Ytalians fully accept Zani rule 58
+
+* 79 LC
+> Zanis edits the Luxterran Calendar to add two more months
+
+* 80 LC
+> Second Zani-Intermarenican Wars begin
+
+* 86 LC
+> Zanis conquers most of Southern Intermarenica
+
+* 89 LC
+> Zanis sends his son, Unnopun Zani, to conquer Bhanmrexcthem
+
+* 91 LC
+> Zanis oversees the settlement of Geallians in Bhanmrexcthem, and decides to leave the empire to his son as he settles in a farm in Bhanmrexcthem
+
+* 97
+> Zanis the Great dies and his body is never found, according to the Zanite religion he ascends to demigod status
 
 * 95 LC 
 > Great Migrations of Dragkhan tribes
