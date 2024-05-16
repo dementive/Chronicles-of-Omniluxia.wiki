@@ -27,7 +27,7 @@ The most modern Luxterran Calendar is split into 12 months (Lizani : Imperial Za
 * Eaganolizan
 > The nineth month of the year and the original seventh month. [Na'athan's](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Na'athan) ceremony is a crucial step to take to ensure a family's survival through the winter. With the proper offerings on his birthday during the Autumn Equinox, families can expect to pass through the winter safe and well-fed.
 * Zawachionolizan
-> The tenth month of the year and the original eighth month. The "Red Month" signifies the final transitions of Autumn into hinter, as the once vibrant orange leaves turn red as they fall to the Earth.
+> The tenth month of the year and the original eighth month. The "Red Month" signifies the final transitions of Autumn into hinter, as the once vibrant orange leaves turn red as they fall to the ground.
 * Lubesolizan
 > The eleventh month of the year and the original nineth month. The "Wolf Month" is dedicated to [Lupegen](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Lupegen), for whom Sumun and the Eagelians revered as one of the patron gods of the Eageli Kingdom.
 * Wichanolizan 
