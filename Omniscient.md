@@ -6,7 +6,7 @@ Among them are the Great Four of Omniluxia: [Wishtheon of the West](https://gith
 The Omniscients are unageing immortals that are not limited to mortal forms. However, they do tend to have forms that they prefer to appear in when traversing the world of Omniluxia.
 
 ### Society
-The Omniscients often prefer to spend their long eternity in the paradise they call their home dimension, a plane beyond mortal imagination. However, some Omniscients continue to be active in worldly affairs, particularly Melodius but Wishtheon and the [Zerywani Twins](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zerywani_Twins) as well. Despite that, they haven't been very active since their emergence millennia ago during the formation of the world in the Mythic Age.
+The Omniscients often prefer to spend their long eternity in the paradise they call their home dimension, a plane beyond mortal imagination. However, some Omniscients continue to be active in worldly affairs, particularly Melodius but Wishtheon and the [Zerywani Twins](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zerywani-Twins) as well. Despite that, they haven't been very active since their emergence millennia ago during the formation of the world in the Mythic Age.
 
 ### History
 * 27 Million BLC
@@ -33,7 +33,7 @@ The Omniscients often prefer to spend their long eternity in the paradise they c
 > Wishtheon subtly encourages Zanis the Great to conquer West
 
 ### Magical Affinity & Development
--[Level 5](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Development_Rankings)-
+-[Level 5](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Development-Rankings)
 
 Due to being gods all but in name, the Omniscients don't require or care about magical school or developments. They have lived for millions of years and are proficient in types of magic not yet seen by mortal eyes, with some like Melodius actively sharing their power with lesser beings.
 
