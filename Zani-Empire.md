@@ -10,6 +10,7 @@ At around 41 LC there begin to appear records of the return of Zanis Zani, the f
 ### Early Expansions and the Death of Zanis
 The Eagelian Kingdom at the time was one of many tribes and Kingdoms that were a part of the Geallian League, a loose alliance meant to defend against outside invaders. Using his Kingdom's superior military strength to his advantage as well as utilizing his spies and diplomats well, Zanis was able to either conquer or vassalize the majority of the Eagelian states along the Zonn River and Northern Marenican Coast by 46 LC.
 With much of the league distracted with wars against the Ytalians, Intermarenicans, or Baetepians, the Eagelians managed to subdue the various Geallian peoples including the Gunstris, Verne, Uzurne, Opunnen, and Zonstrise under their banner. Knowing that difficulty of making his new subjects accept a foreign ruler, Dbunnpun was partially unpopular since he was an Uzurne after all, Zanis set up colonies of loyal Eagelians into newly conquered territory to pacify the local population, a trend that will continue as he continues his conquests outside of Eagelia.
+Having conquered most of Eagelia and Northern Ytalia by 49 LC, Zanis turned his attention to the Ytalians to his south that had begun raiding his territory.
 ### War of the Three Emperors
 
 ### Pax Zanicus
