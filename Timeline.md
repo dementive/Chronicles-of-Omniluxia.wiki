@@ -202,8 +202,8 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 91 LC
 > Zanis oversees the settlement of Geallians in Bhanmrexcthem, and decides to leave the empire to his son as he settles in a farm in Bhanmrexcthem
 
-* 97
-> Zanis the Great dies and his body is never found, according to the Zanite religion he ascends to demigod status
+* 97 LC
+> Zanis the Great dies at 77 and his body is never found, according to the Zanite religion he ascends to demigod status
 
 * 95 LC 
 > Great Migrations of Dragkhan tribes
