@@ -1,9 +1,6 @@
 # Omniscients
-The Omniscients, also called the New Gods, are divine beings that emerged following the decline of the [Primordials](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Primordial). Ancient Immortal beings that began to take form near the beginning of the [Mythic Age](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Timeline), in the current age they tend to stay out of worldly affairs, preferring the eternal paradise of their home dimension. Among them are the Great Four of Omniluxia: [Wishtheon of the West](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wishtheon), [Wielkopan of the South](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wielkopan), [Melodius of the North](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Melodius), and [Na'athran of the East](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Naathran).
-
-
-includes the great four, the living gods who stay away from the matters of the world with the rise of humanity
-the four greats were birthed in their homelands determined by the cardinal directions, melodius north, wistheon west, wielkopan south, and na'athran east
+The Omniscients, also called the New Gods, are divine beings that emerged following the decline of the [Primordials](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Primordial). Ancient Immortal beings that began to take form near the beginning of the [Mythic Age](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Timeline), in the current age they tend to stay out of worldly affairs, preferring the eternal paradise of their home dimension. 
+Among them are the Great Four of Omniluxia: [Wishtheon of the West](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wishtheon), [Wielkopan of the South](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wielkopan), [Melodius of the North](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Melodius), and [Na'athran of the East](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Naathran). They have since retreated due to the rise of [Humanity](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Human).
 
 ### Biology
 The Omniscients are unageing immortals that are not limited to mortal forms. However, they do tend to have forms that they prefer to appear in when traversing the world of Omniluxia.
