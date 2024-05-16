@@ -38,6 +38,6 @@ The most powerful beings to exist in Omniluxia, the Primordials don't require or
 ### Notable Figures
 * Father Stone
 * Mother Earth
-* Lord of Time
+* [Lord of Time](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wisheamu-Wachumagel)
 * Lord of the Winds
 * Ocean Mother
