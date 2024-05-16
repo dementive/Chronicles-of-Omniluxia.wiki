@@ -2,4 +2,4 @@ There are countless different countries throughout Omniluxia, all with their own
 
 [Zani Empire](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zani-Empire)
 
-[Kingdom of Srrorum](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom_of_Srrorum)
+[Kingdom of Srrorum](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom-of-Srrorum)
