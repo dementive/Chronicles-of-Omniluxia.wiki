@@ -46,14 +46,15 @@ Each section below offers a deep dive into the unique elements of Omniluxia's wo
 <details>
  <summary><a href="Countries">Countries</a></summary>
  <ul>
+    <li><a href="Zani_Empire">Zani Empire</a></li> 
     <li><a href="Kingdom_of_Srrorum">Kingdom of Srrorum</a></li>
  </ul>
 </details>
 
 <details>
- <summary><a href="Religions">Religions</a></summary>
- <ul>
-        <li><a href="Baetepian">Baetepian</a></li>
+ <summary><a href="Religions">Religions</a></summary> 
+<ul>
+    <li><a href="Baetepian">Baetepian</a></li>
     <li><a href="Lupinite">Lupinite</a></li>
     <li><a href="Yedidyhan">Yedidyhan</a></li>
     <li><a href="Zerywanic">Zerywanic</a></li>
