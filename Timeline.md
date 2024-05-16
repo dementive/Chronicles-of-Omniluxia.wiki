@@ -71,7 +71,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Na’thran (Fourth of the Four Greats) fully develops
 
 * 18 mil BLC 
-> Mother Earth creates the Zerywani Twins; All three demigod dwarven pairs die, semi-mythical Kingdoms of Srrørum, Azaria, and Skyreach collapse; Elvish settlers help create the Southern Lungs Forest and the Western Lungs Forest; Silver Dwarves kicked out of the Farlands
+> Mother Earth creates the Zerywani Twins; All three demigod dwarven pairs die, semi-mythical Kingdoms of Srrørum, Azaria, and Skyreach collapse; Elvish settlers help create the Southern Lungs Forest and the Western Lungs Forest; Silver Dwarves kicked out of the Farlands; Father Stone in his despair retreats into an eternal slumber
 
 * 11 mil BLC 
 > Orcish race emerges
@@ -83,7 +83,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > High Elves are enlightened/created and split off from Forest cousins
 
 * 5 mil BLC 
-> Zerywani Twins learn from mistakes of Wishteon and trick Mother Earth into helping them create proto-humans
+> Zerywani Twins learn from mistakes of Wishteon and trick Mother Earth into helping them create proto-humans; realizing the dominance of her children was no longer assured, Mother Earth joined Father Stone in his eternal slumber
 
 * 4 mil BLC 
 > Arame race emerges
