@@ -102,10 +102,10 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > First Vampires appear
 
 * 80,000 BLC 
-> Drow race created by Melodias, the Drow remain in the caves
+> Drow race created by Melodius, the Drow remain in the caves
 
 * 70,000 BLC 
-> Hobgoblin race created by Melodias through intermixing of Elven and Goblin species
+> Hobgoblin race created by Melodius through intermixing of Elven and Goblin species
 
 * 65,000 BLC 
 > Hobgoblins exterminate Silver Dwarves and Goblins from the Dragon’s Pass (except Inner Dragon’s Pass)
