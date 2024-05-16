@@ -10,6 +10,7 @@ The Green Valley, known in [Srrøskku](https://github.com/dementive/Chronicles-o
 > Hosting Hlivikkabi and the Eastern Gate, the only entrance to the valley, the "Eastern Mountains" are just as if not more inhospitable than Srrøgerren. The hostile Droi and Khundavl are infamous raiders and warriors who ensure that the valley is safe from marauding [Elves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Forest-Elf) while also enslaving fellow Silver Dwarves to serve in their armies. This land is also home to many of the so-called "Gerrmöggen", wandering mages who cause mischief in the remote mountains of the valley.
 
 _Map of the Green Valley's Provinces_
+
 ![Thumbnail](https://github.com/dementive/Chronicles-of-Omniluxia/blob/dev/assets/tergreen.png)
 
 ### Cultures
