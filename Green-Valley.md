@@ -11,3 +11,5 @@ The Green Valley, known in [Srrøskku](https://github.com/dementive/Chronicles-o
 
 ### Cultures
 * Anvindr : Silver Dwarf
+
+![Thumbnail](https://github.com/dementive/Chronicles-of-Omniluxia/blob/dev/assets/polgreen.png)
