@@ -9,6 +9,6 @@
 
 ### [Eptelon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Eptelon)
 
-### [Horteon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Horteon)
+### [Horteon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Horteon) & [Polaris](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Polaris)
 
 ### [Austropetolia](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Austropetolia)
