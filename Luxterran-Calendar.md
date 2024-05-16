@@ -25,7 +25,7 @@ The most modern Luxterran Calendar is split into 12 months (Lizani : Imperial Za
 * Shawanchionolizan
 > The eighth month of the year and the original sixth month. The "Orange Month" which Sumun described signified the beginning of Autumn, and where the leaves of the trees began to turn a radiant orange.
 * Eaganolizan
-> The ninth month of the year and the original seventh month. [Na'athan's](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Na'athan) ceremony is a crucial step to take to ensure a family's survival through the winter. With the proper offerings on his birthday during the Autumn Equinox, families can expect to pass through the winter safe and well-fed.
+> The ninth month of the year and the original seventh month. [Na'athan's](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Naathran) ceremony is a crucial step to take to ensure a family's survival through the winter. With the proper offerings on his birthday during the Autumn Equinox, families can expect to pass through the winter safe and well-fed.
 * Zawachionolizan
 > The tenth month of the year and the original eighth month. The "Red Month" signifies the final transitions of Autumn into hinter, as the once vibrant orange leaves turn red as they fall to the ground.
 * Lubesolizan
