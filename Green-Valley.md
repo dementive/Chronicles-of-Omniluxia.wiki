@@ -17,4 +17,5 @@ _Map of the Green Valley's Provinces_
 * Anvindr : Silver Dwarf
 
 _The Green Valley at the start of 1001 LC_
+
 ![Thumbnail](https://github.com/dementive/Chronicles-of-Omniluxia/blob/dev/assets/polgreen.png)
