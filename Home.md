@@ -2,6 +2,8 @@
 
 Welcome to the Chronicles of Omniluxia Wiki. Here, you'll find a wealth of information about the captivating world of Omniluxia. From mystical magic to the vibrant cultures and histories that define this realm, immerse yourself in the stories that bring this universe to life.
 
+![Thumbnail](https://github.com/dementive/Chronicles-of-Omniluxia/blob/dev/assets/thumbnail.png)
+
 ## Explore Omniluxia 🌍
 
 Dive deeper into the heart of Omniluxia through the following sections:
