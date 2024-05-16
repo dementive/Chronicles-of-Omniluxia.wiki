@@ -361,7 +361,7 @@ LC = Last
 > The Kaffarians under Kaffar the Cruel detach from the main force and go east, conquering the lands that would become the Kaffarian Kingdom
 
 * 985 LC 
-> The Jareni reach the lands of the Phanicians, the coastal people mainly surrender peacefully while the Mountain Kingdoms are crushed and slaughtered for putting up resistance; displaced Etaredicans migrate to the coasts of Bhaxnmrechtem where the Yarenamians grant them some lands
+> The Jareni reach the lands of the Phanicians, the coastal people mainly surrender peacefully while the Mountain Kingdoms are crushed and slaughtered for putting up resistance; displaced Etaredicans migrate to the coasts of Bhaxnmrechtem where the Yarenamians grant them some lands; Orcish traders begin to move from Rendum to Mainland Morrigon and conquer some prominent Northern Morrigon Ports
 
 * 987 LC 
 > Jarenam and his army reach the Baetep, where he conquers much of Lower Baetep; Unrest grows among the western Dragkhans of the Soventeir Empire as most Sovenerians have become farmers like the Kainaxari
