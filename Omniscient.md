@@ -33,7 +33,7 @@ The Omniscients often prefer to spend their long eternity in the paradise they c
 > Wishtheon subtly encourages Zanis the Great to conquer West
 
 ### Magical Affinity & Development
--[Level 5](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Development-Rankings)
+- [Level 5](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Development-Rankings)
 
 Due to being gods all but in name, the Omniscients don't require or care about magical school or developments. They have lived for millions of years and are proficient in types of magic not yet seen by mortal eyes, with some like Melodius actively sharing their power with lesser beings.
 
