@@ -44,4 +44,5 @@ The world of Omniluxia is full of different races, each with their own cultures 
 * [Omniscients Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Omniscient)
 * [Mega-Erpons Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Mega-Erpons)
 * [Primordial Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Primordial)
+* [Kosmic Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kosmic)
 
