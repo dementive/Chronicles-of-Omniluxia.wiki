@@ -136,11 +136,17 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > First Zani settlements
  
 -Zanic Age-
+* 258 BLC
+> Durobaeraste is founded
+
 * 140 BLC 
-> Foundation of the Geallian Confederacy
+> Foundation of the Geallian League between Northern Geallian states to fend off external threats
 
 * 1 LC 
-> Foundation of the Sumunian Kingdom (Eageli Kingdom); Founder and first King of Sumunian Kingdom, Sumun the Great adopts the Luxterran Calendar as the official calendar of his kingdom
+> Foundation of the Sumunian Kingdom (Eagelian Kingdom); Founder and first King of Sumunian Kingdom, Sumun the Great, adopts the Luxterran Calendar as the official calendar of his kingdom
+
+* 34 LC 
+> Death of Sumun the Great, throne passes to 
 
 * 44 LC 
 > Death of the Last Eageli King and the foundation of the Zani Empire
@@ -164,7 +170,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > The War of the Three Emperors (Zani Empire)
 
 * 353 LC 
-> End of the War of the Three Emperors; Zani Dynasty main branch remains in power
+> End of the War of the Three Emperors; Cyrogley Zani reunites the empire and the main Zani Dynasty branch remains in power
 
 * 368 LC 
 > Northern Kingdoms form United Northern Empire
