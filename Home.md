@@ -1,25 +1,17 @@
-# Chronicles of Omniluxia
+# Chronicles of Omniluxia Wiki
 
+Here you can explore the rich lore and history of the world of Omniluxia. Dive into the various aspects of its universe, from magical phenomena to the diverse races, regions, historical events, and religious beliefs that shape its narrative.
 
-Welcome to the Chronicles of Omniluxia Wiki! Here you can find all the lore and history of the world of Omniluxia!
+## Explore Omniluxia
 
+Each section below offers a deep dive into the unique elements of Omniluxia's world. Click on the links to discover more about magic, the races that inhabit the land, the different regions they call home, the history that has shaped them, and the religions that guide their lives.
 
-### Magic
+### [Magic](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Magic)
 
-* [Magic Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Magic)
+### [Races](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Races)
 
-### Races
+### [Regions](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Regions)
 
-* [Races Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Races)
+### [History](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/History)
 
-### Regions
-
-* [Regions Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Regions)
-
-### History
-
-* [History Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/History)
-
-### Religions
-
-* [Religions Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Religions)
+### [Religions](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Religions)
