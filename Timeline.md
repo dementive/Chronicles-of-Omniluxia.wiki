@@ -332,6 +332,9 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 673 LC 
 > Second Great Qhagan dies, his heirs and generals split the Second Great Dunyducreg Ulus into multiple tribes and kingdoms
 
+* 678 LC 
+> The Great Werhenlander Revolt destabilizes the Zani Empire
+
 * 683 LC 
 > Zinduidians conquer all of Karksm from the Zani, the Iron Foothills Gold Dwarves begin resisting Zani rule
 
@@ -342,7 +345,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Nazani lose their hold over the Marshlands as the Marshlander tribes rise up and declare independence; Razani lose their hold over the Etaredican client states, who declare full independence and raid Razani held Bhaxnmrechtem; Razani lose hold over the Iron Foothills as Gold Dwarven kingdoms declare independence
 
 * 698 LC 
-> Effects from the Incident lessen, climate warms again; Eldritch Forest’s mana levels return to normal, raids on Elven tribes lessens
+> Effects from the Incident lessen, climate warms again; Eldritch Forest’s mana levels return to normal, raids on Elven tribes lessens; Werhenlanders declare independence as the Razani's grip loosens on the east
 
 * 700 LC 
 > Continents stop moving, climate on Morrigon and Luxterra stabilize
@@ -351,7 +354,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Magic Guild of Magonis the Wise is banned in both the Razani and Nazani Empires; magic is banned in both empires under capital punishment
 
 * 707 LC 
-> Dragonscale School of Defensive Magic founded by fleeing Zani mages and local Dragkhanic-Zanic mages at the edges of Nazani territory where they cannot be reached
+> Dragonscale School of Defensive Magic founded by fleeing Zani mages and local Dragkhanic-Zanic mages at the edges of Nazani territory where they cannot be reached; The Intermarenicans revolt and declare independence
 
 * 708 LC 
 > Escaped elven slaves create the Rishildiar Confederation in the secluded forest valleys of Vetalia, begin to plant and grow Yaga trees and turn the forest into an eldritch forest; First Western Half Elven communities emerge; Nazani regain control over Marshlands
@@ -384,10 +387,10 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > The Dinaril emerge
 
 * 812 LC 
-> A new Qhan of the Sovenerians is proclaimed, and wages costly wars against other Dragkhan tribes of Southern Morrigon
+> A new Qhan of the Sovenerians is proclaimed, and wages costly wars against other Dragkhan tribes of Southern Morrigon; Intermarenica is reconquered by the Razani and they push into Werhenlander lands
 
 * 848 LC 
-> Hlffstten“to̞ Auffmo̞gg” establishes the Hthgart Brewery
+> Hlffstten “to̞ Auffmo̞gg” establishes the Hthgart Brewery
 
 * 852 LC 
 > The Sovenerian Ulus controls most of Southern Morrigon either directly or indirectly, raiding it’s neighbors as well
@@ -399,13 +402,16 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Uttarasmake the Great finally defeats the hostile Dragkhanic Yarenamian tribes and sells them as slaves to the Razani in an attempt to improve relations with the rival of the Nazani, the Razani use them as slave soldiers in Bhaxnmrechtem due to a manpower shortage
 
 * 874 LC 
-> Uttarasmake the Great converts to Helluvianism, promoting the faith across the empire
+> Uttarasmake the Great converts to Helluvianism, promoting the faith across the empire; Helluvianism spreads to the Ytalians
 
 * 902 LC 
-> Uttarasmake the Great dies
+> Uttarasmake the Great dies; Razani kicked out of Werhenlander lands, Western Intermarenica is also lost
+
+* 912 LC 
+> Intermarenicans once again declare independence
 
 * 954 LC 
-> Hlffstten“to̞ Auffmo̞gg” dies; Leanlairge sent into decline
+> Hlffstten “to̞ Auffmo̞gg” dies; Jorvetali sent into decline
 
 * 956 LC 
 > Marshlanders finally form a truce with the Nazani after creating a coalition to force them out
