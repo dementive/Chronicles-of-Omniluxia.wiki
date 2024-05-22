@@ -73,17 +73,23 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 18 mil BLC 
 > Mother Earth creates the Zerywani Twins; All three demigod dwarven pairs die, semi-mythical Kingdoms of Srrørum, Azaria, and Skyreach collapse; Elvish settlers help create the Southern Lungs Forest and the Western Lungs Forest; Silver Dwarves kicked out of the Farlands; Father Stone in his despair retreats into an eternal slumber
 
+* 13 mil BLC 
+> Wielkopan creates the Peaceful Valley and makes it a paradise on Earth, using it as the capital of his domain
+
 * 11 mil BLC 
-> Orcish race emerges
+> Orcish race emerges; Wielkopan creates the gnomes to live alongside him in the Peaceful Valley, known to the gnomes as Jaaltuvesk
+
+* 10 mil BLC
+> After a millennia of divine rule, the gnomes demand a gnomish king to rule them, Wielkopan allows King Skaal Skuuva to rule the gnomes
 
 * 9 mil BLC 
-> Modern Dragkhonic race develops from ancient Dragkhonics in the Dragon’s Pass, lead on a Grand Exodus across to the Zainddian Steppes by Udanalankar, the Last of the Dragons
+> Modern Dragkhonic race develops from ancient Dragkhonics in the Dragon’s Pass, lead on a Grand Exodus across to the Zainddian Steppes by Udanalankar, the Last of the Dragons; King Skol Skuuva, son of Skaal Skuuva, commits the Great Sin and gazes upon Wielkopan's true form. Angered, Wielkopan banishes the gnomes north and rains fire over Jaaltuvesk; the future Deep Gnomes escape to the caverns of the Deep Rift Valley
 
 * 8 mil BLC 
 > High Elves are enlightened/created and split off from Forest cousins
 
 * 5 mil BLC 
-> Zerywani Twins learn from mistakes of Wishteon and trick Mother Earth into helping them create proto-humans; realizing the dominance of her children was no longer assured, Mother Earth joined Father Stone in his eternal slumber
+> Zerywani Twins learn from mistakes of Wishteon and trick Mother Earth into helping them create proto-humans; realizing the dominance of her children was no longer assured, Mother Earth joined Father Stone in his eternal slumber; the Deep Gnomes are discovered by Wielkopan, who curses them and leaves their fate up to Melodias
 
 * 4 mil BLC 
 > Arame race emerges
