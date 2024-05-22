@@ -172,17 +172,20 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 49 LC 
 > Zanis Zani has conquered or vassalized all of the Geallians except for the Ytalians; the Zanic-Ytalian War begins
 
+* 51 LC
+> Zanis sends an army to siege the city of Tiuban, capital of the Mahdad Sho-Tan'Maat Ma'Azari, or Empire of the Azar Dwarves. "Betrayal at Ruzel" incident occurs; the armies of Zanis are allowed to freely march through the border states of the Azar, who are caught unawares. 
+
 * 55 LC
 > The Ytalians are subjugated by Zanis, who declares himself Emperor of the Geallians; an assassination attempt is made on his life by his guards, but Cyrogelos the Loyal saves him, and is promoted to second in command of his legions
 
 * 58 LC
-> Zanis conquers the Baetep, putting the Sertem Family in charge of its administration
+> Zanis conquers the Baetep, putting the Sertem Family in charge of its administration. The Pomegranate Throne of Baetep is smuggled out of the country and taken to the Kingdom of Dune.
 
 * 61 LC
-> Zanis vassalizes the Phanician city-states as well as conquering neighboring Gold Dwarf kingdoms, and he begins to push into Weagelia 40
+> Zanis vassalizes the Phanician city-states and finally conquers the Mahdad Sho-Tan'Maat Ma'Azari, the Empire of the Azari Golden Dwarves, and he begins to push into Weagelia. The Great Ziggurat of the Azari, Etemenazari, is destroyed. 
 
 * 65 LC
-> Zanis conquers Weagelia, setting up Geallian colonies to maintain his hold over it as his empire is overextended
+> Zanis conquers Weagelia, setting up Geallian colonies to maintain his grip on power as his empire is now overextended
 
 * 69 LC
 > The Arcanians begin raiding Eagelian territory, so Zanis marches his army to Eagelia while crushing smaller rebellions
@@ -330,7 +333,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
  
 -Post-Zanic Age-
 * 670 LC 
-> The Incident; Northern mage destroys Petramonis in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and create what is not Austropetolia and Arteplon out of Old Austrohua
+> The Incident; Northern mage destroys Petramonis in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and create what is now Austropetolia and Arteplon out of Old Austrohua
 
 * 672 LC 
 > Northern United Empire collapses; survivors flee to Polaria
@@ -383,6 +386,12 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 760 LC 
 > The Saptan Council of Elders is usurped by wealthy merchant families who establish their own council
 
+* 773 LC 
+> The Copper Dwarf adventurer Edis the Grim assembles an army of mercenaries and launches a surprise invasion of the Skyreach Steppes, pushing back Goblin and Selaskusian tribes and founding the kingdom of Qoes.
+
+* 775 LC 
+> The capital city of Qoes, Bad-Furqorin, is built on the farmlands where the Skyreach Steppes meet the Skyreach Mountains, and within a few years becomes the most important city in the region.
+
 * 792 LC
 > Orcish traders begin to move from Rendum to Mainland Morrigon and conquer some prominent Northern Morrigon Ports
 
@@ -394,6 +403,9 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 
 * 812 LC 
 > A new Qhan of the Sovenerians is proclaimed, and wages costly wars against other Dragkhan tribes of Southern Morrigon; Intermarenica is reconquered by the Razani and they push into Werhenlander lands
+
+* 836 LC 
+> Death of Edis the Grim, construction of his Tomb in Bad-Furqorin.
 
 * 848 LC 
 > Hlffstten “to̞ Auffmo̞gg” establishes the Hthgart Brewery
