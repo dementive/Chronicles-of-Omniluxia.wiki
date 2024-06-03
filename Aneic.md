@@ -1,4 +1,6 @@
-# Aneic
+### Aneic
+
+### Beliefs and Traditions
 
 ### Deities
 
