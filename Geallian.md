@@ -1,6 +1,6 @@
 # Geallians
 
-the geallians are a militarized, urbanized people living next to the baetep and intermarenicans, who've influenced their culture and warfare as well as their language and history.
+The Geallians are a militarized, urbanized people living next to the Baetepians and Intermarenicans, who've influenced their culture and warfare as well as their language and history.
 
 they can be found across morrigon and luxterra as a result of the [Zani Empire](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zani-Empire), however there are those that do not consider certain cultures to be truly "geallians". This sentiment grows as the geallians remain separated
 
