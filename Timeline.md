@@ -236,7 +236,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > End of the War of the Three Emperors; Cyrogley Zani reunites the empire and the main Zani Dynasty branch remains in power
 
 * 368 LC 
-> Northern Kingdoms form United Northern Empire
+> Northern Kingdoms of the Nortii form United Northern Empire
 
 * 401 LC 
 > United Northern Empire seizes minor lands of Zani Empire
