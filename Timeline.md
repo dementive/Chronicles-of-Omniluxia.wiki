@@ -71,7 +71,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Na’thran (Fourth of the Four Greats) fully develops
 
 * 18 mil BLC 
-> Mother Earth creates the Zerywani Twins; All three demigod dwarven pairs die, semi-mythical Kingdoms of Srrørum, Azaria, and Skyreach collapse; Elvish settlers help create the Southern Lungs Forest and the Western Lungs Forest; Silver Dwarves kicked out of the Farlands; Father Stone in his despair retreats into an eternal slumber
+> Mother Earth creates the Zerywani Twins; All three demigod dwarven pairs die, semi-mythical Kingdoms of Srrørum, Azaria, and Skyreach collapse; Elvish settlers help create the Southern Lungs Forest and the Western Lungs Forest; Silver Dwarves kicked out of the Farlands and the Goblins invade the Dragon's Pass; Father Stone in his despair retreats into an eternal slumber
 
 * 13 mil BLC 
 > Wielkopan creates the Peaceful Valley and makes it a paradise on Earth, using it as the capital of his domain
@@ -114,7 +114,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Hobgoblin race created by Melodius through intermixing of Elven and Goblin species
 
 * 65,000 BLC 
-> Hobgoblins exterminate Silver Dwarves and Goblins from the Dragon’s Pass (except Inner Dragon’s Pass)
+> Hobgoblins exterminate any remaining Silver Dwarves and Goblins from the Dragon’s Pass (except Inner Dragon’s Pass)
 
 * 30,000 BLC 
 > Arteonian culture established
