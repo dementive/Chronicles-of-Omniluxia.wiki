@@ -43,3 +43,4 @@ Due to being gods all but in name, the Omniscients don't require or care about m
 * Melodius
 * Na'athran
 * Zerywani Twins
+* Vike
