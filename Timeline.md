@@ -342,7 +342,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
  
 -Post-Zanic Age-
 * 670 LC 
-> The Incident; Northern mage destroys Petramonis in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and create what is now Austropetolia and Arteplon out of Old Austrohua
+> The Incident; Northern mage destroys Petramonis in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and Sea Elves
 
 * 672 LC 
 > Northern United Empire collapses; survivors flee to Polaria
@@ -378,7 +378,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Escaped elven slaves create the Rishildiar Confederation in the secluded forest valleys of Vetalia, begin to plant and grow Yaga trees and turn the forest into an eldritch forest; First Western Half Elven communities emerge; Nazani regain control over Marshlands
 
 * 710 LC 
-> Helluvian Religion is adopted by the Intermarenicans, shortly followed by Kainaxari (Weaglians in Soveneria)
+> Helluvian Religion is adopted by all Intermarenicans, first Kainaxari converts appear (Weaglians in Soveneria)
 
 * 712 LC 
 > Sapta declares independence
