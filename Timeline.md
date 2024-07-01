@@ -59,19 +59,22 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Wielkopan (Second of the Four Greats) fully develops; sometime during this Millennia the Forest Elves create Weylls (Tapestries whose weaves record histories)
 
 * 23 mil BLC 
-> Stone Father creates the first dwarves, the three pairs emerge from their caves and establish the semi-mythical Kingdoms of Srrørum, Mâhdad Sho-Tan'Mâat Mâ'Azarî, and Anempanso; Dwarven Donenforr (like Cuneform) is developed by the Copper Dwarves and is adopted widely amongst the dwarven people
+> Stone Father creates the first dwarves, the three pairs emerge from their caves and establish the semi-mythical Kingdoms of Srrørum, Mâhdad Sho-Tan'Mâat Mâ'Azarî, and Anempanso; Dwarven Donenforr (like Cuneform) is developed by the Copper Dwarves and is adopted widely amongst the dwarven people; great canals of Tiuban are built 
 
 * 22 mil BLC 
-> Wishtheon's first attempt at creating humans disfigured by Mother Earth in an attempt to protect her creations, instead Goblins are created and cast away into the caves of the world as demonic creatures
+> Wishtheon's first attempt at creating humans disfigured by Mother Earth in an attempt to protect her creations, instead Goblins are created and cast away into the caves of the world as demonic creatures; Tukut-seri leads the future Pilseri gold dwarves into the Baetep
 
 * 20 mil BLC 
-> Melodius (Third of the Four Greats) fully develops
+> Melodius (Third of the Four Greats) fully develops; Eriba-nanur founds Auruk while his brother/rival Tukti-nanur founds Amhen
 
 * 19 mil BLC 
-> Na’thran (Fourth of the Four Greats) fully develops
+> Na’thran (Fourth of the Four Greats) fully develops; Wadat-ninirta travels across the Mâhdad Sho-Tan'Mâat Mâ'Azarî and founds Asharatar
 
 * 18 mil BLC 
-> Mother Earth creates the Zerywani Twins; All three demigod dwarven pairs die, semi-mythical Kingdoms of Srrørum, Azaria, and Skyreach collapse; Elvish settlers help create the Southern Lungs Forest and the Western Lungs Forest; Silver Dwarves kicked out of the Farlands and the Goblins invade the Dragon's Pass; Father Stone in his despair retreats into an eternal slumber
+> Mother Earth creates the Zerywani Twins; All three demigod dwarven pairs die, semi-mythical Kingdoms of Srrørum, Mâhdad Sho-Tan'Mâat Mâ'Azarî, and Anempanso collapse; Elvish settlers help create the Southern Lungs Forest and the Western Lungs Forest; Silver Dwarves kicked out of the Farlands and the Goblins invade the Dragon's Pass; Old Dragkhan hordes attack Gold Dwarven lands while various Gold Dwarven warlords fight against themselves trying to restore the Mâhdad Sho-Tan'Mâat Mâ'Azarî; Babur-sin defends Tiuban against pretenders and foreign invaders; Asharatar is razed by Old Dragkhan hordes; Father Stone in his despair retreats into an eternal slumber; 
+
+* 17 mil BLC 
+> Mirdat-belshur stabilizes the Azar Kingdom, rebuilds Tiuban, starts the construction of Etemenazari, and begins the veneration of Summsir under the first appointed Viceroy of Summsir, Makat-sar
 
 * 13 mil BLC 
 > Wielkopan creates the Peaceful Valley and makes it a paradise on Earth, using it as the capital of his domain
@@ -86,7 +89,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Modern Dragkhonic race develops from ancient Dragkhonics in the Dragon’s Pass, lead on a Grand Exodus across to the Zainddian Steppes by Udanalankar, the Last of the Dragons; King Skol Skuuva, son of Skaal Skuuva, commits the Great Sin and gazes upon Wielkopan's true form. Angered, Wielkopan banishes the gnomes north and rains fire over Jaaltuvesk; the future Deep Gnomes escape to the caverns of the Deep Rift Valley
 
 * 8 mil BLC 
-> High Elves are enlightened/created and split off from Forest cousins
+> High Elves are enlightened/created and split off from Forest cousins; Sulman-balit leads his warband to reconquer the Eastern Golden Foothills, and founds Gurhak; Kidin-samash founds Unkedak
 
 * 5 mil BLC 
 > Zerywani Twins learn from mistakes of Wishteon and trick Mother Earth into helping them create proto-humans; realizing the dominance of her children was no longer assured, Mother Earth joined Father Stone in his eternal slumber; the Deep Gnomes are discovered by Wielkopan, who curses them and leaves their fate up to Melodias
@@ -95,7 +98,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Arame race emerges
 
 * 2 mil BLC 
-> Kione split from proto-humans
+> Kione split from proto-humans and move into the Peaceful Valley
  
 -Wonder Age-
 * 1 mil BLC 
@@ -103,6 +106,9 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 
 * 500,000 BLC 
 > Modern humans have spread to all continents
+
+* 108,730 BLC
+> Ishtar-etir founds Egunnit after Ishtagan is razed by ancient Baetepians
 
 * 100,000 BLC 
 > First Vampires appear
@@ -115,6 +121,9 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 
 * 65,000 BLC 
 > Hobgoblins exterminate any remaining Silver Dwarves and Goblins from the Dragon’s Pass (except Inner Dragon’s Pass)
+
+* 33,000 BLC
+> Unkedak is razed by human nomadic invaders
 
 * 30,000 BLC 
 > Arteonian culture established
