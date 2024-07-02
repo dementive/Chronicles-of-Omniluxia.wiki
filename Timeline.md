@@ -1,6 +1,10 @@
 # Timeline
 Below is the current timeline of the world of Omniluxia, based on the years before the [Luxterran Calendar](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Luxterran-Calendar) was introduced and after.
 
+first rev: bible
+second rev: the helluvians are heresy, travel south to find the way
+third rev: spread my word, return to me as a sign of devotion
+
 ### Ages
 * Omnic Age ( CHANGE?)
 > 300 million BLC to 49 million BLC
@@ -314,10 +318,10 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > New Great Qhagan unifies most of the tribes of the Dragonlands into the Second Great Dunydurceg Ulus and begins raiding the Zani borders
 
 * 632 LC 
-> Province of Rohevia rebels and breaks away from the Zani Empire
+> Province of Rohevia rebels and breaks away from the Zani Empire; Helluvius is born in Ka-Shorrnnurr
 
 * 640 LC 
-> The New Great Qhagan reconquers the Kainaxarthos and Bhaxnmrechtem from the Zani
+> The New Great Qhagan reconquers the Kainaxarthos and Bhaxnmrechtem from the Zani; Pouirruipa is born in Ddu-Nuimatatt
 
 * 650 LC 
 > Beginning of large-scale steppe migrations that last until 700 LC
@@ -329,10 +333,10 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Gerrbaen is at its largest extent
 
 * 660 LC 
-> Zani capture first capital of the United Northern Empire
+> Zani capture first capital of the United Northern Empire; Helluvius meets Pouirruipa at Ddu-Nuimatatt, and he becomes his first follower
 
 * 662 LC 
-> Calls for peace as the Zani Empire conquers the second capital of the United Northern Empire
+> Calls for peace as the Zani Empire conquers the second capital of the United Northern Empire; Bachin, Lord of Dui-Pattar is born in Dui-Pattar
 
 * 668 LC 
 > Siege of the Petramonis, last capital of the United Northern Empire
@@ -342,10 +346,10 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
  
 -Post-Zanic Age-
 * 670 LC 
-> The Incident; Northern mage destroys Petramonis in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and Sea Elves
+> The Incident; Northern mage destroys Petramonis in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and Sea Elves; Helluvius is burned at the stake by the Zani at Ddu-Nuinop, when he finally burns on the third day the Incident occurs and his followers store his ashes; Pouirruipa becomes the spiritual head of the new religion, known as the Shannah, leading the Helluvian faithful
 
 * 672 LC 
-> Northern United Empire collapses; survivors flee to Polaria
+> Northern United Empire collapses; survivors flee to Polaria; Joaz the Bold is born in Dui-Ttaushu
 
 * 673 LC 
 > Second Great Qhagan dies, his heirs and generals split the Second Great Dunyducreg Ulus into multiple tribes and kingdoms
@@ -354,16 +358,19 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > The Great Werhenlander Revolt destabilizes the Zani Empire
 
 * 683 LC 
-> Zinduidians conquer all of Karksm from the Zani, the Iron Foothills Gold Dwarves begin resisting Zani rule
+> The Iron Foothills Gold Dwarves begin resisting Zani rule, Zaraken raids take small pieces of Zinduidian lands; the Zani crack down on Helluvianism
 
 * 690 LC 
 > Zani Empire divides into two: the Razani and Nazani, ruled by Zani dynasties
 
 * 697 LC 
-> Nazani lose their hold over the Marshlands as the Marshlander tribes rise up and declare independence; Razani lose their hold over the Etaredican client states, who declare full independence and raid Razani held Bhaxnmrechtem; Razani lose hold over the Iron Foothills as Gold Dwarven kingdoms declare independence
+> Nazani lose their hold over the Marshlands as the Marshlander tribes rise up and declare independence; Razani lose their hold over the Etaredican client states, who declare full independence and raid Razani held Bhaxnmrechtem; Razani lose hold over the Iron Foothills as Gold Dwarven kingdoms declare independence; the Zarakens invade Zinduidian lands; Bachin, Lord of Dui-Pattar abandons his life of luxury to ascend to find answers to the end of suffering
 
 * 698 LC 
-> Effects from the Incident lessen, climate warms again; Eldritch Forest’s mana levels return to normal, raids on Elven tribes lessens; Werhenlanders declare independence as the Razani's grip loosens on the east
+> Effects from the Incident lessen, climate warms again; Eldritch Forest’s mana levels return to normal, raids on Elven tribes lessens; Werhenlanders declare independence as the Razani's grip loosens on the east; Bachin, Lord of Dui-Pattar receives the First Revelation atop a mountain near Dui-Ttaushu; Bachin and Jaoz meet, and Jaoz becomes the first convert to Zainudianism
+
+* 699 LC 
+> Bachin and Jaoz are chased away from major Intermarenican cities by the mostly Helluvian populations, finally arriving at the Dduran Mountains near Ddu-Nuinop where they receive the Second Revelation, and they decide to travel south with their followers to the lands of the Zinduidians
 
 * 700 LC 
 > Continents stop moving, climate on Morrigon and Luxterra stabilize
@@ -371,20 +378,41 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 701 LC 
 > Magic Guild of Magonis the Wise is banned in both the Razani and Nazani Empires; magic is banned in both empires under capital punishment
 
+* 704 LC 
+> The Zainudians arrive at Makok, where they are greeted by the pagan population as the foreigners from their prophecies who would deliver them from Zaraken and Zani rule; Bachin and Jaoz clear the Zaindaxan of idols and pray atop it, receiving the Third Revelation; The Zinduidians under Bachin and Jaoz's rule begin the Jaxan Conquests and attack the weakened Zarakens
+
 * 707 LC 
-> Dragonscale School of Defensive Magic founded by fleeing Zani mages and local Dragkhanic-Zanic mages at the edges of Nazani territory where they cannot be reached; The Intermarenicans revolt and declare independence
+> Dragonscale School of Defensive Magic founded by fleeing Zani mages and local Dragkhanic-Zanic mages at the edges of Nazani territory where they cannot be reached; The Intermarenicans revolt and declare independence; The Zinduidians subjugate the Zarakens and take Kyaxares
 
 * 708 LC 
-> Escaped elven slaves create the Rishildiar Confederation in the secluded forest valleys of Vetalia, begin to plant and grow Yaga trees and turn the forest into an eldritch forest; First Western Half Elven communities emerge; Nazani regain control over Marshlands
+> Escaped elven slaves create the Rishildiar Confederation in the secluded forest valleys of Vetalia, begin to plant and grow Yaga trees and turn the forest into an eldritch forest; First Western Half Elven communities emerge; Nazani regain control over Marshlands; The Zinduidians attack the weakened Razani
 
 * 710 LC 
-> Helluvian Religion is adopted by all Intermarenicans, first Kainaxari converts appear (Weaglians in Soveneria)
+> Helluvian Religion is adopted by all Intermarenicans, first Kainaxari converts appear (Weaglians in Soveneria); The Zinduidians conquer up to the edges of Bhaxnmrechtem, and make peace with the Razani in exchange for yearly tribute
 
 * 712 LC 
-> Sapta declares independence
+> Sapta declares independence; the Shahanat of Dui-Pattar is officially declared with Ittullula I succeeding Pouirruipa as Shannah; the Zinduidians declare war on the various Gold Dwarven kingdoms that have continually raided their borders
+
+* 717 LC 
+> The Gold Dwarven Kingdoms submit to the Zinduidians, who make them vassals and end their slave trade of Zinduidian prisoners
+
+* 718 LC 
+> The Zinduidians once again attack the Razani after they stopped sending tribute
+
+* 725 LC 
+> The Zinduidians make peace with the Razani, taking large swathes of Southern and Central Bhaxnmrechtem, the prophets decide to transfer power to their right-hand man, Kharib Zi'had, who establishes the Zi'had Kephal and spiritually succeeds the prophets as Kalif.
+
+* 726 LC 
+> Jaoz falls ill crushing a Zakaren revolt and dies at 54; Bachin writes The Musings while mourning his friend's death
+
+* 729 LC 
+> Bachin dies at 67
 
 * 742 LC 
 > Orcs invade and set up colonies on Morrigon mainland
+
+* 747 LC 
+> Kharib Zi'had dies with no heir, so his sons, nephew, and uncle fight over the throne while regional warlords divide the Kephal; the Gold Dwarves stop paying tribute
 
 * 749 LC 
 > Marshlanders rise up again and declare independence
@@ -392,8 +420,8 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 754 LC 
 > Sovenerian Dragkhan tribes descend from the foothills and conquer Kainaxarthos and begin the Nazani-Sovenerian War
 
-* 760 LC 
-> The Saptan Council of Elders is usurped by wealthy merchant families who establish their own council
+* 771 LC 
+> The Saptan Council of Elders is usurped by wealthy merchant families who establish their own council; The Zarakens unite once again and declare the Zakara Kephal under Daros Zakara
 
 * 773 LC 
 > The Copper Dwarf adventurer Edis the Grim assembles an army of mercenaries and launches a surprise invasion of the Skyreach Steppes, pushing back Goblin and Selaskusian tribes and founding the kingdom of Qoes.
@@ -401,17 +429,26 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 775 LC 
 > The capital city of Qoes, Bad-Furqorin, is built on the farmlands where the Skyreach Steppes meet the Skyreach Mountains, and within a few years becomes the most important city in the region.
 
+* 782 LC 
+> The Zarakens control most of Karksm, treating all non-Zarakens minorities like second-class citizens, they also begin to create ties with the Helluvian traders coming from North Luxterra
+
+* 789 LC 
+> The Zinduidians revolt but are crushed by the Zarakens
+
 * 792 LC
-> Orcish traders begin to move from Rendum to Mainland Morrigon and conquer some prominent Northern Morrigon Ports
+> Orcish traders begin to move from Rendum to Mainland Morrigon and conquer some prominent Northern Morrigon Ports; The Zarakens war against the Gold Dwarven Kingdoms, most submit and become vassals
 
 * 795 LC 
-> After years of warring, the Nazani cut off contact with all colonies south of the Marshlands, allowing the Qhan of the Sovenerians to conquer most of Nazani-controlled Southern Morrigon
+> After years of warring, the Nazani cut off contact with all colonies south of the Marshlands, allowing the Qhan of the Sovenerians to conquer most of Nazani-controlled Southern Morrigon; The Zarakens campaign against the Razani to retake land lost by the Zi'had Kephal
 
 * 798 LC 
 > The Dinaril emerge
 
+* 801 LC 
+> The Zakara Kephal makes peace with the Razani having restored their borders to a size similar to the Zi'had
+
 * 812 LC 
-> A new Qhan of the Sovenerians is proclaimed, and wages costly wars against other Dragkhan tribes of Southern Morrigon; Intermarenica is reconquered by the Razani and they push into Werhenlander lands
+> A new Qhan of the Sovenerians is proclaimed, and wages costly wars against other Dragkhan tribes of Southern Morrigon; Intermarenica is reconquered by the Razani and they push into Werhenlander lands; the Zakara Kephal forcefully converts as many subjects as they can
 
 * 836 LC 
 > Death of Edis the Grim, construction of his Tomb in Bad-Furqorin.
@@ -423,7 +460,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > The Sovenerian Ulus controls most of Southern Morrigon either directly or indirectly, raiding it’s neighbors as well
 
 * 868 LC 
-> Uttarasmake the Great ascends as Qhan of the Sovenerians and founds the Soventeir Empire, and rules like a Zani Emperor, greatly promoting the Zanicization of the Sovenerians
+> Uttarasmake the Great ascends as Qhan of the Sovenerians and founds the Soventeir Empire, and rules like a Zani Emperor, greatly promoting the Zanicization of the Sovenerians; 
 
 * 870 LC 
 > Uttarasmake the Great finally defeats the hostile Dragkhanic Yarenamian tribes and sells them as slaves to the Razani in an attempt to improve relations with the rival of the Nazani, the Razani use them as slave soldiers in Bhaxnmrechtem due to a manpower shortage
@@ -431,14 +468,41 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 874 LC 
 > Uttarasmake the Great converts to Helluvianism, promoting the faith across the empire; Helluvianism spreads to the Ytalians
 
+* 880 LC
+> The Zakara Kephal at its greatest extend, and it begins to create friendly relations with Helluvian traders coming in from the North, upsetting many in the empire
+
+* 896 LC
+> The Selakusian hordes invade Zakaren territory
+
 * 902 LC 
 > Uttarasmake the Great dies; Razani kicked out of Werhenlander lands, Western Intermarenica is also lost
+
+* 904 LC
+> The Selakusian hordes are pushed back but at a great cost, unrest grows in the Zakara Kephal
 
 * 912 LC 
 > Intermarenicans once again declare independence
 
+* 924 LC 
+> The Etaredicans revolt against Zaraken rule, followed by the Esquelians and the Bhaxians supported by the Razani who take back lost territory
+
+* 929 LC 
+> The Gold Dwarves stop paying tribute
+
+* 934 LC 
+> The Great Zinduidian Revolt begins starting with the Mekian Gunextnut family
+
+* 941 LC 
+> The Zinduidian coalition pushes out Zaraken forces from most of Karksm
+
+* 946 LC 
+> Kyaxares falls to coalition forces, most of the royal Zakara family is slaughtered
+
+* 952 LC 
+> The Zarakens push back the coalition and retake Kyaxares but cannot push past their core territory
+
 * 954 LC 
-> Hlffstten “to̞ Auffmo̞gg” dies; Jorvetali sent into decline
+> Hlffstten “to̞ Auffmo̞gg” dies; Jorvetali sent into decline; the Zinduidian coalition disintegrates as small warlords fight over the broken Zakara Kephal
 
 * 956 LC 
 > Marshlanders finally form a truce with the Nazani after creating a coalition to force them out
