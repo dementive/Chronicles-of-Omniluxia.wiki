@@ -1,5 +1,5 @@
 ### [Luxterra](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Luxterra)
-* Jarenam's Invasion
+* [Jarenam's Invasions](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Jarenam_Invasion)
 * Great Zinduidian Revolt
 
 ### [Morrigon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Morrigon)
