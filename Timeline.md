@@ -260,7 +260,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Nirot Qhazan dies with three heirs who immediately tear the empire apart; Dunydurceg Ulus crumbles and the Zani reconquer Kainaxarthos and Bhaxnmrechtem
 
 * 500 LC 
-> Pax Zanicus; Zani Empire becomes the undisputed greatest power on Omniluxia
+> Pax Zanica; Zani Empire becomes the undisputed greatest power on Omniluxia
 
 * 550 LC 
 > Saptan Golden Age, largest extent of its territory and decent relations with the Zani
