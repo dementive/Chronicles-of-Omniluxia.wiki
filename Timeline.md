@@ -399,10 +399,10 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > The Zinduidians make peace with the Razani, taking large swathes of Southern and Central Bhaxnmrechtem, the prophets decide to transfer power to their right-hand man, Kharib Zi'had, who establishes the Zi'had Kephal and spiritually succeeds the prophets as Kalif.
 
 * 726 LC 
-> Jaoz falls ill crushing a Zakaren revolt and dies at 54; Bachin writes The Musings while mourning his friend's death
+> Jaoz falls ill crushing a Zakaren revolt and dies at 54, he is buried at Kyaxares; Bachin writes The Musings while mourning his friend's death
 
 * 729 LC 
-> Bachin dies at 67
+> Bachin dies at 67, he is buried at Nunahnu
 
 * 742 LC 
 > Orcs invade and set up colonies on Morrigon mainland
@@ -492,7 +492,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > The Zinduidian coalition pushes out Zaraken forces from most of Karksm
 
 * 946 LC 
-> Kyaxares falls to coalition forces, most of the royal Zakara family is slaughtered
+> Kyaxares falls to coalition forces, most of the royal Zakara family is slaughtered, the Tomb of Jaoz is taken to Makok
 
 * 952 LC 
 > The Zarakens push back the coalition and retake Kyaxares but cannot push past their core territory
