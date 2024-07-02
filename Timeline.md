@@ -426,7 +426,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > The capital city of Qoes, Bad-Furqorin, is built on the farmlands where the Skyreach Steppes meet the Skyreach Mountains, and within a few years becomes the most important city in the region.
 
 * 782 LC 
-> The Zarakens control most of Karksm, treating all non-Zarakens minorities like second-class citizens, they also begin to create ties with the Helluvian traders coming from North Luxterra
+> The Zarakens control most of Karksm, treating all non-Zarakens minorities like second-class citizens
 
 * 789 LC 
 > The Zinduidians revolt but are crushed by the Zarakens
