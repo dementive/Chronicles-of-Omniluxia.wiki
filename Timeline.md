@@ -147,14 +147,14 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 500 BLC 
 > Galmar Silver Dwarves arrive in the Sapta Valley and found the city of Saptabi; Humanity discovers iron Working
 
-* 300 BLC 
-> First Zani settlements
+* 450 BLC 
+> First Geallian settlements
  
 -Zanic Age-
 * 258 BLC
 > Durobaeraste is founded
 
-* 140 BLC 
+* 184 BLC 
 > Foundation of the Geallian League between Northern Geallian states to fend off external threats
 
 * 1 LC 
