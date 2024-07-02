@@ -1,10 +1,6 @@
 # Timeline
 Below is the current timeline of the world of Omniluxia, based on the years before the [Luxterran Calendar](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Luxterran-Calendar) was introduced and after.
 
-first rev: bible
-second rev: the helluvians are heresy, travel south to find the way
-third rev: spread my word, return to me as a sign of devotion
-
 ### Ages
 * Omnic Age ( CHANGE?)
 > 300 million BLC to 49 million BLC
