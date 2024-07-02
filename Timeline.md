@@ -260,7 +260,10 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Nirot Qhazan dies with three heirs who immediately tear the empire apart; Dunydurceg Ulus crumbles and the Zani reconquer Kainaxarthos and Bhaxnmrechtem
 
 * 500 LC 
-> Pax Zanica; Zani Empire becomes the undisputed greatest power on Omniluxia
+> Pax Zanica begins; Zani Empire becomes the undisputed greatest power on Omniluxia
+
+* 518 LC
+> Magonis the Wise founds the first organized Magic Guild, as well as the Magonis Magic School of Summoning to serve as a center for magical research and teaching
 
 * 550 LC 
 > Saptan Golden Age, largest extent of its territory and decent relations with the Zani
@@ -302,7 +305,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Sack of Saptabi by Zani forces, the Saptans are turned into a Feudatory of the Empire
 
 * 620 LC 
-> Zani Invasion of Srrørum; Rohenoan and Rohevian client states rebel and stop paying tribute to the Zani Empire
+> Zani Invasion of Srrørum; Rohenoan and Rohevian client states rebel and stop paying tribute to the Zani Empire; Pax Zanica ends
 
 * 621 LC 
 > The Battle of Hlivikkabi, Zani retreat and never return to Srrørum; Vetalian client states rebel and stop paying tribute to the Zani Empire
