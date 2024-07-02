@@ -13,7 +13,9 @@ With much of the league distracted with wars against the Ytalians, Intermarenica
 Having conquered most of Eagelia and Northern Ytalia by 49 LC, Zanis turned his attention to the Ytalians to his south that had begun raiding his territory.
 ### War of the Three Emperors
 
-### Pax Zanicus
+### Pax Zanica
+Magonis founds the first magic guild
+
 ### Crisis of the 6th Century
 ### The Great Northern War and the Incident
 ### The Great Division
