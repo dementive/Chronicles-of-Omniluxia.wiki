@@ -17,8 +17,8 @@
  
 
 ### Post-Zanic Age
- 
-
+ * [Rise of Helluvianism](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Helluvianism)
+ * [Rise of Zainudianism](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zainudianism)
 ### Middle (Changing) Age (CHANGE?)
  
 
