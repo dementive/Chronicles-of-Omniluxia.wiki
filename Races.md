@@ -6,12 +6,14 @@ The world of Omniluxia is full of different races, each with their own cultures 
 ### Near Human
 * [Human Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Human)
 * [Kino Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kino)
+* [Gnome Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gnome)
 * [Half Elf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Half-Elf)
 * [Halfling Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Halfling)
 
 ### Elven
 * [Forest Elf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Forest-Elf)
 * [High Elf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/High-Elf)
+* [Sea Elf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Sea-Elf)
 * [Drow Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Drow)
 
 ### Dwarven
@@ -33,6 +35,8 @@ The world of Omniluxia is full of different races, each with their own cultures 
 ### Draconic
 * [Dragkhan Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Dragkhan)
 * [Dragon Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Dragon)
+* [Old Dragkhan Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Old-Dragkhan)
+* [Old Dragon Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Old-Dragon)
 
 ### Aramic
 * [Arame Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Arame)
