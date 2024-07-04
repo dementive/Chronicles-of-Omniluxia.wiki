@@ -25,10 +25,10 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Age of Reptiles begins; Mega-Erpons reign
 
 * 200 - 150 mil BLC 
-> World Serpents and Dragons evolve from Mega-Erpons
+> World Serpents and Old Dragons evolve from Mega-Erpons
 
 * 150 - 100 mil BLC 
-> Modern dragons evolve; first birds appear; Proto-Primordial beings begin to develop
+> First birds appear; Proto-Primordial beings begin to develop
 
 * 100 - 20 mil BLC 
 > Kosmonic beings decline; Primordial Beings begin to emerge and reign
@@ -40,8 +40,8 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 46 mil BLC 
 > First Serpents emerge
 
-* 43 mil BLC 
-> First Drakhonics emerge from dragons
+* 38 mil BLC 
+> Lord of the Winds develops, the Old Dragons  become his servants
 
 * 33 mil BLC 
 > Mother Earth and the Stone Father fully develop
