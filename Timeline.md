@@ -40,8 +40,8 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 46 mil BLC 
 > First Serpents emerge
 
-* 38 mil BLC 
-> Lord of the Winds develops, the Old Dragons  become his servants
+* 35 mil BLC 
+> Lord of the Winds develops, the Old Dragons pledge to become his servants and dominate Omniluxia
 
 * 33 mil BLC 
 > Mother Earth and the Stone Father fully develop
@@ -68,10 +68,10 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Melodius (Third of the Four Greats) fully develops; Eriba-nanur founds Auruk while his brother/rival Tukti-nanur founds Amhen
 
 * 19 mil BLC 
-> Na’thran (Fourth of the Four Greats) fully develops; Wadat-ninirta travels across the Mâhdad Sho-Tan'Mâat Mâ'Azarî and founds Asharatar
+> Na’thran (Fourth of the Four Greats) fully develops; Wadat-ninirta travels across the Mâhdad Sho-Tan'Mâat Mâ'Azarî and founds Asharatar; The Great Primordial War between the Lord of the Wind and the Old Dragons v. Mother Earth and Father Stone and their children begins
 
 * 18 mil BLC 
-> Mother Earth creates the Zerywani Twins; All three demigod dwarven pairs die, semi-mythical Kingdoms of Srrørum, Mâhdad Sho-Tan'Mâat Mâ'Azarî, and Anempanso collapse; Elvish settlers help create the Southern Lungs Forest and the Western Lungs Forest; Silver Dwarves kicked out of the Farlands and the Goblins invade the Dragon's Pass; Old Dragkhan hordes attack Gold Dwarven lands while various Gold Dwarven warlords fight against themselves trying to restore the Mâhdad Sho-Tan'Mâat Mâ'Azarî; Babur-sin defends Tiuban against pretenders and foreign invaders; Asharatar is razed by Old Dragkhan hordes; Father Stone in his despair retreats into an eternal slumber; 
+> Mother Earth creates the Zerywani Twins; The Old Dragons make the Servant's Pact with the Lord of the Wind, exchanging the intelligence of all their children for the birth of the Old Dragkhan race and Modern Dragons while beginning the decline of the Old Dragons; All three demigod dwarven pairs die, semi-mythical Kingdoms of Srrørum, Mâhdad Sho-Tan'Mâat Mâ'Azarî, and Anempanso collapse; Elvish settlers help create the Southern Lungs Forest and the Western Lungs Forest; Silver Dwarves kicked out of the Farlands and the Goblins invade the Dragon's Pass; Old Dragkhan hordes attack Gold Dwarven lands while various Gold Dwarven warlords fight against themselves trying to restore the Mâhdad Sho-Tan'Mâat Mâ'Azarî; Babur-sin defends Tiuban against pretenders and foreign invaders; Asharatar is razed by Old Dragkhan hordes; Father Stone in his despair retreats into an eternal slumber; 
 
 * 17 mil BLC 
 > Mirdat-belshur stabilizes the Azar Kingdom, rebuilds Tiuban, starts the construction of Etemenazari, and begins the veneration of Summsir under the first appointed Viceroy of Summsir, Makat-sar
@@ -86,7 +86,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > After a millennia of divine rule, the gnomes demand a gnomish king to rule them, Wielkopan allows King Skaal Skuuva to rule the gnomes
 
 * 9 mil BLC 
-> Modern Dragkhonic race develops from ancient Dragkhonics in the Dragon’s Pass, lead on a Grand Exodus across to the Zainddian Steppes by Udanalankar, the Last of the Dragons; King Skol Skuuva, son of Skaal Skuuva, commits the Great Sin and gazes upon Wielkopan's true form. Angered, Wielkopan banishes the gnomes north and rains fire over Jaaltuvesk; the future Deep Gnomes escape to the caverns of the Deep Rift Valley
+> Modern Dragkhonic race develops from Old Dragkhans in the Dragon’s Pass, led on a Grand Exodus across to the Zainddian Steppes by Udanalankar, the Last of the Dragons; King Skol Skuuva, son of Skaal Skuuva, commits the Great Sin and gazes upon Wielkopan's true form. Angered, Wielkopan banishes the gnomes north and rains fire over Jaaltuvesk; the future Deep Gnomes escape to the caverns of the Deep Rift Valley
 
 * 8 mil BLC 
 > High Elves are enlightened/created and split off from Forest cousins; Sulman-balit leads his warband to reconquer the Eastern Golden Foothills, and founds Gurhak; Kidin-samash founds Unkedak
