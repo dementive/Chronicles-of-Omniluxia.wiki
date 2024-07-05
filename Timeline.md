@@ -363,7 +363,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Zani Empire divides into two: the Razani and Nazani, ruled by Zani dynasties
 
 * 697 LC 
-> Nazani lose their hold over the Marshlands as the Marshlander tribes rise up and declare independence; Razani lose their hold over the Etaredican client states, who declare full independence and raid Razani held Bhaxnmrechtem; Razani lose hold over the Iron Foothills as Gold Dwarven kingdoms declare independence; the Zarakens invade Zinduidian lands; Bachin, Lord of Dui-Pattar abandons his life of luxury to ascend to find answers to the end of suffering
+> Nazani lose their hold over the Marshlands and Borderlands as the Marshlander and Borderlander tribes rise up and declare independence; Razani lose their hold over the Etaredican client states, who declare full independence and raid Razani held Bhaxnmrechtem; Razani lose hold over the Iron Foothills as Gold Dwarven kingdoms declare independence; the Zarakens invade Zinduidian lands; Bachin, Lord of Dui-Pattar abandons his life of luxury to ascend to find answers to the end of suffering
 
 * 698 LC 
 > Effects from the Incident lessen, climate warms again; Eldritch Forest’s mana levels return to normal, raids on Elven tribes lessens; Werhenlanders declare independence as the Razani's grip loosens on the east; Bachin, Lord of Dui-Pattar receives the First Revelation atop a mountain near Dui-Ttaushu; Bachin and Jaoz meet, and Jaoz becomes the first convert to Zainudianism
@@ -449,6 +449,9 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 812 LC 
 > A new Qhan of the Sovenerians is proclaimed, and wages costly wars against other Dragkhan tribes of Southern Morrigon; Intermarenica is reconquered by the Razani and they push into Werhenlander lands; the Zakara Kephal forcefully converts as many subjects as they can
 
+* 827 LC
+> The Marshlands are once again pacified at great cost
+
 * 836 LC 
 > Death of Edis the Grim, construction of his Tomb in Bad-Furqorin.
 
@@ -459,7 +462,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > The Sovenerian Ulus controls most of Southern Morrigon either directly or indirectly, raiding it’s neighbors as well
 
 * 868 LC 
-> Uttarasmake the Great ascends as Qhan of the Sovenerians and founds the Soventeir Empire, and rules like a Zani Emperor, greatly promoting the Zanicization of the Sovenerians; 
+> Uttarasmake the Great ascends as Qhan of the Sovenerians and founds the Soventeir Empire, and rules like a Zani Emperor, greatly promoting the Zanicization of the Sovenerians; The Marshlanders revolt from Nazani rule as Nazani armies attempt to invade the Borderlands
 
 * 870 LC 
 > Uttarasmake the Great finally defeats the hostile Dragkhanic Yarenamian tribes and sells them as slaves to the Razani in an attempt to improve relations with the rival of the Nazani, the Razani use them as slave soldiers in Bhaxnmrechtem due to a manpower shortage
@@ -483,7 +486,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Intermarenicans once again declare independence
 
 * 924 LC 
-> The Etaredicans revolt against Zaraken rule, followed by the Esquelians and the Bhaxians supported by the Razani who take back lost territory
+> The Etaredicans revolt against Zaraken rule, followed by the Esquelians and the Bhaxians supported by the Razani who take back lost territory; The Marshlanders are once again pacficied by Nazani forces
 
 * 929 LC 
 > The Gold Dwarves stop paying tribute
@@ -504,7 +507,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Hlffstten “to̞ Auffmo̞gg” dies; Jorvetali sent into decline; the Zinduidian coalition disintegrates as small warlords fight over the broken Zakara Kephal
 
 * 956 LC 
-> Marshlanders finally form a truce with the Nazani after creating a coalition to force them out
+> Marshlanders revolt from Nazani rule, this time working together in a large coalition
  
 -Middle (Changing) Age  (CHANGE?)-
 * 957 LC 
@@ -525,17 +528,17 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 989 LC 
 > Jarenam is decisively defeated by the Razani at the Battle of Gesma, and is forced to put down rebellions for the rest of his reign
 
-* 991 LC 
-> The Nazani begin to secretly supply the Orcish colonies in hopes that they destabilize the Borderlanders and Marshlanders
-
 * 993 LC 
 > Jarenam the Formidable dies to illness without naming a successor, and a large succession crisis begins between his generals and nobles over who will be the new Qhagan; many conquered territories break away such as the Phanicians and the Baetepians with the Razani too weak to reconquer them
+
+* 994 LC
+> Martios I Nazani ascends to the throne, finally forming a truce with the Marshlanders
 
 * 996 LC 
 > Sapta buys surrounding lands from neighboring Borderlanders and establishes the city of Aspata;
 
 * 997 LC 
-> Balkar Zalthu unites the Hobgoblins under Droyoiyan; 
+> Balkar Zalthu unites the Hobgoblins under Droyoiyan; The Nazani begin to secretly supply the Orcish colonies in hopes that they destabilize the Borderlanders and Marshlanders
 
 * 998 LC 
 > The House of Totrazi manages to seize control fo the empire under Qhagan Sakhir Totrazi, however the empire remains unstable with many of Jarenam’s generals, pretenders, and conquered peoples hostile
