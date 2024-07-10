@@ -44,3 +44,4 @@ Due to being gods all but in name, the Omniscients don't require or care about m
 * Na'athran
 * Zerywani Twins
 * Victory Goddess
+* Artheousan
