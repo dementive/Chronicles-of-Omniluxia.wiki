@@ -381,7 +381,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > The Zainudians arrive at Makok, where they are greeted by the pagan population as the foreigners from their prophecies who would deliver them from Zaraken and Zani rule; Bachin and Jaoz clear the Zaindaxan of idols and pray atop it, receiving the Third Revelation; The Zinduidians under Bachin and Jaoz's rule begin the Jaxan Conquests and attack the weakened Zarakens
 
 * 707 LC 
-> Dragonscale School of Defensive Magic founded by fleeing Zani mages and local Dragkhanic-Zanic mages at the edges of Nazani territory where they cannot be reached; The Intermarenicans revolt and declare independence; The Zinduidians subjugate the Zarakens and take Kyaxares
+> Dragonscale School of Defensive Magic founded by fleeing Zani mages and local Dragkhanic-Zanic mages at the edges of Nazani territory where they cannot be reached; The Intermarenicans revolt and declare independence; The Zinduidians subjugate the Zarakens and take Kyaxares; Werhenlander migrations start into Intermarenica
 
 * 708 LC 
 > Escaped elven slaves create the Rishildiar Confederation in the secluded forest valleys of Vetalia, begin to plant and grow Yaga trees and turn the forest into an eldritch forest; First Western Half Elven communities emerge; Nazani regain control over Marshlands; The Zinduidians attack the weakened Razani
