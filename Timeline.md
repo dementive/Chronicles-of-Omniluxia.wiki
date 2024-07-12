@@ -381,7 +381,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > The Zainudians arrive at Makok, where they are greeted by the pagan population as the foreigners from their prophecies who would deliver them from Zaraken and Zani rule; Bachin and Jaoz clear the Zaindaxan of idols and pray atop it, receiving the Third Revelation; The Zinduidians under Bachin and Jaoz's rule begin the Jaxan Conquests and attack the weakened Zarakens
 
 * 707 LC 
-> Dragonscale School of Defensive Magic founded by fleeing Zani mages and local Dragkhanic-Zanic mages at the edges of Nazani territory where they cannot be reached; The Intermarenicans revolt and declare independence; The Zinduidians subjugate the Zarakens and take Kyaxares; Werhenlander migrations start into Intermarenica
+> Dragonscale School of Defensive Magic founded by fleeing Zani mages and local Dragkhanic-Zanic mages at the edges of Nazani territory where they cannot be reached; The Intermarenicans revolt and declare independence; The Zinduidians subjugate the Zarakens and take Kyaxares; Werhenlander migrations start into Intermarenica; Saamskoo/Jemskoo split
 
 * 708 LC 
 > Escaped elven slaves create the Rishildiar Confederation in the secluded forest valleys of Vetalia, begin to plant and grow Yaga trees and turn the forest into an eldritch forest; First Western Half Elven communities emerge; Nazani regain control over Marshlands; The Zinduidians attack the weakened Razani
@@ -427,6 +427,12 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 
 * 775 LC 
 > The capital city of Qoes, Bad-Furqorin, is built on the farmlands where the Skyreach Steppes meet the Skyreach Mountains, and within a few years becomes the most important city in the region.
+
+* 779 LC 
+> Polarians occupy most of the Southern Polarian Plains
+
+* 781 LC 
+> Taanka School of Projection Magic founded
 
 * 782 LC 
 > The Zarakens control most of Karksm, treating all non-Zarakens minorities like second-class citizens
@@ -512,6 +518,9 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 -Middle (Changing) Age  (CHANGE?)-
 * 957 LC 
 > Jarenam the Formidable is born to as a slave to a noble Bhaxian family in Zemmairthia, he is educated to be trained as both a general and statesman; by this point the majority of administrative and military positions in Bhaxnmrechtem are held either directly or indirectly by enslaved Yarenamians as Bhaxian and Esquelian nobles become more corrupt and comfortable; the Marshlander coalition falls apart
+
+* 974 LC 
+> The Såasamenn Kingdom unites the Jemskoo
 
 * 977 LC 
 > Jarenam the Formidable leads the Yarenamian slaves in revolt at Zemmairthia, slaughters the population, and begins his conquests of Luxterra, pushing back both the Razani and the loyal Esquelians, with many Etaredicans joining their forces to attack the occupying Razani; Esquelians are driven from their coastal home and flood the Etaredican homelands
