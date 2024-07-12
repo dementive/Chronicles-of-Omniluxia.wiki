@@ -26,7 +26,9 @@ Omniluxia is home to diverse faiths that range from regional pantheons to cross-
 * [Eptelenic Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Eptelenic)
 * [Kino Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kino)
 * [Hortenic Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Hortenic)
+* [Elemenic Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Elemenic)
 * [Zorganite Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zorganite)
+* [Kuulvåal Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kuulvaal)
 
 ### Organized/Multiethnic
 * [Viktreic Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Viktreic)
@@ -40,7 +42,6 @@ Omniluxia is home to diverse faiths that range from regional pantheons to cross-
 ### Cult
 * [Zanisite Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zanisite)
 * [Cult of the Soul Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Soul_Cult)
-* [Elemenic Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Elemenic)
 * [Blood-Stained Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Blood_Stained)
 * [Luminist Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Luminist)
 
