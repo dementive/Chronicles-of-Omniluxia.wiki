@@ -11,6 +11,7 @@ The world of Omniluxia is full of different races, each with their own cultures 
 
 ### Gnome
 * [Gnome Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gnome)
+* [Deep Gnome Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Deep-Gnome)
 
 ### Elven
 * [Forest Elf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Forest-Elf)
