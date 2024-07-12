@@ -1,13 +1,12 @@
 # Gnome
-Short in stature with greyish skin, the Gnomes of [Horteon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Horteon) and [Polaria](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Polaria) actually originated in the [Peaceful Valley](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Peaceful-Valley), which they call Jaaltuvsk. They are a pious and 
+Short in stature with greyish skin, the Gnomes of [Horteon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Horteon) and [Polaria](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Polaria) actually originated in the [Peaceful Valley](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Peaceful-Valley), which they call Jaaltuvsk. They are a pious and jolly people whose music and festivals fill their otherwise silent arctic cities with laughter and warmth.
 
 ### Biology
-Due to their reclusive nature and isolated history, the Silver Dwarf is known to turn heads when traveling abroad. The bluish tint to their skin is a result of the higher levels of Silver found in their body, levels potentially fatal to any other race. 
-They are naturally very healthy, and on average live slightly longer than [humans](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Human) while also being slightly less fertile due to the build-up of Silver in the body over their longer lifespan. They are physically very strong, much like their [Gold](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gold-Dwarf) and [Copper](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Copper-Dwarf) dwarven cousins.
-They are also known for their long hair and short stature. Silver Dwarven men love sporting long beards and moustaches, while women often braid their long hair.
+The Gnomes are a short people, with the tallest ones being around four feet tall, slightly shorter than a dwarf. They are not physically impressive and have long faces with almost no amounts of facial hair. There has yet to be an explanation for their greyish skin, but other than that they have lifespans similar to humans.
 
 ### Society
- 
+Gnomish society is based around their religion, [Kuulvåal](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kuulvaal)
+
 
 ### History
 * 13 Million BLC
