@@ -6,9 +6,11 @@ The world of Omniluxia is full of different races, each with their own cultures 
 ### Near Human
 * [Human Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Human)
 * [Kino Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kino)
-* [Gnome Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gnome)
 * [Half Elf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Half-Elf)
 * [Halfling Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Halfling)
+
+### Gnome
+* [Gnome Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gnome)
 
 ### Elven
 * [Forest Elf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Forest-Elf)
