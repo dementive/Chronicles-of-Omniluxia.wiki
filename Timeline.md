@@ -50,13 +50,13 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Ular-Pria Age of Heroes, as serpentine demi-gods try to emulate their World Serpent ancestors, forming what would become the Proto-Velkopic pantheon
 
 * 27 mil BLC 
-> Wishteon (First of the Four Greats) fully develops
+> Wishteon (First of the Four Greats) is summoned from his Primordial Well in the west
 
 * 25 mil BLC 
 > Mother Earth creates the elven race along with the World’s Lungs Forest
 
 * 24 mil BLC 
-> Wielkopan (Second of the Four Greats) fully develops; sometime during this Millennia the Forest Elves create Weylls (Tapestries whose weaves record histories)
+> Wielkopan (Second of the Four Greats) fully develops in the South; sometime during this Millennia the Forest Elves create Weylls (Tapestries whose weaves record histories)
 
 * 23 mil BLC 
 > Stone Father creates the first dwarves, the three pairs emerge from their caves and establish the semi-mythical Kingdoms of Srrørum, Mâhdad Sho-Tan'Mâat Mâ'Azarî, and Anempanso; Dwarven Donenforr (like Cuneform) is developed by the Copper Dwarves and is adopted widely amongst the dwarven people; great canals of Tiuban are built 
@@ -65,10 +65,10 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Wishtheon's first attempt at creating humans disfigured by Mother Earth in an attempt to protect her creations, instead Goblins are created and cast away into the caves of the world as demonic creatures; Tukut-seri leads the future Pilseri gold dwarves into the Baetep
 
 * 20 mil BLC 
-> Melodius (Third of the Four Greats) fully develops; Eriba-nanur founds Auruk while his brother/rival Tukti-nanur founds Amhen
+> Melodius (Third of the Four Greats) is summoned from her Primordial Well in the North; Eriba-nanur founds Auruk while his brother/rival Tukti-nanur founds Amhen
 
 * 19 mil BLC 
-> Na’thran (Fourth of the Four Greats) fully develops; Wadat-ninirta travels across the Mâhdad Sho-Tan'Mâat Mâ'Azarî and founds Asharatar; The Great Primordial War between the Lord of the Wind and the Old Dragons v. Mother Earth and Father Stone and their children begins
+> Na’thran (Fourth of the Four Greats) is summoned from his Primordial Well in the East; Wadat-ninirta travels across the Mâhdad Sho-Tan'Mâat Mâ'Azarî and founds Asharatar; The Great Primordial War between the Lord of the Wind and the Old Dragons v. Mother Earth and Father Stone and their children begins
 
 * 18 mil BLC 
 > Mother Earth creates the Zerywani Twins; The Old Dragons make the Servant's Pact with the Lord of the Wind, exchanging the intelligence of all their children for the birth of the Old Dragkhan race and Modern Dragons while beginning the decline of the Old Dragons; All three demigod dwarven pairs die, semi-mythical Kingdoms of Srrørum, Mâhdad Sho-Tan'Mâat Mâ'Azarî, and Anempanso collapse; Elvish settlers help create the Southern Lungs Forest and the Western Lungs Forest; Silver Dwarves kicked out of the Farlands and the Goblins invade the Dragon's Pass; Old Dragkhan hordes attack Gold Dwarven lands while various Gold Dwarven warlords fight against themselves trying to restore the Mâhdad Sho-Tan'Mâat Mâ'Azarî; Babur-sin defends Tiuban against pretenders and foreign invaders; Asharatar is razed by Old Dragkhan hordes; Father Stone in his despair retreats into an eternal slumber; 
@@ -95,7 +95,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Zerywani Twins learn from mistakes of Wishteon and trick Mother Earth into helping them create proto-humans; realizing the dominance of her children was no longer assured, Mother Earth joined Father Stone in his eternal slumber; the Deep Gnomes are discovered by Wielkopan, who curses them and leaves their fate up to Melodias
 
 * 4 mil BLC 
-> Arame race emerges
+> Arame race emerges; Seeking to protect their new creations, the Zerywani Twins send the Party of the Great Heroes to seal all the Primordial Wells, a feat they manage to accomplish
 
 * 2 mil BLC 
 > Kione split from proto-humans and move into the Peaceful Valley
@@ -114,10 +114,10 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > First Vampires appear
 
 * 80,000 BLC 
-> Drow race created by Melodius, the Drow remain in the caves
+> Drow race created by eating food cursed by Melodias, the Drow remain in the caves
 
 * 70,000 BLC 
-> Hobgoblin race created by Melodius through intermixing of Elven and Goblin species
+> Hobgoblin race created by Melodias' influence through intermixing of Elven and Goblin species
 
 * 65,000 BLC 
 > Hobgoblins exterminate any remaining Silver Dwarves and Goblins from the Dragon’s Pass (except Inner Dragon’s Pass)
@@ -188,16 +188,16 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > The Ytalians are subjugated by Zanis, who declares himself Emperor of the Geallians; an assassination attempt is made on his life by his guards, but Cyrogelos the Loyal saves him, and is promoted to second in command of his legions
 
 * 58 LC
-> Zanis conquers the Baetep, putting the Sertem Family in charge of its administration. The Pomegranate Throne of Baetep is smuggled out of the country and taken to the Kingdom of Dune.
+> Zanis conquers the Baetep, putting the Sertem Family in charge of its administration. The Pomegranate Throne of Baetep is smuggled out of the country and taken to the Old Kingdom of Dune.
 
 * 61 LC
-> Zanis vassalizes the Phanician city-states and finally conquers the Mahdad Sho-Tan'Maat Ma'Azari, the Empire of the Azari Golden Dwarves, and he begins to push into Weagelia. The Great Ziggurat of the Azari, Etemenazari, is destroyed. 
+> Zanis vassalizes the Phanician city-states and finally conquers the Mâkdid Sho-Tan Azarî, the Kingdom of the Azari Golden Dwarves, and he begins to push into Weagelia. The Great Ziggurat of the Azari, Etemenazari, is destroyed. 
 
 * 65 LC
 > Zanis conquers Weagelia, setting up Geallian colonies to maintain his grip on power as his empire is now overextended
 
 * 69 LC
-> The Arcanians begin raiding Eagelian territory, so Zanis marches his army to Eagelia while crushing smaller rebellions
+> The Tellonians begin raiding Eagelian territory, so Zanis marches his army to Eagelia while crushing smaller rebellions
 
 * 71 LC
 > First Zani-Intermarenican Wars begin
@@ -345,7 +345,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
  
 -Post-Zanic Age-
 * 670 LC 
-> The Incident; Northern mage destroys Petramonis in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and Sea Elves; Helluvius is burned at the stake by the Zani at Ddu-Nuinop, when he finally burns on the third day the Incident occurs and his followers store his ashes; Pouirruipa becomes the spiritual head of the new religion, known as the Shannah, leading the Helluvian faithful
+> The Incident; Theolosius the Mad tempted by Melodias to open her well to save his people, but the release of her power destroys Petramonis (final capital) in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and Sea Elves; Helluvius is burned at the stake by the Zani at Ddu-Nuinop, when he finally burns on the third day the Incident occurs and his followers store his ashes; Pouirruipa becomes the spiritual head of the new religion, known as the Shannah, leading the Helluvian faithful; Unshackled, Melodias re-awakens the Goblins, beginning the Great Goblin Awakening
 
 * 672 LC 
 > Northern United Empire collapses; survivors flee to Polaria; Joaz the Bold is born in Dui-Ttaushu
@@ -353,14 +353,23 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 673 LC 
 > Second Great Qhagan dies, his heirs and generals split the Second Great Dunyducreg Ulus into multiple tribes and kingdoms
 
+* 676 LC
+> Goblins have conquered many great Copper Dwarven holds and now push out into the Zainddian Plains
+
 * 678 LC 
-> The Great Werhenlander Revolt destabilizes the Zani Empire
+> The Great Werhenlander Revolt destabilizes the Zani Empire; Bharamuntacho Zani pillaged by goblinic invaders
 
 * 683 LC 
 > The Iron Foothills Gold Dwarves begin resisting Zani rule, Zaraken raids take small pieces of Zinduidian lands; the Zani crack down on Helluvianism
 
+* 685 LC 
+> O-punnz the Great Restorer ascends to power, defeating the goblins and holding the Zani Empire together
+
+* 687 LC 
+> The Great Goblinic Awakening ends, as most races have pushed the goblins back to their caves
+
 * 690 LC 
-> Zani Empire divides into two: the Razani and Nazani, ruled by Zani dynasties
+> O-punnz the Great Restorer is assassinated, the Zani Empire divides into two: the Razani and Nazani, ruled by Zani dynasties
 
 * 697 LC 
 > Nazani lose their hold over the Marshlands and Borderlands as the Marshlander and Borderlander tribes rise up and declare independence; Razani lose their hold over the Etaredican client states, who declare full independence and raid Razani held Bhaxnmrechtem; Razani lose hold over the Iron Foothills as Gold Dwarven kingdoms declare independence; the Zarakens invade Zinduidian lands; Bachin, Lord of Dui-Pattar abandons his life of luxury to ascend to find answers to the end of suffering
