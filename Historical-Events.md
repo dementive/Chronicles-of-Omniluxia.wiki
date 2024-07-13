@@ -6,6 +6,7 @@
 * End of the Dwarven Golden Age
 * Elven Migration 
 * Birth of the Races
+* [Emergence of the Four Great Gods](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Four-Great-Gods)
 
 ### Wonder Age (CHANGE?)
  
