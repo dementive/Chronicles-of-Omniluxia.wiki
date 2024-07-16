@@ -89,32 +89,38 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Modern Dragkhonic race develops from Old Dragkhans in the Dragon’s Pass, led on a Grand Exodus across to the Zainddian Steppes by Udanalankar, the Last of the Dragons; King Skol Skuuva, son of Skaal Skuuva, commits the Great Sin and gazes upon Wielkopan's true form. Angered, Wielkopan banishes the gnomes north and rains fire over Jaaltuvesk; the future Deep Gnomes escape to the caverns of the Deep Rift Valley
 
 * 8 mil BLC 
-> High Elves are enlightened/created and split off from Forest cousins; Sulman-balit leads his warband to reconquer the Eastern Golden Foothills, and founds Gurhak; Kidin-samash founds Unkedak
+> High Elves are enlightened/created and split off from Forest cousins in the eastern continent; Sulman-balit leads his warband to reconquer the Eastern Golden Foothills, and founds Gurhak; Kidin-samash founds Unkedak
 
 * 5 mil BLC 
-> Zerywani Twins learn from mistakes of Wishteon and trick Mother Earth into helping them create proto-humans; realizing the dominance of her children was no longer assured, Mother Earth joined Father Stone in his eternal slumber; the Deep Gnomes are discovered by Wielkopan, who curses them and leaves their fate up to Melodias
+> Zerywani Twins learn from mistakes of Wishteon and trick Mother Earth into helping them create proto-humans (basically bigger and lived longer but less fertile); realizing the dominance of her children was no longer assured, Mother Earth joined Father Stone in his eternal slumber; the Deep Gnomes are discovered by Wielkopan, who curses them and leaves their fate up to Melodias
 
+-Wonder Age-
 * 4 mil BLC 
 > Arame race emerges; Seeking to protect their new creations, the Zerywani Twins send the Party of the Great Heroes to seal all the Primordial Wells, a feat they manage to accomplish
 
 * 2 mil BLC 
 > Kione split from proto-humans and move into the Peaceful Valley
  
--Wonder Age-
 * 1 mil BLC 
 > Zerywani Twins intervene and modern humans evolve from proto-humans
 
+* 565,000 BLC 
+> Humans arrive in Arteonia, but live in fear of the large Wyrms that lived on the island
+
+* 550,000 BLC 
+> On the verge of extinction, Artheousan intervenes and kills the Wyrms, being worshipped as a god by the Arteonians
+
 * 500,000 BLC 
-> Modern humans have spread to all continents
+> Modern humans have spread to all continents; Horteonians arrive in Horteon
+
+* 325,000 BLC 
+> Horteonians push the gnomes to the mountains and glaciers of Horteon
 
 * 108,730 BLC
 > Ishtar-etir founds Egunnit after Ishtagan is razed by ancient Baetepians
 
 * 100,000 BLC 
 > First Vampires appear
-
-* 80,000 BLC 
-> Drow race created by eating food cursed by Melodias, the Drow remain in the caves
 
 * 70,000 BLC 
 > Hobgoblin race created by Melodias' influence through intermixing of Elven and Goblin species
@@ -125,14 +131,14 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 33,000 BLC
 > Unkedak is razed by human nomadic invaders
 
-* 30,000 BLC 
+* 20,000 BLC 
+> Hobgoblin Migration into the Dragon’s pass
+
+* 23,000 BLC 
 > Arteonian culture established
 
 * 15,000 BLC 
 > Humanity discovers agriculture
-
-* 20,000 BLC 
-> Hobgoblin Migration into the Dragon’s pass
  
 -Human Age (CHANGE?)-
 * 10,000 BLC 
@@ -144,12 +150,39 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 8,650 BLC 
 > Humanity discovers Bronze Working
 
+* 8,350 BLC 
+> First large cities appear on Arteonia as the city-states of the Myahudya river emerge
+
+* 3,350 BLC 
+> Arteonian Religious Schism, as Northerners believe Artheous to be fully human while the Southerners argue that he is a demi-god
+
+* 1,150 BLC 
+> Great Slaver Ship Fleet goes on an expedition to find a new homeland
+
+* 1,095 BLC 
+> Some High Elven colonists settle in Northern Luxterra
+
+* 1,050 BLC 
+> The fleet was raiding the coasts of Luxterra and Polaria, being pushed back until they finally invade and settle in Ousred'Eson under their commander Atheus the Conquerer
+
+* 900 BLC 
+> Second Slaver Ship Fleet tries to follow, gets shipwrecked on Central Omniluxian Isles and never heard from again so no more fleets are sent and those in the west are assumed to be dead
+
 * 500 BLC 
-> Galmar Silver Dwarves arrive in the Sapta Valley and found the city of Saptabi; Humanity discovers iron Working
+> Galmar Silver Dwarves arrive in the Sapta Valley and found the city of Saptabi; Humanity discovers iron Working; First Atheusian-Horteonian Wars begin
 
 * 450 BLC 
 > First Geallian settlements
- 
+
+* 330 BLC 
+> Horteonian refugees found the Nivan Kingdom in North Arteonia
+
+* 325 BLC 
+> High Elves are chased into the Drow Caves, where the Drow race is created by eating food cursed by Melodias, the Drow remain in the caves
+
+* 300 BLC 
+> First Atheusian-Horteonian Wars die down, and Atheusians focus on settling former human territory
+
 -Zanic Age-
 * 258 BLC
 > Durobaeraste is founded
