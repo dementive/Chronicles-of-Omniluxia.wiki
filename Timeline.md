@@ -390,7 +390,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Goblins have conquered many great Copper Dwarven holds and now push out into the Zainddian Plains
 
 * 678 LC 
-> The Great Werhenlander Revolt destabilizes the Zani Empire; Bharamuntacho Zani pillaged by goblinic invaders
+> The Great Werhenlander Revolt destabilizes the Zani Empire; Bharamuntacho Zani pillaged by goblinic invaders; The Drow Reawaken and emerge to conquer lands around their caves, killing all the Northern Goblins as well as driving Northlander peoples south
 
 * 683 LC 
 > The Iron Foothills Gold Dwarves begin resisting Zani rule, Zaraken raids take small pieces of Zinduidian lands; the Zani crack down on Helluvianism
