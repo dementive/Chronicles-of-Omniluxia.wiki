@@ -12,10 +12,10 @@
 * High Elven Invasions of Arteon
 
 ### [Eptelon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Eptelon)
-* High Elven and Horteonian Invasion of Eptelon
+* Cymevan Colonies
 
 ### [Horteon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Horteon) & [Polaris](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Polaris)
-* High Elven Romance of the Two Kingdoms
+* High Elven Peace
 * The Unification of the Jemskoo
 
 ### [Austropetolia](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Austropetolia)
