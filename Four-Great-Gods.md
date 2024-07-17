@@ -7,7 +7,7 @@ Na'athran's well is in the far east
 
 ### The Emergence
 
-### The Sealing of the Wells
+### The Sealing of the Wells and the Party of the Great Heroes
 
 ### The Incident
 Melodias tempted Petramonis to open her well, causing the great collapse and increasing her power
