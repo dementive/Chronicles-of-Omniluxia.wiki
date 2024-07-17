@@ -190,6 +190,15 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 184 BLC 
 > Foundation of the Geallian League between Northern Geallian states to fend off external threats
 
+* 175 BLC 
+> Second Atheusian-Horteonian Wars start, the Horteonians take many initial victories but the long-lived Atheus manages to outskill them
+
+* 50 BLC 
+> Second Atheusian-Horteonian Wars die down, and Atheusians focus on settling former human territory and focus inwards
+
+* 7 BLC 
+> Horteonian coalition attacks, starting the Third Atheusian-Horteonian Wars, initial Horteonian gains eventually turn into massive losses, as the High Elves basically delegate all labor to human slaves at this point and make every male an elite soldier
+
 * 1 LC 
 > Foundation of the Sumunian Kingdom (Eagelian Kingdom); Founder and first King of Sumunian Kingdom, Sumun the Great, adopts the Luxterran Calendar as the official calendar of his kingdom
 
@@ -210,6 +219,9 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 
 * 44 LC 
 > Death of the Last Eageli King, Dbunnpun the Fat, as Zanis Zani, who has built up the military and gained the favor of the citizenry, leads a coup that declares him Emperor of the Eagelians at 24 and the founder of the Zani Empire
+
+* 47 LC 
+> Third Atheusian-Horteonian Wars end with the taking of Ivoilabri, Seterescy and Ussonbrifhaerme, increased xenophobia among the high elves leads to paranoia of slave revolts and the increased settlement of Horteon
 
 * 49 LC 
 > Zanis Zani has conquered or vassalized all of the Geallians except for the Ytalians; the Zanic-Ytalian War begins
@@ -253,14 +265,35 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 91 LC
 > Zanis oversees the settlement of Geallians in Bhanmrexcthem, and decides to leave the empire to his son as he settles in a farm in Bhanmrexcthem
 
+* 95 LC
+> Slaver Fleets are sent out to create High Elven colonies in Arteonia, hoping to expand their influence, Malvanian and Usrevani colonies established
+
 * 97 LC
 > Zanis the Great dies at 77 and his body is never found, according to the Zanite religion he ascends to demigod status
 
 * 95 LC 
 > Great Migrations of Dragkhan tribes
 
+* 115 LC 
+> New Horteonian coalition attacks with help from the Gnomes, starting the Fourth Atheusian-Horteonian Wars, initial Horteonian-Gnomish victories destroy many High Elven colonies in the East
+
 * 150 LC 
 > Minor Migrations around the steppes
+
+* 160 LC 
+> Fourth Atheusian-Horteonian Wars end in an Atheusian loss, with them losing minimal territories in the west due to high amounts of colonists while only retaining a few cities in the east; The lack of funding and manpower from the mainland leads to the Usrevian colonies being killed by natives while the Malvanians manage to barely survive but cut themselves off from their distant overlords
+
+* 175 LC 
+> Atheus the Conquerer goes on a punitive campaign in Arteonia, starting the First Great War of Arteonia, the Atheusians and the few Usrevian colonists remaining fight the Northern Arteonian tribes and Horteonian refugees
+
+* 183 LC 
+> Northern Arteonian refugees flee to Austropetolia, founding the Heskoh Kingdom
+
+* 195 LC 
+> The Nivian Kingdom collapses into tribes
+
+* 197 LC 
+> Atheus the Conquerer dies at the siege of Saousvad'E, however the High Elves remain victorious and establish many fortified settlements, skirmishes between natives and colonists are common with colonies growing slowly but surely
 
 * 260 LC 
 > Most Dragkhans settle around the Dragon Mountain Foothills, while the Goklakr and Kharesmian tribes continue their nomadic lifestyle in the east
@@ -283,6 +316,12 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 401 LC 
 > United Northern Empire seizes minor lands of Zani Empire
 
+* 405 LC 
+> Atheus Domain declares war on the Horteonians, starting the Fifth Atheusian-Horteonian War, with no Gnomish help and with the Atheusians using colonial troops, the Horteonians are soundly defeated and the Atheusians take most of the West, remaining mainly in their few western cities out of fear of massacre by the Horteonians
+
+* 412 LC 
+> Pacifist and Xenophilic "Asunian" colonists flee into the highlands, coming into contact and coexisting with the various Sarian tribes
+
 * 467 LC 
 > Nirot Qhagan is chosen as Great Qhagan; the Great Dunydurceg Ulus conquers most of Kainaxarthos and Bhaxnmrechtem
 
@@ -292,17 +331,29 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 487 LC 
 > Nirot Qhazan dies with three heirs who immediately tear the empire apart; Dunydurceg Ulus crumbles and the Zani reconquer Kainaxarthos and Bhaxnmrechtem
 
+* 498 LC 
+> The Atheusians push deeper into South Arteonian territory and the highlands, sparking conflicts with the various Myahudyan tribes, are pushed back by the combined Sarians and Alusians
+
 * 500 LC 
 > Pax Zanica begins; Zani Empire becomes the undisputed greatest power on Omniluxia
 
 * 518 LC
 > Magonis the Wise founds the first organized Magic Guild, as well as the Magonis Magic School of Summoning to serve as a center for magical research and teaching
 
+* 521 LC
+> First Alu-sarian Half Elves begin to emerge in the highlands of Arteon
+
 * 550 LC 
 > Saptan Golden Age, largest extent of its territory and decent relations with the Zani
 
+* 567 LC
+> A large percentage of the various highlands tribes and Elven migrants coallesce into the Alu-sarian Kingdom, ruled by Alu-sarian Half-Elves that populate the biggest city, Saousvad'E
+
 * 578 LC 
 > First Aralans mercenaries arrive in Rohenoa
+
+* 587 LC
+> The relatively large colonies dislike their status as second-class citizens and fodder to be used for imperial armies, and demand better rights and privileges only to be repressed by Atheusian troops, sparking the Second Great Arteonian War
 
 * 598 LC 
 > Kāna'i Hui'ui is formed by High Chief Mahinaua
@@ -343,14 +394,23 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 621 LC 
 > The Battle of Hlivikkabi, Zani retreat and never return to Srrørum; Vetalian client states rebel and stop paying tribute to the Zani Empire
 
+* 626 LC 
+> Most "Usrevani" Arteonian colonies declare independence
+
 * 628 LC 
 > Order of Sennmo̞ggen established;
 
 * 629 LC 
 > New Great Qhagan unifies most of the tribes of the Dragonlands into the Second Great Dunydurceg Ulus and begins raiding the Zani borders
 
+* 631 LC 
+> Emeraude Kingdom is the last to declare independence
+
 * 632 LC 
 > Province of Rohevia rebels and breaks away from the Zani Empire; Helluvius is born in Ka-Shorrnnurr
+
+* 635 LC 
+> Atheus the Younger is killed at the battle of Athlarethere, Calidriel and Cymeva Atheus fight over his empire
 
 * 640 LC 
 > The New Great Qhagan reconquers the Kainaxarthos and Bhaxnmrechtem from the Zani; Pouirruipa is born in Ddu-Nuimatatt
@@ -378,7 +438,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
  
 -Post-Zanic Age-
 * 670 LC 
-> The Incident; Theolosius the Mad tempted by Melodias to open her well to save his people, but the release of her power destroys Petramonis (final capital) in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and Sea Elves; Helluvius is burned at the stake by the Zani at Ddu-Nuinop, when he finally burns on the third day the Incident occurs and his followers store his ashes; Pouirruipa becomes the spiritual head of the new religion, known as the Shannah, leading the Helluvian faithful; Unshackled, Melodias re-awakens the Goblins, beginning the Great Goblin Awakening
+> The Incident; Theolosius the Mad tempted by Melodias to open her well to save his people, but the release of her power destroys Petramonis (final capital) in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and Sea Elves; Helluvius is burned at the stake by the Zani at Ddu-Nuinop, when he finally burns on the third day the Incident occurs and his followers store his ashes; Pouirruipa becomes the spiritual head of the new religion, known as the Shannah, leading the Helluvian faithful; Unshackled, Melodias re-awakens the Goblins, beginning the Great Goblin Awakening; High Elven kingdoms stop fighting to recover
 
 * 672 LC 
 > Northern United Empire collapses; survivors flee to Polaria; Joaz the Bold is born in Dui-Ttaushu
@@ -458,8 +518,14 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 749 LC 
 > Marshlanders rise up again and declare independence
 
+* 750 LC 
+> High Elven Civil War continues
+
 * 754 LC 
 > Sovenerian Dragkhan tribes descend from the foothills and conquer Kainaxarthos and begin the Nazani-Sovenerian War
+
+* 755 LC 
+> Victory Goddess allows Zornakyan family to win various battles that leads to the rize of the Yeza Kingdom
 
 * 771 LC 
 > The Saptan Council of Elders is usurped by wealthy merchant families who establish their own council; The Zarakens unite once again and declare the Zakara Kephal under Daros Zakara
@@ -469,6 +535,9 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 
 * 775 LC 
 > The capital city of Qoes, Bad-Furqorin, is built on the farmlands where the Skyreach Steppes meet the Skyreach Mountains, and within a few years becomes the most important city in the region.
+
+* 778 LC 
+> Yeza Kingdom unites the Myahudyan peoples and declares itself the Myahudyan Kingdom
 
 * 779 LC 
 > Polarians occupy most of the Southern Polarian Plains
@@ -509,6 +578,9 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 852 LC 
 > The Sovenerian Ulus controls most of Southern Morrigon either directly or indirectly, raiding it’s neighbors as well
 
+* 856 LC 
+> High Elven Civil War ends eiwht the High Elven peace due to manpower shortages on both sides
+
 * 868 LC 
 > Uttarasmake the Great ascends as Qhan of the Sovenerians and founds the Soventeir Empire, and rules like a Zani Emperor, greatly promoting the Zanicization of the Sovenerians; The Marshlanders revolt from Nazani rule as Nazani armies attempt to invade the Borderlands
 
@@ -518,8 +590,14 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * 874 LC 
 > Uttarasmake the Great converts to Helluvianism, promoting the faith across the empire; Helluvianism spreads to the Ytalians
 
+* 876 LC 
+> Cymeva Atheus starts setting up Eptelonian colonies
+
 * 880 LC
 > The Zakara Kephal at its greatest extend, and it begins to create friendly relations with Helluvian traders coming in from the North, upsetting many in the empire
+
+* 894 LC
+> Myahudyan Kingdom at greatest extent
 
 * 896 LC
 > The Selakusian hordes invade Zakaren territory
@@ -560,6 +638,9 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 -Middle (Changing) Age  (CHANGE?)-
 * 957 LC 
 > Jarenam the Formidable is born to as a slave to a noble Bhaxian family in Zemmairthia, he is educated to be trained as both a general and statesman; by this point the majority of administrative and military positions in Bhaxnmrechtem are held either directly or indirectly by enslaved Yarenamians as Bhaxian and Esquelian nobles become more corrupt and comfortable; the Marshlander coalition falls apart
+
+* 971 LC
+> High Elven Kingdoms begin sending out slave ships to recover their manpower and expand their influence
 
 * 974 LC 
 > The Såasamenn Kingdom unites the Jemskoo
