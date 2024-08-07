@@ -579,7 +579,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > The Sovenerian Ulus controls most of Southern Morrigon either directly or indirectly, raiding it’s neighbors as well
 
 * 856 LC 
-> High Elven Civil War ends eiwht the High Elven peace due to manpower shortages on both sides
+> High Elven Civil War ends with the High Elven peace due to manpower shortages on both sides
 
 * 868 LC 
 > Uttarasmake the Great ascends as Qhan of the Sovenerians and founds the Soventeir Empire, and rules like a Zani Emperor, greatly promoting the Zanicization of the Sovenerians; The Marshlanders revolt from Nazani rule as Nazani armies attempt to invade the Borderlands
