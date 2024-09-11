@@ -47,7 +47,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Mother Earth and the Stone Father fully develop
 
 * 28 mil BLC 
-> Ular-Pria Age of Heroes, as serpentine demi-gods try to emulate their World Serpent ancestors, forming what would become the Proto-Velkopic pantheon
+> Thus begins Ular-Priya Age of Heroes, as serpentine demi-gods try to emulate their World Serpent ancestors
 
 * 27 mil BLC 
 > Wishteon (First of the Four Greats) is summoned from his Primordial Well in the west
