@@ -11,7 +11,7 @@ The Green Valley, known in [Srrøskku](https://github.com/dementive/Chronicles-o
 
 _Map of the Green Valley's Provinces_
 
-![Thumbnail](https://github.com/dementive/Chronicles-of-Omniluxia/blob/dev/assets/tergree.png)
+![Thumbnail](https://github.com/dementive/Chronicles-of-Omniluxia/blob/dev/assets/tergreen.png)
 
 ### Cultures
 * Anvindr : Silver Dwarf
