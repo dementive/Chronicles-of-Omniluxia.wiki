@@ -681,6 +681,18 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 -Age of Invasions-
 1050 LC Revant Invasion?
 
+1002 LC Krstoff Aspatta begins the War of the Empty Throne
+1005 LC the War of the Empty Throne ends with the last claimant of the throne, Krstoff Aspatta, being captured and killed
+1037 LC Saptarum reformed into Srroveldi
+1027 LC Third Kingdom of Srrorum Founded
+1029 LC Srrorum takes northern western lungs lands in the highlands
+thalmori elves unite under the Thalmorian Confederacy
+rekkaivetali is formed
+hobgoblins invade while soventeir empire deals with a pretender revolt as well as rebellions by the western dragkhans, rekkaivetali allies to hobgoblins and becomes a subject to avoid conflict
+after many years under the hobgoblin empire, the western dragkhans rally under a new qhagan who reconquers soventier under the Great Borasakke Ulus, hobgoblins pushed back and splinter into princely states under a powerless emperor
+nazani-borasakke wars, hobgoblin sengoku jidai where gunpowder weapons used for first time
+ 
+
 
 
 
