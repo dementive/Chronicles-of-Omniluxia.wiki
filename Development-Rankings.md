@@ -1,5 +1,5 @@
 ### Magical Development Ranking
-Through meticulous research, the Chroniclers have been able to put together a ranking system for the Magical Development of each species at around the year 1000 LC. The races will be judged based on Quality of Education, Innovation, Quantity of Domestic Schools, and Quantity of Mages, with each category being ranked on a scale of 1-5:
+Through meticulous research, the Chroniclers have been able to put together a ranking system for the [Magical](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Magic) Development of each species at around the year 1000 LC. The races will be judged based on Quality of Education, Innovation, Quantity of Domestic Schools, and Quantity of Mages, with each category being ranked on a scale of 1-5:
 * 5
 > Exceptional Education / Most Innovative / Large Selection of Schools / Large Quantity of Mages
 * 4
