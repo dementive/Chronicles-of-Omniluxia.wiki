@@ -682,7 +682,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 1050 LC Revant Invasion?
 
 1002 LC Krstoff Aspatta begins the War of the Empty Throne
-1005 LC the War of the Empty Throne ends with the last claimant of the throne, Krstoff Aspatta, being captured and killed
+1005 LC the War of the Empty Throne ends with the last claimant of the throne, Krstoff Aspatta, being captured and killed; Nazani make Nazani official court language, still claiming descent from the Zani but embracing native Weagelian culture
 1037 LC Saptarum reformed into Srroveldi
 1027 LC Third Kingdom of Srrorum Founded
 1029 LC Srrorum takes northern western lungs lands in the highlands
