@@ -1,3 +1,5 @@
 # Gevanni
 
-An autonomous city of the [Zani Empire](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zani-Empire), made up mainly of [Geallians](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Geallian).
+An autonomous city of the [Zani Empire](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zani-Empire), made up mainly of [Geallians](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Geallian). Birthplace and deathplace of [Zorgolis of Gevanni](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zorgolis).
+
+Is an autonomous city in the Zani and later Razani Empire, and is officially governed by the Gevanni Senate, a council of elected noblemen and freemen. However, their city and province are unofficially ruled by the Zanic Governor, who held complete autocratic power over both due to his appointment by the emperor. The Senate in the Razani Empire serves little more as a ceremonial stamp to the Governor's laws. Zorgolis attempted to rally the people against this arrangement as well as against the foreign Eagelian nobility ruling alongside the Governor, but his outspoken criticism of the Governor got him executed.
