@@ -588,7 +588,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 > Uttarasmake the Great finally defeats the hostile Dragkhanic Yarenamian tribes and sells them as slaves to the Razani in an attempt to improve relations with the rival of the Nazani, the Razani use them as slave soldiers in Bhaxnmrechtem due to a manpower shortage
 
 * 874 LC 
-> Uttarasmake the Great converts to Helluvianism, promoting the faith across the empire; Helluvianism spreads to the Ytalians
+> Uttarasmake the Great converts to Helluvianism, promoting the faith across the empire; Helluvianism spreads to the Ytalians; Nazani begins to be used in official court documents
 
 * 876 LC 
 > Cymeva Atheus starts setting up Eptelonian colonies
