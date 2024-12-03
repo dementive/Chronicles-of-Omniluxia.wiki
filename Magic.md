@@ -23,11 +23,14 @@ In addition to the main four categories, there are two main types of magic: folk
 
 For the list of styles, go to [Magic Styles Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Magic-Styles).
 
-### Mages and Magic Schools
+### Magic Schools
 As mentioned before, the majority of mages dedicate themselves to one or two styles. Due to spending years merely training their ability to effectively cast more complicated spells and getting accustomed to casting in a set way, there are very few mages who have the time or strength to learn more than two styles. The exception are the basic three styles, which all contain one basic technique that often serves as practice for the more complicated spells of niche styles taught at magical academies.
 
 Most formal Mages are taught by professors or mentors at magical schools, found across the civilized world. Nearly every magical school teaches their students the Basic Style, which includes the three basic techniques, but most offer a signature style or technique perfected by Mages of that school through generations of study. On top of these schools, there are guilds and societies of Mages focused on certain kinds of magic or magical activities. Some simply seek knowledge and function more like social clubs, while others are ruthless mafias running cities behind the scenes. The more nefarious guilds have over time created the conniving and greedy stereotypes that many races recall when discussing mages.
 
+For the list of Magic Schools, go to [Magic Schools Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Magic-Schools).
+
+### Mage Rankings and Classes
 There are three widely accepted rankings for the level of skill a mage possesses:
 * Mage
 * Sorcerer
@@ -35,7 +38,6 @@ There are three widely accepted rankings for the level of skill a mage possesses
 
 There are around 2 classes for each school of magic, and these classes specialize in certain spells.
 
-For the list of Magic Schools, go to [Magic Schools Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Magic-Schools).
 
 ### Magical Development Ranking
 To see the rankings of racial magical development, go to [Mana Rankings Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Development-Rankings).
