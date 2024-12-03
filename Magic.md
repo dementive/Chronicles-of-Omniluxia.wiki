@@ -29,9 +29,9 @@ As mentioned before, the majority of mages dedicate themselves to one or two sty
 Most formal Mages are taught by professors or mentors at magical schools, found across the civilized world. Nearly every magical school teaches their students the Basic Style, which includes the three basic techniques, but most offer a signature style or technique perfected by Mages of that school through generations of study. On top of these schools, there are guilds and societies of Mages focused on certain kinds of magic or magical activities. Some simply seek knowledge and function more like social clubs, while others are ruthless mafias running cities behind the scenes. The more nefarious guilds have over time created the conniving and greedy stereotypes that many races recall when discussing mages.
 
 There are three widely accepted rankings for the level of skill a mage possesses:
--Mage
--Sorcerer
--Archmage
+* Mage
+* Sorcerer
+* Archmage
 There are around 2 classes for each school of magic, and these classes specialize in certain spells.
 
 For the list of Magic Schools, go to [Magic Schools Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Magic-Schools).
