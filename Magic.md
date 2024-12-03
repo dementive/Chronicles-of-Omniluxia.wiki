@@ -32,6 +32,7 @@ There are three widely accepted rankings for the level of skill a mage possesses
 * Mage
 * Sorcerer
 * Archmage
+
 There are around 2 classes for each school of magic, and these classes specialize in certain spells.
 
 For the list of Magic Schools, go to [Magic Schools Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Magic-Schools).
