@@ -3,11 +3,11 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 
 ### Ages
 * Omnic Age ( CHANGE?)
-> 300 million BLC to 49 million BLC
+> 300 million BLC to 70,000 BLC
 * Mythic Age
-> 49 million BLC to 1 million BLC
+> 70,000 BLC to 30,000 BLC
 * Wonder Age (CHANGE?)
-> 1 million BLC to 10,000 BLC
+> 30,000 BLC to 10,000 BLC
 * Human Age (CHANGE?)
 > 10,000 BLC to 140 BLC
 * Zanic Age
@@ -21,106 +21,152 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 
 ### Timeline
 -Omnic Age ( CHANGE?)-
-* 300 - 200 mil BLC 
-> Age of Reptiles begins; Mega-Erpons reign
-
-* 200 - 150 mil BLC 
-> World Serpents and Old Dragons evolve from Mega-Erpons
-
-* 150 - 100 mil BLC 
-> First birds appear; Proto-Primordial beings begin to develop
-
-* 100 - 20 mil BLC 
-> Kosmonic beings decline; Primordial Beings begin to emerge and reign
+* 300 mil - 100,000 BLC 
+> Kosmonic Beings develop and create the world; Age of Reptiles begins; Mega-Erpons reign
  
+* 100,000 BLC 
+> First birds appear; World Serpents and Old Dragons evolve from Mega-Erpons;
+
 -Mythic Age-
-* 49 mil BLC 
-> Last World Serpent dies; continents become recognizable
+* ~70,000 BLC 
+> Last Kosmonic Being disappears forever, it's essence being distributed amongst the developing Primordial Beings as well as coalescing into the Primordial Wells, creating the foundation of all mana; Primordial Beings begin to emerge and reign; Na’thran (First of the Four Greats) develops in the East; First of the Great Three, the Lord of the Winds develops; Last World Serpent dies; continents become recognizable; First Serpents emerge; 
 
-* 46 mil BLC 
-> First Serpents emerge
+* 69,870 BLC 
+> Lord of the Winds and the Old Dragons agree to the Servant's Pact, in which the Old Dragons pledge to become his servants in exchange for intelligence to complete their dominion over the skies of Omniluxia
 
-* 35 mil BLC 
-> Lord of the Winds develops, the Old Dragons pledge to become his servants and dominate Omniluxia
+* ~67,000 BLC 
+> Mother Earth and the Stone Father fully develop together
 
-* 33 mil BLC 
-> Mother Earth and the Stone Father fully develop
-
-* 28 mil BLC 
+==SERPENTINE GOLDEN AGE==
+* 65,000 mil BLC 
 > Thus begins Ular-Priya Age of Heroes, as serpentine demi-gods try to emulate their World Serpent ancestors
 
-* 27 mil BLC 
-> Wishteon (First of the Four Greats) is summoned from his Primordial Well in the west
+* ~64,000 BLC 
+> Wishteon (First of the Four Greats) emerges through his Primordial Well in the West
 
-* 25 mil BLC 
+* ~62,000 BLC 
 > Mother Earth creates the elven race along with the World’s Lungs Forest
 
-* 24 mil BLC 
-> Wielkopan (Second of the Four Greats) fully develops in the South; sometime during this Millennia the Forest Elves create Weylls (Tapestries whose weaves record histories)
+* ~59,000 BLC 
+> Wielkopan (Second of the Four Greats) emerges through his Primordial Well in the South; sometime during this millennia the Forest Elves create Weylls (Tapestries whose weaves record histories)
 
-* 23 mil BLC 
-> Stone Father creates the first dwarves, the three pairs emerge from their caves and establish the semi-mythical Kingdoms of Srrørum, Mâhdad Sho-Tan'Mâat Mâ'Azarî, and Anempanso; Dwarven Donenforr (like Cuneform) is developed by the Copper Dwarves and is adopted widely amongst the dwarven people; great canals of Tiuban are built 
+==DWARVEN GOLDEN AGE==
+* ~52,000 BLC 
+> Stone Father creates the first dwarves, the three pairs emerge from their caves and establish the semi-mythical Kingdoms of Srrørum, Mâhdad Sho-Tan'Mâat Mâ'Azarî, and Anempanso;
 
-* 22 mil BLC 
+* 51,142
+> Dwarven Donenforr (like Cuneform) is developed by the Copper Dwarves and is adopted widely amongst the Copper Dwarves
+
+* ~51,000 BLC 
 > Wishtheon's first attempt at creating humans disfigured by Mother Earth in an attempt to protect her creations, instead Goblins are created and cast away into the caves of the world as demonic creatures; Tukut-seri leads the future Pilseri gold dwarves into the Baetep
 
-* 20 mil BLC 
-> Melodius (Third of the Four Greats) is summoned from her Primordial Well in the North; Eriba-nanur founds Auruk while his brother/rival Tukti-nanur founds Amhen
+* 48,180 BLC 
+> Great canals of Tiuban are built; Donenforr is adopted amongst the Gold Dwarves
 
-* 19 mil BLC 
-> Na’thran (Fourth of the Four Greats) is summoned from his Primordial Well in the East; Wadat-ninirta travels across the Mâhdad Sho-Tan'Mâat Mâ'Azarî and founds Asharatar; The Great Primordial War between the Lord of the Wind and the Old Dragons v. Mother Earth and Father Stone and their children begins
+* 43,205 BLC 
+> Eriba-nanur founds Auruk while his brother/rival Tukti-nanur founds Amhen
 
-* 18 mil BLC 
-> Mother Earth creates the Zerywani Twins; The Old Dragons make the Servant's Pact with the Lord of the Wind, exchanging the intelligence of all their children for the birth of the Old Dragkhan race and Modern Dragons while beginning the decline of the Old Dragons; All three demigod dwarven pairs die, semi-mythical Kingdoms of Srrørum, Mâhdad Sho-Tan'Mâat Mâ'Azarî, and Anempanso collapse; Elvish settlers help create the Southern Lungs Forest and the Western Lungs Forest; Silver Dwarves kicked out of the Farlands and the Goblins invade the Dragon's Pass; Old Dragkhan hordes attack Gold Dwarven lands while various Gold Dwarven warlords fight against themselves trying to restore the Mâhdad Sho-Tan'Mâat Mâ'Azarî; Babur-sin defends Tiuban against pretenders and foreign invaders; Asharatar is razed by Old Dragkhan hordes; Father Stone in his despair retreats into an eternal slumber; 
+* 43,092
+> Donenforr is adopted amongst the Silver Dwarves
 
-* 17 mil BLC 
+* 32,892 BLC 
+> Wadat-ninirta travels across the Mâhdad Sho-Tan'Mâat Mâ'Azarî and founds Asharatar
+
+==END OF THE DWARVEN AND SERPENTINE GOLD AGE==
+* ~31,000 BLC 
+> Melodius (Third of the Four Greats) emerges from her Primordial Well in the North; The Dark Goddess, seeking to overthrow the Primordials, entices the Lord of the Wind to conquer the lands below the skies. The Great Primordial War between the Lord of the Wind and the Old Dragons (The Sky Empire) v. Mother Earth and Father Stone and their children begins (The Terran Coalition)
+
+* ~30,000 BLC 
+> After a millennia of war the Sky Empire looks like it may lose, as they don't have the numbers to face the Elves and Dwarves, so to save his servants the Lord of the Winds uses his own essence to exchange the intelligence of all the children of the Old Dragons for the birth of the Old Dragkhan race (Kobolds) and Modern Dragons while beginning the decline of the Old Dragons; The Lord of the Wind dissolves into an eternal slumber;
+Battle of the Dragon's Head (Below the Dragon Mountains), hordes of Old Dragkhans overwhelm the Coalition, all three demigod dwarven pairs die, as well as the great Elven Kings, semi-mythical Kingdoms of Srrørum, Mâhdad Sho-Tan'Mâat Mâ'Azarî, and Anempanso collapse and the Elves fall into disarray;
+Father Stone in his despair retreats into an eternal slumber; 
+
+* 29,870 BLC
+> Great Invasion of the Gold Dwarves, Old Dragkhan hordes attack Gold Dwarven lands while various Gold Dwarven warlords fight against themselves trying to restore the Mâhdad Sho-Tan'Mâat Mâ'Azarî;
+
+* 29,862 BLC
+Asharatar is razed by Old Dragkhan hordes;
+
+* 29,854 BLC
+> Babur-sin defends Tiuban against pretenders and foreign invaders;
+
+* ~29,500 BLC
+> Elves begin to migrate and settlers help create the Southern Lungs Forest and the Western Lungs Forest in the chaos
+
+* ~29,000 BLC
+> Goblins invade the caverns of the world (First Goblintide)
+
+* ~25,000 BLC
+> Wyrms develop from Modern Dragons on Arteonia, and grow to dominate the island and exterminate all settlements
+
+* 23,203 BLC
+> Silver Dwarves fully kicked out of the Farlands and the Goblins conquer the Dragon's Pass;
+
+* 21,015 BLC 
 > Mirdat-belshur stabilizes the Azar Kingdom, rebuilds Tiuban, starts the construction of Etemenazari, and begins the veneration of Summsir under the first appointed Viceroy of Summsir, Makat-sar
 
-* 13 mil BLC 
+* ~21,000 BLC 
 > Wielkopan creates the Peaceful Valley and makes it a paradise on Earth, using it as the capital of his domain
 
-* 11 mil BLC 
+* ~20,000 BLC 
 > Orcish race emerges; Wielkopan creates the gnomes to live alongside him in the Peaceful Valley, known to the gnomes as Jaaltuvesk
 
-* 10 mil BLC
+* ~19,000 BLC
 > After a millennia of divine rule, the gnomes demand a gnomish king to rule them, Wielkopan allows King Skaal Skuuva to rule the gnomes
 
-* 9 mil BLC 
-> Modern Dragkhonic race develops from Old Dragkhans in the Dragon’s Pass, led on a Grand Exodus across to the Zainddian Steppes by Udanalankar, the Last of the Dragons; King Skol Skuuva, son of Skaal Skuuva, commits the Great Sin and gazes upon Wielkopan's true form. Angered, Wielkopan banishes the gnomes north and rains fire over Jaaltuvesk; the future Deep Gnomes escape to the caverns of the Deep Rift Valley
+* ~18,000 BLC 
+> Receiving a vision of the future dominion of Humanity, Udanalankar, Last of the Dragons, uses his blood to create the Modern Dragkhonic race on the Dragon Mountains, and led them on a Grand Exodus across to the Zainddian Steppes to their new homeland protected from attacks from other races; King Skol Skuuva, son of Skaal Skuuva, commits the Great Sin and gazes upon Wielkopan's true form. Angered, Wielkopan banishes the gnomes north and rains fire over Jaaltuvesk; the future Deep Gnomes escape to the caverns of the Deep Rift Valley; Final Serpentine settlements permanently kicked off of all continents by Old Dragkhan Hordes
 
-* 8 mil BLC 
-> High Elves are enlightened/created and split off from Forest cousins in the eastern continent; Sulman-balit leads his warband to reconquer the Eastern Golden Foothills, and founds Gurhak; Kidin-samash founds Unkedak
+* ~17,500 BLC 
+> High Elves are enlightened/created and split off from Forest cousins in the eastern continent; the Deep Gnomes are discovered by Wielkopan, who curses them to never see the sun and leaves their fate up to Melodias
 
-* 5 mil BLC 
-> Zerywani Twins learn from mistakes of Wishteon and trick Mother Earth into helping them create proto-humans (basically bigger and lived longer but less fertile); realizing the dominance of her children was no longer assured, Mother Earth joined Father Stone in his eternal slumber; the Deep Gnomes are discovered by Wielkopan, who curses them and leaves their fate up to Melodias
+* ~17,000 BLC
+> Mother Earth creates the Zerywani Twins to protect the elves; 
+
+* ~16,000 BLC
+> Seeking to finally end the Old Dragkhan threat and create children of their own, the Zerywani Twins learn from mistakes of Wishteon and trick Mother Earth into helping them create proto-humans (basically bigger and lived longer but less fertile, True Giants); believing her children to be safe, Mother Earth joined Father Stone in his eternal slumber;
+
+* ~15,500 BLC
+> The Kinones race evolve from proto-humans
+
+* ~15,000 BLC
+> Zerywani Twins intervene and modern humans evolve from proto-humans; The Great Human Migrations begin; Zerywani Twins create the Victory Goddess to help the humans destroy the Old Dragkhans
 
 -Wonder Age-
-* 4 mil BLC 
-> Arame race emerges; Seeking to protect their new creations, the Zerywani Twins send the Party of the Great Heroes to seal all the Primordial Wells, a feat they manage to accomplish
+* 14,780 BLC 
+> Arame race emerges; With Melodias trying to destroy humanity, the Zerywani Twins send the Party of the Great Heroes to seal all the Primordial Wells to protect all races (mainly humanity) from her wrath
 
-* 2 mil BLC 
-> Kione split from proto-humans and move into the Peaceful Valley
- 
-* 1 mil BLC 
-> Zerywani Twins intervene and modern humans evolve from proto-humans
+* 14,775 BLC
+> The Party of Great Heroes seal the Primordial wells
 
-* 565,000 BLC 
-> Humans arrive in Arteonia, but live in fear of the large Wyrms that lived on the island
+* ~14,500 BLC 
+> The Kinones and move into the Peaceful Valley
 
-* 550,000 BLC 
-> On the verge of extinction, Artheousan intervenes and kills the Wyrms, being worshipped as a god by the Arteonians
+* 12,213 BLC
+> Sulman-balit leads his warband to reconquer the Eastern Golden Foothills, and founds Gurhak
 
-* 500,000 BLC 
-> Modern humans have spread to all continents; Horteonians arrive in Horteon
+* 11,508 BLC
+> Kidin-samash founds Unkedak with Human help
+
+* 10,187 BLC
+> Ishtar-etir founds Egunnit after Ishtagan is razed by ancient Baetepians
+
+* ~10,000 BLC 
+> Humans arrive in Arteonia, but live in fear of the large Wyrms that dominate the island
+
+* ~9,827 BLC 
+> On the verge of extinction, Artheousan with the help of the Victory Goddess intervenes and kills the Wyrms, being worshipped as a god by the Arteonians
+
+* ~7,800 BLC
+> Most Serpents are expelled or eliminated from Eptelon
+
+* ~7,000 BLC 
+> Modern humans have spread to all continents except Polaria; Horteonians arrive in Horteon
 
 * 325,000 BLC 
 > Horteonians push the gnomes to the mountains and glaciers of Horteon
 
-* 108,730 BLC
-> Ishtar-etir founds Egunnit after Ishtagan is razed by ancient Baetepians
 
-* 100,000 BLC 
-> First Vampires appear
 
 * 70,000 BLC 
 > Hobgoblin race created by Melodias' influence through intermixing of Elven and Goblin species
@@ -438,7 +484,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
  
 -Post-Zanic Age-
 * 670 LC 
-> The Incident; Theolosius the Mad tempted by Melodias to open her well to save his people, but the release of her power destroys Petramonis (final capital) in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and Sea Elves; Helluvius is burned at the stake by the Zani at Ddu-Nuinop, when he finally burns on the third day the Incident occurs and his followers store his ashes; Pouirruipa becomes the spiritual head of the new religion, known as the Shannah, leading the Helluvian faithful; Unshackled, Melodias re-awakens the Goblins, beginning the Great Goblin Awakening; High Elven kingdoms stop fighting to recover
+> The Incident; Theolosius the Mad tempted by Melodias to open her well to save his people, but the release of her power destroys Petramonis (final capital) in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and Sea Elves; Helluvius is burned at the stake by the Zani at Ddu-Nuinop, when he finally burns on the third day the Incident occurs and his followers store his ashes; Pouirruipa becomes the spiritual head of the new religion, known as the Shannah, leading the Helluvian faithful; Unshackled, Melodias re-awakens the Goblins, beginning the Great Goblin Awakening, reawakens the Drow, causing the Drow Reemergence, and brings life to Yedidyhan, the First Vampire; High Elven kingdoms stop fighting to recover
 
 * 672 LC 
 > Northern United Empire collapses; survivors flee to Polaria; Joaz the Bold is born in Dui-Ttaushu
