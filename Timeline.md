@@ -155,55 +155,38 @@ Asharatar is razed by Old Dragkhan hordes;
 > Humans arrive in Arteonia, but live in fear of the large Wyrms that dominate the island
 
 * ~9,827 BLC 
-> On the verge of extinction, Artheousan with the help of the Victory Goddess intervenes and kills the Wyrms, being worshipped as a god by the Arteonians
+> On the verge of extinction, Artheousan with the help of the Victory Goddess intervenes and kills the Wyrms, being worshipped as a god by the Arteonians; Arteonian culture established
 
 * ~7,800 BLC
 > Most Serpents are expelled or eliminated from Eptelon
 
+-Human Age (CHANGE?)-
+* ~7,500 BLC
+> First major human settlements rise near the Tetepic River
+
 * ~7,000 BLC 
 > Modern humans have spread to all continents except Polaria; Horteonians arrive in Horteon
 
-* 325,000 BLC 
-> Horteonians push the gnomes to the mountains and glaciers of Horteon
+* ~6,000 BLC 
+> Hobgoblin race created by Melodias' influence through intermixing of Elven and Goblin species, invade the Dragon's Pass
 
-
-
-* 70,000 BLC 
-> Hobgoblin race created by Melodias' influence through intermixing of Elven and Goblin species
-
-* 65,000 BLC 
+* ~5,000 BLC 
 > Hobgoblins exterminate any remaining Silver Dwarves and Goblins from the Dragon’s Pass (except Inner Dragon’s Pass)
 
-* 33,000 BLC
-> Unkedak is razed by human nomadic invaders
-
-* 20,000 BLC 
-> Hobgoblin Migration into the Dragon’s pass
-
-* 23,000 BLC 
-> Arteonian culture established
-
-* 15,000 BLC 
-> Humanity discovers agriculture
- 
--Human Age (CHANGE?)-
-* 10,000 BLC 
-> First Human cities established
-
-* 9,000 BLC 
-> Humanity discovers Copper Working
-
-* 8,650 BLC 
-> Humanity discovers Bronze Working
-
-* 8,350 BLC 
+* ~3,200 BLC 
 > First large cities appear on Arteonia as the city-states of the Myahudya river emerge
 
-* 3,350 BLC 
+* ~2,000 BLC 
+> Horteonians push the gnomes to the mountains and glaciers of Horteon
+
+* ~1,850 BLC 
 > Arteonian Religious Schism, as Northerners believe Artheous to be fully human while the Southerners argue that he is a demi-god
 
 * 1,150 BLC 
 > Great Slaver Ship Fleet goes on an expedition to find a new homeland
+
+* 1,204 BLC
+> Unkedak is razed by human nomadic invaders
 
 * 1,095 BLC 
 > Some High Elven colonists settle in Northern Luxterra
@@ -215,7 +198,7 @@ Asharatar is razed by Old Dragkhan hordes;
 > Second Slaver Ship Fleet tries to follow, gets shipwrecked on Central Omniluxian Isles and never heard from again so no more fleets are sent and those in the west are assumed to be dead
 
 * 500 BLC 
-> Galmar Silver Dwarves arrive in the Sapta Valley and found the city of Saptabi; Humanity discovers iron Working; First Atheusian-Horteonian Wars begin
+> Galmar Silver Dwarves arrive in the Sapta Valley and found the city of Saptabi; First Atheusian-Horteonian Wars begin
 
 * 450 BLC 
 > First Geallian settlements
