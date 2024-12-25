@@ -1,6 +1,6 @@
 # Aldic
-Cleric - disease healing, severe disease and limb healing, life extension
+Cleric - disease healing (cure minor illnesses), boost army (trait army morale) / severe disease and limb healing, cancer ray / revive(?) or pestilence upon an enemy
 
-Illusionist - make army believe they are strong/fast, mess with someone's mind (could cause maniac), soul manipulation
+Illusionist - make army believe they are strong/fast (trait movement speed & morale), make enemy believe you have a huge army (give enemy leader trait -morale) / mess with someone's mind (cause maniac/psychotic), turn army into sheep (attack army) / soul manipulation (instant kill (turned into animal))
 
 Charm Magic School - use magic on yourself (trait that gives tons of charisma), charm an individual (makes them weak-willed trait as well as gives them an increase opinion/loyalty of your character temporarily)
