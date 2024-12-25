@@ -9,7 +9,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * Wonder Age (CHANGE?)
 > 30,000 BLC to 10,000 BLC
 * Human Age (CHANGE?)
-> 10,000 BLC to 140 BLC
+> 7,500 BLC to 140 BLC
 * Zanic Age
 > 140 BLC to 670 LC
 * Post-Zanic Age
