@@ -7,4 +7,4 @@ Not only does Omniluxia have numerous different species and races but there are 
 
 [Esquelian](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Esquelian)
 
-
+[Illorian](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Illorians)
