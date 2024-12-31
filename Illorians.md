@@ -22,3 +22,20 @@ Long Ago Aentora created all things, and brought forth humanity. However, to cou
 However, one tribe, the Illorians, under their King Kulnnona, used his cunning and guile to exploit the beasts' weakness, their low intelligence. He pitted the three Great Hordes against each other, and utilized more advanced military tactics to win staggering victories until he drove them to the edges of Marrenica.
 
 Declaring himself the Everything-King, ruler of the known world, he divided his lands between himself and his two sons, eventually forming the three main groups of Illorians, the Western Aollans of Ar-Marrenica, the Central Ytollans of Yr-Marrenica, and the Eastern Ullydans of Ur-Marrenica.
+
+### History
+
+Illorians arrive in Intermarenica
+
+Illorian Empire under King Kulnnona drives out the Old Dragkhans
+
+Illorian Empire collapses, beginning the First Illorian Age of Cities
+
+Arcanian League forms under the Shuthonians
+
+Zani Empire invades, First Intermarenican Wars
+
+Helluvianism founded
+
+Great Intermarenican Revolt, beginning the Second Illorian Age of Cities
+
