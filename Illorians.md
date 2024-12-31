@@ -9,5 +9,5 @@ The Illorians worshipped multiple deities corresponding to either ancient heroes
 
 Aentora and Murthos are twin goddesses representing the sky and the earth, creation and destruction, and life and death. They're tied into the ancient Illorian concept of duality. 
 
-Long Ago Aentora created all things, and brought forth humanity. However, to counterract her sister, Murthos birthed her own children who spread disease, death
+Long Ago Aentora created all things, and brought forth humanity. However, to counterract her sister, Murthos birthed her own children who spread disease, death 
 
