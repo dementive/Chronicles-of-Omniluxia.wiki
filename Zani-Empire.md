@@ -29,3 +29,18 @@ Magonis founds the first magic guild
 The Empire of the Zani was named after Zanis the great of the Eagelian kingdom, who united the Geallians with his loyal soldier Cyrogelos of the Ytalians to march west.
 
 Over time the Geallians adopted a more Pan-Geallian identity, which can be turned into the Zanic culture if you reunite the Zani Empire
+
+### LEGIONS
+
+LEGIO I WISHTHEON'S MARCHERS lost to vetalians
+LEGIO II ZANIS  razani
+LEGIO III BAETEPIS razani
+LEGIO IV YTALIA razani
+LEGIO V BHAXNMRECTHEM-KAINAXARIS lost to jarenam
+LEGIO VI DRAGKHAN SLAYER lost to ancient dragkhans
+LEGIO VII WEAGALIA nazani
+LEGIO VIII WOLF SLAYER nazani (stationed in borderlands)
+LEGIO IX ORC SLAYER lost
+LEGIO X CONQUERER nazani
+LEGIO XI ETAREDICA lost
+LEGIO XII THUNDERBOLT razani
