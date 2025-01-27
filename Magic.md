@@ -41,3 +41,12 @@ There are around 2 classes for each school of magic, and these classes specializ
 
 ### Magical Development Ranking
 To see the rankings of racial magical development, go to [Mana Rankings Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Development-Rankings).
+
+
+
+
+Magic cooldown
+T1 one year
+Special Two Years
+T2 three years
+T3 four years
