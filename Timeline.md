@@ -581,7 +581,7 @@ Asharatar is razed by Old Dragkhan hordes;
 > The Zinduidians revolt but are crushed by the Zarakens
 
 * 792 LC
-> Orcish traders begin to move from Rendum to Mainland Morrigon and conquer some prominent Northern Morrigon Ports; The Zarakens war against the Gold Dwarven Kingdoms, most submit and become vassals
+> The Zarakens war against the Gold Dwarven Kingdoms, most submit and become vassals
 
 * 795 LC 
 > After years of warring, the Nazani cut off contact with all colonies south of the Marshlands, allowing the Qhan of the Sovenerians to conquer most of Nazani-controlled Southern Morrigon; The Zarakens campaign against the Razani to retake land lost by the Zi'had Kephal
@@ -623,7 +623,7 @@ Asharatar is razed by Old Dragkhan hordes;
 > Cymeva Atheus starts setting up Eptelonian colonies
 
 * 880 LC
-> The Zakara Kephal at its greatest extend, and it begins to create friendly relations with Helluvian traders coming in from the North, upsetting many in the empire
+> The Zakara Kephal at its greatest extend, and it begins to create friendly relations with Helluvian traders coming in from the North, upsetting many in the empire; Orcish traders begin to move from Rendum to Mainland Morrigon and found the first opium ports to compete witht eh five major ports 
 
 * 894 LC
 > Myahudyan Kingdom at greatest extent
@@ -647,7 +647,7 @@ Asharatar is razed by Old Dragkhan hordes;
 > The Gold Dwarves stop paying tribute
 
 * 934 LC 
-> The Great Zinduidian Revolt begins starting with the Mekian Gunextnut family
+> The Great Zinduidian Revolt begins starting with the Mekian Gunextnut family; the Orcish colonies expand to conquer some of their competing ports, Celtican-Orc Wars & skirmishes are the norm for the rest of the decade
 
 * 941 LC 
 > The Zinduidian coalition pushes out Zaraken forces from most of Karksm
