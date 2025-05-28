@@ -623,7 +623,7 @@ Asharatar is razed by Old Dragkhan hordes;
 > Hlffstten “to̞ Auffmo̞gg” establishes the Hthgart Brewery
 
 * 852 LC 
-> The Sovenerian Ulus controls most of Southern Morrigon either directly or indirectly, raiding it’s neighbors as well
+> The Sovenerian Ulus controls most of Southern Morrigon either directly or indirectly, raiding it’s neighbors as well; Svardenni comes to an end, the Drow have been driven back to their caves
 
 * 856 LC 
 > Both High Elven Kings die, the High Elven Civil War ends with the High Elven peace due to manpower shortages on both sides
