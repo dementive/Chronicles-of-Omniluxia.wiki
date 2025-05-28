@@ -704,11 +704,11 @@ Asharatar is razed by Old Dragkhan hordes;
 * 987 LC 
 > Jarenam and his army reach the Baetep, where he conquers much of Lower Baetep; Unrest grows among the western Dragkhans of the Soventeir Empire as most Sovenerians have become farmers like the Kainaxari; King Shraldearjn dies, leaving the Kingdom to his favorite son, Owantersnord, his brothers team up to make a play for the throne, splitting the kingdom in two
 
-* 988 LC 
-> The brothers take Dawaon and Owantersnord is on the backfoot and has been pushed to the southern domains; the brothers, believing they were about to be victorious, begin to plot against each other and further split the realm between each other; the Order of Balthazar tries to intervene but loses many knights to both sides; Surrounding tribes notice the Chaos and invade Herulia; the Drow notice and begin greater excursions outside of their caves
-
 * 989 LC 
-> Jarenam is decisively defeated by the Razani at the Battle of Gesma, and is forced to put down rebellions for the rest of his reign; while the brothers are fighting, a member of a cadet branch of the walanidottir family, Eirdorsnor, is defeating invading northmen and gains popularity
+> Jarenam is decisively defeated by the Razani at the Battle of Gesma, and is forced to put down rebellions for the rest of his reign; The brothers take Dawaon and Owantersnord is on the backfoot and has been pushed to the southern domains; the Order of Balthazar tries to intervene but loses many knights to both sides; Surrounding tribes notice the Chaos and invade Herulia; the Drow notice and begin greater excursions outside of their caves; while the brothers are fighting, a member of a cadet branch of the walanidottir family, Eirdorsnor, is defeating invading northmen and gains popularity
+
+* 990 LC 
+> Jarenam is decisively defeated by the Razani at the Battle of Gesma, and is forced to put down rebellions for the rest of his reign; The brothers take Dawaon and Owantersnord is on the backfoot and has been pushed to the southern domains; the brothers, believing they were about to be victorious, begin to plot against each other and further split the realm between each other
 
 * 993 LC 
 > Jarenam the Formidable dies to illness without naming a successor, and a large succession crisis begins between his generals and nobles over who will be the new Qhagan; many conquered territories break away such as the Phanicians and the Baetepians with the Razani too weak to reconquer them; the Drow invade and decisively defeat the weakened order and hastily formed coalition at the Battle of Dalskiaengd, forcing the Order back and exposing them as weak; various northern tribes invade the order and convert to blood-stained
