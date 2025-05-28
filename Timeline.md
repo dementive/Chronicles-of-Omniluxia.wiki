@@ -467,7 +467,7 @@ Asharatar is razed by Old Dragkhan hordes;
  
 -Post-Zanic Age-
 * 670 LC 
-> The Incident; Theolosius the Mad tempted by Melodias to open her well to save his people, but the release of her power destroys Petramonis (final capital) in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and Sea Elves; Helluvius is burned at the stake by the Zani at Ddu-Nuinop, when he finally burns on the third day the Incident occurs and his followers store his ashes; Pouirruipa becomes the spiritual head of the new religion, known as the Shannah, leading the Helluvian faithful; Unshackled, Melodias re-awakens the Goblins, beginning the Great Goblin Awakening, reawakens the Drow, causing the Drow Reemergence, and brings life to Yedidyhan, the First Vampire; High Elven kingdoms stop fighting to recover
+> The Incident; Theolosius the Mad tempted by Melodias to open her well to save his people, but the release of her power destroys Petramonis (final capital) in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and Sea Elves; Helluvius is burned at the stake by the Zani at Ddu-Nuinop, when he finally burns on the third day the Incident occurs and his followers store his ashes; Pouirruipa becomes the spiritual head of the new religion, known as the Shannah, leading the Helluvian faithful; Unshackled, Melodias re-awakens the Goblins, beginning the Great Goblin Awakening, reawakens (empowers) the Drow, and brings life to Yedidyhan, the First Vampire; High Elven kingdoms stop fighting to recover
 
 * 672 LC 
 > Northern United Empire collapses; survivors flee to Polaria; Joaz the Bold is born in Dui-Ttaushu
@@ -479,7 +479,7 @@ Asharatar is razed by Old Dragkhan hordes;
 > Goblins have conquered many great Copper Dwarven holds and now push out into the Zainddian Plains
 
 * 678 LC 
-> The Great Werhenlander Revolt destabilizes the Zani Empire; Bharamuntacho Zani pillaged by goblinic invaders; The Drow Reawaken and emerge to conquer lands around their caves, killing all the Northern Goblins as well as driving Northlander peoples south
+> The Great Werhenlander Revolt destabilizes the Zani Empire; Bharamuntacho Zani pillaged by goblinic invaders; The Drow Re-emerge from their caves due to overpopulation and lack of food caused by partial destruction of some cave systems, beginning the Drow Invasions of the North
 
 * 683 LC 
 > The Iron Foothills Gold Dwarves begin resisting Zani rule, Zaraken raids take small pieces of Zinduidian lands; the Zani crack down on Helluvianism
@@ -528,6 +528,9 @@ Asharatar is razed by Old Dragkhan hordes;
 
 * 718 LC 
 > The Zinduidians once again attack the Razani after they stopped sending tribute
+
+* 723 LC
+> The last Northern Goblins are exterminated by the Drow
 
 * 725 LC 
 > The Zinduidians make peace with the Razani, taking large swathes of Southern and Central Bhaxnmrechtem, the prophets decide to transfer power to their right-hand man, Kharib Zi'had, who establishes the Zi'had Kephal and spiritually succeeds the prophets as Kalif.
@@ -578,13 +581,16 @@ Asharatar is razed by Old Dragkhan hordes;
 > The Zarakens control most of Karksm, treating all non-Zarakens minorities like second-class citizens
 
 * 789 LC 
-> The Zinduidians revolt but are crushed by the Zarakens
+> The Zinduidians revolt but are crushed by the Zarakens; Drow influence at their greatest extent (Saguine Confederacy, Drow city-states, tributaries, tribes, and adventuring parties)
 
 * 792 LC
 > The Zarakens war against the Gold Dwarven Kingdoms, most submit and become vassals
 
+* 792 LC
+> Saint Balthazar arrives amongst the astvaenic border tribes at the feet of the northern mountains, he rallies them together and defeats the Drow at the Battle of Ridonnorr, beginning the Svarddeni (Reconquista)
+
 * 795 LC 
-> After years of warring, the Nazani cut off contact with all colonies south of the Marshlands, allowing the Qhan of the Sovenerians to conquer most of Nazani-controlled Southern Morrigon; The Zarakens campaign against the Razani to retake land lost by the Zi'had Kephal
+> After years of warring, the Nazani cut off contact with all colonies south of the Marshlands, allowing the Qhan of the Sovenerians to conquer most of Nazani-controlled Southern Morrigon; The Zarakens campaign against the Razani to retake land lost by the Zi'had Kephal; Order of Saint Balthazar officially established with the goal of reconquering and protecting the north from the satanic drow
 
 * 798 LC 
 > The Dinaril emerge
@@ -595,8 +601,20 @@ Asharatar is razed by Old Dragkhan hordes;
 * 812 LC 
 > A new Qhan of the Sovenerians is proclaimed, and wages costly wars against other Dragkhan tribes of Southern Morrigon; Intermarenica is reconquered by the Razani and they push into Werhenlander lands; the Zakara Kephal forcefully converts as many subjects as they can
 
+* 814 LC 
+> The Great Northern Army of the Saguine Confederacy is decisively defeated at the Battle of Engwad; the Drow Invasions of the North come to an end and every battle from this point forward in the Svardenni will have the Drow on the backfoot
+
+* 823 LC
+> The Heruevi tribes under King Norraksgaelg conquer the capital of the the Iolsim Kingdom, the greatest Drow kingdom of the north, Minerik, and founded the Kingdom of Herue and renamed the capital Dawaon (Great Star); they settle and eventually become the Herulians
+
 * 827 LC
 > The Marshlands are once again pacified at great cost
+
+* 831 LC
+> King Norraksgaelg converts to Helluvianism after working with Saint Balthazar
+
+* 835 LC
+> Saint Balthazar dies
 
 * 836 LC 
 > Death of Edis the Grim, construction of his Tomb in Bad-Furqorin.
@@ -626,7 +644,7 @@ Asharatar is razed by Old Dragkhan hordes;
 > The Zakara Kephal at its greatest extend, and it begins to create friendly relations with Helluvian traders coming in from the North, upsetting many in the empire; Orcish traders begin to move from Rendum to Mainland Morrigon and found the first opium ports to compete witht eh five major ports 
 
 * 894 LC
-> Myahudyan Kingdom at greatest extent
+> Myahudyan Kingdom at greatest extent; Herue at it's greatest extent
 
 * 896 LC
 > The Selakusian hordes invade Zakaren territory
@@ -653,7 +671,7 @@ Asharatar is razed by Old Dragkhan hordes;
 > The Zinduidian coalition pushes out Zaraken forces from most of Karksm
 
 * 946 LC 
-> Kyaxares falls to coalition forces, most of the royal Zakara family is slaughtered, the Tomb of Jaoz is taken to Makok
+> Kyaxares falls to coalition forces, most of the royal Zakara family is slaughtered, the Tomb of Jaoz is taken to Makok; Herue fights against Northern and Southern Norrfalae and Northlander raiders
 
 * 952 LC 
 > The Zarakens push back the coalition and retake Kyaxares but cannot push past their core territory
@@ -684,28 +702,31 @@ Asharatar is razed by Old Dragkhan hordes;
 > The Jareni reach the lands of the Phanicians, the coastal people mainly surrender peacefully while the Mountain Kingdoms are crushed and slaughtered for putting up resistance; displaced Etaredicans migrate to the coasts of Bhaxnmrechtem where the Yarenamians grant them some lands
 
 * 987 LC 
-> Jarenam and his army reach the Baetep, where he conquers much of Lower Baetep; Unrest grows among the western Dragkhans of the Soventeir Empire as most Sovenerians have become farmers like the Kainaxari
+> Jarenam and his army reach the Baetep, where he conquers much of Lower Baetep; Unrest grows among the western Dragkhans of the Soventeir Empire as most Sovenerians have become farmers like the Kainaxari; King Shraldearjn dies, leaving the Kingdom to his favorite son, Owantersnord, his brothers team up to make a play for the throne, splitting the kingdom in two
+
+* 988 LC 
+> The brothers take Dawaon and Owantersnord is on the backfoot and has been pushed to the southern domains; the brothers, believing they were about to be victorious, begin to plot against each other and further split the realm between each other; the Order of Balthazar tries to intervene but loses many knights to both sides; Surrounding tribes notice the Chaos and invade Herulia; the Drow notice and begin greater excursions outside of their caves
 
 * 989 LC 
-> Jarenam is decisively defeated by the Razani at the Battle of Gesma, and is forced to put down rebellions for the rest of his reign
+> Jarenam is decisively defeated by the Razani at the Battle of Gesma, and is forced to put down rebellions for the rest of his reign; while the brothers are fighting, a member of a cadet branch of the walanidottir family, Eirdorsnor, is defeating invading northmen and gains popularity
 
 * 993 LC 
-> Jarenam the Formidable dies to illness without naming a successor, and a large succession crisis begins between his generals and nobles over who will be the new Qhagan; many conquered territories break away such as the Phanicians and the Baetepians with the Razani too weak to reconquer them
+> Jarenam the Formidable dies to illness without naming a successor, and a large succession crisis begins between his generals and nobles over who will be the new Qhagan; many conquered territories break away such as the Phanicians and the Baetepians with the Razani too weak to reconquer them; the Drow invade and decisively defeat the weakened order and hastily formed coalition at the Battle of Dalskiaengd, forcing the Order back and exposing them as weak; various northern tribes invade the order and convert to blood-stained
 
 * 994 LC
 > Martios I Nazani ascends to the throne, finally forming a truce with the Marshlanders
 
 * 996 LC 
-> Sapta buys surrounding lands from neighboring Borderlanders and establishes the city of Aspata;
+> Sapta buys surrounding lands from neighboring Borderlanders and establishes the city of Aspata; a coalition of the Herulians and Order defeats the drow but at great cost; Eirdorsnor wins more popularity
 
 * 997 LC 
-> Balkar Zalthu unites the Hobgoblins under Droyoiyan; The Nazani begin to secretly supply the Orcish colonies in hopes that they destabilize the Borderlanders and Marshlanders
+> Balkar Zalthu unites the Hobgoblins under Droyoiyan; The Nazani begin to secretly supply the Orcish colonies in hopes that they destabilize the Borderlanders and Marshlanders; Eirdorsnor makes a play for the throne and crushes the walanidottir in battle; the southern cities, detecting weakness in the unpopular Owantersnord, declare independence
 
 * 998 LC 
 > The House of Totrazi manages to seize control fo the empire under Qhagan Sakhir Totrazi, however the empire remains unstable with many of Jarenam’s generals, pretenders, and conquered peoples hostile
 
 * 999 LC 
-> Aonghullean Soveneria ascends to the throne seeking to remove corrupt officials and governors, who support his brother Zmetya; some tribes begin to slip out of the empire’s sphere as court politics engulf the nation
+> Aonghullean Soveneria ascends to the throne seeking to remove corrupt officials and governors, who support his brother Zmetya; some tribes begin to slip out of the empire’s sphere as court politics engulf the nation; Eirdorsnor takes Dawaon, and the brothers declare a truce and decide to work together
  
 -Age of Invasions-
 1050 LC Revant Invasion?
