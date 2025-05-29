@@ -109,13 +109,13 @@ Asharatar is razed by Old Dragkhan hordes;
 > Wielkopan creates the Peaceful Valley and makes it a paradise on Earth, using it as the capital of his domain
 
 * ~20,000 BLC 
-> Orcish race emerges; Wielkopan creates the gnomes to live alongside him in the Peaceful Valley, known to the gnomes as Jaaltuvesk
+> Orcish race emerges, they invade what would become North Morrigan; Wielkopan creates the gnomes to live alongside him in the Peaceful Valley, known to the gnomes as Jaaltuvesk
 
 * ~19,000 BLC
 > After a millennia of divine rule, the gnomes demand a gnomish king to rule them, Wielkopan allows King Skaal Skuuva to rule the gnomes
 
 * ~18,000 BLC 
-> Receiving a vision of the future dominion of Humanity, Udanalankar, Last of the Dragons, uses his blood to create the Modern Dragkhonic race on the Dragon Mountains, and led them on a Grand Exodus across to the Zainddian Steppes to their new homeland protected from attacks from other races; King Skol Skuuva, son of Skaal Skuuva, commits the Great Sin and gazes upon Wielkopan's true form. Angered, Wielkopan banishes the gnomes north and rains fire over Jaaltuvesk; the future Deep Gnomes escape to the caverns of the Deep Rift Valley; Final Serpentine settlements permanently kicked off of all continents by Old Dragkhan Hordes
+> Receiving a vision of the future dominion of Humanity, Udanalankar, Last of the Dragons, uses his blood to create the Modern Dragkhonic race on the Dragon Mountains, and led them on a Grand Exodus across to the Zainddian Steppes to their new homeland protected from attacks from other races; King Skol Skuuva, son of Skaal Skuuva, commits the Great Sin and gazes upon Wielkopan's true form. Angered, Wielkopan banishes the gnomes north and rains fire over Jaaltuvesk; the future Deep Gnomes escape to the caverns of the Deep Rift Valley; Final Serpentine settlements permanently kicked off of all continents by Old Dragkhan Hordes; the Great Orcish-Dragkhan Wars begin
 
 * ~17,500 BLC 
 > High Elves are enlightened/created and split off from Forest cousins in the eastern continent; the Deep Gnomes are discovered by Wielkopan, who curses them to never see the sun and leaves their fate up to Melodias
@@ -136,8 +136,14 @@ Asharatar is razed by Old Dragkhan hordes;
 * 14,780 BLC 
 > Arame race emerges; With Melodias trying to destroy humanity, the Zerywani Twins send the Party of the Great Heroes to seal all the Primordial Wells to protect all races (mainly humanity) from her wrath
 
-* 14,775 BLC
-> The Party of Great Heroes seal the Primordial wells
+* 14,780 BLC 
+> Arame race emerges; With Melodias trying to destroy humanity, the Zerywani Twins send the Party of the Great Heroes to seal all the Primordial Wells to protect all races (mainly humanity) from her wrath
+
+* 14,771 BLC 
+> The Party of Great Heroes trick the Orcs into becoming isolationist and smoking opium; and the Human Hero Guer becomes the god of the Orcs, who begin the various sects of the Orkansuar faith 
+
+* 14,764 BLC
+> The Party of Great Heroes seal Melodias into the final Primordial Well
 
 * ~14,500 BLC 
 > The Kinones and move into the Peaceful Valley
