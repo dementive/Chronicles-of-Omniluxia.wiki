@@ -479,7 +479,7 @@ Asharatar is razed by Old Dragkhan hordes;
 > Goblins have conquered many great Copper Dwarven holds and now push out into the Zainddian Plains
 
 * 678 LC 
-> The Great Werhenlander Revolt destabilizes the Zani Empire; Bharamuntacho Zani pillaged by goblinic invaders; The Drow Re-emerge from their caves due to overpopulation and lack of food caused by partial destruction of some cave systems, beginning the Drow Invasions of the North
+> The Great Werhenlander Revolt destabilizes the Zani Empire; Bharamuntacho Zani pillaged by goblinic invaders; The Drow Re-emerge from their caves due to overpopulation and lack of food caused by partial destruction of some cave systems, beginning the Drow Invasions of the North (Great Ierlandior)
 
 * 683 LC 
 > The Iron Foothills Gold Dwarves begin resisting Zani rule, Zaraken raids take small pieces of Zinduidian lands; the Zani crack down on Helluvianism
@@ -602,7 +602,7 @@ Asharatar is razed by Old Dragkhan hordes;
 > A new Qhan of the Sovenerians is proclaimed, and wages costly wars against other Dragkhan tribes of Southern Morrigon; Intermarenica is reconquered by the Razani and they push into Werhenlander lands; the Zakara Kephal forcefully converts as many subjects as they can
 
 * 814 LC 
-> The Great Northern Army of the Saguine Confederacy is decisively defeated at the Battle of Engwad; the Drow Invasions of the North come to an end and every battle from this point forward in the Svardenni will have the Drow on the backfoot
+> The Great Northern Army of the Saguine Confederacy is decisively defeated at the Battle of Engwad; the Drow Invasions of the North (Great Ierlandior) come to an end and every battle from this point forward in the Svardenni will have the Drow on the backfoot
 
 * 823 LC
 > The Heruevi tribes under King Norraksgaelg conquer the capital of the the Iolsim Kingdom, the greatest Drow kingdom of the north, Minerik, and founded the Kingdom of Herue and renamed the capital Dawaon (Great Star); they settle and eventually become the Herulians
