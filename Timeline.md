@@ -551,7 +551,7 @@ Asharatar is razed by Old Dragkhan hordes;
 > Bachin dies at 67, he is buried at Nunahnu
 
 * 742 LC 
-> Orcs invade and set up colonies on Morrigon mainland
+> Orcish refugees invade and set up colonies on Morrigon mainland
 
 * 747 LC 
 > Kharib Zi'had dies with no heir, so his sons, nephew, and uncle fight over the throne while regional warlords divide the Kephal; the Gold Dwarves stop paying tribute
