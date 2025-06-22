@@ -186,7 +186,7 @@ Asharatar is razed by Old Dragkhan hordes;
 > First large cities appear on Arteonia as the city-states of the Myahudya river emerge
 
 * ~2,000 BLC 
-> Horteonians push the gnomes to the mountains and glaciers of Horteon; The Kinones Fourth Age begins; clergy and strongmen coalesce and m'orokoros emerge as god-kings
+> Horteonians push the gnomes to the mountains and glaciers of Horteon; The Kinones Fourth Age begins; clergy and strongmen coalesce and m'orokoros emerge as god-kings, Nurhanuoragia begin to develop
 
 * ~1,850 BLC 
 > Arteonian Religious Schism, as Northerners believe Artheous to be fully human while the Southerners argue that he is a demi-god
