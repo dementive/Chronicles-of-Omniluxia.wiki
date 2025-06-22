@@ -109,25 +109,28 @@ Asharatar is razed by Old Dragkhan hordes;
 > Wielkopan creates the Peaceful Valley and makes it a paradise on Earth, using it as the capital of his domain
 
 * ~20,000 BLC 
-> Orcish race emerges, they invade what would become North Morrigan; Wielkopan creates the gnomes to live alongside him in the Peaceful Valley, known to the gnomes as Jaaltuvesk
+> Orcish race emerge from the mists of Mount Arteth, they spread across what would become North Morrigan; mainly nomadic tribes loosely led by shamans; Wielkopan creates the gnomes to live alongside him in the Peaceful Valley, known to the gnomes as Jaaltuvesk
 
 * ~19,000 BLC
 > After a millennia of divine rule, the gnomes demand a gnomish king to rule them, Wielkopan allows King Skaal Skuuva to rule the gnomes
 
 * ~18,000 BLC 
-> Receiving a vision of the future dominion of Humanity, Udanalankar, Last of the Dragons, uses his blood to create the Modern Dragkhonic race on the Dragon Mountains, and led them on a Grand Exodus across to the Zainddian Steppes to their new homeland protected from attacks from other races; King Skol Skuuva, son of Skaal Skuuva, commits the Great Sin and gazes upon Wielkopan's true form. Angered, Wielkopan banishes the gnomes north and rains fire over Jaaltuvesk; the future Deep Gnomes escape to the caverns of the Deep Rift Valley; Final Serpentine settlements permanently kicked off of all continents by Old Dragkhan Hordes; the Great Orcish-Dragkhan Wars begin
+> Receiving a vision of the future dominion of Humanity, Udanalankar, Last of the Dragons, uses his blood to create the Modern Dragkhonic race on the Dragon Mountains, and led them on a Grand Exodus across to the Zainddian Steppes to their new homeland protected from attacks from other races; King Skol Skuuva, son of Skaal Skuuva, commits the Great Sin and gazes upon Wielkopan's true form. Angered, Wielkopan banishes the gnomes north and rains fire over Jaaltuvesk; the future Deep Gnomes escape to the caverns of the Deep Rift Valley; Final Serpentine settlements permanently kicked off of all continents by Old Dragkhan Hordes; the Orcs skirmish with Dragkhans across northern morrigon, halting their expansion to the west and south
 
 * ~17,500 BLC 
 > High Elves are enlightened/created and split off from Forest cousins in the eastern continent; the Deep Gnomes are discovered by Wielkopan, who curses them to never see the sun and leaves their fate up to Melodias
 
 * ~17,000 BLC
-> Mother Earth creates the Zerywani Twins to protect the elves; 
+> Mother Earth creates the Zerywani Twins to protect the elves; Orcs begin to coalesce around great warchiefs who maintain order through religion and force, shamans begin to serve as a tool to legitimize warchiefs over direct leaders, these Great Hordes develop and fight in the Age of a Thousand Chiefs
 
 * ~16,000 BLC
-> Seeking to finally end the Old Dragkhan threat and create children of their own, the Zerywani Twins learn from mistakes of Wishteon and trick Mother Earth into helping them create proto-humans (basically bigger and lived longer but less fertile, True Giants); believing her children to be safe, Mother Earth joined Father Stone in his eternal slumber;
+> Seeking to finally end the Old Dragkhan threat and create children of their own, the Zerywani Twins learn from mistakes of Wishtheon and trick Mother Earth into helping them create proto-humans (basically bigger and lived longer but less fertile, True Giants); believing her children to be safe, Mother Earth joined Father Stone in his eternal slumber; first poppies cultivated for the ruling orcish elites
+
+* ~15,300 BLC
+> The Great Nurhagorkan is united under Gurkan Nurhagorkan, the Great Igeoris used to appoint heirs (go up as high up mount arteth as you can and the one who returns from the highest peak is the strongest and thus king)
 
 * ~15,500 BLC
-> The Kinones race evolve from proto-humans
+> The Kinones race evolve from proto-humans; the Kinones First Age begins
 
 * ~15,000 BLC
 > Zerywani Twins intervene and modern humans evolve from proto-humans; The Great Human Migrations begin; Zerywani Twins create the Victory Goddess to help the humans destroy the Old Dragkhans
@@ -140,13 +143,13 @@ Asharatar is razed by Old Dragkhan hordes;
 > Arame race emerges; With Melodias trying to destroy humanity, the Zerywani Twins send the Party of the Great Heroes to seal all the Primordial Wells to protect all races (mainly humanity) from her wrath
 
 * 14,771 BLC 
-> The Party of Great Heroes trick the Orcs into becoming isolationist and smoking opium; and the Human Hero Guer becomes the god of the Orcs, who begin the various sects of the Orkansuar faith 
+> The Party of Great Heroes come across King Onageter of the Great Nurhagorkan to seek an Orc for their party and to halt the Orcish expansion threatening future human expansion in the region. the Human Hero Guer tricks the Orcs by challenging the King to an Igeoris (at the time a test of strength), beating him using a charm given to him by the zerywani twins that would allow him to reach the top. the Orcs into becoming isolationist and smoking opium; and the Human Hero Guer becomes the god-king of the Orcs, who begin the various sects of the Orkansuar faith 
 
 * 14,764 BLC
 > The Party of Great Heroes seal Melodias into the final Primordial Well
 
 * ~14,500 BLC 
-> The Kinones and move into the Peaceful Valley
+> The Kinones and move into the Peaceful Valley; the Kinones Second Age begins
 
 * 12,213 BLC
 > Sulman-balit leads his warband to reconquer the Eastern Golden Foothills, and founds Gurhak
@@ -158,7 +161,7 @@ Asharatar is razed by Old Dragkhan hordes;
 > Ishtar-etir founds Egunnit after Ishtagan is razed by ancient Baetepians
 
 * ~10,000 BLC 
-> Humans arrive in Arteonia, but live in fear of the large Wyrms that dominate the island
+> Humans arrive in Arteonia, but live in fear of the large Wyrms that dominate the island; the Kinones Third Age begins
 
 * ~9,827 BLC 
 > On the verge of extinction, Artheousan with the help of the Victory Goddess intervenes and kills the Wyrms, being worshipped as a god by the Arteonians; Arteonian culture established
@@ -183,7 +186,7 @@ Asharatar is razed by Old Dragkhan hordes;
 > First large cities appear on Arteonia as the city-states of the Myahudya river emerge
 
 * ~2,000 BLC 
-> Horteonians push the gnomes to the mountains and glaciers of Horteon
+> Horteonians push the gnomes to the mountains and glaciers of Horteon; The Kinones Fourth Age begins
 
 * ~1,850 BLC 
 > Arteonian Religious Schism, as Northerners believe Artheous to be fully human while the Southerners argue that he is a demi-god
@@ -473,7 +476,7 @@ Asharatar is razed by Old Dragkhan hordes;
  
 -Post-Zanic Age-
 * 670 LC 
-> The Incident; Theolosius the Mad tempted by Melodias to open her well to save his people, but the release of her power destroys Petramonis (final capital) in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and Sea Elves; Helluvius is burned at the stake by the Zani at Ddu-Nuinop, when he finally burns on the third day the Incident occurs and his followers store his ashes; Pouirruipa becomes the spiritual head of the new religion, known as the Shannah, leading the Helluvian faithful; Unshackled, Melodias re-awakens the Goblins, beginning the Great Goblin Awakening, reawakens (empowers) the Drow, and brings life to Yedidyhan, the First Vampire; High Elven kingdoms stop fighting to recover
+> The Incident; Theolosius the Mad tempted by Melodias to open her well to save his people, but the release of her power destroys Petramonis (final capital) in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and Sea Elves; Helluvius is burned at the stake by the Zani at Ddu-Nuinop, when he finally burns on the third day the Incident occurs and his followers store his ashes; Pouirruipa becomes the spiritual head of the new religion, known as the Shannah, leading the Helluvian faithful; Unshackled, Melodias re-awakens the Goblins, beginning the Great Goblin Awakening, reawakens (empowers) the Drow, and brings life to Yedidyhan, the First Vampire; High Elven kingdoms stop fighting to recover; The Kinones Fifth Age begins
 
 * 672 LC 
 > Northern United Empire collapses; survivors flee to Polaria; Joaz the Bold is born in Dui-Ttaushu
