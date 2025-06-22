@@ -143,7 +143,7 @@ Asharatar is razed by Old Dragkhan hordes;
 > Arame race emerges; With Melodias trying to destroy humanity, the Zerywani Twins send the Party of the Great Heroes to seal all the Primordial Wells to protect all races (mainly humanity) from her wrath
 
 * 14,771 BLC 
-> The Party of Great Heroes come across King Onageter of the Great Nurhagorkan to seek an Orc for their party and to halt the Orcish expansion threatening future human expansion in the region. the Human Hero Guer tricks the Orcs by challenging the King to an Igeoris (at the time a test of strength), beating him using a charm given to him by the zerywani twins that would allow him to reach the top. the Orcs into becoming isolationist and smoking opium; and the Human Hero Guer becomes the god-king of the Orcs, who begin the various sects of the Orkansuar faith 
+> The Party of Great Heroes come across King Onageter of the Great Nurhagorkan to seek an Orc for their party and to halt the Orcish expansion threatening future human expansion in the region. the Human Hero Guer tricks the Orcs by challenging the King to an Igeoris (at the time a test of strength), beating him using a charm given to him by the zerywani twins that would allow him to reach the top. Onageter is incinerated trying to get to the top and Guer returns to the bottom with an obsidian rock and his crown, as the winner. He is crowned as the god-king of the orcs and the orcs ask how to become as strong as him, and (as instructed to by Zerywani Twins) he tells them to develop their inner flame through reflection, isolationism, and smoking opium. He later becomes what the orcs call Gotzon or the Chosen. the new faith spreads across the orcish isles as those who refuse it are either banished or defeated by the smarter and calmer orcs who use more sophisticated tactics. Most Orcs retreat back to the orcish isles to develop their inner flames.
 
 * 14,764 BLC
 > The Party of Great Heroes seal Melodias into the final Primordial Well
@@ -161,7 +161,7 @@ Asharatar is razed by Old Dragkhan hordes;
 > Ishtar-etir founds Egunnit after Ishtagan is razed by ancient Baetepians
 
 * ~10,000 BLC 
-> Humans arrive in Arteonia, but live in fear of the large Wyrms that dominate the island; the Kinones Third Age begins
+> Humans arrive in Arteonia, but live in fear of the large Wyrms that dominate the island; the Kinones Third Age begins; Thousands of years after gotzon, Orcish society has stratified more and power struggles between the nobility and the clergy dominate politics
 
 * ~9,827 BLC 
 > On the verge of extinction, Artheousan with the help of the Victory Goddess intervenes and kills the Wyrms, being worshipped as a god by the Arteonians; Arteonian culture established
@@ -177,16 +177,16 @@ Asharatar is razed by Old Dragkhan hordes;
 > Modern humans have spread to all continents except Polaria; Horteonians arrive in Horteon
 
 * ~6,000 BLC 
-> Hobgoblin race created by Melodias' influence through intermixing of Elven and Goblin species, invade the Dragon's Pass
+> Hobgoblin race created by Melodias' influence through intermixing of Elven and Goblin species, invade the Dragon's Pass; M'Koros are often seen as the religious/warchief leader amongst the orcs, and for the first time in orcish history one is killed, beginning the Age of Pious Blood
 
 * ~5,000 BLC 
-> Hobgoblins exterminate any remaining Silver Dwarves and Goblins from the Dragon’s Pass (except Inner Dragon’s Pass)
+> Hobgoblins exterminate any remaining Silver Dwarves and Goblins from the Dragon’s Pass (except Inner Dragon’s Pass); The final M'Koros of the Great Nurhagork is killed by a coalition of nobles, the empire disintegrates into a million fiefdoms; the Age of Palaces begins, with the orcish realms splintered across the lands between military strongmen and clergy
 
 * ~3,200 BLC 
 > First large cities appear on Arteonia as the city-states of the Myahudya river emerge
 
 * ~2,000 BLC 
-> Horteonians push the gnomes to the mountains and glaciers of Horteon; The Kinones Fourth Age begins
+> Horteonians push the gnomes to the mountains and glaciers of Horteon; The Kinones Fourth Age begins; clergy and strongmen coalesce and m'orokoros emerge as god-kings
 
 * ~1,850 BLC 
 > Arteonian Religious Schism, as Northerners believe Artheous to be fully human while the Southerners argue that he is a demi-god
@@ -207,7 +207,7 @@ Asharatar is razed by Old Dragkhan hordes;
 > Second Slaver Ship Fleet tries to follow, gets shipwrecked on Central Omniluxian Isles and never heard from again so no more fleets are sent and those in the west are assumed to be dead
 
 * 500 BLC 
-> Galmar Silver Dwarves arrive in the Sapta Valley and found the city of Saptabi; First Atheusian-Horteonian Wars begin
+> Galmar Silver Dwarves arrive in the Sapta Valley and found the city of Saptabi; First Atheusian-Horteonian Wars begin; M'Orokoros develop into philosopher-kings as the Age of A Thousand Flames begins
 
 * 450 BLC 
 > First Geallian settlements
