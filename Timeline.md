@@ -659,7 +659,7 @@ Asharatar is razed by Old Dragkhan hordes;
 > Uttarasmake the Great ascends as Qhan of the Sovenerians and founds the Soventeir Empire, and rules like a Zani Emperor, greatly promoting the Zanicization of the Sovenerians; The Marshlanders revolt from Nazani rule as Nazani armies attempt to invade the Borderlands
 
 * 870 LC 
-> Uttarasmake the Great finally defeats the hostile Dragkhanic Yarenamian tribes and sells them as slaves to the Razani in an attempt to improve relations with the rival of the Nazani, the Razani use them as slave soldiers in Bhaxnmrechtem due to a manpower shortage
+> Uttarasmake the Great finally defeats the hostile Dragkhanic Yarenamian tribes and sells them as slaves to the Razani in an attempt to improve relations with the rival of the Nazani, the Razani use them as slave soldiers in Bhaxnmrechtem due to a manpower shortage; the THEMES begin to develop on the borders
 
 * 874 LC 
 > Uttarasmake the Great converts to Helluvianism, promoting the faith across the empire; Helluvianism spreads to the Ytalians; Nazani begins to be used in official court documents
@@ -689,7 +689,7 @@ Asharatar is razed by Old Dragkhan hordes;
 > The Etaredicans revolt against Zaraken rule, followed by the Esquelians and the Bhaxians supported by the Razani who take back lost territory; The Marshlanders are once again pacficied by Nazani forces
 
 * 929 LC 
-> The Gold Dwarves stop paying tribute
+> The Gold Dwarves stop paying tribute; Razani Emperor Ozpunnz II implements the THEME Reforms, establishing THEMES as the primary method of government, promoting slave-estate manors who defend their local lands and LEGION THEMES to defend the borders
 
 * 934 LC 
 > The Great Zinduidian Revolt begins starting with the Mekian Gunextnut family; the Orcish colonies expand to conquer some of their competing ports, Celtican-Orc Wars & skirmishes are the norm for the rest of the decade
