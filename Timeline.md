@@ -348,14 +348,32 @@ Asharatar is razed by Old Dragkhan hordes;
 * 353 LC 
 > End of the War of the Three Emperors; Cyrogley Zani reunites the empire and the main Zani Dynasty branch remains in power
 
-* 368 LC 
+* 361 LC 
+> Cyrogley Zani implements the PROVINCIAL REFORMS, unhappy LEGATE-NOBLES revolt
+
+* 363 LC 
 > Northern Kingdoms of the Nortii form United Northern Empire
 
-* 401 LC 
+* 370 LC 
 > United Northern Empire seizes minor lands of Zani Empire
+
+* 372 LC
+> Ozesu the Reformer takes power from his uncle, Cyrogley Zani, who dies
+
+* 377 LC 
+> Ozesu the Reformer defeats the last of the Legate-Nobles
+
+* 381 LC 
+> Ozesu the Reformer implements the Ozesuian Reforms
+
+* 385 LC 
+> Ozesu the Reformer retakes the lands from the Northerners
 
 * 405 LC 
 > Atheus Domain declares war on the Horteonians, starting the Fifth Atheusian-Horteonian War, with no Gnomish help and with the Atheusians using colonial troops, the Horteonians are soundly defeated and the Atheusians take most of the West, remaining mainly in their few western cities out of fear of massacre by the Horteonians
+
+* 409 LC 
+> Ozesu the Reformer dies
 
 * 412 LC 
 > Pacifist and Xenophilic "Asunian" colonists flee into the highlands, coming into contact and coexisting with the various Sarian tribes
