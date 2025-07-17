@@ -21,6 +21,8 @@ Having conquered most of Eagelia and Northern Ytalia by 49 LC, Zanis turned his 
 Magonis founds the first magic guild
 
 ### Crisis of the 6th Century
+
+
 ### The Great Northern War and the Incident
 ### The Great Division
 
@@ -40,7 +42,7 @@ LEGIO III BAETEPIS razani
 
 LEGIO IV YTALIA ytalia
 
-LEGIO V BHAXNMRECTHEM-KAINAXARIS lost to jarenam
+LEGIO V BHAXIA lost to jarenam
 
 LEGIO VI DRAGKHAN SLAYER lost to ancient dragkhans
 
@@ -55,3 +57,19 @@ LEGIO X CONQUERER nazani
 LEGIO XI ETAREDICA lost
 
 LEGIO XII THUNDERBOLT razani
+
+LEGIO XIII GATE PROTECTORS razani
+
+LEGIO XIV OSEZU razani
+
+LEGIO XV INTERMARENICA
+
+LEGIO XVI WERHENLAND lost
+
+LEGIO XVII RAN'S SONS upper baetep
+
+LEGIO XVIII KARKSM razani
+
+LEGIO XIX SWAMP MARCHERS
+
+LEGIO XX KAXIA
