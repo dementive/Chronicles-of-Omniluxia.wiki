@@ -475,7 +475,7 @@ Asharatar is razed by Old Dragkhan hordes;
 > Beginning of large-scale steppe migrations that last until 700 LC
 
 * 652 LC 
-> The Great Northern War starts
+> The Great Northern War starts under Emperor Zzunnon
 
 * 654 LC 
 > Gerrbaen is at its largest extent
@@ -494,31 +494,61 @@ Asharatar is razed by Old Dragkhan hordes;
  
 -Post-Zanic Age-
 * 670 LC 
-> The Incident; Theolosius the Mad tempted by Melodias to open her well to save his people, but the release of her power destroys Petramonis (final capital) in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and Sea Elves; Helluvius is burned at the stake by the Zani at Ddu-Nuinop, when he finally burns on the third day the Incident occurs and his followers store his ashes; Pouirruipa becomes the spiritual head of the new religion, known as the Shannah, leading the Helluvian faithful; Unshackled, Melodias re-awakens the Goblins, beginning the Great Goblin Awakening, reawakens (empowers) the Drow, and brings life to Yedidyhan, the First Vampire; High Elven kingdoms stop fighting to recover; The Kinones Fifth Age begins
+> The Incident; Theolosius the Mad tempted by Melodias to open her well to save his people, but the release of her power destroys Petramonis (final capital) in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and Sea Elves; Helluvius is burned at the stake by the Zani at Ddu-Nuinop, when he finally burns on the third day the Incident occurs and his followers store his ashes; Pouirruipa becomes the spiritual head of the new religion, known as the Shannah, leading the Helluvian faithful; Unshackled, Melodias re-awakens the Goblins, beginning the Great Goblin Awakening, reawakens (empowers) the Drow, and brings life to Yedidyhan, the First Vampire; High Elven kingdoms stop fighting to recover; The Kinones Fifth Age begins; Emperor Zzunnon dies in the explosion alongside his appointed heir, starting the Crisis of the 7th Century; O-Dzunn of the Razani branch is declared Emperor of the Zani in Durobaeste by the Imperial Council and ruled as a puppet emperor, but with a grand portion of the royal legions lost in the explosion and chaos erupting across the empire local governors hold more control
+
+* 671 LC 
+> With a new ocean stopping imperial aid and attention to the west, O-Bunn of the Nazani branch declares himself Emperor of the Zani in Bharamuntacho Zani, beginning the Razani-Nazani split; The remaining Dragkhans in Luxterra declare themselves the true Second Great Ulus and continue to terrorize the region; general O-Tunnon, recieving no help from the Imperial core, is declared Emperor of the Karksmi Empire by his southern legion
 
 * 672 LC 
-> Northern United Empire collapses; survivors flee to Polaria; Joaz the Bold is born in Dui-Ttaushu
+> Northern United Empire collapses; survivors flee to Polaria; Joaz the Bold is born in Dui-Ttaushu; O-Dzunn is assasinated and his uncle Pzenne is crowned Emperor of the Zani is Durobaeste; unrest brews in the Baetep and Intermarenica, small revolts of hungry or neglected villages are common
 
 * 673 LC 
-> Second Great Qhagan dies, his heirs and generals split the Second Great Dunyducreg Ulus into multiple tribes and kingdoms
+> Second Great Qhagan is killed in a battle against the Goblin hordes, his heirs and generals split the Second Great Dunyducreg Ulus into multiple tribes and kingdoms; a larger Illorian revolt in central Intermarenica is put down by general O-Punnzen of the Razani line; large portions of the southern Baetep are in active revolt
+
+* 675 LC 
+> General Sezne of the Onzani line put down the Baetepian revolt, but declared himself Emperor of the Zani from Adem
 
 * 676 LC
 > Goblins have conquered many great Copper Dwarven holds and now push out into the Zainddian Plains
 
+* 677 LC 
+> Werhenlanders, recieving no support from the Imperial core and still expected to pay taxes while being attacked from northern Northlanders and Wildlanders begin small regional revolts that spiral into a larger movement
+
 * 678 LC 
-> The Great Werhenlander Revolt destabilizes the Zani Empire; Bharamuntacho Zani pillaged by goblinic invaders; The Drow Re-emerge from their caves due to overpopulation and lack of food caused by partial destruction of some cave systems, beginning the Drow Invasions of the North (Great Ierlandior)
+> The Great Werhenlander Revolt is at its peak and destabilizes the Zani Empire as 2 Gonessionem are lost; Western Emperor O-Bunn rushes to face the goblins before they arrive in core Nazani lands and is killed and eaten at the Battle of Rantatotum; with the Western Empire now in chaos, Bharamuntacho Zani pillaged by goblinic invaders due to a disorganized defense; The Drow Re-emerge from their caves due to overpopulation and lack of food caused by partial destruction of some cave systems, beginning the Drow Invasions of the North (Great Ierlandior); O-Punnzen is sent to Werhen
+
+* 680 LC
+> O-Punnzen puts down the revolt, but ultimately retreats west due to lack of soldiers and supplies and sets up a line of defensive outposts in a more defendable region
+
+* 681 LC
+> O-Punnzen is ordered to march into Werhen and retake it; O-Punnzen refuses the request and is sentenced to death
+
+* 682 LC
+> Being sentenced to death, O-Punnzen is declared Emperor of the Zani in what is now Vevehlen; O-Dzunn dies to a plague alongside many members of the Imperial Council, leading to a succession crisis
 
 * 683 LC 
-> The Iron Foothills Gold Dwarves begin resisting Zani rule, Zaraken raids take small pieces of Zinduidian lands; the Zani crack down on Helluvianism
+> The Iron Foothills Gold Dwarves begin resisting Zani rule, Zaraken raids take small pieces of Zinduidian lands; the Zani crack down on Helluvianism; Leader of Gonessionem V 'Esquelia', O-punnz decisively defeats and kills the leader of the Eastern Second Great Ulus, and works to establish control and order in the region, killing Dragkhans on sight, breaking their fighting spirit
+
+* 684 LC 
+> O-Punnzen marches west, with the Zani army occupied in the Baetep, their main enemies were revolting Illorians and Werhenlanders that slowed their advance
 
 * 685 LC 
-> O-punnz the Great Restorer ascends to power, defeating the goblins and holding the Zani Empire together
+> O-punnz defeats the Karksmi Empire, and refuses to be declared emperor by his legion; instead, he sails to Wegelia and rallies the locals to lead a counteroffensive against the Goblins
+
+* 686 LC 
+> O-punnz stops the Goblin advance, and leaves his subordinate Obsrubtu to establish control over the region; O-punnz sails to the Baetep, where his army defeats Sezne at Onkad
 
 * 687 LC 
-> The Great Goblinic Awakening ends, as most races have pushed the goblins back to their caves
+> The Great Goblinic Awakening ends, as most races have pushed the goblins back to their caves; Obsrubtu manages to retake most of the core Zani lands in Morrigon and abandons all lands west of the Borderlands; O-Punnzen dies of an illness, and his son, Rozunse Razani is declared Emperor of the Zani
+
+* 688 LC 
+> O-punnz arrives in Durobaeste where he is hailed as the Great Restorer; he marches across Eagelia re-establishing control as he marches to face Rozunse
+
+* 689 LC 
+> O-punnz meets with Rozunse, who declares his allegiance to him and his support for him as Emperor of the Zani (nobody knows if it was genuine or because he knew the Imperial Council would never accept someone without Zani blood)
 
 * 690 LC 
-> O-punnz the Great Restorer is assassinated, the Zani Empire divides into two: the Razani and Nazani, ruled by Zani dynasties
+> O-punnz the Great Restorer returns to Durobaeste where he coronates himself as Emperor of the Zani; the Imperial Council, upset at losing power and with a plausible reason to do so (O-punnz was not of any royal Zani lines and had no claim to connection with Zanis Zani) turn their armies on him and kill O-punnz; Rozunse uses the populaces' outrage to purge the Imperial Council and replace its members with loyal families that declare him Emperor of the Razani; seeing what happened to O-punnz in the east, Obsrubtu marries into the Nazani line and declares himself Emperor of the Zani; the Zani Empire divides into two: the Razani and Nazani, ruled by Zani dynasties
 
 * 697 LC 
 > Nazani lose their hold over the Marshlands and Borderlands as the Marshlander and Borderlander tribes rise up and declare independence; Razani lose their hold over the Etaredican client states, who declare full independence and raid Razani held Bhaxnmrechtem; Razani lose hold over the Iron Foothills as Gold Dwarven kingdoms declare independence; the Zarakens invade Zinduidian lands; Bachin, Lord of Dui-Pattar abandons his life of luxury to ascend to find answers to the end of suffering
