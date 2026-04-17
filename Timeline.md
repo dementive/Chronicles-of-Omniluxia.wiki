@@ -656,13 +656,16 @@ Asharatar is razed by Old Dragkhan hordes;
 > The Zakara Kephal makes peace with the Razani having restored their borders to a size similar to the Zi'had
 
 * 812 LC 
-> A new Qhan of the Sovenerians is proclaimed, and wages costly wars against other Dragkhan tribes of Southern Morrigon; Intermarenica is reconquered by the Razani and they push into Werhenlander lands; the Zakara Kephal forcefully converts as many subjects as they can
+> A new Qhan of the Sovenerians is proclaimed, and wages costly wars against other Dragkhan tribes of Southern Morrigon; Western and Central Intermarenica as well as the coast of Eastern Intermarenica is reconquered by the Razani and they push into Werhenlander lands; the Zakara Kephal forcefully converts as many subjects as they can
 
 * 814 LC 
 > The Great Northern Army of the Saguine Confederacy is decisively defeated at the Battle of Engwad; the Drow Invasions of the North (Great Ierlandior) come to an end and every battle from this point forward in the Svardenni will have the Drow on the backfoot
 
+* 819 LC
+> Crackdowns on Helluvianism in intermarenica lead to the Great Helluvian Uprising
+
 * 823 LC
-> The Heruevi tribes under King Norraksgaelg conquer the capital of the the Iolsim Kingdom, the greatest Drow kingdom of the north, Minerik, and founded the Kingdom of Herue and renamed the capital Dawaon (Great Star); they settle and eventually become the Herulians
+> The Heruevi tribes under King Norraksgaelg conquer the capital of the the Iolsim Kingdom, the greatest Drow kingdom of the north, Minerik, and founded the Kingdom of Herue and renamed the capital Dawaon (Great Star); they settle and eventually become the Herulians; the Great Helluvian Uprising is put down and the first Palace of the Shannah is destroyed
 
 * 827 LC
 > The Marshlands are once again pacified at great cost
@@ -676,6 +679,9 @@ Asharatar is razed by Old Dragkhan hordes;
 * 836 LC 
 > Death of Edis the Grim, construction of his Tomb in Bad-Furqorin.
 
+* 845 LC
+> Razani kicked out of Werhen
+
 * 848 LC 
 > Hlffstten “to̞ Auffmo̞gg” establishes the Hthgart Brewery
 
@@ -683,16 +689,19 @@ Asharatar is razed by Old Dragkhan hordes;
 > The Sovenerian Ulus controls most of Southern Morrigon either directly or indirectly, raiding it’s neighbors as well; Svardenni comes to an end, the Drow have been driven back to their caves
 
 * 856 LC 
-> Both High Elven Kings die, the High Elven Civil War ends with the High Elven peace due to manpower shortages on both sides
+> Both High Elven Kings die, the High Elven Civil War ends with the High Elven peace due to manpower shortages on both sides; Eastern Intermarenica is lost by the Razani
+
+* 862 LC
+> The Razani launch a punitive campaign to retake Eastern Intermarenica, raze many settlements who defy them
 
 * 868 LC 
-> Uttarasmake the Great ascends as Qhan of the Sovenerians and founds the Soventeir Empire, and rules like a Zani Emperor, greatly promoting the Zanicization of the Sovenerians; The Marshlanders revolt from Nazani rule as Nazani armies attempt to invade the Borderlands
+> Uttarasmake the Great ascends as Qhan of the Sovenerians and founds the Soventeir Empire, and rules like a Zani Emperor, greatly promoting the Zanicization of the Sovenerians; The Marshlanders revolt from Nazani rule as Nazani armies attempt to invade the Borderlands;
 
 * 870 LC 
 > Uttarasmake the Great finally defeats the hostile Dragkhanic Yarenamian tribes and sells them as slaves to the Razani in an attempt to improve relations with the rival of the Nazani, the Razani use them as slave soldiers in Bhaxnmrechtem due to a manpower shortage; the THEMES begin to develop on the borders
 
 * 874 LC 
-> Uttarasmake the Great converts to Helluvianism, promoting the faith across the empire; Helluvianism spreads to the Ytalians; Nazani begins to be used in official court documents
+> Uttarasmake the Great converts to Helluvianism, promoting the faith across the empire; Helluvianism spreads to the Ytalians; Nazani begins to be used in official court documents; Werhenlander invasions take over Eastern Intermarenica, the Razani consolidate their hold over the rest of Intermarenica and abandon the east
 
 * 876 LC 
 > Cymeva Atheus starts setting up Eptelonian colonies
@@ -704,16 +713,16 @@ Asharatar is razed by Old Dragkhan hordes;
 > Myahudyan Kingdom at greatest extent; Herue at it's greatest extent
 
 * 896 LC
-> The Selakusian hordes invade Zakaren territory
+> The Selakusian hordes invade Zakaren territory; the Second Great Helluvian Revolt coincides with a southern invasion by nomads
 
 * 902 LC 
-> Uttarasmake the Great dies; Razani kicked out of Werhenlander lands, Western Intermarenica is also lost
+> Uttarasmake the Great dies; Central Intermarenica is lost to the Helluvians as the Razani defeat the nomads
 
 * 904 LC
 > The Selakusian hordes are pushed back but at a great cost, unrest grows in the Zakara Kephal
 
 * 912 LC 
-> Intermarenicans once again declare independence
+> Western Intermarenicans once again declare independence
 
 * 924 LC 
 > The Etaredicans revolt against Zaraken rule, followed by the Esquelians and the Bhaxians supported by the Razani who take back lost territory; The Marshlanders are once again pacficied by Nazani forces
