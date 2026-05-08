@@ -364,7 +364,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 > Ozesu the Reformer defeats the last of the Legate-Nobles
 
 * 381 LC 
-> Ozesu the Reformer implements the Ozesuian Reforms
+> Ozesu the Reformer implements the Ozesuian Reforms; institutes the Imperial Council in hopes of preserving the Zani line while giving a voice to minor Zani houses and placating their demands for political power
 
 * 385 LC 
 > Ozesu the Reformer retakes the lands from the Northerners
