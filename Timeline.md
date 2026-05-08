@@ -79,13 +79,13 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 * ~30,000 BLC 
 > After a millennia of war the Sky Empire looks like it may lose, as they don't have the numbers to face the Elves and Dwarves, so to save his servants the Lord of the Winds uses his own essence to exchange the intelligence of all the children of the Old Dragons for the birth of the Old Dragkhan race (Kobolds) and Modern Dragons while beginning the decline of the Old Dragons; The Lord of the Wind dissolves into an eternal slumber;
 Battle of the Dragon's Head (Below the Dragon Mountains), hordes of Old Dragkhans overwhelm the Coalition, all three demigod dwarven pairs die, as well as the great Elven Kings, semi-mythical Kingdoms of Srrørum, Mâhdad Sho-Tan'Mâat Mâ'Azarî, and Anempanso collapse and the Elves fall into disarray;
-Father Stone in his despair retreats into an eternal slumber; 
+Father Stone in his despair retreats into an eternal slumber; Dwarven Age of Isolation begins as the dwarves will spend the next millennia infighting and retreating their civilizations until they center around the few urban centers remaining following the invasions of the Old Dragkhans and later humans
 
 * 29,870 BLC
 > Great Invasion of the Gold Dwarves, Old Dragkhan hordes attack Gold Dwarven lands while various Gold Dwarven warlords fight against themselves trying to restore the Mâhdad Sho-Tan'Mâat Mâ'Azarî;
 
 * 29,862 BLC
-Asharatar is razed by Old Dragkhan hordes;
+Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlements; the dwarves begin the long retreat against the Old Dragkhan hordes
 
 * 29,854 BLC
 > Babur-sin defends Tiuban against pretenders and foreign invaders;
@@ -94,13 +94,13 @@ Asharatar is razed by Old Dragkhan hordes;
 > Elves begin to migrate and settlers help create the Southern Lungs Forest and the Western Lungs Forest in the chaos
 
 * ~29,000 BLC
-> Goblins invade the caverns of the world (First Goblintide)
+> Goblins invade the caverns of the world (First Goblintide); All remaining great dwarven cities slowly begin their transformation into what are now called holds as the dwarves fortify their mountain citadels
 
 * ~25,000 BLC
 > Wyrms develop from Modern Dragons on Arteonia, and grow to dominate the island and exterminate all settlements
 
 * 23,203 BLC
-> Silver Dwarves fully kicked out of the Farlands and the Goblins conquer the Dragon's Pass;
+> Silver Dwarves fully kicked out of the Farlands and the Goblins conquer the Dragon's Pass
 
 * 21,015 BLC 
 > Mirdat-belshur stabilizes the Azar Kingdom, rebuilds Tiuban, starts the construction of Etemenazari, and begins the veneration of Summsir under the first appointed Viceroy of Summsir, Makat-sar
