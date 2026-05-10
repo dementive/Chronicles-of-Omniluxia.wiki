@@ -336,17 +336,23 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 * 260 LC 
 > Most Dragkhans settle around the Dragon Mountain Foothills, while the Goklakr and Kharesmian tribes continue their nomadic lifestyle in the east
 
+* 278 LC
+> Uzani line founded
+
 * 290 LC 
 > First unknown Great Qhagan unites the Dragon Mountains tribes of The Dragonlands to form the Great Dunydurceg Ulus (Dragkhanic Empire), and raid Zani lands
+
+* 294 LC
+> Buzani line founded
 
 * 299 LC 
 > Battle at Ancordica: Zani Empire settles their Western Borders
 
 * 328 LC 
-> The War of the Three Emperors (Zani Empire)
+> The War of the Three Emperors begins (Zani Empire): Too many Zani sub-houses with various powerbases begin a power struggle and jockey for power; Buzani and Uzani side with the claimants of the direct Zani line
 
 * 353 LC 
-> End of the War of the Three Emperors; Cyrogley Zani reunites the empire and the main Zani Dynasty branch remains in power
+> End of the War of the Three Emperors; Cyrogley Zani reunites the empire and the main Zani Dynasty branch remains in power; Szezani line founded
 
 * 361 LC 
 > Cyrogley Zani implements the PROVINCIAL REFORMS, unhappy LEGATE-NOBLES revolt
@@ -364,7 +370,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 > Ozesu the Reformer defeats the last of the Legate-Nobles
 
 * 381 LC 
-> Ozesu the Reformer implements the Ozesuian Reforms; institutes the Imperial Council in hopes of preserving the Zani line while giving a voice to minor Zani houses and placating their demands for political power
+> Ozesu the Reformer implements the Ozesuian Reforms; institutes the Imperial Council in hopes of preserving the Zani line while giving a voice to minor Zani houses and placating their demands for political power; Pozani line founded
 
 * 385 LC 
 > Ozesu the Reformer retakes the lands from the Northerners
@@ -376,7 +382,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 > Ozesu the Reformer dies
 
 * 412 LC 
-> Pacifist and Xenophilic "Asunian" colonists flee into the highlands, coming into contact and coexisting with the various Sarian tribes
+> Pacifist and Xenophilic "Alusian" colonists flee into the highlands, coming into contact and coexisting with the various Sarian tribes
 
 * 467 LC 
 > Nirot Qhagan is chosen as Great Qhagan; the Great Dunydurceg Ulus conquers most of Kainaxarthos and Bhaxnmrechtem
@@ -390,7 +396,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 * 498 LC 
 > The Atheusians push deeper into South Arteonian territory and the highlands, sparking conflicts with the various Myahudyan tribes, are pushed back by the combined Sarians and Alusians
 
-* 500 LC 
+* 500 LC
 > Pax Zanica begins; Zani Empire becomes the undisputed greatest power on Omniluxia
 
 * 518 LC
@@ -407,6 +413,9 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 
 * 578 LC 
 > First Aralans mercenaries arrive in Rohenoa
+
+* 581 LC
+> Zezani line founded
 
 * 587 LC
 > The relatively large colonies dislike their status as second-class citizens and fodder to be used for imperial armies, and demand better rights and privileges only to be repressed by Atheusian troops, sparking the Second Great Arteonian War
@@ -550,6 +559,9 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 * 690 LC 
 > O-punnz the Great Restorer returns to Durobaeste where he coronates himself as Emperor of the Zani; the Imperial Council, upset at losing power and with a plausible reason to do so (O-punnz was not of any royal Zani lines and had no claim to connection with Zanis Zani) turn their armies on him and kill O-punnz; Rozunse uses the populaces' outrage to purge the Imperial Council and replace its members with loyal families that declare him Emperor of the Razani; seeing what happened to O-punnz in the east, Obsrubtu marries into the Nazani line and declares himself Emperor of the Zani; the Zani Empire divides into two: the Razani and Nazani, ruled by Zani dynasties
 
+* 694 LC 
+> Ozani line founded
+
 * 697 LC 
 > Nazani lose their hold over the Marshlands and Borderlands as the Marshlander and Borderlander tribes rise up and declare independence; Razani lose their hold over the Etaredican client states, who declare full independence and raid Razani held Bhaxnmrechtem; Razani lose hold over the Iron Foothills as Gold Dwarven kingdoms declare independence; the Zarakens invade Zinduidian lands; Bachin, Lord of Dui-Pattar abandons his life of luxury to ascend to find answers to the end of suffering
 
@@ -578,7 +590,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 > Helluvian Religion is adopted by all Intermarenicans, first Kainaxari converts appear (Weaglians in Soveneria); The Zinduidians conquer up to the edges of Bhaxnmrechtem, and make peace with the Razani in exchange for yearly tribute
 
 * 712 LC 
-> Sapta declares independence; the Shahanat of Dui-Pattar is officially declared with Ittullula I succeeding Pouirruipa as Shannah; the Zinduidians declare war on the various Gold Dwarven kingdoms that have continually raided their borders
+> Sapta declares independence; the Shahanat of Dui-Pattar is officially declared with Ittullula I succeeding Pouirruipa as Shannah; the Zinduidians declare war on the various Gold Dwarven kingdoms that have continually raided their borders; Yozuzani line founded
 
 * 717 LC 
 > The Gold Dwarven Kingdoms submit to the Zinduidians, who make them vassals and end their slave trade of Zinduidian prisoners
@@ -668,7 +680,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 > The Heruevi tribes under King Norraksgaelg conquer the capital of the the Iolsim Kingdom, the greatest Drow kingdom of the north, Minerik, and founded the Kingdom of Herue and renamed the capital Dawaon (Great Star); they settle and eventually become the Herulians; the Great Helluvian Uprising is put down and the first Palace of the Shannah is destroyed
 
 * 827 LC
-> The Marshlands are once again pacified at great cost
+> The Marshlands are once again pacified at great cost; Punnzani line founded
 
 * 831 LC
 > King Norraksgaelg converts to Helluvianism after working with Saint Balthazar
@@ -695,7 +707,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 > The Razani launch a punitive campaign to retake Eastern Intermarenica, raze many settlements who defy them
 
 * 868 LC 
-> Uttarasmake the Great ascends as Qhan of the Sovenerians and founds the Soventeir Empire, and rules like a Zani Emperor, greatly promoting the Zanicization of the Sovenerians; The Marshlanders revolt from Nazani rule as Nazani armies attempt to invade the Borderlands;
+> Uttarasmake the Great ascends as Qhan of the Sovenerians and founds the Soventeir Empire, and rules like a Zani Emperor, greatly promoting the Zanicization of the Sovenerians; The Marshlanders revolt from Nazani rule as Nazani armies attempt to invade the Borderlands; Renazani line founded
 
 * 870 LC 
 > Uttarasmake the Great finally defeats the hostile Dragkhanic Yarenamian tribes and sells them as slaves to the Razani in an attempt to improve relations with the rival of the Nazani, the Razani use them as slave soldiers in Bhaxnmrechtem due to a manpower shortage; the THEMES begin to develop on the borders
@@ -728,7 +740,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 > The Etaredicans revolt against Zaraken rule, followed by the Esquelians and the Bhaxians supported by the Razani who take back lost territory; The Marshlanders are once again pacficied by Nazani forces
 
 * 929 LC 
-> The Gold Dwarves stop paying tribute; Razani Emperor Ozpunnz II implements the THEME Reforms, establishing THEMES as the primary method of government, promoting slave-estate manors who defend their local lands and LEGION THEMES to defend the borders
+> The Gold Dwarves stop paying tribute; Razani Emperor Ozpunnz II implements the THEME Reforms, establishing THEMES as the primary method of government, promoting slave-estate manors who defend their local lands and LEGION THEMES to defend the borders; Ophani line founded
 
 * 934 LC 
 > The Great Zinduidian Revolt begins starting with the Mekian Gunextnut family; the Orcish colonies expand to conquer some of their competing ports, Celtican-Orc Wars & skirmishes are the norm for the rest of the decade
