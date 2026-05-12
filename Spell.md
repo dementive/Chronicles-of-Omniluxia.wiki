@@ -1,50 +1,89 @@
 # Spells
 
 Attack
+
 1Targeted Health / Life / Physical Condition
+
 2Targeted Curse / Trait / Opinion
+
 3Targeted Boon / Trait
+
 4Enemy Army
+
 5Personal (Martial)
 
+
+
 Defense
+
 6Counter
+
 7Self-Targeted Health / Life / Physical Condition
+
 8Self-Targeted Curse / Boon / Trait
+
 9Self Army
+
 10Personal (Martial)
 
+
+
 Development
+
 11Country Mod
+
 12Provincial Mod
+
 13Negative Country Mod
+
 14Negative Provincial Mod
+
 15Money
+
 16Army Tradition
+
 17Innovation
+
 18Investment
+
 19Legitimacy
+
+20Character/Pop
+
 
 * BEGINNER / FOLK
 - Healing Light / Aldic Cleric T1 / 3 Disease Heal / Cast Own Nation Magic
 - Restoration / Aldic Cleric T1 / 9 Army Manpower Recovery Trait / Cast Spell
 - Altered Inspiration / Aldic Illusionist T1 / 9 Lift Morale / Cast Spell
 - Inspired Thoughts / Aldic Illusionist T1 / 19 Add Legitimacy / Cast Spell
-- 
+- Light Rays / Omnic Diviner T1 / 1 Attack Enemy Char Health / Cast Offensive Spell
+- Divine Defense / Omnic Diviner T1 / 10 Personal Retinue Defense Trait / Cast Spell
+- Exorcism / Omnic Hierophant T1 / 2 Remove Curses / Cast Own Nation Magic
+- Revelation / Omnic Hierophant T1 / 7 High Tech Ability Trait / Cast Own Nation Magic
 
 * ADVANCED / SPECIAL
 - Healing Light II / Aldic Cleric T2 / 3 Severe Disease Heal / Cast Own Nation Magic
 - Vitality / Aldic Cleric T2 / 3 Add Health / Cast Own Nation Magic
 - Mind Break / Aldic Illusionist T2 / 2 Cause Maniac/Psychotic Trait / Cast Offensive Spell
 - Warped Flesh / Aldic Illusionist T2 / 4 Kill Enemy Soldiers / Cast Offensive Spell
+- Light Rays II / Omnic Diviner T2 / 4 Attack Army / Cast Offensive Spell
+- Divine Defense II / Omnic Diviner T2 / 12 Defense Bonus on Province / Cast Spell
+- Exorcism II / Omnic Hierophant T2 / 1 Instant Kill Melodians / Cast Offensive Spell
+- Blessing / Omnic Hierophant T2 / 3 Add Zeal / Cast Own Nation Magic
 - Silver Tongue / Aldic Charm Special / 8 Charisma Trait / Cast Spell 
 - Charm / Aldic Charm Special / 2 Weak-Willed Trait and give Opinion Boost / Cast Own Nation Magic
 - Mended Anima / Aldic Soul Special / 7 Add Health / Cast Spell
-- Astral Search / Aldic Soul Special / 7 Add Random Finnesse/Zeal/Martial/Charisma / Cast Spell
+- Astral Search / Aldic Soul Special / 7 Add Random Finesse-Zeal-Martial-Charisma / Cast Spell
 
 * ARCHMAGE
 - Pestilence / Aldic Cleric T3 / 13 Modifier that simulates disease / Cast Offensive Magic
 - Warped Flesh II / Aldic Illusionist T3 / 1 Instant Kill / Cast Offensive Magic
+- Spirit Bomb / Omnic Diviner T3 / 4 Nuke Province-Win Seige / Cast Offensive Magic
+- Revelation II / Omnic Hierophant T3 / 17 Free Innovation / Cast Spell
+- Fireball / Amten Elementalist T3 / 4 Nuke Province-Win Seige / Cast Spell
+- Nature's Revenge II / Amten Druid T3 / 4 Kill Pops SDSDSDSDSDSDSDSDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD / Cast Spell
+- Raise Warborn II / Melodian Necromancer T3 / 20 Add 1 Warborn Pop / Cast Spell
+- Hex II / Melodian Warlock T3 / 1 Instant Kill (kys) / Cast Offensive Magic
 
 
 
