@@ -1,7 +1,7 @@
 # Folk Magic
 
 * Half Elf
-- Smooth Talker / Add Charisma / Visenhoi
+- enchanced skills / Increased Offense / Visenhoi
 - Blade Storm / Health damage / Alu-Sarian
 * Halfling
 - Nimble Feet / Halfling / Infantry Speed
@@ -17,7 +17,7 @@
 * Elf (High/Forest/Drow/Sea)
 - Forest Recovery / Limb healing / Deepwood Elf
 - Stinging Needles / Health attack / Thalmori Elf
-- Enhanced Senses / Increased Offense / Atheusian
+- enlightenment / army tradition / Atheusian
 - Bloodlust / high martial low everything / Drow
 - Na'athran's Blessing / 1 investment / Sea Elf
 * Orc
