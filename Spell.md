@@ -64,10 +64,10 @@ Categorized by Strength/Mana Usage
 - Revelation / Omnic Hierophant T1 / 7 High Tech Ability Trait / Cast Own Nation Magic
 - Detect Metals / Amten Elementalist T1 / 15 Add Money / Cast Spell
 - Winds of Pedentrutzu / Amten Elementalist T1 / 4 Attack Enemy Army / Cast Offensive Spell
-- Plant Growth / Amten Druid T1 / 12 Plant Province Production Boost Modifier / Cast Spell
+- Plant Growth / Amten Druid T1 / 12 Temporary Plant Province Production Boost Modifier / Cast Spell
 - Summon Dryads / Amten Druid T1 / 9 Summon Dryad Army / Cast Spell
 - Curse / Melodian Necromancer T1 / 2 Give Enemy Random Illness / Cast Offensive Spell
-- Summon Warborn / Melodian Necromancer T1 / 9 Summon Dryad Army / Cast Spell
+- Summon Warborn / Melodian Necromancer T1 / 9 Summon Wraith Army / Cast Spell
 - Rage / Melodian Warlock T1 / 8 Add Temporary Martial Trait / Cast Spell
 - Dark Offering / Melodian Warlock T1 / 7-2 Minor Health-Injure Friendly Character and Lose Opinion / Cast Spell
 
@@ -77,18 +77,24 @@ Categorized by Strength/Mana Usage
 - Mind Break / Aldic Illusionist T2 / 2 Cause Maniac/Psychotic Trait / Cast Offensive Spell
 - Warped Flesh / Aldic Illusionist T2 / 4 Kill Enemy Soldiers / Cast Offensive Spell
 - Light Rays II / Omnic Diviner T2 / 4 Attack Army / Cast Offensive Spell
-- Divine Defense II / Omnic Diviner T2 / 12 Defense Bonus on Province / Cast Spell
+- Divine Defense II / Omnic Diviner T2 / 12 Temporary Defense Bonus on Province / Cast Spell
 - Exorcism II / Omnic Hierophant T2 / 1 Instant Kill Melodians / Cast Offensive Spell
 - Blessing / Omnic Hierophant T2 / 3 Add Zeal / Cast Own Nation Magic
-- Detect Metals II / Amten Elementalist T2 / 12 Metal Province Good Double Modifier / Cast Spell
+- Detect Metals II / Amten Elementalist T2 / 12 Temporary Metal Province Good Double Modifier / Cast Spell
 - Rock Slide / Amten Elementalist T2 / 7 High Tech Ability Trait / Cast Own Nation Magic
-- Plant Growth II / Amten Druid T2 / 12 Plant Province Good Double Modifier / Cast Spell
-- Nature's Bounty / Amten Druid T2 / 21-12 Stab + Food-Mod to a province / Cast Spell
+- Plant Growth II / Amten Druid T2 / 12 Temporary Plant Province Good Double Modifier / Cast Spell
+- Nature's Bounty / Amten Druid T2 / 21-12 Stab + Food-Temporary Mod to a province / Cast Spell
 - Hex / Melodian Necromancer T2 / 1-7 Take Enemy Health and Add to You / Cast Offensive Spell
 - Curse II / Melodian Necromancer T2 / 2 Skull Curse Trait to Enemy / Cast Offensive Spell
 - Death Ray / Melodian Warlock T2 / 4 Kill Enemy Soldiers / Cast Offensive Spell
 - Dark Visions / Melodian Warlock T2 / 5 Give Lower Morale and -Martial Temporary Trait / Cast Offensive Spell
-
+- Summon Animal Auxiliaries / Omnic Magonis Special / 9 Summon Light Animal Army / Cast Spell
+- Summon Eagle of Zanis / Omnic Magonis Special / 4 Kill Enemy Soldiers / Cast Offensive Spell
+- Helluvius' Peace / Omnic Helluvius Special / 21 Stability / Cast Spell
+- Hellas' Providence / Omnic Helluvius Special / 3 Add Zeal / Cast Spell
+- Summon Avatar / Omnic Taanka Special / 8 Add Temporary Martial Trait / Cast Spell
+- Dragonscale Shield / Omnic Dragonscale Special / 8 Add Temporary Martial-Defensive Trait / Cast Spell
+- Dragonscale Dome / Omnic Dragonscale Special / 12 Add Temporary Defensive Province bonus / Cast Spell
 - Blood Curse / Melodian Blood Special / 2-7 Blood Curse Trait to Enemy while injuring player / Cast Offensive Spell
 - Earthsculpt / Amten Stone Special / 8 Cheap Building Trait for Gov+Ruler / Cast Spell
 - Silver Tongue / Aldic Charm Special / 8 Charisma Trait / Cast Spell 
