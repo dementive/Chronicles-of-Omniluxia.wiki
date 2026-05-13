@@ -52,7 +52,7 @@
 
 21Stability
 
-
+Categorized by Strength/Mana Usage
 * BEGINNER / FOLK
 - Healing Light / Aldic Cleric T1 / 3 Disease Heal / Cast Own Nation Magic
 - Restoration / Aldic Cleric T1 / 9 Army Manpower Recovery Trait / Cast Spell
@@ -66,6 +66,10 @@
 - Winds of Pedentrutzu / Amten Elementalist T1 / 4 Attack Enemy Army / Cast Offensive Spell
 - Plant Growth / Amten Druid T1 / 12 Plant Province Production Boost Modifier / Cast Spell
 - Summon Dryads / Amten Druid T1 / 9 Summon Dryad Army / Cast Spell
+- Curse / Melodian Necromancer T1 / 2 Give Enemy Random Illness / Cast Offensive Spell
+- Summon Warborn / Melodian Necromancer T1 / 9 Summon Dryad Army / Cast Spell
+- Rage / Melodian Warlock T1 / 8 Add Temporary Martial Trait / Cast Spell
+- Dark Offering / Melodian Warlock T1 / 7-2 Minor Health-Injure Friendly Character and Lose Opinion / Cast Spell
 
 * ADVANCED / SPECIAL
 - Healing Light II / Aldic Cleric T2 / 3 Severe Disease Heal / Cast Own Nation Magic
@@ -79,8 +83,14 @@
 - Detect Metals II / Amten Elementalist T2 / 12 Metal Province Good Double Modifier / Cast Spell
 - Rock Slide / Amten Elementalist T2 / 7 High Tech Ability Trait / Cast Own Nation Magic
 - Plant Growth II / Amten Druid T2 / 12 Plant Province Good Double Modifier / Cast Spell
-- Nature's Bounty / Amten Druid T2 / 21-12 Stab + Food-Mod to a province / Cast Own Nation Magic
+- Nature's Bounty / Amten Druid T2 / 21-12 Stab + Food-Mod to a province / Cast Spell
+- Hex / Melodian Necromancer T2 / 1-7 Take Enemy Health and Add to You / Cast Offensive Spell
+- Curse II / Melodian Necromancer T2 / 2 Skull Curse Trait to Enemy / Cast Offensive Spell
+- Death Ray / Melodian Warlock T2 / 4 Kill Enemy Soldiers / Cast Offensive Spell
+- Dark Visions / Melodian Warlock T2 / 5 Give Lower Morale and -Martial Temporary Trait / Cast Offensive Spell
 
+- Blood Curse / Melodian Blood Special / 2-7 Blood Curse Trait to Enemy while injuring player / Cast Offensive Spell
+- Earthsculpt / Amten Stone Special / 8 Cheap Building Trait for Gov+Ruler / Cast Spell
 - Silver Tongue / Aldic Charm Special / 8 Charisma Trait / Cast Spell 
 - Charm / Aldic Charm Special / 2 Weak-Willed Trait and give Opinion Boost / Cast Own Nation Magic
 - Mended Anima / Aldic Soul Special / 7 Add Health / Cast Spell
@@ -91,10 +101,10 @@
 - Warped Flesh II / Aldic Illusionist T3 / 1 Instant Kill / Cast Offensive Magic
 - Spirit Bomb / Omnic Diviner T3 / 4 Nuke Province-Win Seige / Cast Offensive Magic
 - Revelation II / Omnic Hierophant T3 / 17 Free Innovation / Cast Spell
-- Summon Earthworks / Amten Elementalist T3 / 4 3 Investments / Cast Spell
+- Summon Earthworks / Amten Elementalist T3 / 18 3 Investments / Cast Spell
 - Nature's Bounty II / Amten Druid T3 / 11-21 Country Modifier Fertility-Stab / Cast Spell
 - Raise Warborn II / Melodian Necromancer T3 / 20 Add 1 Warborn Pop / Cast Spell
-- Hex II / Melodian Warlock T3 / 1 Instant Kill (kys) / Cast Offensive Magic
+- Dark Offering II / Melodian Warlock T3 / 3 Add 1-3 Martial and Kill a Character / Cast Spell
 
 
 
