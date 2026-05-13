@@ -50,6 +50,8 @@ Development
 
 20Character/Pop
 
+21Stability
+
 
 * BEGINNER / FOLK
 - Healing Light / Aldic Cleric T1 / 3 Disease Heal / Cast Own Nation Magic
@@ -60,6 +62,10 @@ Development
 - Divine Defense / Omnic Diviner T1 / 10 Personal Retinue Defense Trait / Cast Spell
 - Exorcism / Omnic Hierophant T1 / 2 Remove Curses / Cast Own Nation Magic
 - Revelation / Omnic Hierophant T1 / 7 High Tech Ability Trait / Cast Own Nation Magic
+- Detect Metals / Amten Elementalist T1 / 2 Remove Curses / Cast Own Nation Magic
+- Winds of Pedentrutzu / Amten Elementalist T1 / 7 High Tech Ability Trait / Cast Own Nation Magic
+- Plant Growth / Amten Druid T1 / 7 High Tech Ability Trait / Cast Own Nation Magic
+- Plant Growth / Amten Druid T1 / 7 High Tech Ability Trait / Cast Own Nation Magic
 
 * ADVANCED / SPECIAL
 - Healing Light II / Aldic Cleric T2 / 3 Severe Disease Heal / Cast Own Nation Magic
@@ -70,6 +76,11 @@ Development
 - Divine Defense II / Omnic Diviner T2 / 12 Defense Bonus on Province / Cast Spell
 - Exorcism II / Omnic Hierophant T2 / 1 Instant Kill Melodians / Cast Offensive Spell
 - Blessing / Omnic Hierophant T2 / 3 Add Zeal / Cast Own Nation Magic
+- Detect Metals II / Amten Elementalist T2 / 7 High Tech Ability Trait / Cast Own Nation Magic
+- Rock Slide / Amten Elementalist T2 / 7 High Tech Ability Trait / Cast Own Nation Magic
+- Plant Growth II / Amten Druid T2 / 7 High Tech Ability Trait / Cast Own Nation Magic
+- Summon Dryads / Amten Druid T2 / 7 High Tech Ability Trait / Cast Own Nation Magic
+
 - Silver Tongue / Aldic Charm Special / 8 Charisma Trait / Cast Spell 
 - Charm / Aldic Charm Special / 2 Weak-Willed Trait and give Opinion Boost / Cast Own Nation Magic
 - Mended Anima / Aldic Soul Special / 7 Add Health / Cast Spell
@@ -80,8 +91,8 @@ Development
 - Warped Flesh II / Aldic Illusionist T3 / 1 Instant Kill / Cast Offensive Magic
 - Spirit Bomb / Omnic Diviner T3 / 4 Nuke Province-Win Seige / Cast Offensive Magic
 - Revelation II / Omnic Hierophant T3 / 17 Free Innovation / Cast Spell
-- Fireball / Amten Elementalist T3 / 4 Nuke Province-Win Seige / Cast Spell
-- Nature's Revenge II / Amten Druid T3 / 4 Kill Pops SDSDSDSDSDSDSDSDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD / Cast Spell
+- Summon Earthworks / Amten Elementalist T3 / 4 3 Investments / Cast Spell
+- Nature's Bounty / Amten Druid T3 / 4 Country Modifier Fertility and Food province / Cast Spell
 - Raise Warborn II / Melodian Necromancer T3 / 20 Add 1 Warborn Pop / Cast Spell
 - Hex II / Melodian Warlock T3 / 1 Instant Kill (kys) / Cast Offensive Magic
 
