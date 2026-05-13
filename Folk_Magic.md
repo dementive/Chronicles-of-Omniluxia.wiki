@@ -1,5 +1,11 @@
 # Folk Magic
 
+* Human
+- Geallian
+- Illorian
+- Arteonian
+- Werhen
+- Polaric
 * Half Elf
 - enchanced skills / Increased Offense / Visenhoi
 - Blade Storm / Health damage / Alu-Sarian
@@ -12,12 +18,11 @@
 * Gnome
 - Steal / Not Jemskoo Gnome / Take Money from Opponent
 * Dwarf (Copper/Gold/Silver)
-- Summon Gold / Get Money / Azari
+- golden hands / investment / Azari
 - Ancestor's Knowledge / Add Finesse or Charisma / Copper Dwarf
 * Elf (High/Forest/Drow/Sea)
-- Forest Recovery / Limb healing / Deepwood Elf
+- Forest Recovery / Limb healing / Deepwood Elf77
 - Stinging Needles / Health attack / Thalmori Elf
-- enlightenment / army tradition / Atheusian
 - Bloodlust / high martial low everything / Drow
 - Na'athran's Blessing / 1 investment / Sea Elf
 * Orc
@@ -26,13 +31,13 @@
 - Explosion / Obliterates Province / Shoishoni
 * Snakefolk
 - Hypnosis / robs a person and makes them like you / Lodge
+- Serpentine Scrying / Adds Army Experience / Lodge
 - Serpentine Swords / Attacks Army / Lodge
 * Dragkhan
 - Raging Dragon / Speed Up Horses / Western-Eastern Dragkhans
 - Dragon's Claw / Attacks Army / Sovenerian
 * Vampire
-- V / Life Extension / 
--  / Transformation / 
+- Beastly Transformation / Add Martial Trait /  
 * Wraith
 * Religious
 - Viktriec / Morale Increased
@@ -40,3 +45,6 @@
 - Helluvian / stability
 - Seeking the Way / Seeker / innovation
 - Ancestor's Wisdom / Kino / statesmen + finessee
+- Berserker Rage / Norrfallae / high martial low everything
+- Ancestor's Stars / Stellaric / add charisma or finesse or zeal
+- enlightenment / ascendic / army tradition or innovation or zeal
