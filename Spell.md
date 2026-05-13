@@ -70,6 +70,11 @@ Categorized by Strength/Mana Usage
 - Summon Warborn / Melodian Necromancer T1 / 9 Summon Wraith Army / Cast Spell
 - Rage / Melodian Warlock T1 / 8 Add Temporary Martial Trait / Cast Spell
 - Dark Offering / Melodian Warlock T1 / 7-2 Minor Health-Injure Friendly Character and Lose Opinion / Cast Spell
+- Light Spikes / Ytalian Folk / 5 Add temporary cav offensive debuff / Cast Offensive Magic
+- Conqueror's Curse / Vetalian Folk / 2 Conqueror's Curse Trait to Enemy / Cast Offensive Spell
+- Silence of the Desert / Nasatan Folk / 2 Silence of the Sands Curse Trait to Enemy / Cast Offensive Spell
+- Fool's Curse / Werhen Folk / 2 Fool's Curse Trait to Enemy / Cast Offensive Spell
+- Dreaming / Polaric Folk / 3-16 army tradition or martial / Cast Spell
 - Enhanced Senses / Visenhoi Folk / 8 Add Temporary Martial-Offensive Trait / Cast Spell
 - Blade Storm / Alu-Sarian Folk / 1 Attack Enemy Char Health / Cast Offensive Spell
 - Scramble / Copper Halfling Folk / 8 Add Temporary Infantry Speed Trait / Cast Spell
@@ -89,9 +94,15 @@ Categorized by Strength/Mana Usage
 - Serpentine Swords / Ishtari Folk / 4 Attack Army / Cast Offensive Spell
 - Raging Dragon / Western-Eastern Dunydurceg Folk / 8 Add Temporary Cav Speed and Offense Trait / Cast Spell
 - Dragon's Claw / Sovenerian Folk / 4 Attack Army / Cast Offensive Spell
-- Bloodlust / Drow Folk / 8 Add Temporary Martial but -everything else trait / Cast Spell
-
-- Ancestral Rumination / Ascendic / army tradition or innovation or zeal / Cast Spell
+- Beastly Transformation / Vampire Folk / 8 Add Temporary Martial but -everything else trait / Cast Spell
+- Victory's Blessing / Viktriec Folk / 8 Add Temporary Martial and Morale Increase trait / Cast Spell
+- Zain'ud's Sword / Zainudianism Folk / 1 Remove Enemy Char Limb / Cast Offensive Spell
+- Hellas' Light / Helluvian Folk / 1 Blind Enemy / Cast Offensive Spell
+- Revelations of the Way / Seeker Folk / 3-17 Free Innovation or Zeal / Cast Spell
+- Kon's Wisdom / Kino Folk / 3 1 Finesse-Charisma-Zeal-Statesmen / Cast Spell
+- Berserker Rage / Norrfallaeism Folk / 8 Add Temporary Martial but -everything else trait / Cast Spell
+- Channeled Stars / Stellaric Folk / 3 1 Martial-Finesse-Charisma-Zeal / Cast Spell
+- Ancestral Rumination / Ascendic / 3-16-17 army tradition or innovation or zeal / Cast Spell
 
 * ADVANCED / SPECIAL
 - Healing Light II / Aldic Cleric T2 / 3 Severe Disease Heal / Cast Own Nation Magic
