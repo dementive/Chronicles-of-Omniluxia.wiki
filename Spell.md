@@ -88,7 +88,7 @@ Categorized by Strength/Mana Usage
 - Bloodlust / Drow Folk / 8 Add Temporary Martial but -everything else trait / Cast Spell
 - Na'athran's Blessing / Sea Elf Folk / 18 1 Investment / Cast Spell
 - Gozon's Blessing / Orc Folk / 3 Add 1-3 Zeal / Cast Spell
-- Explosion / Shoishoni Folk / 14 Nukes Enemy Province / Cast Spell
+- Explosion / Shoishoni Folk / 14 Nukes Enemy Province / Cast Offensive Spell
 - Hypnosis / Ishtari Folk / 2 Weak-Willed Trait and give Opinion Boost / Cast Own Nation Magic
 - Serpentine Scrying / Ishtari Folk / 16 Adds Army Tradition / Cast Spell
 - Serpentine Swords / Ishtari Folk / 4 Attack Army / Cast Offensive Spell
