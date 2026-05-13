@@ -62,7 +62,7 @@ Categorized by Strength/Mana Usage
 - Divine Defense / Omnic Diviner T1 / 10 Personal Retinue Defense Trait / Cast Spell
 - Exorcism / Omnic Hierophant T1 / 2 Remove Curses / Cast Own Nation Magic
 - Revelation / Omnic Hierophant T1 / 7 High Tech Ability Trait / Cast Own Nation Magic
-- Detect Metals / Amten Elementalist T1 / 15 Add Money / Cast Spell
+- Detect Minerals / Amten Elementalist T1 / 15 Add Money / Cast Spell
 - Winds of Pedentrutzu / Amten Elementalist T1 / 4 Attack Enemy Army / Cast Offensive Spell
 - Plant Growth / Amten Druid T1 / 12 Temporary Plant Province Production Boost Modifier / Cast Spell
 - Summon Dryads / Amten Druid T1 / 9 Summon Dryad Army / Cast Spell
@@ -113,7 +113,7 @@ Categorized by Strength/Mana Usage
 - Divine Defense II / Omnic Diviner T2 / 12 Temporary Defense Bonus on Province / Cast Spell
 - Exorcism II / Omnic Hierophant T2 / 1 Instant Kill Melodians / Cast Offensive Spell
 - Blessing / Omnic Hierophant T2 / 3 Add Zeal / Cast Own Nation Magic
-- Detect Metals II / Amten Elementalist T2 / 12 Temporary Metal Province Good Double Modifier / Cast Spell
+- Detect Minerals II / Amten Elementalist T2 / 12 Temporary Metal Province Good Double Modifier / Cast Spell
 - Rock Slide / Amten Elementalist T2 / 7 High Tech Ability Trait / Cast Own Nation Magic
 - Plant Growth II / Amten Druid T2 / 12 Temporary Plant Province Good Double Modifier / Cast Spell
 - Nature's Bounty / Amten Druid T2 / 21-12 Stab + Food-Temporary Mod to a province / Cast Spell
