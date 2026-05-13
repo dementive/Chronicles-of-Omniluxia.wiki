@@ -70,6 +70,28 @@ Categorized by Strength/Mana Usage
 - Summon Warborn / Melodian Necromancer T1 / 9 Summon Wraith Army / Cast Spell
 - Rage / Melodian Warlock T1 / 8 Add Temporary Martial Trait / Cast Spell
 - Dark Offering / Melodian Warlock T1 / 7-2 Minor Health-Injure Friendly Character and Lose Opinion / Cast Spell
+- Enhanced Senses / Visenhoi Folk / 8 Add Temporary Martial-Offensive Trait / Cast Spell
+- Blade Storm / Alu-Sarian Folk / 1 Attack Enemy Char Health / Cast Offensive Spell
+- Scramble / Copper Halfling Folk / 8 Add Temporary Infantry Speed Trait / Cast Spell
+- Water Walker / Austropetolian Folk / 8 Add Temporary ship capture and damage up trait / Cast Spell
+- Unified Blades / Miloni Folk / 8 Add Temporary Infantry Offense Trait / Cast Spell
+- Steal / Gnome (Not Jemskoo) Folk / 15 Add Money-Remove Opponent Money / Cast Offensive Spell
+- Golden Hands / Azari Folk / 18 1 Investments / Cast Spell
+- Craftsman's Knowledge / Copper Dwarf Folk / 3 Add Finesse / Cast Spell
+- Cafea's Breath / Deepwood Elf Folk / 7 Limb Healing / Cast Spell
+- Stinging Needles / Thalmori Elf Folk / 4 Attack Army / Cast Offensive Spell
+- Bloodlust / Drow Folk / 8 Add Temporary Martial but -everything else trait / Cast Spell
+- Na'athran's Blessing / Sea Elf Folk / 18 1 Investment / Cast Spell
+- Gozon's Blessing / Orc Folk / 3 Add 1-3 Zeal / Cast Spell
+- Explosion / Shoishoni Folk / 14 Nukes Enemy Province / Cast Spell
+- Hypnosis / Ishtari Folk / 2 Weak-Willed Trait and give Opinion Boost / Cast Own Nation Magic
+- Serpentine Scrying / Ishtari Folk / 16 Adds Army Tradition / Cast Spell
+- Serpentine Swords / Ishtari Folk / 4 Attack Army / Cast Offensive Spell
+- Raging Dragon / Western-Eastern Dunydurceg Folk / 8 Add Temporary Cav Speed and Offense Trait / Cast Spell
+- Dragon's Claw / Sovenerian Folk / 4 Attack Army / Cast Offensive Spell
+- Bloodlust / Drow Folk / 8 Add Temporary Martial but -everything else trait / Cast Spell
+
+- Ancestral Rumination / Ascendic / army tradition or innovation or zeal / Cast Spell
 
 * ADVANCED / SPECIAL
 - Healing Light II / Aldic Cleric T2 / 3 Severe Disease Heal / Cast Own Nation Magic
