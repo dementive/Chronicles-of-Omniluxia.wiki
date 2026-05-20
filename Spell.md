@@ -97,7 +97,7 @@ Categorized by Strength/Mana Usage
 - Dragon's Claw / Sovenerian Folk / 4 Attack Army / Cast Offensive Spell
 - Beastly Transformation / Vampire Folk / 8 Add Temporary Martial but -everything else trait / Cast Spell
 - Victory's Blessing / Viktriec Folk / 8 Add Temporary Martial and Morale Increase trait / Cast Spell
-- Zain'ud's Sword / Zainudianism Folk / 1 Remove Enemy Char Limb / Cast Offensive Spell
+- Divine Sword / Zainudianism Folk / 1 Remove Enemy Char Limb / Cast Offensive Spell
 - Hellas' Light / Helluvian Folk / 1 Blind Enemy / Cast Offensive Spell
 - Revelations of the Way / Seeker Folk / 3-17 Free Innovation or Zeal / Cast Spell
 - Kon's Wisdom / Kino Folk / 3 1 Finesse-Charisma-Zeal-Statesmen / Cast Spell
