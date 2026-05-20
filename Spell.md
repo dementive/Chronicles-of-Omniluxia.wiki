@@ -115,7 +115,7 @@ Categorized by Strength/Mana Usage
 - Exorcism II / Omnic Hierophant T2 / 1 Instant Kill Melodians / Cast Offensive Spell
 - Blessing / Omnic Hierophant T2 / 3 Add Zeal / Cast Own Nation Magic
 - Detect Minerals II / Amten Elementalist T2 / 12 Temporary Metal Province Good Double Modifier / Cast Spell
-- Rock Slide / Amten Elementalist T2 / 7 High Tech Ability Trait / Cast Own Nation Magic
+- Rock Slide / Amten Elementalist T2 / 4 Kill Enemy Soldiers / Cast Offensive Magic
 - Plant Growth II / Amten Druid T2 / 12 Temporary Plant Province Good Double Modifier / Cast Spell
 - Nature's Bounty / Amten Druid T2 / 21-12 Stab + Food-Temporary Mod to a province / Cast Spell
 - Hex / Melodian Necromancer T2 / 1-7 Take Enemy Health and Add to You / Cast Offensive Spell
