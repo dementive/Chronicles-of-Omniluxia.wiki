@@ -76,6 +76,7 @@ Categorized by Strength/Mana Usage
 - Fool's Curse / Werhen Folk / 2 Fool's Curse Trait to Enemy / Cast Offensive Spell
 - Dreaming / Polaric Folk / 3-16 army tradition or martial / Cast Spell
 - Enhanced Senses / Visenhoi Folk / 8 Add Temporary Martial-Offensive Trait / Cast Spell
+- Blazing Sun / Sun Elf Folk / 1 Kill Enemy / Cast Spell
 - Blade Storm / Alu-Sarian Folk / 1 Attack Enemy Char Health / Cast Offensive Spell
 - Scramble / Copper Halfling Folk / 8 Add Temporary Infantry Speed Trait / Cast Spell
 - Water Walker / Austropetolian Folk / 8 Add Temporary ship capture and damage up trait / Cast Spell
