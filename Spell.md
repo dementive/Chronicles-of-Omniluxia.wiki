@@ -104,6 +104,8 @@ Categorized by Strength/Mana Usage
 - Berserker Rage / Norrfallaeism Folk / 8 Add Temporary Martial but -everything else trait / Cast Spell
 - Channeled Stars / Stellaric Folk / 3 1 Martial-Finesse-Charisma-Zeal / Cast Spell
 - Ancestral Rumination / Ascendic / 3-16-17 army tradition or innovation or zeal / Cast Spell
+- Cafea's Blessing / Aneic Folk / 3 fertility trait / Cast Own Nation Magic
+- Atheus' Blessing / High Elf Folk / 3 fertility trait / Cast Magic
 
 * ADVANCED / SPECIAL
 - Healing Light II / Aldic Cleric T2 / 3 Severe Disease Heal / Cast Own Nation Magic
