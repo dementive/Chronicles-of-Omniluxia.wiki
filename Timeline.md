@@ -587,7 +587,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 > Escaped elven slaves create the Rishildiar Confederation in the secluded forest valleys of Vetalia, begin to plant and grow Yaga trees and turn the forest into an eldritch forest; First Western Half Elven communities emerge; Nazani regain control over Marshlands; The Zinduidians attack the weakened Razani
 
 * 710 LC 
-> Helluvian Religion is adopted by all Intermarenicans, first Kainaxari converts appear (Weaglians in Soveneria); The Zinduidians conquer up to the edges of Bhaxnmrechtem, and make peace with the Razani in exchange for yearly tribute
+> Helluvian Religion is adopted by all Intermarenicans, first Kainaxari converts appear (Weaglians in Soveneria); The Zinduidians conquer up to the edges of Bhaxnmrechtem, and make peace with the Razani in exchange for yearly tribute; O-Peliaz is born
 
 * 712 LC 
 > Sapta declares independence; the Shahanat of Dui-Pattar is officially declared with Ittullula I succeeding Pouirruipa as Shannah; the Zinduidians declare war on the various Gold Dwarven kingdoms that have continually raided their borders; Yozuzani line founded
@@ -610,8 +610,23 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 * 729 LC 
 > Bachin dies at 67, he is buried at Nunahnu
 
+* 732 LC
+> O-Peliaz is sanctioned as a Yvius and sent to help the persecuted communities of kainaxarthos
+
+* 734 LC
+> O-Peliaz founds the city of Bubdonno as a settlement for helluvian refugees, and serves as its first mayor
+
+* 738 LC
+> Bubdonno recieves Nazani soldiers who crack down and blind helluvians; O-Peliaz organizes a militia to defend the city; the Helluvian militia rise up and defeat the local Nazani forces
+
+* 739 LC
+> The Helluvian uprising spreads and Holy Militias pop up across Kainaxarthos
+
 * 742 LC 
 > Orcish refugees invade and set up colonies on Morrigon mainland
+
+* 745 LC 
+> O-Peliaz is captured and crucified, but unrest from Holy Militias disrupt Nazani control in the region until the Soventeir invasions
 
 * 747 LC 
 > Kharib Zi'had dies with no heir, so his sons, nephew, and uncle fight over the throne while regional warlords divide the Kephal; the Gold Dwarves stop paying tribute
