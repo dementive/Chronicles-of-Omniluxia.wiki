@@ -5,7 +5,7 @@ The world of Omniluxia is full of different races, each with their own cultures 
 
 ### Near Human
 * [Human Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Human)
-* [Kino Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kino)
+* [Kinones Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kinones)
 * [Half Elf Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Half-Elf)
 * [Halfling Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Halfling)
 
@@ -33,6 +33,7 @@ The world of Omniluxia is full of different races, each with their own cultures 
 
 ### Serpentkind
 * [Ular Pria Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Ular-Pria)
+* [Austropetolian / Naga Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Austropetolian)
 * [Sea Serpent Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Sea-Serpent)
 
 ### Draconic
@@ -53,3 +54,17 @@ The world of Omniluxia is full of different races, each with their own cultures 
 * [Primordial Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Primordial)
 * [Kosmic Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kosmic)
 
+
+
+### New World Races
+The distant [New World](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/New-World) — the Jade Island and the Mushroom Isles — is home to ten ancient races who developed in isolation from the Old World:
+* [Saurthi Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Saurthi) — lizardfolk, the eldest race
+* [Chivix Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Chivix) — insectoid hive-folk
+* [Ayrith Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Ayrith) — winged elves
+* [Mycelar Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Mycelar) — fungus-folk
+* [Tsaalan Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Tsaalan) — dragon-kin
+* [Vothkin Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Vothkin) — deep-dwelling dwarves
+* [Ulvenar Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Ulvenar) — wolf-kin
+* [Selkanu Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Selkanu) — tide-folk
+* [Khedrim Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Khedrim) — ember-forged
+* [Tenmari Wiki](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Tenmari) — shadow-dwellers

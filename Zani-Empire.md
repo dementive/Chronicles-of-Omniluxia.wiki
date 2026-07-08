@@ -77,3 +77,8 @@ LEGIO XX KAXIA
 LEGIO XXI ROHENEVIA
 
 LEGIO XXII VETALIA
+
+### The Western Successor — Nazani (1000 LC)
+Following the [Great Split of 690 LC](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Timeline), the *Western Empire of the Zani* passed to the **House of Nazani**, sons of Geallian invaders and the native peoples of Weagelia, known to their people as the **Emperors of the West**. Three centuries of relatively stable rule have made them more than a mere cadet branch of the Zani Family.
+
+Their growth came with losses — the Borderlands (697 LC), Kainaxarthos to the Soventeir (795 LC), and finally the Marshlands. In response the cautious emperor turned inward, developing cities and farmland and filling his ranks, then expanded influence by subtler means: secretly funding the Orcish colonies that destabilize the Borderlander and Celtican tribes. With few rivals able to match their strength and only scattered heretical Helluvian communities troubling them, the Nazani are poised to become one of the **Great Powers** of Omniluxia.

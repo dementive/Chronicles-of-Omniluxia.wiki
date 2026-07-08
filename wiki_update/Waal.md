@@ -1,2 +1,0 @@
-# Waal
-One of two main [Gnomish](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gnome) languages, mainly spoken by the Mudskvas gnomes, with various dialects existing amongst the Vdaami and Saav tribes

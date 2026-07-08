@@ -1,6 +1,6 @@
 # Chronicles of Omniluxia Wiki 🌟
 
-Welcome to the Chronicles of Omniluxia Wiki. Here, you'll find a wealth of information about the captivating world of Omniluxia. From mystical magic to the vibrant cultures and histories that define this realm, immerse yourself in the stories that bring this universe to life.
+Welcome to the Chronicles of Omniluxia Wiki. Here you'll find a wealth of information about the captivating world of Omniluxia. From mystical magic to the vibrant cultures and histories that define this realm, immerse yourself in the stories that bring this universe to life.
 
 ## Explore Omniluxia 🌍
 
@@ -34,5 +34,12 @@ Learn about the spiritual beliefs that guide the people of Omniluxia.
 
 Experience the rich cultural traditions and practices of Omniluxia.
 
+### <a href="New-World">The New World</a> 🌋
 
-![Thumbnail](https://github.com/dementive/Chronicles-of-Omniluxia/blob/dev/assets/thumbnail.png)
+Sail beyond the horizon to the Jade Island and the Mushroom Isles, home to the ten ancient races of the New World.
+
+![Thumbnail](https://github.com/dementive/Chronicles-of-Omniluxia/raw/dev/assets/thumbnail.png)
+
+---
+
+*Chronicles of Omniluxia is a total-conversion fantasy mod for Imperator: Rome, currently at version 2.0.4. This wiki is community-maintained; if you spot an error or a gap, contributions are welcome.*
