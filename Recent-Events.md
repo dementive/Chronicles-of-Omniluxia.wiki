@@ -7,7 +7,7 @@ Notable events of the last few decades leading up to the campaign start of **100
 * **The Death of Zorgolis** — the execution of the writer and orator Zorgolis of Gevanni in the Razani capital sparks riots and fires, dividing the common people and the landed aristocracy.
 
 ### [Luxterra](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Luxterra)
-* [Jarenam's Invasions](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Jarenam-Invasion)
+* [Jarenam's Invasions](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Jarenam%E2%80%90Invasion)
 * The Great Zinduidian Revolt (934 LC) and the fall of the Zakara Kephal
 * The spread of the Helluvian Heresy through the Razani Empire and Ytalia
 
