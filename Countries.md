@@ -29,6 +29,7 @@ The two halves of the fractured [Zani Empire](https://github.com/dementive/Chron
 
 * **[Kingdom of Srrorum](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom-of-Srrorum)** — the [Silver Dwarves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver-Dwarf) of the [Green Valley](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Green-Valley), whose six warring nations dream of restoring the legendary realm of the True King.
 * **Jaraharum & Saptarum** — Silver Dwarven kingdoms of the north and the Saptan Valley.
+* **[Duggmannrum](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Duggmannrum)** — one of the six Green Valley kingdoms, seeking to restore the Second Kingdom of Srrørum.
 * **[Soventeir Ulus (Dragkhanic Zani)](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Soventeir-Ulus)** — the Empire of the Zanic Dragkhans, Helluvian horse-lords who claim the Zani legacy.
 * **[Great Hobgoblin Horde](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Hobgoblin)** — the Zalthu Clan's confederation, forged by the warlord who united the Dragon's Pass, now uniting the Five Great Tribes.
 * **[The Borderlands & Marshlands](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Borderlands)** — native Morrigonian tribes resisting Nazani-backed Orcish colonies and Soventeir expansion.
@@ -55,7 +56,7 @@ The two halves of the fractured [Zani Empire](https://github.com/dementive/Chron
 * **[Kingdom of Herue](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom-of-Herue)** — a Helluvian bastion on the ruins of a Drow kingdom, now torn by four claimants to the Iron Crown.
 * **[The Zerywani](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zerywani)** — the horse-nomads descended from the Three Brothers Zehi, Rossovi, and Lechi.
 * **[Five Tribes of Dzunge Duny](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Dzunge-Duny)** — sky-worshipping steppe raiders on the edge of the Geallian world.
-* **[Copper Dwarves of Edis](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Copper-Dwarf)** — besieged descendants of Edis the Grim holding a lone walled city on the Skyreach Steppes.
+* **[Qoes (Copper Dwarves)](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom-of-Edis)** — besieged descendants of Edis the Grim, holding the lone walled city of Bad-Furqorin (the "City of Cinnabar") on the Skyreach Steppes.
 * **Kinones** — the misunderstood clans of the Peaceful Valley, bound by faith in Kon.
 * **Wood Elves (Waldonian & Aneic)** — dwellers of the World's Lungs Forest and scattered Eldritch woods.
 
