@@ -10,3 +10,6 @@ Their homeland is **Anempanso** — translated as **Skyreach** — an indelicate
 
 ### Related Races
 * [Halflings](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Halfling) — children of Humans and Copper Dwarves
+
+### The Kingdom of Edis
+The Copper Dwarven realm of **Bad-Furqorin** — the **"City of Cinnabar"** — has its own page: [Kingdom of Edis](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom-of-Edis). There, the founder **Edis** is venerated as a patron deity and the state survives on cinnabar wealth despite constant food insecurity.
