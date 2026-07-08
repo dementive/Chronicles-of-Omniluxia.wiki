@@ -1,6 +1,6 @@
-# Soventeir Ulus
+# Soventeir Empire
 
-The **Soventeir Ulus** — the *Empire of the Zanic [Dragkhans](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Dragkhan)* — began as a group of Dragkhanic clans living under the shadow of the **Celica Mountains** in southern [Morrigon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Morrigon).
+The **Soventeir Empire** — the *Empire of the Zanic [Dragkhans](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Dragkhan)* — began as a group of Dragkhanic clans living under the shadow of the **Celica Mountains** in southern [Morrigon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Morrigon).
 
 ### History
 Under the **Soveneria** clan, hordes of dragkhanic horsemen exploited the Second Marshlander Revolt to invade the wealthy Nazani province of **Kainaxarthos**. The Nazani-Sovenerian War saw the [Nazani](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Nazani-Empire) retreat from southern Morrigon in 795 LC, and by 852 LC the Sovenerians dominated the region. **Uttarasmake the Great** was declared Qhagan in 868 LC — a Zanophile taught by Helluvian missionaries who promoted Geallian Kainaxari culture, declared himself **Shanuzushanuz** in 874 LC, and formally converted to **Helluvianism**, claiming to be the legitimate heir of the [Zani Empire](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zani-Empire).
