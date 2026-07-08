@@ -6,7 +6,7 @@ The four [Omniscients](https://github.com/dementive/Chronicles-of-Omniluxia/wiki
 ### The Emergence
 
 ### The Sealing of the Wells and the Party of the Great Heroes
-Wielkopan is the only native god, thus his power is not connected to a well
+
 
 ### After the Sealing
 [The Incident](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Great-Collapse)
