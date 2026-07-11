@@ -6,14 +6,14 @@ There are countless different countries throughout Omniluxia, each with its own 
 
 The two halves of the fractured [Zani Empire](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zani-Empire) remain the dominant civilizations of Luxterra.
 
-* **[Razani Empire](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Razani-Empire)** — the *Eastern Empire of the Zani*, ruled from the Unconquered City by the ageing Razani line. Beset by the Helluvian Heresy, an unclear succession, and the entrenched vassals of the Theon System, it teeters on the edge of civil war.
+* **[Razani Empire](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Razani-Empire)** — the *Eastern Empire of the Zani*, ruled from the Unconquered City by the ageing Razani line. Beset by [Helluvianism](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Helluvianism), an unclear succession, and the entrenched vassals of the Theon System, it teeters on the edge of civil war.
 * **[Nazani (Western Empire)](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Nazani-Empire)** — the *Western Empire of the Zani*, the "Rise of the Purple Phoenix," led by the House of Nazani who style themselves *Emperors of the West*. Stable and cautious, they secretly fund Orcish colonies to destabilize the Borderlands.
-* **[Kingdom of Ytalia](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom-of-Ytalia)** — loyal Zani subjects and defenders of the Golden Pathway, founded by Cyrogelos the Loyal. Torn between the Cult of Zanis and the spreading Helluvian faith.
+* **[Kingdom of Ytalia](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom-of-Ytalia)** — loyal Zani subjects and defenders of the Golden Pathway, founded by [Cyrogelos the Loyal](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Cyrogelos). Torn between the Cult of Zanis and the spreading [Helluvian faith](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Helluvianism).
 * **[Werhenlanders](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Werhenlanders)** — the fractious duchies of Greater Werhen, former easternmost province of the Zani, who have resisted reunification since the Great Collapse.
 
 ## The Jarenamid & Baetepian South
 
-* **Jarenam's Heirs (Totrazi)** — the crumbling empire built by [Jarenam the Formidable Dragon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Jarenam-Invasion), now stabilized under a cunning new ruler but circled by vultures.
+* **Jarenam's Heirs (Totrazi)** — the crumbling empire built by [Jarenam the Formidable Dragon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Jarenam), now stabilized under a cunning new ruler but circled by vultures.
 * **[Sertemic Kingdom of Baetep](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom-of-Baetep)** — the silver-tongued House of Sertem, Zanicized Phanicians who seized Baetep amid the Jarenamid invasions.
 * **[Kingdom of Dune & Upper Baetep](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom-of-Dune)** — the *True Pharon* and his allies, who seek to restore rightful Djehid rule to the Baetepian people and cast out the false god Zanis.
 * **Phanician Kingdoms** — rival successor states carved from Jarenam's realm.
@@ -30,7 +30,7 @@ The two halves of the fractured [Zani Empire](https://github.com/dementive/Chron
 * **[Kingdom of Srrorum](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom-of-Srrorum)** — the [Silver Dwarves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver-Dwarf) of the [Green Valley](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Green-Valley), whose six warring nations dream of restoring the legendary realm of the True King.
 * **Jaraharum & Saptarum** — Silver Dwarven kingdoms of the north and the Saptan Valley.
 * **[Duggmannrum](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Duggmannrum)** — one of the six Green Valley kingdoms, seeking to restore the Second Kingdom of Srrørum.
-* **[Soventeir Ulus (Dragkhanic Zani)](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Soventeir-Ulus)** — the Empire of the Zanic Dragkhans, Helluvian horse-lords who claim the Zani legacy.
+* **[Soventeir Empire (Dragkhanic Zani)](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Soventeir-Empire)** — the Empire of the Zanic Dragkhans, Helluvian horse-lords who claim the Zani legacy.
 * **[Great Hobgoblin Horde](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Hobgoblin)** — the Zalthu Clan's confederation, forged by the warlord who united the Dragon's Pass, now uniting the Five Great Tribes.
 * **[The Borderlands & Marshlands](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Borderlands)** — native Morrigonian tribes resisting Nazani-backed Orcish colonies and Soventeir expansion.
 * **[Kingdoms of Rohenoa & Rohevia](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Rohenoa-and-Rohevia)** — chivalrous realms of knights and kings north of the Rohanoan Mountains, dominated by rival Bretagne and the Aralan-led kingdom.
@@ -46,7 +46,7 @@ The two halves of the fractured [Zani Empire](https://github.com/dementive/Chron
 
 * **The Snake Isles ([Ular-Pria](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Ular-Pria))** — the rebuilt cities of the Snakefolk after the Great Collapse devastated their empire.
 * **The Bloody Isles** — the Orcish homelands of Rendun and Remun, ruled by the Great Families of the Nurhanuoragias.
-* **[The Marenica Sea](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Marenica-Sea)** — the mercantile [Illorian](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Illorians) city-states, the Helluvian Shannah, and encroaching Werhenlanders.
+* **[The Marenica Sea](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Marenica-Sea)** — the mercantile [Illorian](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Illorians) city-states, the [Helluvian](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Helluvianism) Shannah, and encroaching Werhenlanders.
 * **[Sea Elves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Sea-Elf)** — the elusive masters of the North Inter Sea.
 * **[The Star Lords (Stellarics)](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Stellarics)** — republics around the Northstar Bay who worship the Visitors that fell from a star.
 

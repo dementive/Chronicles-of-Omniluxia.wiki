@@ -38,6 +38,14 @@ Experience the rich cultural traditions and practices of Omniluxia.
 
 Sail beyond the horizon to the Jade Island and the Mushroom Isles, home to the ten ancient races of the New World.
 
+### <a href="Important-Characters">Important Characters</a> 🧭
+
+Meet the gods, emperors, generals, prophets, rebels, and other named figures who shape Omniluxian history.
+
+### <a href="Sources">Sources</a> 🔎
+
+Browse the external references used to develop and cross-check the wiki, including the [Visual History of the Zani Empire](https://www.youtube.com/watch?v=IlOfHsAzH1U).
+
 ![Thumbnail](https://github.com/dementive/Chronicles-of-Omniluxia/raw/dev/assets/thumbnail.png)
 
 ---

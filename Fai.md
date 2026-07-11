@@ -8,6 +8,6 @@ Depending on the size and vitality of the creature, their transformation might o
 Due to the variety of woodland species affected, there are many different species of Fai, however some are rarer than others. Their magical origins also grant the most powerful Fai terrifying powers reserved only for those who dare trespass into the deepest parts of the Eldritch Forests.
 
 ### List of Fai Species
-* [Sauhir](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Sauhir)
-* [Zhon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zhon)
+* [Sauhir](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Fai)
+* [Zhon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Fai)
 * [Wendaghan](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wendaghan)

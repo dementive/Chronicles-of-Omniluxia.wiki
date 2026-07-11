@@ -10,3 +10,5 @@ The pantheon is a family of celestial deities, chief among them the fallen star 
 
 ### Origin
 It is believed that long ago strange Visitors arrived in a falling Star from the East that crashed into the Bay. The luminous gods that emerged from the waters taught the Stellarics their faith and built them cities and castles.
+
+One later historical account gives a more specific version of this origin: a comet fell into the waters of Northstar Bay, and the strange beings who survived the impact taught the local tribes their religion and ways. Whether these Visitors were gods, survivors, or something else remains part of the mystery at the heart of Stellaric belief.

@@ -1,6 +1,6 @@
 # Primordials
 The Primordials, also called the Old Gods, are divine beings that emerged following the decline of the [Kosmic Beings](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kosmic). Following the Creation of the World by the Kosmic beings, the Primordials emerged to shape Omniluxia in their image following the [Omnic Age](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Timeline), however by the current age most have either faded into myth or been in an eons-long slumber. 
-Instrumental in shaping the world for the age of the [Omniscients](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Omniscients), the best known Primordials such as the [Stone Father](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Stone-Father) and [Mother Earth](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Mother-Earth) were responsible for forming the continents and being the creators of races such as the [Elves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Forest-Elves) and [Dwarves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/The-Emergence).
+Instrumental in shaping the world for the age of the [Omniscients](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Omniscient), the best known Primordials such as the [Stone Father](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Stone-Father) and [Mother Earth](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Mother-Earth) were responsible for forming the continents and being the creators of races such as the [Elves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Forest-Elf) and [Dwarves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/The-Emergence).
 
 ### Biology
 The Primordials are eldritch beings whose physical forms are only limited to their realm. Often times they take the form of one of their subjects or creations. They are immortal and unending, only at risk of fading if they have been forgotten by the world much like their Kosmic ancestors.
@@ -38,6 +38,6 @@ The most powerful beings to exist in Omniluxia, the Primordials don't require or
 ### Notable Figures
 * Father Stone
 * Mother Earth
-* [Lord of Time](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wisheamu-Wachumagel)
+* [Lord of Time](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Luxterran-Calendar)
 * Lord of the Winds
 * Ocean Mother

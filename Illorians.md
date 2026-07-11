@@ -35,7 +35,7 @@ Arcanian League forms under the Shuthonians
 
 Zani Empire invades, First Intermarenican Wars
 
-Helluvianism founded
+[Helluvianism](Helluvianism) founded
 
 Great Intermarenican Revolt, beginning the Second Illorian Age of Cities
 

@@ -9,7 +9,7 @@ The most modern Luxterran Calendar is split into 12 months (Lizani : Imperial Za
 
 ### Months of the Year
 * Zanisolizan
-> The first month of the year and one of the two months introduced by Zanis the Great himself. It is said that by attaching his name onto the first month, would ensure himself immortality in the eyes of [Wisheamu Wachumagel](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wisheamu-Wachumagel).
+> The first month of the year and one of the two months introduced by Zanis the Great himself. It is said that by attaching his name onto the first month, would ensure himself immortality in the eyes of [Wisheamu Wachumagel](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Luxterran-Calendar).
 * Cyrolizan 
 > The second month of the year and the second month added by Zanis the Great. Knowing his journey across eternity would be tiring, Zanis honored his most loyal soldier, [Cyrogelos](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Cyrogelos), by etching his name into time itself, thus ensuring that he would never leave his general's side in his eternal march.
 * Rigianolizan
@@ -29,6 +29,6 @@ The most modern Luxterran Calendar is split into 12 months (Lizani : Imperial Za
 * Zawachionolizan
 > The tenth month of the year and the original eighth month. The "Red Month" signifies the final transitions of Autumn into hinter, as the once vibrant orange leaves turn red as they fall to the ground.
 * Lubesolizan
-> The eleventh month of the year and the original nineth month. The "Wolf Month" is dedicated to [Lupegen](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Lupegen), for whom Sumun and the Eagelians revered as one of the patron gods of the Eageli Kingdom.
+> The eleventh month of the year and the original nineth month. The "Wolf Month" is dedicated to [Lupegen](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zanisite), for whom Sumun and the Eagelians revered as one of the patron gods of the Eageli Kingdom.
 * Wichanolizan 
-> The twelfth month of the year and the original tenth month. The harsh winters of [Melodius'](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Melodius) month cease to end until her twisted humor is satiated during the sacrifices offered to her during her malevolent emergence on the Winter Solstice.
+> The twelfth month of the year and the original tenth month. The harsh winters of [Melodias'](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Melodias) month cease to end until her twisted humor is satiated during the sacrifices offered to her during her malevolent emergence on the Winter Solstice.

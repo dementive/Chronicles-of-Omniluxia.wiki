@@ -7,7 +7,7 @@ Having re-established their civilization after winning freedom from the [Razani]
 
 * A young mercantile republic thrives from its large cities and famous **Acropolis**, rivaled by a less opulent but more warlike neighbor.
 * The ancient cities of the **Aollans** are once again free, their great **Ioninna** perhaps the last bastion of true Illorian tradition.
-* The **Shannah** leads the **Helluvian** faith from his realm, hoping to turn religious power into political power and spread Helluvianism to the pagan lands beyond the sea.
+* The **Shannah** leads the **[Helluvian](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Helluvianism)** faith from his realm, hoping to turn religious power into political power and spread [Helluvianism](Helluvianism) to the pagan lands beyond the sea.
 * The final communities of **Old Believers** cling to the beliefs of their ancestors at the fringes of the Illorian world.
 
 Meanwhile, incoming **Werhenlander** kingdoms seek to expand by force, having driven the northern Pollians to near-extinction and now marching on the divided Ullydian states of Yr-Marrenica — the heartland of the Illorian peoples.

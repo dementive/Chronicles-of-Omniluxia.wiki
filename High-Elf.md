@@ -1,6 +1,6 @@
 # High Elves
 
-The **High Elves** came from a continent far apart from the rest of [Omniluxia](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Home), and appear to be distant relatives of the [Wood Elves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Aneic). For much of recorded history they have been a colonizing and slaving power, and their invasions have shaped the fate of [Arteon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Arteon), Eptelon, and the Melodian Continents.
+The **High Elves** came from a continent far apart from the rest of [Omniluxia](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Home), and appear to be distant relatives of the [Wood Elves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Aneic). For much of recorded history they have been a colonizing and slaving power, and their invasions have shaped the fate of [Arteon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Regions#arteon), [Eptelon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Regions#eptelon), and the Melodian Continents.
 
 ### Biology
 Elves live far longer than the human race, though at some point their bodies can no longer keep up and begin to fail, part by part, even as their minds remain fully intact until death.

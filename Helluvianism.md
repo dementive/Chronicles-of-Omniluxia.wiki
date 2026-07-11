@@ -11,7 +11,7 @@ The sole god of the faith is **Hellas** — the *"Creator of All Things That Can
 ### Saints and Champions
 * **O-Peliaz** — the humble hero of the Kainaxari faithful, champion of the people who defended and expanded Helluvian communities across Kainaxarthos.
 * **Balthazar** — a charismatic preacher from Werhen whose name endures in the **Balthazarian Knights**, a militant order defending the faith in the north.
-* **Uttarasmake the Great** — founder of the [Soventeir Ulus](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Soventeir-Ulus), revered as a saint-like figure for taming the savage Dragkhans and bringing them into the faith.
+* **Uttarasmake the Great** — founder of the [Soventeir Empire](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Soventeir-Empire), revered as a saint-like figure for taming the savage Dragkhans and bringing them into the faith.
 
 ### Spread and Conflict
 The persecuted faith has come to dominate parts of the [Razani Empire](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Razani-Empire), [Ytalia](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom-of-Ytalia), and the Marenica Sea, where the **Shannah** leads the faithful. Its spread — decried by the Zani as the **Helluvian Heresy** — has fractured the religious unity of the old empires.

@@ -1,6 +1,6 @@
 # Kingdom of Herue
 
-The **Kingdom of Herue** is a bastion of **Helluvianism** and humanity among the warring Norrfalian tribes, built upon the ruins of the [Drow](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Drow) kingdom of **Iolsim**.
+The **Kingdom of Herue** is a bastion of **[Helluvianism](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Helluvianism)** and humanity among the warring Norrfalian tribes, built upon the ruins of the [Drow](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Drow) kingdom of **Iolsim**.
 
 ### History
 Since King Herue's conquest of the capital, the kingdom has stood as the most prominent Norrfalian power, defending humanity against the hostile Drow who thirst to avenge those fallen during the **Svardenni**. For generations the **Walantidottir** dynasty ruled by primogeniture — until, in 987 LC, the old king broke tradition and named his scholarly youngest son as heir.

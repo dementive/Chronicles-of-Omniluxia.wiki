@@ -20,16 +20,16 @@ The southern continent of dwarves, dragkhans, and hobgoblins.
 * The **Borderlands & Marshlands** — lands of the native Morrigonian and Marshlander tribes.
 * The **Saptan Valley** — home of the Galmar Silver Dwarves.
 
-### [Arteon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Arteon)
+### [Arteon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Regions#arteon)
 The "Island of Eternal War," ravaged by centuries of High Elven invasion and native strife.
 
-### [Eptelon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Eptelon)
+### [Eptelon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Regions#eptelon)
 A beleaguered island near Arteon and the Austropetolian Archipelago, its tribes pushed into the interior by foreign colonists.
 
-### [Horteon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Horteon) & [Polaria](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Polaris)
+### [Horteon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Regions#horteon--polaria) & [Polaria](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Regions#horteon--polaria)
 The Melodian Continents — a "Land of Fire and Ice" of Horteonians, Eptelonians, native Gnomes, and the Atheusian High Elven slaver-empire. To the north, the arctic homeland of the [Gnomes](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gnome) (called Kemi / Wuskouu / [Waal](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Waal) / [Jaam](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Jaam)).
 
-### [Austropetolia](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Austropetolia)
+### [Austropetolia](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Austropetolian)
 The Austropetolian Archipelago — the Snake Isles of the [Ular-Pria](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Ular-Pria) Snakefolk, and the Bloody Isles of the Orcs.
 
 ### The Marenica Sea

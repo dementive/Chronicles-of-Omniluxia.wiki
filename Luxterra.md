@@ -28,7 +28,7 @@ Dragkhans Migrate Back
 
 Drow created
 
-Great Collapse, Goblintide, Helluvianism born
+Great Collapse, Goblintide, [Helluvianism](Helluvianism) born
 
 Zainudians born
 

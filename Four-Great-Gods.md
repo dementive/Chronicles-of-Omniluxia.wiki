@@ -1,6 +1,6 @@
 # Four Great Gods of Omniluxia
 
-The four [Omniscients](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Omniscient) [Wishtheon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wishtheon), [Wielkopan](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wielkopan), [Na'athran](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Naathran), and [Melodias](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Melodias) are considered the "Great Four Gods of Omniluxia" since they were the strongest beings remaining after most of the [Primordials](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Primordials) either faded or began their eternal slumber.
+The four [Omniscients](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Omniscient) [Wishtheon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wishtheon), [Wielkopan](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wielkopan), [Na'athran](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Naathran), and [Melodias](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Melodias) are considered the "Great Four Gods of Omniluxia" since they were the strongest beings remaining after most of the [Primordials](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Primordial) either faded or began their eternal slumber.
 
 
 ### The Emergence
