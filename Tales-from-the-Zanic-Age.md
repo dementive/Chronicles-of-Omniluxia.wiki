@@ -28,8 +28,8 @@ The account gives several snapshots of the fractured age:
 * The Stellarics trace their faith to strange beings that survived a comet's fall into Northstar Bay.
 * The fall of Srrørum allows the Great Families of Saptarum to rise among the Silver Dwarves.
 * The Azari dream of ending their tribute and rebuilding Etemenazari, destroyed by Zanis in the old imperial wars.
-* **Edis the Grim** and the defenders of Bad-Furgorin struggle to hold their mountain fortress against goblin tribes and Selkasian hordes.
-* The Seekers of the Way expand through central Morrigon, while Helluvian Shannahs call for war against heathens.
+* **Edis the Grim** and the defenders of Bad-Furqorin struggle to hold their mountain fortress against goblin tribes and Selkasian hordes.
+* The fanatical religious cult the Seekers of the Way expand through central Morrigon, while Helluvian Shannahs respond to the pressures of the Blood-Stained invasions by calling for religious war against the heathens.
 * **Jaoz the Bold** and **Bachin, Lord of Dui-Pattar** spread Zainudianism through revelation and conquest.
 * The Victory Goddess appears to the rulers of Myahudya, encouraging the Viktreic faithful toward further wars.
 * Reports from eastern Luxterra describe the Blood-Stained Drow enslaving thousands, though Zorgolis leaves open the possibility that these reports are rumor.
