@@ -1,15 +1,28 @@
 # Dragkhans
 
-The **Dragkhans** are one of the oldest races in all of Omniluxia.
+The **Dragkhans** are one of the oldest races in Omniluxia, descended from dragons and tied to the long history of the Dragon Mountains, the Zainddian Steppes, Morrigon, and the [Soventeir Empire](Soventeir-Empire).
+
+### Origins
+
+Around 18,000 BLC, Udanalankar, Last of the Dragons, received a vision of humanity's future dominion. He used his blood to create the modern Dragkhans on the Dragon Mountains and led them on a Grand Exodus to the Zainddian Steppes, where they would be protected from other races.
+
+This origin places Dragkhans between dragon ancestry and mortal politics. They are not simply humans with scales, but a people born from draconic blood and strategic withdrawal.
 
 ### Biology
-Dragkhans are said to have come from dragons, although modern Dragkhans much more resemble hominids. Despite the resemblance, every aspect of Dragkhanic culture is seen as cruel and violent, showing their draconic roots to be at least somewhat accurate.
+
+Modern Dragkhans resemble hominids more than dragons, but their culture is widely regarded as cruel and violent, preserving something of their draconic roots. Their lineage also connects them to older draconic and Old Dragkhan histories.
 
 ### Society
-The Dragkhanic clans of southern [Morrigon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Morrigon) rose to power under the **Soveneria** clan, who took advantage of the Second Marshlander Revolt to invade the Nazani province of Kainaxarthos. Under [Uttarasmake the Great](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Uttarasmake) — declared Qhagan in 868 LC — the Sovenerians embraced **[Helluvianism](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Helluvianism)** and the culture of the Geallian Kainaxari, morphing cruel dragkhanic traditions into Helluvian or Geallian ones and claiming to be the legitimate heirs of the [Zani Empire](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zani-Empire). Their realm, the **[Soventeir Empire](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Soventeir-Empire)**, remains one of the great powers of Morrigon.
+
+Dragkhanic clans of southern [Morrigon](Morrigon) rose to power under the **Soveneria** clan, which exploited Marshlander unrest to invade the Nazani province of Kainaxarthos. Under [Uttarasmake the Great](Uttarasmake), declared Qhan in 868 LC, the Sovenerians embraced [Helluvianism](Helluvianism) and Geallian Kainaxari culture.
+
+This transformation let the Sovenerians claim to be legitimate heirs of the [Zani Empire](Zani-Empire), despite their Dragkhanic origins. Their realm remains one of Morrigon's great powers.
 
 ### Cultures
+
 * Western Dragkhans
 * Eastern Dragkhans
-* Jarenamid Dragkhans (heirs of [Jarenam the Formidable](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Jarenam))
+* Jarenamid Dragkhans, heirs of [Jarenam the Formidable](Jarenam)
 * Old Dragkhans
+
+*See also: [Soventeir Empire](Soventeir-Empire), [Uttarasmake](Uttarasmake), [Dragon](Dragon), [Old Dragkhan](Old-Dragkhan), [Morrigon](Morrigon), and [Races](Races).*

@@ -1,6 +1,21 @@
 # Austropetolians (Naga)
 
-The **Austropetolians**, known among themselves as the **Naga**, are the half-serpent people of the Austropetolian Archipelago — what remains of the human slaves of the former [Ular-Pria](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Ular-Pria) Empire.
+The **Austropetolians**, known among themselves as the **Naga**, are the half-serpent people of the Austropetolian Archipelago. They descend from the human slaves of the former [Ular-Pria](Ular-Pria) Empire and occupy a difficult place between human and serpentine worlds.
 
-### Biology & Society
-Rejected by human society and seen as lessers in the serpentine nations, the Naga communities have developed to value martial ability above all, as they are often forced to protect their insular societies from those on both sides who would prey on them. Caught between the human and Snakefolk worlds, they belong fully to neither.
+### Origins
+
+The Austropetolian Isles were deeply affected by the [Great Collapse](Great-Collapse). The Incident of 670 LC brought tsunamis and hurricanes that submerged the Ular-Pria and Sea Elves, destroying much of the old serpentine order.
+
+The Naga preserve the legacy of that older world through mixed descent. They are not fully accepted by human societies, yet they are also treated as lesser by many serpentine peoples. Their identity is therefore built from survival after empire, slavery, and catastrophe.
+
+### Biology and Society
+
+As half-serpent people, the Naga are visibly tied to the Ular-Pria world while retaining human ancestry. Rejection from both parent civilizations has forced many communities to become insular and defensive.
+
+Martial ability is highly valued. This is not simply cultural pride: Naga communities often have to protect themselves from humans who distrust them and serpentine powers that look down on them.
+
+### Historical Role
+
+The Austropetolians are important because they preserve the human cost of the Ular-Pria Empire. Where the old empire is remembered for serpentine power, the Naga remember enslavement, mixed descent, and the struggle to survive after the old order drowned.
+
+*See also: [Ular-Pria](Ular‐Pria), [Sea Serpent](Sea-Serpent), [Sea Elf](Sea-Elf), [Great Collapse](Great-Collapse), [Human](Human), and [Races](Races).*

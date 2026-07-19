@@ -1,94 +1,80 @@
 # Zani Empire
 
-The Empire of the Zani, or the [Geallian](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Geallian) Empire (Zawalonnu Gealian : [Imperial Zanic](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Imperial-Zanic)), was one of the largest and most influential empires in the history of Omniluxia. The successor to the the regional [Eagelian Kingdom](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Eagelian-Kingdom) (Shanuzteu Eageli : [Eageli](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Eagelian-Kingdom)) founded by [Sumun the Great](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Sumun-the-Great), [Zanis the Great](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zanis) founded the empire after executing a coup against the last King, proclaiming himself Emperor of the Eagelians, and later Emperor of the Geallians.
+The **Empire of the Zani**, also called the [Geallian](Geallian) Empire or **Zawalonnu Gealian** in [Imperial Zanic](Imperial-Zanic), was one of the largest and most influential empires in Omniluxian history. It succeeded the regional [Eagelian Kingdom](Eagelian-Kingdom) founded by [Sumun the Great](Sumun-the-Great).
 
-A primarily human realm, the Empire stretched from [Rohevia](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Rohenoa-and-Rohevia) to [Western Werhen](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Werhenlanders), ruling over between 24 million to 32 million souls including [Dwarves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Copper-Dwarf), [Elves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Forest-Elf), and [Dragkhans](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Dragkhan). It later split into the western [Nazani Empire](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Nazani-Empire) and eastern [Razani Empire](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Razani-Empire).
+[Zanis the Great](Zanis) founded the empire after executing a coup against the last Eagelian king, proclaiming himself King of the Eagelians, then Emperor of the Eagelians, and finally Emperor of the Geallians.
 
-## A Visual History of the Late Empire
+At its height, the Zani Empire stretched from [Rohevia](Rohenoa-and-Rohevia) to western [Werhen](Werhenlanders), ruling between 24 and 32 million people. Its subjects included humans, [Dwarves](Races), [Elves](Races), [Dragkhans](Dragkhan), and many other peoples. After the Great Split of 690 LC, it divided into the western [Nazani Empire](Nazani-Empire) and eastern [Razani Empire](Razani-Empire).
 
-The [Visual History of the Zani Empire, 619–1001 LC](https://www.youtube.com/watch?v=IlOfHsAzH1U) provides a map-based overview of the empire's final centuries and its successor states. It begins with the end of the Pax Zanica: the Zani campaigns in Srrørum, the sack of Saptabi, and the defeat at Hlivikkabi in 619–621 LC. The empire then turns north during the Great Northern War, capturing the capitals of the United Northern Empire before the siege of Petramonis and the Incident in 670 LC.
+## Founding
 
-The Incident separates the western and eastern imperial cores and triggers a succession crisis. From 671 to 690 LC, competing emperors, local revolts, goblin and Dragkhan invasions, and the restoration campaigns of O-Punnzen reshape the realm. O-Punnzen's death and the purge of the Imperial Council allow Rozunse to establish the Razani line in the east, while Obsrubtu's marriage into the imperial family supports the Nazani line in the west. The Zani Empire is formally divided into the two successor empires in 690 LC.
+After Sumun's death, the Eagelian Kingdom declined under the Four Bad Kings. By the reign of Dbunnpun the Fat, the nobility and citizenry had lost patience. The kingdom survived mainly because its citizen-soldiers remained among the best-trained and most experienced soldiers in Eagelia.
 
-After the split, the video is best read with the detailed [Timeline](Timeline): the successor states lose and regain territory unevenly, while Zainudianism, Helluvianism, the Zarakens, and the Soventeir Empire become major forces. This period ends in the unstable world of the late tenth and early eleventh centuries, when the legacy of Zanis is claimed by several rival powers.
+Around 41 LC, records begin to mention the return of Zanis Zani. He used noble status and influence to become Marshal of the Royal Army, where he gained allies, won the loyalty of soldiers, and built experience fighting other Geallian tribes.
 
-*Source note: the video is unlisted and has no captions. Map labels and dates are therefore cross-referenced against the written timeline; see [Sources](Sources) for the source record and scope.*
+By 44 LC, Zanis had enough support in the court and army to move against Dbunnpun. The king's apathy made loyalists easy to sway. When the plot was discovered, Dbunnpun had no allies strong enough to resist, and Zanis executed him and declared himself King of the Eagelians.
 
-### The Founding of the Empire
-Following the death of Sumun the Great, the Eagelian Kingdom had fallen into a slow decline as the Four Bad Kings took their turns on the throne. Either too weak or too tyrannical to rule, by the fourth King, the incompetent Dbunnpun the Fat, most of the citizenry and the nobility had had enough. The Kingdom was only being held together by the strong martial tradition of its citizen-soldiers, who were probably the best-trained and most experienced soldiers in Eagelia. 
+## Early Expansion
 
-At around 41 LC there begin to appear records of the return of Zanis Zani, the future emperor of the Geallians, who used his noble status and influence to get himself appointed as Marshal of the Royal Army, where he would make allies, gain the loyalty of his men, and gain experience fighting other Geallian tribes. By 44 LC Zanis had enough allies in the court and among the citizenry to commence a plot against the King, whose apathy towards his position made it much easier to sway possible loyalist to Zanis' cause. By the time the King was alerted of the plot he no longer had any allies powerful enough to oppose Zanis, who swiftly executed the tyrant king and declared himself King of the Eagelians.
+The Eagelian Kingdom was one member of the Geallian League, a loose alliance meant to defend against outside invaders. [Gevanni](Gevanni) was one of Eagelia's few allies, securing city autonomy within the growing realm.
 
-### Early Expansions and the Death of Zanis
-The Eagelian Kingdom at the time was one of many tribes and Kingdoms that were a part of the Geallian League, a loose alliance meant to defend against outside invaders. Notably, the city-state of [Gevanni](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gevanni) was one of the Kingdom's few allies, securing their city autonomy in the growing Kingdom's realm. Using his Kingdom's superior military strength to his advantage as well as utilizing his spies and diplomats well, Zanis was able to either conquer or vassalize the majority of the Eagelian states along the Zonn River and Northern Marenican Coast by 46 LC.
+Zanis used military strength, spies, and diplomacy to conquer or vassalize most Eagelian states along the Zonn River and northern Marenican coast by 46 LC. With much of the League distracted by wars against Ytalians, Intermarenicans, and Baetepians, the Eagelians subdued the Gunstris, Verne, Uzurne, Opunnen, and Zonstrise.
 
-With much of the league distracted with wars against the Ytalians, Intermarenicans, or Baetepians, the Eagelians managed to subdue the various Geallian peoples including the Gunstris, Verne, Uzurne, Opunnen, and Zonstrise under their banner. Knowing that difficulty of making his new subjects accept a foreign ruler, Dbunnpun was partially unpopular since he was an Uzurne after all, Zanis set up colonies of loyal Eagelians into newly conquered territory to pacify the local population, a trend that will continue as he continues his conquests outside of Eagelia.
-Having conquered most of Eagelia and Northern Ytalia by 49 LC, Zanis turned his attention to the Ytalians to his south that had begun raiding his territory.
+Zanis understood that foreign rule would be difficult for conquered peoples to accept. He began settling loyal Eagelian colonies in newly conquered territory, a policy that continued as the empire expanded beyond Eagelia.
 
-### War of the Three Emperors
+## Imperial Phases
 
-### Pax Zanica
-Magonis founds the first magic guild
+The wiki's current source material preserves several major but unevenly documented imperial phases:
 
-### Crisis of the 6th Century
+* **War of the Three Emperors** - an imperial conflict awaiting fuller article treatment.
+* **Pax Zanica** - the long imperial order in which Zanic law, roads, legions, and culture spread across Luxterra and Morrigon. [Magonis the Wise](Magonis-the-Wise) founded the first magic guild during this period.
+* **Crisis of the 6th Century** - a period of instability before the Great Northern War.
+* **Great Northern War and the Incident** - the Zani defeated the [Northern Empire](Northern-Empire) militarily, but [Theolosius](Theolosius) opened [Melodias](Melodias)'s [Divine Well](Divine-Wells), causing [The Incident](Great-Collapse).
+* **Great Division** - the post-Incident split that produced the Nazani and Razani empires.
 
+## The Great Division
 
-### The Great Northern War and the Incident
-### The Great Division
+The Incident killed Emperor Zzunnon and his appointed heir, starting the Crisis of the 7th Century. O-Dzunn of the Razani branch was declared emperor in Durobaeste, while O-Bunn of the Nazani branch later declared himself emperor in Bharamuntacho Zani.
 
-### Contributions and Impact
+In 690 LC, the empire formally divided. Rozunse established the [Razani](Razani-Empire) line in the east after purging the Imperial Council, while Obsrubtu's marriage into the Nazani line supported the western [Nazani](Nazani-Empire) claim. From this point, the Zani legacy became a contested inheritance rather than a single state.
 
-The Empire of the Zani was named after Zanis the great of the Eagelian kingdom, who united the Geallians with his loyal soldier Cyrogelos of the Ytalians to march west.
+## Legions
 
-Over time the Geallians adopted a more Pan-Geallian identity, which can be turned into the Zanic culture if you reunite the Zani Empire
+The surviving legion list preserves the fate or later affiliation of many imperial formations:
 
-### LEGIONS
+* **Legio I Wishtheon's Marchers** - lost to Vetalians.
+* **Legio II Zanis** - Razani.
+* **Legio III Baetepis** - Razani.
+* **Legio IV Ytalia** - Ytalia.
+* **Legio V Bhaxia** - lost to [Jarenam](Jarenam).
+* **Legio VI Dragkhan Slayer** - lost to ancient Dragkhans.
+* **Legio VII Weagalia** - Nazani.
+* **Legio VIII Wolf Slayer** - Nazani, stationed in the Borderlands.
+* **Legio IX Orc Slayer** - lost.
+* **Legio X Conquerer** - Nazani.
+* **Legio XI Etaredica** - lost.
+* **Legio XII Thunderbolt** - Razani.
+* **Legio XIII Gate Protectors** - Razani.
+* **Legio XIV Osezu** - Razani.
+* **Legio XV Intermarenica** - later status unclear in current sources.
+* **Legio XVI Werhenland** - lost.
+* **Legio XVII Ran's Sons** - Upper Baetep.
+* **Legio XVIII Karksm** - Razani.
+* **Legio XIX Swamp Marchers** - later status unclear in current sources.
+* **Legio XX Kaxia** - later status unclear in current sources.
+* **Legio XXI Rohenevia** - later status unclear in current sources.
+* **Legio XXII Vetalia** - later status unclear in current sources.
 
-LEGIO I WISHTHEON'S MARCHERS lost to vetalians
+## Legacy
 
-LEGIO II ZANIS  razani
+The Zani Empire gave the Geallians a pan-Geallian identity that later rulers could reshape into Zanic culture. Its calendar reforms, legionary model, imperial cult, roads, military colonies, and administrative titles persisted even after the empire broke.
 
-LEGIO III BAETEPIS razani
+The empire's legacy is claimed by several rival powers: the [Nazani Empire](Nazani-Empire), the [Razani Empire](Razani-Empire), [Ytalia](Kingdom-of-Ytalia), the [Soventeir Empire](Soventeir-Empire), and the [Zanisite](Zanisite) cult that worships Zanis himself.
 
-LEGIO IV YTALIA ytalia
+## Visual History
 
-LEGIO V BHAXIA lost to jarenam
+The [Visual History of the Zani Empire, 619-1001 LC](https://www.youtube.com/watch?v=IlOfHsAzH1U) provides a map-based overview of the empire's final centuries and successor states. It begins with the end of the Pax Zanica: the Zani campaigns in [Srrorum](Kingdom-of-Srrorum), the sack of Saptabi, and the defeat at Hlivikkabi in 619-621 LC.
 
-LEGIO VI DRAGKHAN SLAYER lost to ancient dragkhans
+The video then follows the Great Northern War, the Incident, the Razani-Nazani split, and the unstable successor world of the late tenth and early eleventh centuries. Because the video is unlisted and has no captions, map labels and dates should be cross-referenced against the written [Timeline](Timeline) and [Sources](Sources).
 
-LEGIO VII WEAGALIA nazani
-
-LEGIO VIII WOLF SLAYER nazani (stationed in borderlands)
-
-LEGIO IX ORC SLAYER lost
-
-LEGIO X CONQUERER nazani
-
-LEGIO XI ETAREDICA lost
-
-LEGIO XII THUNDERBOLT razani
-
-LEGIO XIII GATE PROTECTORS razani
-
-LEGIO XIV OSEZU razani
-
-LEGIO XV INTERMARENICA
-
-LEGIO XVI WERHENLAND lost
-
-LEGIO XVII RAN'S SONS upper baetep
-
-LEGIO XVIII KARKSM razani
-
-LEGIO XIX SWAMP MARCHERS
-
-LEGIO XX KAXIA
-
-LEGIO XXI ROHENEVIA
-
-LEGIO XXII VETALIA
-
-### The Western Successor — Nazani (1000 LC)
-Following the [Great Split of 690 LC](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Timeline), the *Western Empire of the Zani* passed to the **House of Nazani**, sons of Geallian invaders and the native peoples of Weagelia, known to their people as the **Emperors of the West**. Three centuries of relatively stable rule have made them more than a mere cadet branch of the Zani Family.
-
-Their growth came with losses — the Borderlands (697 LC), Kainaxarthos to the Soventeir (795 LC), and finally the Marshlands. In response the cautious emperor turned inward, developing cities and farmland and filling his ranks, then expanded influence by subtler means: secretly funding the Orcish colonies that destabilize the Borderlander and Celtican tribes. With few rivals able to match their strength and only scattered heretical Helluvian communities troubling them, the Nazani are poised to become one of the **Great Powers** of Omniluxia.
+*See also: [Zanis](Zanis), [Eagelian Kingdom](Eagelian-Kingdom), [Nazani Empire](Nazani-Empire), [Razani Empire](Razani-Empire), [Great Collapse](Great-Collapse), and [Timeline](Timeline).*

@@ -1,9 +1,21 @@
 # Polaric
 
-The **Polaric** faith is the harsh pantheon of the **Polarians** and **Northlanders** who settled the arctic lands of Polaria, reflecting the brutal realities of survival in the far north.
+The **Polaric** faith is the harsh pantheon of the **Polarians** and **Northlanders** who settled the arctic lands of Polaria. It reflects the brutal realities of survival in the far north and the post-Collapse history of peoples driven toward the ice.
 
 ### Mayen the Bear God
-Chief among the Polaric gods is **Mayen**, the mighty **Bear God** — a bloodthirsty deity who reflects the harsh reality of life in Polaria. He demands one thing above all from his followers: **sacrifice**. Not of the weak, the sick, or the dying, but of the strong and valued, in offerings that test the true devotion of the faithful.
+
+Chief among the Polaric gods is **Mayen**, the mighty **Bear God**. Mayen is bloodthirsty, but his cruelty reflects the logic of Polaria: survival requires strength, endurance, and willingness to surrender what is valued.
+
+Mayen demands sacrifice not of the weak, the sick, or the dying, but of the strong and beloved. To the faithful, such offerings prove true devotion precisely because they cost the community something it cannot easily replace.
 
 ### The Faithful
-The Polaric faith belongs to the descendants of the fallen **Northern Empire** — now divided into squabbling clans such as the **Bear Hunters** — who displaced the native [Gnomes](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gnome) from the fertile southern plains of Polaria.
+
+The Polaric faith belongs to the descendants of the fallen [Northern Empire](Northern-Empire), now divided into squabbling clans such as the **Bear Hunters**. These peoples displaced native [Gnomes](Gnome) from the fertile southern plains of Polaria.
+
+Their religion therefore carries both exile and conquest. It is the faith of survivors of imperial collapse who remade themselves as northern clans, and of settlers who learned to read divine truth through cold, hunger, and violence.
+
+### Legacy
+
+Polaric belief keeps the memory of the Northern Empire alive in altered form. Where the old empire is remembered for capitals, archmages, and Petramonis, the Polaric faithful remember the hard gods of the land that received its survivors.
+
+*See also: [Northern Empire](Northern-Empire), [Gnome](Gnome), [Great Collapse](Great-Collapse), [Theolosius](Theolosius), and [Religions](Religions).*

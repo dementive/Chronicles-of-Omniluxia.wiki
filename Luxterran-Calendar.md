@@ -1,34 +1,32 @@
 # Luxterran Calendar
 
-> "Time is the true King of my realm, for everyone from the humble farmer to the most opulent nobleman relies on Wisheamu Wachumagel from when they wake to when they lay to rest." - Sumun the Great, First King of the Eagelians
+> "Time is the true King of my realm, for everyone from the humble farmer to the most opulent nobleman relies on Wisheamu Wachumagel from when they wake to when they lay to rest." - [Sumun the Great](Sumun-the-Great), First King of the Eagelians
 
-Sumun's Calendar, better known as the Luxterran Calendar is the standard calendar used across [Luxterra](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Luxterra) and [Morrigon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Morrigon), as well as used in the game itself. Introduced by [Sumun the Great of the Eagelians](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Sumun), the calendar was firmly established and codified during his thirty-three-year reign. Following his death and the subsequent rise of the [Zani Empire](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zani-Empire), the calendar was edited to include two more months by [Zanis the Great](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zanis) himself, and spread across both continents as well as to major trading partners of the Empire, largely adopted for its accuracy. 
+**Sumun's Calendar**, better known as the **Luxterran Calendar**, is the standard calendar used across [Luxterra](Luxterra), [Morrigon](Morrigon), and the game itself. It was introduced by [Sumun the Great](Sumun-the-Great) of the Eagelians and codified during his thirty-three-year reign.
 
-### Format
-The most modern Luxterran Calendar is split into 12 months (Lizani : Imperial Zani) that fit into one year (Wistem : Imperial Zani). Each month has around 23 to 31 days depending on whether it is a leap year or not.
+After Sumun's death and the later rise of the [Zani Empire](Zani-Empire), [Zanis the Great](Zanis) edited the calendar by adding two months. Imperial expansion spread the system across both continents and to major trading partners, who adopted it largely for its accuracy.
 
-### Months of the Year
-* Zanisolizan
-> The first month of the year and one of the two months introduced by Zanis the Great himself. It is said that by attaching his name onto the first month, would ensure himself immortality in the eyes of [Wisheamu Wachumagel](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Luxterran-Calendar).
-* Cyrolizan 
-> The second month of the year and the second month added by Zanis the Great. Knowing his journey across eternity would be tiring, Zanis honored his most loyal soldier, [Cyrogelos](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Cyrogelos), by etching his name into time itself, thus ensuring that he would never leave his general's side in his eternal march.
-* Rigianolizan
-> The third month of the year and the original first month. This month was named after the great [Wielkopan](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wielkopan), who's celebration and birth lands on the Spring Equinox.
-* Denolizan
-> The fourth month of the year and the original second month. Denolizan was named accordingly by Sumun the Great as "Second Month".
-* Darenolizan
-> The fifth month of the year and the original third month. Darenolizan was named accordingly by Sumun the Great as "Third Month".
-* Wisholizan
-> The sixth month of the year and the original fourth month. Honoring [Wishtheon's](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wishtheon) emergence, a proper celebration of his birthday on the Summer Solstice is said to grant the Geallians a bountiful harvest for the following year.
-* Wanchionolizan
-> The seventh month of the year and the original fifth month. The "Yellow Month" as Sumun called it was said to be named after the long sunny days of Summer.
-* Shawanchionolizan
-> The eighth month of the year and the original sixth month. The "Orange Month" which Sumun described signified the beginning of Autumn, and where the leaves of the trees began to turn a radiant orange.
-* Eaganolizan
-> The ninth month of the year and the original seventh month. [Na'athan's](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Naathran) ceremony is a crucial step to take to ensure a family's survival through the winter. With the proper offerings on his birthday during the Autumn Equinox, families can expect to pass through the winter safe and well-fed.
-* Zawachionolizan
-> The tenth month of the year and the original eighth month. The "Red Month" signifies the final transitions of Autumn into hinter, as the once vibrant orange leaves turn red as they fall to the ground.
-* Lubesolizan
-> The eleventh month of the year and the original nineth month. The "Wolf Month" is dedicated to [Lupegen](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zanisite), for whom Sumun and the Eagelians revered as one of the patron gods of the Eageli Kingdom.
-* Wichanolizan 
-> The twelfth month of the year and the original tenth month. The harsh winters of [Melodias'](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Melodias) month cease to end until her twisted humor is satiated during the sacrifices offered to her during her malevolent emergence on the Winter Solstice.
+## Format
+
+The modern Luxterran Calendar is divided into twelve months, called **Lizani** in Imperial Zani, which together form one year, or **Wistem**. Each month has roughly 23 to 31 days depending on whether it is a leap year.
+
+## Months of the Year
+
+* **Zanisolizan** - the first month and one of two months introduced by Zanis. By attaching his name to the year's beginning, Zanis sought immortality in the eyes of **Wisheamu Wachumagel**.
+* **Cyrolizan** - the second month and the other month added by Zanis. It honors [Cyrogelos](Cyrogelos), his most loyal soldier, ensuring that Cyrogelos would accompany him in his eternal march.
+* **Rigianolizan** - the third month and the original first month. It was named for [Wielkopan](Wielkopan), whose celebration and birth fall on the Spring Equinox.
+* **Denolizan** - the fourth month and Sumun's original second month.
+* **Darenolizan** - the fifth month and Sumun's original third month.
+* **Wisholizan** - the sixth month and Sumun's original fourth month. It honors [Wishtheon](Wishtheon), whose emergence on the Summer Solstice is associated with a bountiful Geallian harvest.
+* **Wanchionolizan** - the seventh month and Sumun's original fifth month, the "Yellow Month" of long sunny summer days.
+* **Shawanchionolizan** - the eighth month and Sumun's original sixth month, the "Orange Month" marking the beginning of autumn.
+* **Eaganolizan** - the ninth month and Sumun's original seventh month. [Naathran](Naathran)'s ceremony during the Autumn Equinox helps families survive the winter.
+* **Zawachionolizan** - the tenth month and Sumun's original eighth month, the "Red Month" of late autumn.
+* **Lubesolizan** - the eleventh month and Sumun's original ninth month, the "Wolf Month," dedicated to Lupegen, a patron god of the Eageli Kingdom.
+* **Wichanolizan** - the twelfth month and Sumun's original tenth month. It belongs to [Melodias](Melodias), whose malevolent emergence on the Winter Solstice is met with sacrifice.
+
+## Political Meaning
+
+The calendar is more than a way to track time. Sumun used it to organize royal authority, agricultural rhythm, and sacred observance. Zanis later used it to insert himself and Cyrogelos into the structure of time itself, turning an Eagelian invention into an imperial monument.
+
+*See also: [Sumun the Great](Sumun-the-Great), [Zanis](Zanis), [Cyrogelos](Cyrogelos), [Zani Empire](Zani-Empire), and [Timeline](Timeline).*

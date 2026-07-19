@@ -1,9 +1,21 @@
 # Sea Elves
 
-Isolated from most of Omniluxia, the **Sea Elves** are descendants of [High Elves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/High-Elf) who shipwrecked onto the **Central Omniluxian Isles**. They are the undisputed masters of the eastern waters, and stories of their blue-skinned mariners are dismissed as old wives' tales by many mainlanders — though the Ioni-sir, Dori-sir, and Coriti-sir Elves are no myth.
+The **Sea Elves** are descendants of [High Elves](High-Elf) who shipwrecked onto the Central Omniluxian Isles. Isolated from most of Omniluxia, they became masters of the eastern waters and are often dismissed by mainlanders as old sailors' tales.
+
+### Origins and Pact
+
+Sea Elven tradition says they traded their long lives to breathe life into the barren islands they inhabited. [Naathran](Naathran) brought saplings from the World's Lungs Forest and planted them on **Anror Ta-Oswir**, granting the islands life in exchange for shortened elven lifespans.
+
+The Ioni-sir, Dori-sir, and Coriti-sir Elves are therefore not myth, but living branches of a maritime elven world.
 
 ### Biology
-The Sea Elves traded their long lives to breathe life into the barren islands they now inhabit, through a pact with **[Na'athran](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Naathran)**, who brought saplings from the World's Lungs Forest and planted them on the island of **Anror Ta-Oswir**. With shorter lifespans than their cousins, they nonetheless produced great cities and philosophers.
+
+Sea Elves are blue-skinned mariners with shorter lifespans than many elven cousins. Their sacrifice gave them fertile islands, cities, and philosophers rather than the near-immortal continuity of other elves.
 
 ### Society
-Their civilization was scattered by the [Great Collapse](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Great-Collapse), leaving only scant embers across the Isles. The masters of the waters keep their affairs separate from the rest of the world; contact with the mainland happens only by their design, never by chance, for their ships are simply too fast to overtake.
+
+Sea Elven civilization was scattered by the [Great Collapse](Great-Collapse), when tsunamis and hurricanes submerged many Ular-Pria and Sea Elven lands. Only embers of the old civilization survived across the Isles.
+
+The masters of the waters keep their affairs separate from the mainland. Contact happens by their design, never by chance, because their ships are too fast to overtake and their island knowledge gives them command of the sea.
+
+*See also: [Naathran](Naathran), [High Elf](High-Elf), [Ular-Pria](Ular‐Pria), [Great Collapse](Great-Collapse), [Marenica Sea](Marenica-Sea), and [Races](Races).*

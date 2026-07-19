@@ -1,10 +1,19 @@
 # Silver Caves
-The Silver Caves, found near the city of Srrøvikkabi in the [Green Valley](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Green-Valley), are an important economic, cultural, and religious site for the [Silver Dwarves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver-Dwarf).
 
-### Economic
-The Silver Caves are a major source of both Silver and Platinum. Their reserves are seen as nearly unlimited as nobody knows how deep the caves can go.
+The **Silver Caves**, found near the city of Srrovikkabi in the [Green Valley](Green-Valley), are an important economic, cultural, and religious site for the [Silver Dwarves](Silver-Dwarf).
 
-### Religio-Cultural
-In the [Srrøhebrikk](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Srrohebrikk) religion the Silver Caves are seen as sacred due to their role in the "[Tö Komakkti](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/The-Emergence)" myth. It is said that [Htgarth](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Htgarth) and [Ferja](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Ferja) emerged from these caves during the [Mythic Age](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Timeline), and became the Silver Stones when they were laid to rest in them. For this reason, Silver Dwarven heroes are laid to rest in the caves alongside them.
+### Economic Importance
 
-The Silver Caves themselves are a large pilgrimage site for followers of the Srrøhebrikk variation of Hebric, with the bravest and most pious venturing deep into the Caves to catch a glimpse of the Silver Stones.
+The Silver Caves are a major source of both silver and platinum. Their reserves are regarded as nearly unlimited because no one knows how deep the caves reach. This wealth helps explain the enduring importance of Srrovikkabi and the surrounding Green Valley kingdoms.
+
+### Religious and Cultural Importance
+
+In the [Srrohebrikk](Srrohebrikk) religion, the Silver Caves are sacred because of their role in the [Emergence](The-Emergence) myth. [Htgarth](Htgarth) and [Ferja](Ferja) are said to have emerged from these caves during the [Mythic Age](Timeline), and after death became the **Silver Stones** when laid to rest within them.
+
+For this reason, Silver Dwarven heroes are also laid to rest in the caves. Burial there places them symbolically beside the divine founders of the Silver Dwarven people.
+
+### Pilgrimage
+
+The Silver Caves are a major pilgrimage site for followers of the Srrohebrikk variation of Hebric. The bravest and most pious venture deep into the caves hoping to glimpse the Silver Stones.
+
+*See also: [Silver Dwarf](Silver-Dwarf), [Srrohebrikk](Srrohebrikk), [Green Valley](Green-Valley), [Htgarth](Htgarth), [Ferja](Ferja), and [The Emergence](The-Emergence).*

@@ -1,90 +1,76 @@
 # Silver Dwarves
-Originating from the [Green Valley](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Green-Valley), the Silver Dwarves are the oldest of the three groups. According to their written and oral tradition, their race was birthed from the demi-gods [Htgarth](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Htgarth) and [Ferja](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Ferja), emerged from the sacred [Silver Caves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver-Caves) during the [Mythic Age](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Timeline#mythic-age) as told in the "[Tö Komakkti](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/The-Emergence)" ([Srrøskku](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/srroskku)). However, civilized chroniclers believe them to be one of the descendants of ancient Dwarves who lived deep below the surface of Omniluxia.
 
-### Biology
-Due to their reclusive nature and isolated history, the Silver Dwarf is known to turn heads when traveling abroad. The bluish tint to their skin is a result of the higher levels of Silver found in their body, levels potentially fatal to any other race. 
-They are naturally very healthy, and on average live slightly longer than [humans](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Human) while also being slightly less fertile due to the build-up of Silver in the body over their longer lifespan. They are physically very strong, much like their [Gold](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gold-Dwarf) and [Copper](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Copper-Dwarf) dwarven cousins.
-They are also known for their long hair and short stature. Silver Dwarven men love sporting long beards and moustaches, while women often braid their long hair.
+The **Silver Dwarves** are the oldest of the three major dwarven branches and originate in the [Green Valley](Green-Valley). In their written and oral tradition, they descend from the demi-gods [Htgarth](Htgarth) and [Ferja](Ferja), who emerged from the sacred [Silver Caves](Silver-Caves) during [The Emergence](The-Emergence).
 
-### Society
-Silver Dwarven society is characterized by their isolationism and traditionalism. Their isolation means that they have little to no contact with foreign races, with the exemption of the Galmar, and marriage or affairs with foreigners is considered taboo. However, their centuries of isolation have allowed them to retain many traditions and ideas that other dwarven races forsook centuries ago, but also reinforce their suspicion of outsiders. The harsh terrain of their homeland, isolation from outsiders, and reverence of their sacred pair has made family ties one of their strongest values, as well as justifying concepts such as "Litt un Dunn". This dualistic idea that "Lights" cannot exist without "Darks" have made the Silver Dwarves very traditional in gender values, who believe that men and women occupy different spheres in daily life that must coexist to bring balance.
+Civilized chroniclers sometimes interpret them instead as descendants of ancient Dwarves who once lived deep beneath Omniluxia, but Silver Dwarven identity is inseparable from the sacred pair, the Silver Caves, and the claim that Htgarth and Ferja were the true successors of the [Stone Father](Stone-Father).
 
-The majority of Silver Dwarves follow their [version](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Srrohebrikk) of the Hebric religion, and venerate their ancestors. In particular, they venerate the demi-god pair Htgarth and Ferja as the true successors of the [Stone Father](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Stone-Father), and the greatest honor a Silver Dwarf can hope to receive is to be buried in the sacred Silver Caves alongside them, believing they will become one with the Stone Father.
+## Biology
 
-The political world of the Silver Dwarves is also tied heavily to their traditions and ancestor worship. Political leaders often try to emulate and tie themselves to famous Silver Dwarven figures in order to gain legitimacy amongst their followers. In a similar fashion, Kingdoms often try and restore or tie themselves to glorious Kingdoms from the past in order to claim legitimacy amongst their subjects. This is best showcased by the Second and Third Kingdoms of [Srrørum](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom-of-Srrorum). Additionally, due to the oral traditions' emphasis on Hthgart's grand building projects, rulers often sponsor grand works of architecture and infrastructure to show off their power and prestige. This practice culminates in the idea of the "Sørrborrs", translated to either "Great Cities" or "World Cities", of the Silver Dwarven world. The grandest and most prestigious cities are granted the suffix of "borr", while major urban centers granted the suffix of "bi", with small hamlets and villages relegated to the suffix "ath".
+Silver Dwarves often draw attention when traveling abroad. Their skin has a bluish tint caused by high levels of silver in the body, concentrations that could be fatal to many other races.
 
-While not as ornate or skilled as their Gold Dwarven cousins, Silver Dwarven smiths are very innovative when it comes to weapons and armor. This curious trait is due to the role of armor in Silver Dwarven society as markers of status and nobility, with the highest quality and most ornate pieces being available only to Kings and nobles. The Galmar even fashion what they call "Börrnsenn" or "Bone Iron" by using the bones of their enemies to forge armor and weapons worn by elite warriors such as the [Forrj Guard](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver-Dwarf), a practice believed to be connected to the stories of the mythical "[Forrj](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver-Dwarf)".
+They are naturally healthy and live slightly longer than [Humans](Human) on average, though they are somewhat less fertile because silver accumulates over their longer lives. Like their [Gold](Gold-Dwarf) and [Copper](Copper-Dwarf) cousins, they are physically strong, short, and resilient.
 
-Overall, the Silver Dwarves are a hardy people whose bravery is only matched by their cunning and typical dwarven hot-headedness. Once accepting of an outsider, they are very friendly, and often treat friends as members of their family. While they may be superstitious and slightly backwards, their adaptation and innovativeness are astounding, seen with the Galmar who have become excellent traders in the north of [Morrigon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Morrigon).
+Silver Dwarven men commonly wear long beards and moustaches, while women often braid their long hair.
 
-### History
-* 23 Million BLC
-> The Stone Father creates the Three Dwarven Pairs, Htgarth and Ferja emerge from the Silver Caves and establish the semi-mythical Kingdom of Srrørum; Golden Age of the Dwarves
-* 18 Million BLC
-> Htgarth and Ferja die, and the Kingdom of Srrørum collapses into numerous smaller states; Elven settlers kick the Silver Dwarves out of the Gørrskkóen Forest (Now the Western Lungs Forest)
-* 65,000 BLC
-> Hobgoblins exterminate or expel remaining Silver Dwarves from the Dragon's Pass
-* 500 BLC
-> Galmar Silver Dwarves arrive in the Saptan Valley and found Saptabi
-* 550 LC
-> Saptan Golden Age, largest extent of its territory and decent relations with the Zani Empire
-* 602 LC
-> Hefdarr Duggmöggen ascends to the throne of the principality of Duggmannri; The Unification Wars of the Anvindr Silver Dwarves begins
-* 605 LC
-> Migration of Dolin Silver Dwarves to the Inner Dragon's Pass; founding of the city of Jarahabi
-* 607 LC
-> Signing of the Treaty of the Two Friends
-* 610 LC
-> Hefdarr “tö Tögg” declares the Second Kingdom of Srrørum
-* 614 LC
-> Construction of Gerrbaen begins
-* 615 LC
-> The first floors of Veddtunn are built in Veddabi
-* 618 LC
-> Zani expedition to Srrørum march from Rohevian Province; Zani Governor of Wegalia demands tribute from Saptarum, who reject their demands and the Zani Empire declares war on Saptarum
-* 619 LC
-> Sack of Saptabi by Zani forces; the Saptans are turned into a Feudatory of the Empire and sent into decline
-* 620 LC
-> Zani Invasion of Srrørum
-* 621 LC
-> Battle of Hlivikkabi results in a decisive Silver Dwarven victory; the Zani retreat and never return to the Green Valley
-* 628 LC
-> Order of Sennmöggen established
-* 654 LC
-> Gerrbaen is at its largest pre-Hartbaltt extent
-* 669 LC
-> Death of Hefdarr “tö Tögg” with no official heirs; Second Kingdom of Srrørum dissolves into various kingdoms
-* 712 LC
-> Saptarum Declares Full Independence from the Nazani with little resistance
-* 760 LC
-> The Saptan Council of Elders is usurped by wealthy merchant families who establish an oligarchic republic
-* 848 LC
-> Hlffstten “tö Auffmögg” establishes the Hthgart Brewery
-* 954 LC
-> Hlffstten “tö Auffmögg” dies; Jórrvetali sent into decline
-* 996 LC
-> Saptarum buys surrounding lands from neighboring Borderlanders and establishes the autonomous city of Aspata
-* 998 LC
-> Ivarr Hrunn is crowned King of Jaraharum
-* 1000 LC
-> Hartbaltt I Talmöggen is crowned King of Duggmannrum
+## Society
 
+Silver Dwarven society is isolationist, traditional, and strongly family-centered. Most have little contact with foreign races, except for the more open Galmar, and marriage or affairs with outsiders are often taboo.
 
-### Magical Affinity & Development
--[Level 2](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Development-Rankings) : 7.5 (2/2/1/2) Ranking-
+Their isolation preserved traditions that other dwarven peoples abandoned, but it also deepened suspicion of outsiders. Harsh terrain, sacred ancestry, and reverence for Htgarth and Ferja all reinforced the importance of kinship and social balance.
 
-Historically isolated from the outside world, the Silver Dwarves inherit the dwarven suspicion of magic combined with relatively low Mana stores. While the more open Galmar of the North are a bit more receptive to magic, the magical development of the Anvindr and Dolin is nigh nonexistent, with a token few sorcerers living as hermits in the mountains of the Green Valley, forced to create new unique styles and techniques.
+One important idea is **Litt un Dunn**, a dualistic belief that "Lights" cannot exist without "Darks." This concept supports traditional gender values in which men and women occupy different spheres that must coexist to bring balance.
 
-### Cultures
-* Anvindr
-* Galmar
-* Dolin
+## Religion and Ancestors
 
-### Notable Figures
-* Htgarth
-* Ferja
-* [Hefdarr Duggmöggen](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Hefdarr)
-* [Hartbaltt Talmöggen](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver-Dwarf)
-* Inarr Aspatta
-* Krstoff Aspatta
-* Ivarr Hrunn
+Most Silver Dwarves follow [Srrohebrikk](Srrohebrikk), their branch of Hebric ancestor religion. They venerate Htgarth and Ferja above other founding pairs and believe burial in the Silver Caves reunites the honored dead with the Stone Father.
+
+Ancestor worship shapes politics as much as private devotion. Leaders try to emulate famous figures, claim descent from the great founders, and restore glorious kingdoms of the past. The Second and Third Kingdoms of [Srrorum](Kingdom-of-Srrorum) are the clearest examples.
+
+## Politics and Cities
+
+Silver Dwarven rulers sponsor grand works of architecture and infrastructure to display legitimacy. This reflects stories of Htgarth's building projects and the memory of the First Kingdom's roads, aqueducts, and cities.
+
+The greatest urban centers are called **Sorrborrs**, translated as Great Cities or World Cities. Prestigious cities receive the suffix **borr**, major urban centers use **bi**, and small hamlets or villages use **ath**.
+
+The Green Valley remains divided between kingdoms that remember shared origin but compete for the right to restore Srrorum. [Duggmannrum](Duggmannrum), Jaraharum, and Saptarum all draw from this legacy in different ways.
+
+## Craft and Warfare
+
+Silver Dwarven smiths are less ornate than their Gold Dwarven cousins but highly innovative in weapons and armor. Armor is a marker of status and nobility, with the finest and most ornate pieces reserved for kings and nobles.
+
+The Galmar are known for **Bornsenn**, or Bone Iron, made using the bones of enemies. Elite warriors such as the Forrj Guard wear arms and armor tied to this practice, which may connect to stories of the mythical **Forrj**.
+
+Once they accept an outsider, Silver Dwarves can be warm and treat friends as family. Until then, they are often superstitious, guarded, and quick-tempered. Their adaptability is strongest among groups such as the Galmar, who became excellent traders in northern [Morrigon](Morrigon).
+
+## Historical Timeline
+
+* **23 million BLC** - the Stone Father creates the three dwarven pairs; Htgarth and Ferja emerge from the Silver Caves and establish the semi-mythical first [Kingdom of Srrorum](Kingdom-of-Srrorum).
+* **18 million BLC** - Htgarth and Ferja die; Srrorum collapses into smaller states, and Elven settlers push Silver Dwarves from the Gorrskkoen Forest, later the Western Lungs Forest.
+* **65,000 BLC** - [Hobgoblins](Hobgoblin) exterminate or expel remaining Silver Dwarves from the Dragon's Pass.
+* **500 BLC** - Galmar Silver Dwarves arrive in the Saptan Valley and found Saptabi.
+* **550 LC** - Saptan Golden Age; Saptarum reaches its largest extent and maintains decent relations with the Zani.
+* **602 LC** - [Hefdarr](Hefdarr) Duggmoggen ascends in Duggmannri and begins the Unification Wars of the Anvindr Silver Dwarves.
+* **610 LC** - Hefdarr declares the Second Kingdom of Srrorum.
+* **618-621 LC** - Zani pressure on Saptarum and the Green Valley culminates in the Zani Invasion of Srrorum and the decisive Silver Dwarven victory at Hlivikkabi.
+* **628 LC** - the [Order of Sennmoggen](Order-of-Sennmoggen) is established.
+* **669 LC** - Hefdarr dies without official heirs; the Second Kingdom dissolves into rival kingdoms.
+* **712 LC** - Saptarum declares full independence from the Nazani.
+* **760 LC** - the Saptan Council of Elders is usurped by wealthy merchant families, creating an oligarchic republic.
+* **848 LC** - Hlffstten "to Auffmog" establishes the Hthgart Brewery.
+* **996 LC** - Saptarum buys surrounding lands from Borderlanders and establishes autonomous Aspata.
+* **998 LC** - Ivarr Hrunn is crowned King of Jaraharum.
+* **1000 LC** - Hartbaltt I Talmoggen is crowned King of Duggmannrum.
+
+## Magical Affinity
+
+Silver Dwarves inherit the dwarven suspicion of magic and have relatively low mana stores. Current development notes place them at **Level 2** in [Development Rankings](Development-Rankings), with a 7.5 total and a 2/2/1/2 profile.
+
+The Anvindr and Dolin have very limited magical development, with only a few sorcerers living as hermits in the Green Valley's mountains. The Galmar are somewhat more receptive to magic because of their wider contact with outsiders.
+
+## Cultures and Figures
+
+Silver Dwarven cultures include **Anvindr**, **Galmar**, and **Dolin**.
+
+Notable figures include [Htgarth](Htgarth), [Ferja](Ferja), [Hefdarr Duggmoggen](Hefdarr), Hartbaltt Talmoggen, Inarr Aspatta, Krstoff Aspatta, and Ivarr Hrunn.
+
+*See also: [Green Valley](Green-Valley), [Kingdom of Srrorum](Kingdom-of-Srrorum), [Silver Caves](Silver-Caves), [Srrohebrikk](Srrohebrikk), [Duggmannrum](Duggmannrum), and [The Emergence](The-Emergence).*

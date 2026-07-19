@@ -1,20 +1,33 @@
 # The Great Collapse
-The Great Collapse was the short period of time that followed The Incident that occurred in Northern [Luxterra](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Luxterra) that affected all parts of the world.
 
-### The End of the Great Northern War and the Incident
-As the Great Northern War seemed to finally be coming to an end with a [Zanic](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zani-Empire) victory in sight, the remaining mages and leaders of the [Northern Empire](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Northern-Empire) were trying to find anything they could use against the invading Zanic Armies now at their shores. With the fall of two of their capitals and the Zani surrounding their final capital, Petramonis, the last remaining [Archmage](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Magic) of the Northern Empire, [Theolosius the Mad](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Theolosius), retreated to his secret chambers deep below the castle. There, he met with his subordinates and attendants to offer a final solution. Having read tomes dating back to before the [Age of Wonder](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Timeline), he learned of [Four Gods](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Four-Great-Gods) that were sealed away back into their [Divine Wells](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Divine-Wells). Gods powerful enough to grant him the strength to defeat the Zani.
+The **Great Collapse** was the global crisis that followed [The Incident](Theolosius) in northern [Luxterra](Luxterra). It began in 670 LC, when the opening of [Melodias](Melodias)'s [Divine Well](Divine-Wells) destroyed Petramonis and shattered the old geopolitical order.
 
-Influenced by the subtle whispers of [Melodias](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Melodias), Theolosius and his attendants sacrificed themselves to use their mana to open the Divine Well located below the capital, releasing her from captivity causing an explosion that destroyed the entire Northern Island as well as vaporizing all living things on the nearby Southern Island.
+## The End of the Great Northern War
 
-### Effects
-The explosion itself as well as the release of Melodias had huge ramifications for Omniluxia. Its effects were felt until around the 700s LC.
+As the [Great Northern War](Great-Northern-War) neared its end, a [Zanic](Zani-Empire) victory over the [Northern Empire](Northern-Empire) seemed inevitable. Two northern capitals had already fallen, and Zani armies surrounded Petramonis, the final capital.
 
-The continent of Greater Luxterra split into [Morrigon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Morrigon) and Luxterra, with the continents continuing to move slowly until roughly 698 LC.
+The last remaining archmage of the Northern Empire, [Theolosius the Mad](Theolosius), retreated to secret chambers beneath the castle with his attendants and subordinates. There he presented a desperate solution. In ancient tomes dating back before the [Age of Wonder](Timeline), he had found references to the [Four Great Gods](Four-Great-Gods) and the Divine Wells that sealed three of them away.
 
-The climate changed drastically for the next couple of years, causing harvest failures, colder temperatures, and overall disrupting plant growth across the planet. Most importantly, the Yaga Trees of the Eldritch Forests were greatly affected, and as their mana output weakened the forests became less hostile to non-elves, allowing widespread raids of the World's Lung's, Western World's Lungs and the Southern World's Lungs Forests. While their mana output recovered following the war, they never fully returned to their Pre-Incident levels.
+Influenced by Melodias's whispers, Theolosius and his attendants sacrificed themselves to open the Well beneath the capital. The release of Melodias destroyed the Northern Island and vaporized living things on the nearby Southern Island.
 
-The explosion also caused various tsunamis, hurricanes, typhoons, and other storms that hit the coasts of Luxterra and [Eptelon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Regions#eptelon). Most notably, the storms reach both the [Ular-Pria Empire](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Ular-Pria) of [Austropetolia](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Austropetolian) and the [Sea Elves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Sea-Elf) of the Central Omniluxian Isles, destroying both civilizations almost completely.
+## Physical Effects
 
-Melodias' release also allowed her to use her power to influence Omniluxia to a much greater extent. The [Goblins](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Goblin), now reinvigorated by Melodias' power, invaded much of both Luxterra and Morrigon, causing chaos across both continents for around 17 years. The [Drow](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Drow) were also reawakened, coming out of their caverns and invading or raiding parts of North Luxterra.
+The explosion split Greater Luxterra into [Morrigon](Morrigon) and Luxterra. The continents continued moving slowly until roughly 698 LC, when the effects of the Incident began to lessen.
 
-Religions and cults such as [Helluvianism](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Helluvianism) were bolstered by the event, as many assumed it was the end of days. Wars such as the [High Elven Civil War](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/High-Elven-Civil-War) ended as both sides called an unofficial truce to deal with the fallout. Finally, the Northern Empire completely collapsed, with the few survivors fleeing to [Polaria](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Regions#horteon--polaria), forgetting the accomplishments of their once-great civilization within a few generations.
+The climate changed sharply for years afterward. Harvests failed, temperatures fell, and plant growth was disrupted across the world. The Yaga Trees of the [Eldritch Forests](Eldritch-Forest) were especially affected. Their mana weakened, making the forests less hostile to non-Elves and allowing widespread raids into the World's Lungs, Western World's Lungs, and Southern World's Lungs forests.
+
+The blast also sent tsunamis, hurricanes, typhoons, and other storms across the coasts of Luxterra and [Eptelon](Regions#eptelon). The [Ular-Pria](Ular-Pria) of [Austropetolia](Austropetolian) and the [Sea Elves](Sea-Elf) of the Central Omniluxian Isles were almost completely destroyed.
+
+## Magical and Religious Effects
+
+Melodias's release allowed her to influence Omniluxia far more directly. The [Timeline](Timeline) connects the Incident to the **Great Goblin Awakening**, renewed [Drow](Drow) power, and the creation of [Yedidyhan](Yedidyhan), the First Vampire.
+
+The catastrophe also strengthened apocalyptic religion. [Helluvianism](Helluvianism) gained prestige because many believed the end of days had arrived, and the death of Helluvius at Ddu-Nuinop became fused with the timing of the disaster. The [High Elven Civil War](High-Elven-Civil-War) effectively halted as both sides turned toward survival and recovery.
+
+## Political Aftermath
+
+The Great Collapse destroyed the Northern Empire and triggered the Crisis of the 7th Century. Emperor Zzunnon and his appointed heir died in the explosion, leaving the [Zani Empire](Zani-Empire) without stable succession. O-Dzunn of the Razani branch was declared emperor in Durobaeste, while later events produced the [Razani](Razani-Empire)-[Nazani](Nazani-Empire) split.
+
+The collapse also opened space for revolts, invasions, and new states. Goblin hordes surged across Luxterra and Morrigon, Illorian and Baetepian regions rebelled, and distant provinces slipped from imperial control. In this sense the Great Collapse was not one disaster but the beginning of a new world.
+
+*See also: [Theolosius](Theolosius), [Melodias](Melodias), [Divine Wells](Divine-Wells), [Northern Empire](Northern-Empire), [Razani Empire](Razani-Empire), and [Nazani Empire](Nazani-Empire).*

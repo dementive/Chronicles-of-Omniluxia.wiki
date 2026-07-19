@@ -1,21 +1,27 @@
 # Green Valley
-The Green Valley, known in [Srrøskku](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Srroskku) as Gørdal, is a series of valleys and hills found near the center of [Morrigon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Morrigon) in between the Dragon's Back Mountain Range and the Vetalian Mountain Range. Notably it is the homeland of the [Silver Dwarves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver-Dwarf).
 
-### Provinces
-* Srrøgerren
-> The northern most part of the valley, the "Silver Mountains" are the harshest region of the valley, with the harsh climate fostering strong warriors such as the [Order of Sennmöggen](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Order-of-Sennmoggen). It's also home to the sacred Silver Caves and notable Anvindr cities such as Gørgerrabi and Srrøvikkabi.
-* Mijadalenpi
-> The "Central Valleys" are the primary agricultural producers of the valley, hosting large trading and intellectual centers such as Jórrabi and Veddabi.
-* Setgerrenpi
-> Hosting Hlivikkabi and the Western Gate, the only entrance to the valley, the "Western Mountains" are just as if not more inhospitable than Srrøgerren. The hostile Droi and Khundavl are infamous raiders and warriors who ensure that the valley is safe from marauding [Elves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Forest-Elf) while also enslaving fellow Silver Dwarves to serve in their armies. This land is also home to many of the so-called "Gerrmöggen", wandering mages who cause mischief in the remote mountains of the valley.
+The **Green Valley**, known in [Srroskku](Srroskku) as **Gordal**, is a series of valleys and hills near the center of [Morrigon](Morrigon), between the Dragon's Back Mountains and the Vetalian Mountains. It is the homeland of the [Silver Dwarves](Silver-Dwarf) and the sacred heartland of the kingdoms of [Srrorum](Kingdom-of-Srrorum).
 
-_Map of the Green Valley's Provinces_
+## Geography
 
-![Thumbnail](https://github.com/dementive/Chronicles-of-Omniluxia/blob/dev/assets/valleygreen.png)
+The valley is both fertile and defensible. Mountains wall it off from surrounding peoples, while limited entrances make fortification central to Silver Dwarven strategy. Its isolation helped preserve Anvindr culture, but also encouraged internal rivalry between regional powers.
 
-### Cultures
-* Anvindr : Silver Dwarf
+The valley's most important sacred site is the [Silver Caves](Silver-Caves), where [Htgarth](Htgarth) and [Ferja](Ferja) emerged in [The Emergence](The-Emergence) and where later heroes were buried beside the Silver Stones.
 
-_The Green Valley at the start of 1001 LC_
+## Provinces
 
-![Thumbnail](https://github.com/dementive/Chronicles-of-Omniluxia/blob/dev/assets/polgreen.png)
+* **Srrogerren** - the northernmost part of the valley, known as the Silver Mountains. Its harsh climate fosters strong warriors such as the [Order of Sennmoggen](Order-of-Sennmoggen). It contains the sacred Silver Caves and notable Anvindr cities such as Gorgerrabi and Srrovikkabi.
+* **Mijadalenpi** - the Central Valleys, the main agricultural heartland. It hosts trading and intellectual centers such as Jorrabi and Veddabi.
+* **Setgerrenpi** - the Western Mountains, home to Hlivikkabi and the Western Gate. The Droi and Khundavl are infamous raiders and warriors who defend the valley from [Forest Elves](Forest-Elf) while also enslaving fellow Silver Dwarves for their armies. The region is also associated with the **Gerrmoggen**, wandering mountain mages who cause mischief in remote places.
+
+## Historical Role
+
+The Green Valley was conquered by Htgarth and Ferja in the Mythic Age and became the core of the First Kingdom of Srrorum. Later, [Hefdarr](Hefdarr) reunited the valley and created the Second Kingdom, preserving Anvindr independence against Zani pressure.
+
+After Hefdarr's death in 669 LC, the valley fragmented again. The dream of restoring Srrorum remains one of the central ambitions of Silver Dwarven politics, especially for rulers who claim the title of **Togg**, or king.
+
+## Culture
+
+The Green Valley's dominant culture is **Anvindr**, the Silver Dwarven culture of the valley. Its society is shaped by ancestral religion, mountain warfare, sacred burial traditions, and the tension between scholarly cities, fortified gates, and harsh upland communities.
+
+*See also: [Silver Dwarves](Silver-Dwarf), [Kingdom of Srrorum](Kingdom-of-Srrorum), [Silver Caves](Silver-Caves), [Htgarth](Htgarth), [Ferja](Ferja), and [Order of Sennmoggen](Order-of-Sennmoggen).*

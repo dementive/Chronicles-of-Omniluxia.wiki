@@ -1,15 +1,24 @@
 # Copper Dwarves
 
-The **Copper Dwarves** are the youngest of the three dwarven races.
+The **Copper Dwarves** are the youngest of the three dwarven races, descended from the pair [Frei](Frei) and [Dwadais](Dwadais). Their history is tied to [Anempanso](Anempanso), Skyreach, Bad-Furqorin, and the survival of [Edis the Grim](Edis-the-Grim)'s kingdom.
 
 ### Biology
-The Copper Dwarves claim descent from the pairing of **Frei** and **Dwadais**, who emerged from the caves of **Didnll**. Like their [Silver](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver-Dwarf) and Gold cousins, they are short, sturdy, and physically strong.
+
+The Copper Dwarves claim descent from Frei and Dwadais, who emerged from the caves of **Didnll**. Like their [Silver](Silver-Dwarf) and [Gold](Gold-Dwarf) cousins, they are short, sturdy, and physically strong.
 
 ### Society
-Their homeland is **Anempanso** — translated as **Skyreach** — an indelicate yet fitting name for their mountainous abode. The Copper Dwarves of the walled city of **Bad-Furqorin** on the Skyreach Steppes have survived against all odds, holding out against near-constant sieges by neighboring [Goblin](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Goblin) and Selaskusian tribes. Their kingdom was founded by the bold explorer **Edis the Grim**, whose descendants hold the city still — though their luck may be running out.
 
-### Related Races
-* [Halflings](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Halfling) — children of Humans and Copper Dwarves
+Their ancient homeland is **Anempanso**, translated as **Skyreach**, a fitting name for their mountainous abode. Copper Dwarven history is shaped by fortification, craft, and survival against hostile neighbors.
+
+The Copper Dwarves of **Bad-Furqorin**, the walled city on the Skyreach Steppes, have survived against near-constant sieges by [Goblin](Goblin) and Selaskusian tribes. Their kingdom was founded by Edis the Grim, whose descendants still hold the city, though their luck may be running out.
+
+### Related Peoples
+
+* [Halflings](Halfling) - children of Humans and Copper Dwarves.
+* [Silver Dwarves](Silver-Dwarf) and [Gold Dwarves](Gold-Dwarf) - the other great dwarven branches.
 
 ### The Kingdom of Edis
-The Copper Dwarven realm of **Bad-Furqorin** — the **"City of Cinnabar"** — has its own page: [Kingdom of Edis](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom-of-Edis). There, the founder **Edis** is venerated as a patron deity and the state survives on cinnabar wealth despite constant food insecurity.
+
+The Copper Dwarven realm of Bad-Furqorin, the **City of Cinnabar**, has its own page: [Kingdom of Edis](Kingdom-of-Edis). There, Edis is venerated as a patron deity and the state survives on cinnabar wealth despite constant food insecurity.
+
+*See also: [Anempanso](Anempanso), [Kingdom of Edis](Kingdom-of-Edis), [Edis the Grim](Edis-the-Grim), [Dwarven Grandlands](Dwarven-Grandlands), and [Races](Races).*

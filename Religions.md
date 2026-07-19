@@ -1,40 +1,48 @@
 # Religions
 
-Omniluxia is home to diverse faiths ranging from regional pantheons to cross-continental movements. Below are the religions of the world. Linked entries have detailed articles.
+Omniluxia is home to diverse faiths ranging from regional pantheons to cross-continental movements. This page indexes the major religions, cults, and cosmic orders currently represented in the wiki.
 
 ## Great Organized Faiths
-* [Helluvianism](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Helluvianism) — the monotheistic faith of Hellas the Great Father, spreading across continents.
-* [Zainudianism](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zainudianism) — the faith of Zain'ud and his two founding prophets.
-* [Seekism](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Seekism) — a mystical, tolerant faith of philosophical schools.
-* [Aentora](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Aentora) — the dualistic life-and-death faith of the peoples of Marrenica.
-* [Viktreic](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Viktreic) — the Esquelian Victory Pantheon of resistance and endurance.
-* Matreic, Patreic, Werfudrian — other organized movements.
 
-## Ethnic & Pagan
-* [Kuulvåal](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kuulvaal) — the Gnomish worship of Wielkopan and the Taalvut angels.
-* [Kino](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kino) — the philosophical faith of Kon, followed by the Kinones.
-* [Lupinite](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Lupinite) — the ancient pantheon of the wolf-god Lula.
-* [Zerywanic](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zerywanic) — the pantheon of the Zerywani horse-nomads.
-* [Baetepian](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Baetepian) — the ancient gods of Baetep and the Order of Khetet.
-* [Sun Religion](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Sun-Religion) — the solar cult of Aheol, faith of the Sunset Elves.
-* [Aneic](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Aneic) — the Wood Elven worship of Mother Cafea.
-* [Polaric](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Polaric) — the harsh Bear-God faith of the Polarians and Northlanders.
-* [Shamanist Beliefs](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Shamanist) — the World-Serpent animism of the Snakefolk.
-* [Stellaric](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Stellaric) — the worship of the Visitors who fell from a star.
-* [Srrøhebrikk](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Srrohebrikk) — the Silver Dwarven Hebric faith.
-* [The Old Father Faiths](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Old-Father) — the ancestral religions of the Gold, Silver, and Stone Dwarves.
-* [The Old Pantheon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Old-Pantheon) — faded memories of the Primordial creators, kept by Goblins and Old Dragon worshippers.
-* Lupinite, Yedidyhan, Drakhanic, Artheousan, Celtican, Velkopic, Orcanite, Hebric, Da Ash-Hêbriq, Ascendic, Vetalian, Karric, Aramic, Eptelenic, Hortenic, Elemenic — further regional and folk pantheons.
+* [Helluvianism](Helluvianism) - the monotheistic faith of Hellas the Great Father, spreading across continents after the death of Helluvius and the Great Collapse.
+* [Zainudianism](Zainudianism) - the faith of Zain'ud, [Bachin](Bachin), [Jaoz](Jaoz), Makok, and the Zainudian revelations.
+* [Seekism](Seekism) - a mystical, tolerant faith of philosophical schools.
+* [Aentora](Aentora) - the dualistic life-and-death faith of the peoples of Marrenica.
+* [Viktreic](Viktreic) - the Esquelian Victory Pantheon of resistance and endurance.
+* Matreic, Patreic, and Werfudrian - other organized movements awaiting fuller article treatment.
 
-## Cults & Divergent Faiths
-* [Zanisite](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zanisite) — the imperial Cult of Zanis.
-* [Blood-Stained](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Blood-Stained) — the dark faith of the Drow.
-* [Yedidyhan](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Yedidyhan) — the cult of the Dark Lord of the Vampires.
-* [Cult of the Soul](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Soul_Cult) — the soul-devouring cult of the Soul Devourers.
-* Luminist and the various vampiric and void-touched cults.
+## Ethnic and Pagan Faiths
+
+* [Kuulvaal](Kuulvaal) - Gnomish worship of [Wielkopan](Wielkopan) and the Taalvut angels.
+* [Kino](Kino) - the philosophical faith of Kon, followed by the [Kinones](Kinones).
+* [Lupinite](Lupinite) - the ancient pantheon of the wolf-god Lula.
+* [Zerywanic](Zerywanic) - the pantheon of the Zerywani horse-nomads.
+* [Baetepian](Baetepian) - the ancient gods of Baetep and the Order of Khetet.
+* [Sun Religion](Sun-Religion) - the solar cult of Aheol, faith of the Sunset Elves.
+* [Aneic](Aneic) - Wood Elven worship of Mother Cafea.
+* [Polaric](Polaric) - the harsh Bear-God faith of the Polarians and Northlanders.
+* [Shamanist Beliefs](Shamanist) - World-Serpent animism of the Snakefolk.
+* [Stellaric](Stellaric) - worship of the Visitors who fell from a star.
+* [Srrohebrikk](Srrohebrikk) - the Silver Dwarven Hebric faith.
+* [The Old Father Faiths](Old-Father) - ancestral religions of the Gold, Silver, and Stone Dwarves.
+* [The Old Pantheon](Old-Pantheon) - faded memories of the Primordial creators, kept by Goblins and Old Dragon worshippers.
+
+Other regional and folk pantheons include Lupinite variants, Yedidyhan, Dragkhanic, Artheousan, Celtican, Velkopic, Orcanite, Hebric, Da Ash-Hebriq, Ascendic, Vetalian, Karric, Aramic, Eptelenic, Hortenic, and Elemenic traditions.
+
+## Cults and Divergent Faiths
+
+* [Zanisite](Zanisite) - the imperial Cult of [Zanis](Zanis).
+* [Blood-Stained](Blood-Stained) - the dark faith of the [Drow](Drow).
+* [Yedidyhan](Yedidyhan) - the cult of the Dark Lord of the Vampires.
+* [Cult of the Soul](Soul_Cult) - the soul-devouring cult of the Soul Devourers.
+* Luminist and other vampiric or void-touched cults - divergent movements that need further source expansion.
 
 ## The Cosmic Order
-Above the mortal faiths stand the [Four Great Gods](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Four-Great-Gods) — [Wishtheon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wishtheon), [Wielkopan](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wielkopan), [Na'athran](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Naathran), and [Melodias](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Melodias) — the strongest [Omniscients](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Omniscient) remaining after the age of the [Primordials](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Primordial). See also the [Divine Wells](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Divine-Wells).
+
+Above the mortal faiths stand the [Four Great Gods](Four-Great-Gods): [Wishtheon](Wishtheon), [Wielkopan](Wielkopan), [Naathran](Naathran), and [Melodias](Melodias). They are the strongest [Omniscients](Omniscient) remaining after the age of the [Primordials](Primordial).
+
+The [Divine Wells](Divine-Wells) explain why Wishtheon, Naathran, and Melodias were sealed away while Wielkopan remained an exception native to Omniluxia itself.
 
 ## New World Faiths
-The ten races of the [New World](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/New-World) each keep their own pantheons and bloodline-cults, documented in the game's New World deity files.
+
+The ten races of the [New World](New-World) each keep their own pantheons and bloodline cults. Their traditions are documented mainly through the New World race pages and the game's deity files.

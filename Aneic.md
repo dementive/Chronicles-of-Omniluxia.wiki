@@ -1,29 +1,40 @@
-### Aneic 
-Aneic represents the various beliefs of the Wood Elves, mainly centered around worship of the forest and Mother Earth, known to them as Cafea. Their gods are all Idrasil, or aspects of Mother Cafea, that preside over specific areas of everyday life. 
-Most variations of this faith preach the Oneness of Nature and encourage followers to spend their time outdoors, where ceremonies are held under the canopy of the forest instead of the marble halls of the Temple. Aneids are traditionally pacifists that only fight defensive wars, however the large variety of beliefs across the Wood Elven tribes allows for certain cults to emphasize certain ideas and traditions.
+# Aneic
+
+**Aneic** represents the beliefs of the [Wood Elves](Forest-Elf), centered on worship of the forest and [Mother Earth](Mother-Earth), known to them as **Cafea**. The faith teaches the **Oneness of Nature** and encourages ceremonies beneath the canopy rather than inside temples of stone.
 
 ### Beliefs and Traditions
-great forest at the heart of mother earth
+
+Aneids are traditionally pacifists who fight only defensive wars. However, Wood Elven tribes preserve a wide variety of beliefs, and some cults emphasize particular divine aspects, practices, or local traditions.
+
+Most deities are **Idrasil**, aspects of Mother Cafea that preside over specific areas of everyday life. The great forest at the heart of Mother Earth is both sacred place and living theology.
 
 ### Deities
 
-Cafea (eternal spirit
-- Gorcaetha (destroyer
- = Nellathir (3 faced woman (sad, wrath, and afraid
- = Lavas (Animal woman (savegry of the animals
- = Ithilgrau  (lord of the fai
- =. Bainthal (good lord
- =. Othovor (bad lord
-- Cuithcovada (life bringer
- = Emildar (mother, births
- =. Thanda (shield woman protection and defense
- = Cuima (animal man (god of the wild
- = Galada (God of the Trees
- = Athaea (goddes of medicine and healing, and tea
- = Adaralu ( fat man god of the harvest, luxury, and wealth
-- Fealf (the soul
- = Hetnel (three eyed lady (god of feelings, emotions, and desires
- = Istrilneth (knowledge man god of knowledge learning and coffee and tapestries
- = Tor (gorilla man god of inner strength and discipline
- = Kurucuru (god of mana
- = Savelora ( god of faith
+The major divine branches include:
+
+* **Cafea** - the eternal spirit of Mother Nature.
+* **Gorcaetha** - the destroyer aspect.
+  * **Nellathir** - the three-faced woman of sadness, wrath, and fear.
+  * **Lavas** - the animal woman, embodying animal savagery.
+  * **Ithilgrau** - lord of the Fai.
+  * **Bainthal** - the good lord.
+  * **Othovor** - the bad lord.
+* **Cuithcovada** - the life-bringer aspect.
+  * **Emildar** - mother and patron of births.
+  * **Thanda** - shield woman of protection and defense.
+  * **Cuima** - animal man, god of the wild.
+  * **Galada** - god of trees.
+  * **Athaea** - goddess of medicine, healing, and tea.
+  * **Adaralu** - god of harvest, luxury, and wealth.
+* **Fealf** - the soul.
+  * **Hetnel** - three-eyed lady of feelings, emotions, and desires.
+  * **Istrilneth** - god of knowledge, learning, coffee, and tapestries.
+  * **Tor** - god of inner strength and discipline.
+  * **Kurucuru** - god of mana.
+  * **Savelora** - god of faith.
+
+### Legacy
+
+Aneic faith preserves Forest Elven closeness to the World's Lungs Forest, the cycle of life and tree-transformation, and the older worship of Mother Earth under the name Cafea.
+
+*See also: [Forest Elf](Forest-Elf), [Mother Earth](Mother-Earth), [Fai](Fai), [Eldritch Forest](Eldritch-Forest), and [Religions](Religions).*

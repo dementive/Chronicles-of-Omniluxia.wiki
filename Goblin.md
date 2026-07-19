@@ -1,46 +1,47 @@
 # Goblins
-Found deep in the caverns of Omniluxia, the Goblins are a mainly tribal people with an infamous reputation of bloodthirsty savages. Only gaining sentience relatively recently, Goblinic civilization isn't much greater than a few communities of small settlements, however their reputation as ruthless killers stems from their feral past.
 
-### Biology
-Short in stature with green skin, goblins have a much shorter lifespan than humans due to their pact with Melodius. 
+**Goblins** are cave-dwelling peoples found deep within Omniluxia. They are infamous as bloodthirsty savages, but that reputation comes from a long history of magical deformity, feral collapse, and survival under [Melodias](Melodias)'s influence rather than simple nature.
 
-A Goblin becomes feral when low mana. This means that 
+## Origin
 
-### Society
-chariots a symbol of power, no cities, only huts and villages, tribal society. hold treaties as sacred due to their pact with melodius. like many demonic creatures
-often goblins with the most Man'a or Spiritual Life force or Mana are seen as the most prestigious and nobles often boast large mana reserves similar to dwarves.
-few feral goblins, suspected that there might be more in the deepest caverns of the Inner Dragon's Pass
+Goblins began as [Wishtheon](Wishtheon)'s first attempt to create humanity. [Mother Earth](Mother-Earth), fearing for her own creations, disfigured the attempt and cast the resulting beings into the caves of Omniluxia as demonic creatures.
 
-### History
-* 22 mil BLC 
-> Wishtheon's first attempt at creating humans disfigured by Mother Earth in an attempt to protect her creations, instead Goblins are created and cast away into the caves of Omniluxia as demonic creatures
-* 65,000 BLC
-> Hobgoblins exterminate Goblins from the Dragon’s Pass (except Inner Dragon’s Pass)
-* 10,000 BLC
-> First civilized Goblins build settlements
-* 598 LC 
-> Kāna'i Hui'ui is formed by High Chief Mahinaua
-* 605 LC
-> Migration of Dolin Silver Dwarves to the Inner Dragon's Pass, conflict with the native Kāna'i tribes nearly escalates to war
-* 606 LC
-> Signing of the Treaty of the Two Friends
-* 616 LC
-> Kāna'i Hui'ui dissolves into multiple smaller tribes after the death of High Chief Mahinaua
-* 698 LC
-> Feral Kana’i hordes invade and destabilize eastern Morrigon under the O'ohune tribe, Dolin spared due to the treaty of two friends
-* 707 LC
-> The Kāna'i are pushed back to the Inner Dragon’s Pass, and a Victory Stele is erected at Barramukto by the Nazani
+Abandoned and almost animalistic, the Goblins were later pitied by Melodias. She gave them a terrible gift: the ability to absorb mana from sentient creatures by consuming their hearts. This bargain cost them lifespan and gave them their brutal legacy, but over millennia it also allowed Goblins to become more sentient and civilized.
 
+## Biology
 
-### Magical Affinity & Development
-- [Level 1](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Development-Rankings) : 6 (1/1/1/2) Ranking-
+Goblins are short, green-skinned, and have much shorter lifespans than humans because of their pact with Melodias. Their mana stores were badly damaged at creation. Pure-blood Goblins cannot restore mana by eating, making ordinary spellcasting physically impossible.
 
-A deformed people, the Goblins were Wishtheon's first attempt at creating humanity. This attempt was foiled by the jealous Mother Earth, who disfigured them and cast them into the caves of Omniluxia. As a result of their malformation, their mana stores were botched, meaning that they are almost non-existent and can't be restored by eating. This means that spellcasting is physically impossible for pure-blood goblins, who's magical community and development in turn doesn't exist. Abandoned and falling into despair and savagery, the Goblins were saved by Melodius, who took pity on them and granted then a unique gift in exchange for some of their lifespan, as the goblins can absorb the mana of sentient creatures by consuming their hearts. Through this process which took millennia, the Goblins, a people who were borderline animals, became more sentient and civilized at the exchange of a brutal legacy and reputation among all other sentient races. However, recent interbreeding with the Dolin Silver Dwarfs has shown that Goblins of “mixed blood” are still born Goblinic, however they inherit the mana reserves of the race they interbreed with as well as the ability to regain mana through consuming food, bringing new hope to this forsaken race.
+When Goblins become too low in mana, they risk becoming feral. This is one reason Goblin societies place great importance on mana, status, and controlled access to life-force. Feral Goblins are now less common in settled communities but may persist in deeper caverns, especially in the Inner Dragon's Pass.
 
-### Cultures
-* Ta'ata
-* Klumik
-* Kāna'i
+Recent interbreeding with Dolin [Silver Dwarves](Silver-Dwarf) has produced mixed-blood Goblins who are still born Goblinic but inherit mana reserves and the ability to regain mana through food. This has created new hope for a people long treated as forsaken.
 
-### Notable Figures
-* Mahinaua
+## Society
+
+Goblin society is mostly tribal, organized around huts, villages, and small settlements rather than large cities. Chariots are symbols of power. Treaties are treated as sacred, a pattern believed to reflect their old pact with Melodias and the seriousness of oath-making among demonic or Melodian-touched peoples.
+
+Goblins with greater mana reserves often hold more prestige. Nobles may boast large reserves in the same way other peoples boast ancestry, land, or martial glory.
+
+## History
+
+* **22 million BLC** - Wishtheon's failed humanity is disfigured by Mother Earth; Goblins are cast into the caves.
+* **65,000 BLC** - [Hobgoblins](Hobgoblin) exterminate Goblins from the Dragon's Pass except in the Inner Dragon's Pass.
+* **10,000 BLC** - the first civilized Goblins build settlements.
+* **598 LC** - Kanai Hui'ui is formed by High Chief Mahinaua.
+* **605 LC** - Dolin Silver Dwarves migrate into the Inner Dragon's Pass; conflict with Kanai tribes nearly escalates to war.
+* **606 LC** - the Treaty of the Two Friends is signed.
+* **616 LC** - Kanai Hui'ui dissolves into smaller tribes after Mahinaua's death.
+* **698 LC** - feral Kanai hordes under the O'ohune tribe invade and destabilize eastern Morrigon; Dolin are spared because of the Treaty of the Two Friends.
+* **707 LC** - the Kanai are pushed back to the Inner Dragon's Pass, and a Victory Stele is erected at Barramukto by the Nazani.
+
+## Magical Affinity
+
+Current development notes rate Goblins at **Level 1** in [Development Rankings](Development-Rankings), with a 6 total and a 1/1/1/2 profile.
+
+Pure-blood Goblins have no ordinary magical community because they cannot restore mana by eating and therefore cannot safely practice spellcasting. Their unique mana absorption through hearts is not a school of magic so much as a Melodian curse-gift.
+
+## Cultures and Figures
+
+Known Goblin cultures include **Ta'ata**, **Klumik**, and **Kanai**. The best-known figure in current sources is **Mahinaua**, founder of the Kanai Hui'ui.
+
+*See also: [Melodias](Melodias), [Wishtheon](Wishtheon), [Hobgoblin](Hobgoblin), [Silver Dwarves](Silver-Dwarf), [Magic](Magic), and [Development Rankings](Development-Rankings).*

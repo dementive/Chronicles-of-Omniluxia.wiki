@@ -1,5 +1,5 @@
 # Timeline
-Below is the current timeline of the world of Omniluxia, based on the years before the [Luxterran Calendar](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Luxterran-Calendar) was introduced and after.
+Below is the current timeline of the world of Omniluxia, based on the years before the [Luxterran Calendar](Luxterran-Calendar) was introduced and after.
 
 The late Zanic period is also summarized in the [Visual History of the Zani Empire, 619–1001 LC](https://www.youtube.com/watch?v=IlOfHsAzH1U); see the [source record](Sources) for context.
 

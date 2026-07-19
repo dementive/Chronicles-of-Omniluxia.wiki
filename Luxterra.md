@@ -1,54 +1,27 @@
 # Luxterra
-Continent Right of Morrigon, used to be a part of Omniluxia
 
-### History
-Snakes\
+**Luxterra** is the eastern continent of the modern world, separated from [Morrigon](Morrigon) when the [Great Collapse](Great-Collapse) split ancient Omniluxia. It contains many of the oldest human, dwarven, elven, Zanic, Zainudian, and Jarenamid histories.
 
-Elves
+### Deep History
 
-Gold and Copper Dwarf kingdoms and the Sky Kingdoms (Ulraae) of the Wrath Dragons, Peak Dragons, Wood Dragons, Coast Dragons, Cave Dragons
+Before the Great Collapse, Luxterra was part of the single continent of Omniluxia. Its deep past includes serpentine settlements, elven migrations, Gold and Copper Dwarven kingdoms, and sky kingdoms of dragons such as Wrath Dragons, Peak Dragons, Wood Dragons, Coast Dragons, and Cave Dragons.
 
-Great Primordial War
+The Great Primordial War, Old Dragkhan invasions, elven migrations, and the rise of the dwarven kingdoms all shaped the continent before the Human Age. Gnomes were created in the Peaceful Valley, banished north after the Great Sin, and the Deep Gnomes escaped into the caverns.
 
-Old Dragkhans and Elves Migrate
+### Human and Zanic Luxterra
 
-Dragkhans Evolve and Escape to Luxterra under the last Dragon
+The [Kinones](Kinones) evolved from proto-humans and passed through several ages in and around the Peaceful Valley. Modern humans spread across Luxterra during the Great Human Migrations, and later civilizations rose near rivers, coasts, forests, and old dwarven lands.
 
-Gnomes created
+The [Zani Empire](Zani-Empire) made Luxterra one of the centers of imperial rule. After the Incident, the eastern imperial core became the [Razani Empire](Razani-Empire), while the western core in Morrigon became the [Nazani Empire](Nazani-Empire).
 
-Gnomes banished to the north while the deep gnomes escape to the caves
+### Post-Collapse Luxterra
 
-Kinones created
+The Great Collapse brought famine, the Great Goblin Awakening, the birth of [Helluvianism](Helluvianism), and the release of [Melodias](Melodias)'s influence. Later, [Bachin](Bachin) and [Jaoz](Jaoz) founded [Zainudianism](Zainudianism), and the Zi'had Kephal and Shahanat became major forces.
 
-Human Migration and the Killing of the last Dragkhans
+Luxterra's later history is marked by the rise and fall of the Zakara Kephal, the Great Zinduidian Revolt, Razani territorial decline, the [Jarenam Invasion](Jarenam‐Invasion), and Baetepian secession.
 
-Zani Empire
+### Important Powers
 
-Dragkhans Migrate Back
+Important Luxterran powers and regions include the [Razani Empire](Razani-Empire), [Zainudian World](Zainudian-World), [Zarakens](Zarakens), [Kingdom of Dune](Kingdom-of-Dune), [Kingdom of Baetep](Kingdom-of-Baetep), [Jarenam Empire](Jarenam-Empire), [Gold Dwarves](Gold-Dwarf), and [Kinones](Kinones).
 
-Drow created
-
-Great Collapse, Goblintide, [Helluvianism](Helluvianism) born
-
-Zainudians born
-
-Kephal and Shahanat born
-
-Zani reestablished
-
-Zakara Kephal dominates
-
-Razani born
-
-Razani loses territory
-
-Great Zinduidian revolt
-
-Jarenam invasions
-
-Baetep secedes
-
-
-### Regions
-
-### Important Nations
+*See also: [Morrigon](Morrigon), [Great Collapse](Great-Collapse), [Timeline](Timeline), [Regions](Regions), and [Countries](Countries).*

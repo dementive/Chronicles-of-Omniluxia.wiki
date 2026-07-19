@@ -1,63 +1,74 @@
 # Cultures
 
-Not only does Omniluxia have numerous species and races, it is also home to hundreds of unique cultures and culture groups. Below is an overview of the major culture groups of the world, organized by their parent peoples. Many cultures share a race but differ greatly in faith, language, and tradition.
+Omniluxia contains hundreds of cultures and culture groups. Many peoples share a race while differing sharply in faith, language, class structure, political memory, and relationship to empire.
 
-## Human & Near-Human
+This page is a cultural index. For biological ancestry, see [Races](Races). For political states, see [Countries](Countries).
 
-### [Geallian](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Geallian) (Gellaiaus) Group
-The peoples of the [Zani](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zani-Empire) world and their descendants — Weagelian, Vetalian, Ytalian, Enentan, Colonial Zani, and more.
+## Human and Near-Human
 
-### Zerywani
-The horse-nomads of the plains: Eastern and Western Zerywani.
+### [Geallian](Geallian) (Gellaiaus)
 
-### [Illorian](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Illorians) & Intermarenican
-The mercantile city-state peoples of the Marenica Sea, including the Intermarenican and Lidyan cultures.
+The peoples of the [Zani](Zani-Empire) world and their descendants, including Weagelians, Vetalians, Ytalians, Enentans, colonial Zani, and related imperial cultures.
 
-### Baetepian & Phanician
-The peoples of the south — Baetep, Upper Baetep, and the seafaring Phanicians.
+### [Zerywanic](Zerywanic)
 
-### Werhen & Northlander
-Werhenssian, Flusenlander, Northlander, Errnorfallian, and Norrfallian tribes.
+Horse-nomads of the plains, divided between eastern and western Zerywani traditions and linked to the Three Brothers Zehi, Rossovi, and Lechi.
 
-### Borderlander, Marshlander & Celtican
-Native Morrigonian and western peoples: Borderlander, Celtican, Etaredican, and [Esquelian](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Esquelian).
+### [Illorian](Illorians) and Intermarenican
 
-### Arteonian & Horteonian
-Northern, Middle, and Western Arteonians; Horteonians; Eptelonians; and the Polarians.
+Mercantile city-state peoples of the [Marenica Sea](Marenica-Sea), including Intermarenican and Lidyan cultures.
 
-### Zainudian, Zaraken & Selaskuzian
-The eastern faithful and steppe peoples: Zinduidians, Zarakens, Selaskuzians, and Hazalars.
+### [Baetepian](Baetepian) and Phanician
+
+Southern peoples of Baetep, Upper Baetep, and the seafaring Phanician world. Their politics are shaped by the conflict between ancient Baetepian gods, Zanicized Sertemic rule, and Djehid restoration.
+
+### [Werhenlander](Werhenlanders) and Northlander
+
+Werhenssian, Flusenlander, Northlander, Errnorfallian, and Norrfallian peoples of the north and east.
+
+### Borderlander, Marshlander, and Celtican
+
+Native Morrigonian and western peoples including Borderlanders, Celticans, Etaredicans, and [Esquelians](Esquelian), often caught between Nazani, Orcish, and local powers.
+
+### Arteonian and Horteonian
+
+Northern, middle, and western Arteonians; Horteonians; Eptelonians; and Polarians. These cultures sit between High Elven colonial power, Gnomish survival, and native island politics.
+
+### Zainudian, Zaraken, and Selaskuzian
+
+Eastern faithful and steppe peoples, including Zinduidians, [Zarakens](Zarakens), Selaskuzians, and Hazalars.
 
 ## Elven
 
-* **High Elves** — including the Angel Elves and High Half-Elves
-* **Forest Elves** — Waldonian ([Aneic](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Aneic)), Southern, and Morrigon Forest Elves
-* **Sea Elves**
-* **Sunset Elves**
-* **Drow**
-* **Half-Elves** — the [Alu-sarian / Aralan](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Aralans) and Western Half-Elves
+* [High Elves](High-Elf) - Angel Elves, High Half-Elves, and related highland cultures.
+* [Forest Elves](Forest-Elf) - Waldonian, [Aneic](Aneic), Southern, and Morrigon Forest Elves.
+* [Sea Elves](Sea-Elf) - oceanic Elven cultures devastated by the Great Collapse.
+* Sunset Elves - solar Elven cultures associated with the [Sun Religion](Sun-Religion).
+* [Drow](Drow) - deep Elven cultures bound to [Blood-Stained](Blood-Stained) and Melodian influence.
+* [Half-Elves](Half-Elf) - the [Aralan](Aralans) Alu-sarian and western Half-Elven peoples.
 
 ## Dwarven
 
-* [Silver Dwarves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver-Dwarf) — Anvindr, Galmar, Dolin
-* Gold Dwarves (Azari)
-* Common Dwarves & Castaway Dwarves
-* Silver Halflings & Halflings
+* [Silver Dwarves](Silver-Dwarf) - Anvindr, Galmar, and Dolin cultures.
+* [Gold Dwarves](Gold-Dwarf) - Azari heirs of the Golden Kingdom.
+* [Copper Dwarves](Copper-Dwarf) - Copper Dwarven lineages of Anempanso and Qoes.
+* Common and Castaway Dwarves - dispersed dwarven communities outside the great ancestral centers.
+* [Silver Halflings](Silver-Halfling) and [Halflings](Halfling) - related smallfolk cultures with their own local identities.
 
-## Goblinoid & Orcish
+## Goblinoid and Orcish
 
-* [Goblins](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Goblin) — Ta'ata, Klumik, Kāna'i
-* Hobgoblins
-* Orcish — including the Humano and Bloody Isle orcs
+* [Goblins](Goblin) - Ta'ata, Klumik, Kanai, and other cave or steppe groups.
+* [Hobgoblins](Hobgoblin) - Dragon's Pass peoples, including Droishu and Shoishoni traditions.
+* [Orcs](Orc) - Gozen, Humano, Bloody Isle, Rendunian, and Remunian cultures tied to Gotzon and the Inner Flame.
 
 ## Other Peoples
 
-* [Snakefolk](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Ular-Pria) (Ular-Pria)
-* [Gnomes](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gnome) & Deep Gnomes
-* [Kinones](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom-of-Srrorum)
-* Dragkhans — Eastern, Western, and Jarenamid
-* [Zorg](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zanis), Dissolved, and other Eldritch peoples
+* [Snakefolk](Ular-Pria) - Ular-Pria cultures of the Snake Isles.
+* [Gnomes](Gnome) and [Deep Gnomes](Deep-Gnome) - arctic and subterranean Gnomish cultures, including [Jaam](Jaam) and [Waal](Waal).
+* [Kinones](Kinones) - clans and city-states of the Peaceful Valley.
+* [Dragkhans](Dragkhan) - eastern, western, and Jarenamid Dragkhanic cultures.
+* [Zorg](Zorg), Dissolved, and other Eldritch peoples - cultures shaped by cosmic or post-Incident transformation.
 
 ## New World Cultures
 
-The ten races of the [New World](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/New-World) each contain several cultures — for example the Saurthi *kazthan* and *volssk*, the Chivix *chivixi*, *mantheen*, and *hkkru*, or the Tenmari *tenmarii* and *soluun*. See each race's page for details.
+The ten races of the [New World](New-World) each contain several cultures. Examples include Saurthi **kazthan** and **volssk**, Chivix **chivixi**, **mantheen**, and **hkkru**, and Tenmari **tenmarii** and **soluun**. See [Saurthi](Saurthi), [Chivix](Chivix), [Ayrith](Ayrith), [Mycelar](Mycelar), [Tsaalan](Tsaalan), [Vothkin](Vothkin), [Ulvenar](Ulvenar), [Selkanu](Selkanu), [Khedrim](Khedrim), and [Tenmari](Tenmari) for race-specific detail.

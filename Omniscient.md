@@ -1,47 +1,47 @@
 # Omniscients
-The Omniscients, also called the New Gods, are divine beings that emerged following the decline of the [Primordials](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Primordial). Ancient Immortal beings that began to emerge or take form near the beginning of the [Mythic Age](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Timeline), in the current age they tend to stay out of worldly affairs, preferring the eternal paradise of their home dimension. 
-Among them are the [Great Four of Omniluxia](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Four-Great-Gods): [Wishtheon of the West](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wishtheon), [Wielkopan of the South](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wielkopan), [Melodias of the North](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Melodias), and [Na'athran of the East](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Naathran). They have since retreated due to the sealing of their [Divine Wells](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Divine-Wells) and the rise of [Humanity](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Human).
 
-### Biology
-The Omniscients are unageing immortals that are not limited to mortal forms. However, they do tend to have forms that they prefer to appear in when traversing the world of Omniluxia.
+The **Omniscients**, also called the **New Gods**, are divine beings who emerged after the decline of the [Primordials](Primordial). They began to appear or take form near the beginning of the [Mythic Age](Timeline), and in the current age most avoid direct worldly affairs, preferring the eternal paradise of their home dimension.
 
-### Society
-The Omniscients often prefer to spend their long eternity in the paradise they call their home dimension, a plane beyond mortal imagination. However, some Omniscients continue to be active in worldly affairs, particularly Melodias but Wishtheon and the [Zerywani Twins](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zerywani) as well. Despite that, they haven't been very active since their emergence millennia ago during the formation of the world in the Mythic Age.
+Among them are the [Four Great Gods](Four-Great-Gods): [Wishtheon](Wishtheon), [Wielkopan](Wielkopan), [Melodias](Melodias), and [Naathran](Naathran). Their retreat, the sealing of the [Divine Wells](Divine-Wells), and the rise of [Humanity](Human) define much of later mythic history.
 
-### History
-* 27 Million BLC
-> Wishtheon (First of the Four Greats) fully develops
-* 24 Million BLC
-> Wielkopan (Second of the Four Greats) fully develops
-* 22 Million BLC
-> Wishtheon's first attempt at creating humans disfigured by Mother Earth in an attempt to protect her creations, instead Goblins are created and cast away into the caves of the world as demonic creatures
-* 20 Million BLC
-> Melodius (Third of the Four Greats) fully develops
-* 19 Million BLC
-> Na’thran (Fourth of the Four Greats) fully develops
-* 18 Million BLC
-> Mother Earth creates the Zerywani Twins
-* 5 Million BLC
-> Zerywani Twins learn from mistakes of Wishtheon and trick Mother Earth into helping them create proto-humans
-* 1 mil BLC
-> Zerywani Twins intervene and modern humans evolve from proto-humans
-* 80,000 BLC
-> Drow race created by Melodius, the Drow remain in the caves
-* 70,000 BLC
-> Hobgoblin race created by Melodius through intermixing of Elven and Goblin species
-* 44 LC
-> Wishtheon subtly encourages Zanis the Great to conquer West
+## Nature
 
-### Magical Affinity & Development
-- [Level 5](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Development-Rankings)
+Omniscients are unaging immortals and are not limited to mortal forms. They often prefer particular appearances when traveling through Omniluxia, but those forms should not be mistaken for their full nature.
 
-Due to being gods all but in name, the Omniscients don't require or care about magical school or developments. They have lived for millions of years and are proficient in types of magic not yet seen by mortal eyes, with some like Melodius actively sharing their power with lesser beings.
+They are gods in power even when mortal traditions disagree over whether to worship, fear, or classify them. Some became creators of races, patrons of peoples, or sources of entire magical traditions.
 
-### Notable Figures
-* Wishtheon
-* Wielkopan
-* Melodius
-* Na'athran
-* Zerywani Twins
+## Society
+
+Most Omniscients spend eternity in a paradise beyond mortal imagination. Their distance from the world is one reason later religions preserve them unevenly: some cultures remember them as gods, others as spirits, and others as dangerous beings sealed away for good reason.
+
+Several remain active or influential. [Melodias](Melodias) works through pacts, demonic magic, Goblins, Drow, and other transformed peoples. [Wishtheon](Wishtheon) subtly influenced Zanis. The [Zerywani Twins](Zerywanic) intervened in the creation and evolution of humanity.
+
+## History
+
+* **27 million BLC** - Wishtheon, first of the Four Greats, fully develops.
+* **24 million BLC** - Wielkopan, second of the Four Greats, fully develops.
+* **22 million BLC** - Wishtheon's first attempt at creating humans is disfigured by Mother Earth, producing [Goblins](Goblin), who are cast into the caves.
+* **20 million BLC** - Melodias, third of the Four Greats, fully develops.
+* **19 million BLC** - Naathran, fourth of the Four Greats, fully develops.
+* **18 million BLC** - Mother Earth creates the Zerywani Twins.
+* **5 million BLC** - the Zerywani Twins trick Mother Earth into helping create proto-humans.
+* **1 million BLC** - the Zerywani Twins intervene and modern humans evolve from proto-humans.
+* **80,000 BLC** - the [Drow](Drow) are created by Melodias and remain in the caves.
+* **70,000 BLC** - the [Hobgoblins](Hobgoblin) are created through Melodias's influence over Elven and Goblin intermixing.
+* **44 LC** - Wishtheon subtly encourages [Zanis](Zanis) to conquer the west.
+
+## Magical Affinity
+
+Omniscients are rated **Level 5** in [Development Rankings](Development-Rankings). As gods in all but name, they do not require mortal schools or ordinary magical development. Their magic includes powers unknown to mortal eyes, and some, especially Melodias, actively share fragments of that power with lesser beings.
+
+## Notable Omniscients
+
+* [Wishtheon](Wishtheon)
+* [Wielkopan](Wielkopan)
+* [Melodias](Melodias)
+* [Naathran](Naathran)
+* [Zerywani Twins](Zerywanic)
 * Victory Goddess
 * Artheousan
+
+*See also: [Primordials](Primordial), [Four Great Gods](Four-Great-Gods), [Divine Wells](Divine-Wells), [Melodias](Melodias), and [Human](Human).*

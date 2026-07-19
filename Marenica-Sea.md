@@ -1,13 +1,26 @@
 # The Cities of the Marenica Sea
 
-The shores of the **Marenica Sea** are home to the various [Illorian](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Illorians) peoples, as well as [Halflings](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Halfling), [Geallians](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Geallian), Werhenlanders, and Phanicians who have made their homes near the **Great Green Sea**.
+The shores of the **Marenica Sea**, also called the **Great Green Sea**, are home to the various [Illorian](Illorians) peoples as well as [Halflings](Halfling), [Geallians](Geallian), [Werhenlanders](Werhenlanders), and Phanicians. Its coast is one of the most commercially important and politically fractured regions of western Omniluxia.
 
-### The Powers
-Having re-established their civilization after winning freedom from the [Razani](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Razani-Empire) in 912 LC, the Illorians have known only brief moments of independence since the Zani-Illorian Wars. Now several powers vie for the lucrative **Marenican Sea Trade**:
+## Historical Background
 
-* A young mercantile republic thrives from its large cities and famous **Acropolis**, rivaled by a less opulent but more warlike neighbor.
-* The ancient cities of the **Aollans** are once again free, their great **Ioninna** perhaps the last bastion of true Illorian tradition.
-* The **Shannah** leads the **[Helluvian](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Helluvianism)** faith from his realm, hoping to turn religious power into political power and spread [Helluvianism](Helluvianism) to the pagan lands beyond the sea.
-* The final communities of **Old Believers** cling to the beliefs of their ancestors at the fringes of the Illorian world.
+The Marenican coast was deeply shaped by the [Zani Empire](Zani-Empire), the later [Razani Empire](Razani-Empire), and the spread of [Helluvianism](Helluvianism). Illorian cities won freedom from the Razani in 912 LC, but the region's independence has usually been brief, conditional, or divided by rival powers.
 
-Meanwhile, incoming **Werhenlander** kingdoms seek to expand by force, having driven the northern Pollians to near-extinction and now marching on the divided Ullydian states of Yr-Marrenica — the heartland of the Illorian peoples.
+The sea's value comes from the **Marenican Sea Trade**. Whoever controls its ports can move goods, faith, soldiers, and diplomatic influence between Illorian cities, Werhenlander kingdoms, Halfling communities, Geallian lands, and the pagan interior beyond the coast.
+
+## The Powers
+
+Several powers now compete for influence:
+
+* A young mercantile republic thrives from its large cities and famous **Acropolis**, rivaled by a poorer but more warlike neighbor.
+* The ancient cities of the **Aollans** are free again, with great **Ioninna** perhaps the last major bastion of true Illorian tradition.
+* The **Shannah** leads the Helluvian faith from his realm, trying to turn religious prestige into political authority and spread Helluvianism to pagan lands beyond the sea.
+* The last communities of **Old Believers** cling to ancestral traditions at the fringes of the Illorian world.
+
+## Werhenlander Pressure
+
+Incoming Werhenlander kingdoms seek expansion by force. Having driven the northern Pollians to near-extinction, they now march against the divided Ullydian states of **Yr-Marrenica**, the heartland of the Illorian peoples.
+
+This pressure makes the Marenica Sea more than a trade zone. It is a frontier where Illorian revival, Helluvian authority, Werhenlander conquest, and older local traditions all collide.
+
+*See also: [Illorians](Illorians), [Helluvianism](Helluvianism), [Werhenlanders](Werhenlanders), [Razani Empire](Razani-Empire), and [Geallian](Geallian).*

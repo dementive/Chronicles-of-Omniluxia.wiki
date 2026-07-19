@@ -1,44 +1,61 @@
 # Regions
 
-The world of Omniluxia is divided among several great continents and island-worlds. Below are its major regions.
+The world of Omniluxia is divided among several great continents, island-worlds, seas, and deep frontiers. This page gives a high-level guide to the major regions. For political powers, see [Countries](Countries).
 
 ## The Old World
 
-### [Luxterra](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Luxterra)
-The central and most storied continent, heartland of the [Zani](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zani-Empire) and their successor states. Its subregions include:
-* The **Zerywani Plains** — origin of humanity and home of the horse-nomads descended from the Three Brothers.
-* The **World's Lungs Forest** (the Primeval Woods) — an ancient Eldritch forest home to the Waldonian Wood Elves.
-* The **Peaceful Valley** — homeland of the [Kinones](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom-of-Srrorum) clans, and mythic birthplace of the [Gnomes](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gnome).
-* The **Northstar Bay** — realm of the Stellaric republics who worship the fallen Star.
-* The **Skyreach Steppes** — besieged home of the Copper Dwarves of Edis.
+### [Luxterra](Luxterra)
 
-### [Morrigon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Morrigon)
-The southern continent of dwarves, dragkhans, and hobgoblins.
-* [Green Valley](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Green-Valley) — homeland of the [Silver Dwarves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver-Dwarf) and the [Kingdom of Srrorum](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom-of-Srrorum).
-* The **Dragon's Pass** — domain of the Hobgoblins and, deep within, feral Goblins.
-* The **Rohenevian Peninsula** — chivalrous kingdoms of Rohenoa and Rohevia.
-* The **Borderlands & Marshlands** — lands of the native Morrigonian and Marshlander tribes.
-* The **Saptan Valley** — home of the Galmar Silver Dwarves.
+Luxterra is the central and most storied continent, heartland of the [Zani](Zani-Empire) and their successor states.
 
-### [Arteon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Regions#arteon)
-The "Island of Eternal War," ravaged by centuries of High Elven invasion and native strife.
+Major subregions include:
 
-### [Eptelon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Regions#eptelon)
-A beleaguered island near Arteon and the Austropetolian Archipelago, its tribes pushed into the interior by foreign colonists.
+* **Zerywani Plains** - origin of humanity and home of horse-nomads descended from the Three Brothers.
+* **World's Lungs Forest** - an ancient [Eldritch Forest](Eldritch-Forest), also called the Primeval Woods, home to Waldonian Wood Elves and dangerous [Fai](Fai).
+* **Peaceful Valley** - homeland of the [Kinones](Kinones) and mythic birthplace of the [Gnomes](Gnome).
+* **Northstar Bay** - realm of the [Stellaric](Stellaric) republics, who worship the Visitors that fell from a star.
+* **Skyreach Steppes** - besieged home of the Copper Dwarves of [Qoes](Kingdom-of-Edis).
 
-### [Horteon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Regions#horteon--polaria) & [Polaria](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Regions#horteon--polaria)
-The Melodian Continents — a "Land of Fire and Ice" of Horteonians, Eptelonians, native Gnomes, and the Atheusian High Elven slaver-empire. To the north, the arctic homeland of the [Gnomes](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gnome) (called Kemi / Wuskouu / [Waal](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Waal) / [Jaam](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Jaam)).
+### [Morrigon](Morrigon)
 
-### [Austropetolia](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Austropetolian)
-The Austropetolian Archipelago — the Snake Isles of the [Ular-Pria](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Ular-Pria) Snakefolk, and the Bloody Isles of the Orcs.
+Morrigon is the southern continent of dwarves, dragkhans, hobgoblins, Orcish colonies, and native border peoples.
 
-### The Marenica Sea
-Home of the mercantile [Illorian](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Illorians) city-states and the Werhenlander migrants.
+Major subregions include:
+
+* [Green Valley](Green-Valley) - homeland of the [Silver Dwarves](Silver-Dwarf) and the [Kingdom of Srrorum](Kingdom-of-Srrorum).
+* **Dragon's Pass** - domain of the [Hobgoblins](Hobgoblin) and, deep within, feral [Goblins](Goblin).
+* **Rohenevian Peninsula** - chivalrous kingdoms of [Rohenoa and Rohevia](Rohenoa-and-Rohevia).
+* [Borderlands and Marshlands](Borderlands) - lands of native Morrigonian and Marshlander tribes.
+* **Saptan Valley** - home of the Galmar Silver Dwarves.
+
+### Arteon
+
+Arteon is the "Island of Eternal War," ravaged by centuries of [High Elven](High-Elf) invasion, native strife, and half-Elven power struggles. It is also associated with the [Aralans](Aralans) and the Unholy Pact of Arteon.
+
+### Eptelon
+
+Eptelon is a beleaguered island near Arteon and the Austropetolian Archipelago. Its tribes have been pushed inland by foreign colonists, Arteonian raiders, High Elves, and Ular-Pria slavers.
+
+### Horteon and Polaria
+
+Horteon and Polaria are the Melodian continents, a land of fire and ice where Horteonians, Eptelonians, native [Gnomes](Gnome), and the Atheusian High Elven slaver-empire contend. To the north lies the arctic homeland of the Gnomes, known in different traditions as Kemi, Wuskouu, [Waal](Waal), and [Jaam](Jaam).
+
+### [Austropetolia](Austropetolian)
+
+Austropetolia is the archipelago of the Snake Isles and Bloody Isles. It includes the rebuilt [Ular-Pria](Ular-Pria) Snakefolk cities and the Orcish homelands of Rendun and Remun.
+
+### [Marenica Sea](Marenica-Sea)
+
+The Marenica Sea is home to mercantile [Illorian](Illorians) city-states, the Helluvian Shannah, Werhenlander migrants, and old coastal powers competing for trade.
 
 ## The New World
 
-### [The Jade Island](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/New-World)
-The great landmass of the New World, whose regional map is still being charted.
+### [The Jade Island](New-World)
 
-### [The Mushroom Isles](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/New-World)
-Also called the **Hebreaden Archipelago**, comprising the Great Mushroom Island (regions of Shomoshir, Kamushir, Aimoshir, and Skamoshir) and the Inner and Outer Hebreades.
+The Jade Island is the great landmass of the New World. Its regional map is still being charted in the mod, but it is already tied to several of the ten New World races and their bloodline traditions.
+
+### [The Mushroom Isles](New-World)
+
+The Mushroom Isles, also called the **Hebreaden Archipelago**, include the Great Mushroom Island and the regions of Shomoshir, Kamushir, Aimoshir, and Skamoshir, along with the Inner and Outer Hebreades.
+
+*See also: [New World](New-World), [Luxterra](Luxterra), [Morrigon](Morrigon), [Countries](Countries), and [Races](Races).*

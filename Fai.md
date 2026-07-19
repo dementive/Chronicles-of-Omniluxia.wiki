@@ -1,13 +1,29 @@
-### The Fai
+# Fai
 
-Fai are woodland creatures that are transformed into terrifying monsters by filtered mana secreted from the Yaga Trees of Eldritch Forests. They hate anything bright and fade into the shadows easily. Inherently magical, these creatures make sure that no other race but the Forest Elves can sustainably live in the Eldritch Forests.
+**Fai** are woodland creatures transformed into terrifying magical beings by filtered mana secreted from the **Yaga Trees** of [Eldritch Forests](Eldritch-Forest). They are one of the main reasons no race except the [Forest Elves](Forest-Elf) can sustainably live in the deepest Eldritch Forests.
 
-### Biology
-Depending on the size and vitality of the creature, their transformation might occur either near the middle or the end of their lifespan, allowing them to reproduce and maintain the ecosystem of the forest. The sheer output of filtered mana that seeps into unsuspecting woodland creatures over time causes their body to transform, and in many cases, grants them sentience. However, the overwhelming amount of mana causes most Fai to go insane, often making them the bloodthirsty nightmares that they are known as. Their lifespan is increased dramatically, and it is theorized the most powerful Fai are practically immortal, with accounts of certain Fai correlating with stories that date back to the Mythic Age.
+## Origin
 
-Due to the variety of woodland species affected, there are many different species of Fai, however some are rarer than others. Their magical origins also grant the most powerful Fai terrifying powers reserved only for those who dare trespass into the deepest parts of the Eldritch Forests.
+Fai are not a single natural species. They begin as ordinary woodland creatures and are altered over time by the dense, filtered mana of the forest. The process can change body, mind, lifespan, and magical capacity, producing a wide range of beings that outsiders often group together under one name.
 
-### List of Fai Species
-* [Sauhir](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Fai)
-* [Zhon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Fai)
-* [Wendaghan](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Wendaghan)
+The connection between Fai and Eldritch mana also makes them vulnerable to continental-scale magical disruption. During [The Incident](Theolosius) in 670 LC, the Timeline notes that the Eldritch Forests' mana weakened, allowing raids and invasions into the World's Lungs. When mana levels returned to normal in 698 LC, pressure on Elven forest territories lessened.
+
+## Biology
+
+Depending on a creature's size and vitality, transformation may occur near the middle or end of its natural lifespan, allowing the original animal populations to reproduce and maintain the forest ecosystem. The mana that seeps into them grants many Fai increased sentience, longer lives, and strange abilities.
+
+The same abundance of mana also drives many Fai insane. This is why they are remembered less as wise forest spirits and more as bloodthirsty nightmares. The oldest and strongest Fai may be effectively immortal; some accounts of powerful individuals seem to overlap with stories reaching back toward the [Mythic Age](History).
+
+## Behavior
+
+Fai hate bright light and fade easily into shadow. Their presence makes the Eldritch Forests hostile to permanent settlement, especially for peoples without Forest Elven knowledge, magic, or protection. Even raiding parties that survive the trees and terrain can be hunted by creatures that know the forest better than any invader.
+
+Because Fai emerge from many different species, behavior varies widely. Some act like territorial beasts. Others show malicious intelligence. The rarest forms, such as [Wendaghan](Wendaghan), blur the line between transformed creature, cursed person, and forest horror.
+
+## Known Species
+
+* **Sauhir** - a recorded Fai type, though current wiki sources preserve little detail.
+* **Zhon** - a recorded Fai type, also awaiting fuller source material.
+* **[Wendaghan](Wendaghan)** - rare transformed humans associated with the deepest Eldritch Forests.
+
+*See also: [Eldritch Forest](Eldritch-Forest), [Forest Elves](Forest-Elf), [Wendaghan](Wendaghan), [Melodias](Melodias), and [The Incident](Theolosius).*

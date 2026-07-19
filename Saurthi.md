@@ -1,16 +1,25 @@
 # Saurthi
 
-The **Saurthi** are the lizardfolk of the [New World](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/New-World), and the oldest of its races, born from the primordial swamps when the world was still young. Cold-blooded and patient, they possess an innate wisdom accumulated over millennia of watchful existence. Their scaled hides grant them resilience, though they breed more slowly than the younger races.
+The **Saurthi** are the lizardfolk of the [New World](New-World), and the oldest of its races. Born from primordial swamps when the world was still young, they are cold-blooded, patient, and ancient in memory.
+
+### Biology
+
+Saurthi have scaled hides that grant natural resilience. They breed more slowly than younger races, but their long memory and patience make them formidable survivors. They are a people who think in generations rather than seasons.
 
 ### Society
-The Saurthi trace their bloodline to the legendary **First Scale**, the original Lizard King who emerged from the mists of prehistory to unite the scattered swamp-tribes under one rule. Those who carry the **Blood of the First Scale** are said to be direct descendants of this primordial monarch, their authority rooted in an unbroken lineage stretching back to the dawn of creation.
 
-Today the Saurthi kingdoms squabble amongst themselves for dominance over the ancient nesting grounds and the sacred spawning-pools that dot the great wetlands. Should a worthy ruler unite the scattered **kazthan** and **volssk** tribes under one banner, the **Scale-Kings** might once again remind the younger races why the Saurthi were the first to claim dominion over the continent. From their fetid swamps and mist-shrouded forests, the Saurthi watch and wait — for they have learned that patience is the greatest weapon of all.
+The Saurthi trace their bloodline to the legendary **First Scale**, the original Lizard King who emerged from the mists of prehistory to unite scattered swamp-tribes. Those who carry the **Blood of the First Scale** claim direct descent from this primordial monarch.
+
+Today Saurthi kingdoms squabble over ancient nesting grounds and sacred spawning-pools. From fetid swamps and mist-shrouded forests, they watch younger peoples rise and fall, trusting patience as the greatest weapon.
 
 ### Peoples
-* Kazthan
-* Volssk
+
+* **Kazthan**
+* **Volssk**
 
 ### Formable Realms
-* **Mosshide Dominion** — unites the warring Saurthi tribes of the northern marshes.
-* **Great Serpent Kingdom** — a return to the legendary age when a single great serpent ruled the northern New World.
+
+* **Mosshide Dominion** - unites the warring Saurthi tribes of the northern marshes.
+* **Great Serpent Kingdom** - a return to the legendary age when a single great serpent ruled the northern New World.
+
+*See also: [New World](New-World), [Sea Serpent](Sea-Serpent), [Ular-Pria](Ular‐Pria), [Chivix](Chivix), and [Races](Races).*

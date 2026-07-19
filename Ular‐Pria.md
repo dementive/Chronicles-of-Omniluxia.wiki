@@ -1,29 +1,33 @@
 # Ular-Pria
-snek
 
-### Biology
+The **Ular-Pria** are the Snakefolk of the [Austropetolian](Austropetolian) Isles and the heirs of the old Ular-Pria Empire. Their civilization was devastated by the [Great Collapse](Great-Collapse), but their rival cities, island kingdoms, and secretive magical societies continue to shape the Austropetolian Archipelago.
 
+## Biology
 
-### Society
-snids
+Current wiki sources preserve little detailed biology beyond their identity as Serpent People or Snakefolk. They are closely associated with the Snake Isles, deep cave networks, and the inter-island societies that survived the collapse of their empire.
 
-### History
+## Society
 
-### Magical Affinity & Development
-- [Level 3](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Development-Rankings) : 13.5 (4/3/3/3) Ranking-
+Ular-Pria society is politically fragmented but commercially resilient. Snakefolk cities grow rich on **diamonds** drawn from deep cave systems, **sugarcane** latifundia, and **silk**. Foreign merchants still visit their markets despite fear of the Snakefolk, while **Nagarajian** mercenaries are hired in local wars.
 
-Having naturally low [mana stores](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Development-Rankings) comparable to the [Silver](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver-Dwarf) and [Gold Dwarves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gold-Dwarf), the Serpent People of [Austropetolian Isles](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Austropetolian) have a complicated relationship with [magic](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Magic). While their society is more focused on the physical, a few dedicated individuals have created a handful of secret schools and techniques that operate in the shadows of their larger society. Magicians are typically employed by kings or chiefs as soothsayers or to display their power, however very few magicians actually work for large governments, and instead prefer to stick to their own magical community that serves as a secret inter-island society.
-
-### Cultures
-* ssszzzzzz
-
-### Notable Figures
-* szzzz
-
+Their rulers include kings, chiefs, and city elites who compete for supremacy across the archipelago. Political legitimacy often depends on restoring lost imperial glory or fulfilling prophecies of reunification.
 
 ## The War of the Snakes
-*(From the Mignadg mission tree.)*
 
-The [Great Collapse](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Great-Collapse) devastated the Snakefolk: ruinous tsunamis wrecked the civilizations of the **Central Omniluxian Sea**, and the once-mighty Ular-Pria Empire was reduced to two rival cities — the seat of **Mignadg** and the capital of the **Euryalid Kingdom** on the island of **Kraklaz**. The two fought the brutal **"War of the Snakes,"** remembered abroad as one of the bloodiest conflicts ever waged among the Ular-Pria, for supremacy over the **Austropetolian Archipelago**.
+The Great Collapse sent ruinous tsunamis through the Central Omniluxian Sea and wrecked much of Snakefolk civilization. The once-mighty Ular-Pria Empire was reduced to two major rivals: the seat of **Mignadg** and the capital of the **Euryalid Kingdom** on **Kraklaz**.
 
-A prophesied king may yet reunite the scattered tribes into a restored **Empire of the Ular-Pria**. The Snakefolk cities grow rich on **diamonds** drawn from deep cave networks, **sugarcane** latifundia, and **silk**, and hire **Nagarajian** mercenaries in their wars — though foreign merchants still overcome their fear of the Ular-Pria to trade in their markets.
+These powers fought the brutal **War of the Snakes**, remembered abroad as one of the bloodiest conflicts ever waged among the Ular-Pria. The prize was supremacy over the Austropetolian Archipelago. A prophesied king may yet reunite the scattered tribes into a restored **Empire of the Ular-Pria**.
+
+## Magical Affinity
+
+Current development notes rate the Ular-Pria at **Level 3** in [Development Rankings](Development-Rankings), with a 13.5 total and a 4/3/3/3 profile.
+
+Their mana stores are naturally low, comparable to the [Silver](Silver-Dwarf) and [Gold Dwarves](Gold-Dwarf), and their society tends to value physical power over public spellcasting. Even so, dedicated Snakefolk have created secret schools and techniques that operate in the shadows.
+
+Magicians are often employed by kings or chiefs as soothsayers or displays of power, but few serve large governments directly. Most prefer their own magical communities, which function as secret inter-island societies.
+
+## Cultures and Figures
+
+The current wiki preserves only fragmentary notes for specific Ular-Pria cultures and figures. The War of the Snakes, Mignadg, Kraklaz, and the Euryalid Kingdom are the clearest anchors for future expansion.
+
+*See also: [Austropetolian](Austropetolian), [Great Collapse](Great-Collapse), [Magic](Magic), [Development Rankings](Development-Rankings), and [Shamanist](Shamanist).*

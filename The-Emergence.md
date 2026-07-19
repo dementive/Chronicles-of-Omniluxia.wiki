@@ -1,11 +1,37 @@
 # The Emergence
-The Emergence (Tö Komakkti : [Srrøskku](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/srroskku)) is a semi-mythical event meant to explain the beginning of the dwarven race. While each dwarven race has a different name and interpretation of the myth, the story itself remains relatively unchanged across all dwarven cultures.
 
-### The Myth
-By combining the most common reoccurring characters and plot points of the myth, the Chroniclers have been able to construct a version of the myth congruent with most oral and written retellings of it:
-> In the twilight of the Age of the [Primordials](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Primordial), both the [Stone Father](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Stone-Father) and the [Mother Earth](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Mother-Earth) felt a strong loneliness as their brethren slowly disappeared. While the Mother Earth went on to create her servants, the [Elves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Forest-Elf), the Stone Father wanted to create a proud race that could cement his legacy and be the heirs of the Primordials once they were gone.
+**The Emergence**, called **To Komakkti** in [Srroskku](Srroskku), is the semi-mythical event that explains the beginning of the dwarven race. Each dwarven people preserves its own name and interpretation, but the core story remains recognizable across Silver, Gold, and Copper traditions.
 
-> So, the Stone Father fashioned three brothers and three sisters out of clay mixed with either gold, silver, or copper. Once completed, the three demi-god pairs emerged from the depths to the surface of Omniluxia from three caves. The eldest pair, [Hthgart](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Htgarth) and [Ferja](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Ferja), emerged from the [Silver Caves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver-Caves) where Srrøvikkabi now stands. The middle pair, [Summsir](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Summsir) and [Ava](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Ava), emerged from the [Gold Caves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gold-Dwarf) near what is now Tiuban. Finally, the youngest pair, [Frei](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Frei) and [Dwadais](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Dwadais), emerged from the [Copper Caves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Copper-Dwarf) at what is now Bad-Idna. Thus, began the Dwarven Race.
+## The Myth
 
-> Each pair conquered a homeland for their people, leading them in worship of the Stone Father alone, extending their influence, and creating great innovations and monuments. Htgarth and Ferja conquered the [Green Valley](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Green-Valley), founding the Kingdom of [Srrørum](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom-of-Srrorum). Summsir and Ava conquered the [Iron Foothills](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gold-Dwarf), extending the influence of the eternal [Mâhdad Sho-Tan'Mâat Mâ'Azarî](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Gold-Dwarf). Finally, Frei and Dwadais conquered the [Dwarven Grandlands](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Dwarven-Grandlands), ruling the expansive realms of [Anempanso](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Anempanso). Thus, began the Golden Age of Dwarves.
-The demi-gods ruled their respective realms for more than 10,000 years, until they all finally succumbed to the fate that awaits all mortals. As they died, their people returned them back to the caves from which they emerged, where they became large stones of silver, gold, and copper, and were reunited with their father. However, their death led to wars between the dwarves over which pair were the true heirs of the Stone Father, and opportunistic races took advantage of this chaos to invade and destroy their great kingdoms. Thus, ended the Age of the Dwarves.
+Chroniclers have reconstructed a shared version from recurring characters and events:
+
+In the twilight of the age of the [Primordials](Primordial), [Stone Father](Stone-Father) and [Mother Earth](Mother-Earth) felt loneliness as their brethren slowly disappeared. Mother Earth created her servants, the [Elves](Forest-Elf), while Stone Father sought a proud race that could cement his legacy and inherit the world after the Primordials faded.
+
+Stone Father fashioned three brothers and three sisters from clay mixed with silver, gold, or copper. When complete, the three demi-god pairs emerged from the depths of Omniluxia through three sacred caves.
+
+## The Three Pairs
+
+* [Htgarth](Htgarth) and [Ferja](Ferja), the eldest and silver pair, emerged from the [Silver Caves](Silver-Caves) where Srrovikkabi now stands.
+* [Summsir](Summsir) and [Ava](Ava), the middle and golden pair, emerged from the Gold Caves near modern Tiuban.
+* [Frei](Frei) and [Dwadais](Dwadais), the youngest and copper pair, emerged from the Copper Caves at modern Bad-Idna.
+
+Together, they began the dwarven race.
+
+## The Dwarven Golden Age
+
+Each pair conquered a homeland and led their people in worship of Stone Father alone:
+
+* Htgarth and Ferja conquered the [Green Valley](Green-Valley) and founded the first [Kingdom of Srrorum](Kingdom-of-Srrorum).
+* Summsir and Ava conquered the Iron Foothills and extended the realm remembered as the Azari Golden Kingdom.
+* Frei and Dwadais conquered the [Dwarven Grandlands](Dwarven-Grandlands) and ruled [Anempanso](Anempanso).
+
+Their reigns produced the Dwarven Golden Age: great monuments, sacred cities, roads, writing systems, metalwork, and the early religious forms later remembered through the [Old Father](Old-Father) faiths.
+
+## Death and Aftermath
+
+The demi-gods ruled their realms for thousands of years before dying. Their peoples returned them to the caves from which they emerged, where they became great stones of silver, gold, and copper and reunited with Stone Father.
+
+Their deaths caused disputes over which pair were the true heirs of Stone Father. These conflicts weakened the dwarven world and allowed opportunistic peoples to invade or settle former dwarven lands. In Silver Dwarven memory, this marks the end of the Age of Dwarves and the beginning of long fragmentation.
+
+*See also: [Silver Dwarves](Silver-Dwarf), [Gold Dwarves](Gold-Dwarf), [Copper Dwarves](Copper-Dwarf), [Stone Father](Stone-Father), [Mother Earth](Mother-Earth), and [Kingdom of Srrorum](Kingdom-of-Srrorum).*

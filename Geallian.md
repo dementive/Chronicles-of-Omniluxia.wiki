@@ -1,11 +1,23 @@
 # Geallians
 
-The Geallians are a militarized, urbanized people living next to the Baetepians and Intermarenicans, who've influenced their culture and warfare as well as their language and history.
+The **Geallians** are a militarized and urbanized human people living beside Baetepians, Intermarenicans, and other old Luxterran and Morrigonian societies. Their culture was transformed by the rise of the [Eagelian Kingdom](Eagelian-Kingdom) and the later [Zani Empire](Zani-Empire).
 
-they can be found across morrigon and luxterra as a result of the [Zani Empire](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zani-Empire), however there are those that do not consider certain cultures to be truly "geallians". This sentiment grows as the geallians remain separated
+## Identity
 
-they are very intense in what they do, whether it be partying, conquering, building, or innovating. they have some of the best magicians in the world with the founder of institutional magic being eagelian.
+Geallians can be found across [Morrigon](Morrigon) and [Luxterra](Luxterra) as a result of Zani imperial settlement, conquest, and administration. Not all groups agree on who counts as truly Geallian, and this dispute has grown as Geallian communities have been separated by the [Great Collapse](Great-Collapse) and the division between Razani and Nazani successor worlds.
 
-most "true" geallian cultures have become more like the eagelians over the hundreds of years under the Zani, with a scare few remaining in mountainous, desert, or forest environments.
+Most "true" Geallian cultures have become increasingly Eagelian after centuries under the Zani, though some communities in mountainous, desert, or forest environments preserve older local forms.
 
-they have a specific reverence for wolves, wishtheon, time, and order, believing themselves above most cultures in terms of civilization
+## Culture
+
+Geallians are intense in nearly everything they do: partying, conquering, building, innovating, arguing, and governing. Their cities value order, public life, military service, and the claim that Geallian civilization stands above surrounding peoples.
+
+They also have some of the strongest magical traditions in the world. [Magonis the Wise](Magonis-the-Wise), the founder of institutional magic, was Eagelian, tying Geallian culture directly to the rise of organized magical scholarship.
+
+## Religion and Symbols
+
+Geallians show particular reverence for wolves, [Wishtheon](Wishtheon), time, and order. The [Luxterran Calendar](Luxterran-Calendar), [Zanisite](Zanisite) imperial religion, and older wolf traditions such as [Lupinite](Lupinite) all shape their view of civilization.
+
+Their imperial identity reached its fullest expression under [Zanis the Great](Zanis), whose conquests turned Geallian identity into a political language used by later [Razani](Razani-Empire), [Nazani](Nazani-Empire), and Zanicized peoples.
+
+*See also: [Zani Empire](Zani-Empire), [Eagelian Kingdom](Eagelian-Kingdom), [Imperial Zanic](Imperial-Zanic), [Zanisite](Zanisite), [Luxterran Calendar](Luxterran-Calendar), and [Cultures](Cultures).*

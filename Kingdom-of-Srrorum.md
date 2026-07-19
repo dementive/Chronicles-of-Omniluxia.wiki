@@ -1,34 +1,45 @@
-# Srrørum
+# Srrorum
 
-The various Kingdoms of Srrørum represent a united polity of the [Silver Dwarves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver-Dwarf) of the [Green Valley](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Green-Valley). In Silver Dwarven history there have only been three men that have claimed the title of "Tögg" ([Srrøskku](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Srroskku)), or "King", of Srrørum: [Htgarth "tö Vernunghaltt”](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Htgarth), [Hefdarr Duggmöggen "tö Tögg"](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Hefdarr), and [Hartbaltt I Talmöggen "tö Wieddrmögg"](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver-Dwarf).
+The **Kingdoms of Srrorum** are the united polities of the [Silver Dwarves](Silver-Dwarf) of the [Green Valley](Green-Valley). In Silver Dwarven history, only three rulers have claimed the title **Togg**, or king, of Srrorum: [Htgarth](Htgarth) "to Vernunghaltt," [Hefdarr](Hefdarr) Duggmoggen "to Togg," and Hartbaltt I Talmoggen "to Wieddrmogg."
 
-### The First Kingdom of Srrørum
-Founded by Htgarth and [Ferja](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Ferja) in the Mythic Age. The First Kingdom of Srrørum oversaw the Golden Age of the Silver Dwarves. According to both written and oral accounts, the Kingdom spanned from the Green Valley to the Gørrskkóen Forest (Now the [Western Lungs Forest](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Eldritch-Forest)), to the [Dragon's Pass](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Hobgoblin). Tales tell of great cities that dotted the land, accompanied with grand aqueducts and roads that served the common people. Their great forges produced Mythril and they were capable of condensing large coal deposits into eternally burning Dverpi coal.
+Srrorum is not merely a state. It is a sacred ideal of Silver Dwarven unity, ancestral legitimacy, and restored Mythic Age grandeur.
 
-However, after the simultaneous deaths of the three demi-god dwarven pairs, the dwarven world was thrown into chaos, allowing the [Elves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Forest-Elf) to migrate across Omniluxia. The fractured nature of the Silver Dwarven successor states in this period allowed the Western Forest Elves to kick out the Silver Dwarves from the [Farlands](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver-Dwarf), where they would plant the first [Yaga Trees](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Eldritch-Forest) that would eventually grow into the Western Lungs Forest. Pushed back to their homeland, the final exclaves of Silver Dwarves living in the Dragon's Pass were pushed back by the birth of the [Dragkhan](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Dragkhan) race and eventually exterminated by the emergence of the [Hobgoblins](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Hobgoblin).
+## The First Kingdom
 
-### The Second Kingdom of Srrørum
-After millions of years of division, Prince Hefdarr Duggmöggen of the principality of Duggmannri would go on to defeat and consolidate his rule over the Green Valley during the [Unification Wars](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom-of-Srrorum) with the help of skilled generals and statesmen such as Ulffgrdd “tö Jallurr”, Ølltar “Sennmögg”, and Righstadd “tö Frrömm”. After stabilizing his kingdom, he faced off against a Zani expeditionary force in the [Great Zani War](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom-of-Srrorum), and his decisive victory ensured the independence of the Anvindr from Zani rule.
+The First Kingdom of Srrorum was founded by Htgarth and [Ferja](Ferja) in the Mythic Age after their emergence from the [Silver Caves](Silver-Caves). It oversaw the Golden Age of the Silver Dwarves.
 
-Many notable Silver Dwarven achievements were completed during his reign, such as Gerrbaen, Veddtunn, the Sennjallur, and the fort-city of Hlivikkabi. His reign also saw the establishment of the Order of Sennmöggen, who swore to protect both the [Sacred Silver Caves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver-Caves) and the true "Tögg" of the valley. With no heirs, the Kingdom dissolved into petty kingdoms shortly after Hefdarr's death in 669 LC.
+Written and oral accounts claim the kingdom stretched from the Green Valley to the Gorrskkoen Forest, now the Western Lungs Forest, and into the Dragon's Pass. Tales remember great cities, aqueducts, roads, public works, Mythril forges, and the creation of long-burning **Dverpi Coal**.
 
-### The Third Kingdom of Srrørum
+The First Kingdom ended after the deaths of the three demi-god dwarven pairs. Dwarven political chaos allowed [Forest Elves](Forest-Elf) to migrate and seize old Silver Dwarven lands. In the Farlands, Elven settlers planted the first [Yaga Trees](Eldritch-Forest), beginning the transformation of the Gorrskkoen Forest into the Western Lungs Forest. Silver Dwarven enclaves in the Dragon's Pass were later pushed back by [Dragkhans](Dragkhan) and eventually exterminated or expelled by [Hobgoblins](Hobgoblin).
 
-Following the ascension of Hartbaltt I Talmöggen, the Green Valley was once again thrown into chaos as the young King, seeking to emulate the great Hefdarr, declared his intent to subjugate the valley. Thus, the numerous regional wars that followed became known as the [Second Unification Wars](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Kingdom-of-Srrorum). With competent generals at his side, more resources, better tactics, and the backing of the Order of Sennmöggen, Hartbaltt subjugated the valley and declared himself "Tögg" of the Third Kingdom of Srrørum. Notably, he renamed himself "Hefdarr II", claiming to be a lost descendant of a bastard child of the great King.
+## The Second Kingdom
 
-His reign saw the introduction of the Sennfernnen, Sennjallur, the development of the magical capabilites and research of the Green Valley, and the Invasion of the Western Forest Elves. 
+After long division, Prince Hefdarr Duggmoggen of Duggmannri conquered and consolidated the Green Valley during the Unification Wars. He was aided by skilled generals and statesmen such as Ulffgrdd "to Jallurr," Olltar "Sennmogg," and Righstadd "to Fromm."
 
-## The Reconquest of Srrørum
-*(From the Srrørum mission tree.)*
+Hefdarr then faced a Zani expeditionary force in the Great Zani War. His decisive victory at Hlivikkabi ensured Anvindr independence and kept the [Zani Empire](Zani-Empire) from ruling the Green Valley.
 
-At its height the First Kingdom of Srrørum spanned far beyond the Green Valley — across the **Gorrskkóen Forests**, along the coasts of the **Southern Sea**, and deep into the **Dragon's Pass**. Reclaiming these lands is the great dream of a reunited Green Valley.
+His reign produced major works such as Gerrbaen, Veddtunn, the Sennjallur, and the fort-city of Hlivikkabi. It also saw the establishment of the [Order of Sennmoggen](Order-of-Sennmoggen), sworn to protect the sacred Silver Caves and the true Togg of the valley.
 
-The Green Valley itself is sealed by two great fortifications: the **Western Gate**, which holds back Elven raiders, and the **Eastern Gate**. Long ago the **Gorrskkóen Forest** was transformed forever by [Wood Elven](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Forest-Elf) immigrants, who introduced the **Yaga Trees** — mana-filled trees nearly impossible to burn, that live for centuries and warp the surrounding wildlife into dangerous **[Fai](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Fai)**. The forest swallowed great Silver Dwarven cities such as **Steffanskkópiabi** and **Gorrvlikkabi**, and is now the **Western Lungs Forest**, home to the **Admadi Elves** and their **Three Silokhai** (Silk Cities).
+The Second Kingdom dissolved into petty kingdoms after Hefdarr died without heirs in 669 LC.
 
-Beyond the forest lies the **Dragon's Pass** and its peoples: the **Ahualtzi**, the **Droishu** and **Shoishoni** [Hobgoblins](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Hobgoblin) of the cities of **Driotrai** and **Tlazcal**, the **Urhuk** nomads, the **Jishani**, and the **Kana'i** goblins of the Inner Dragon's Pass. The pass still hides ruined ancient Silver Dwarven cities — **Hthgartgerrpiabi**, **Hæjbaenabi**, and **Ásennabi**.
+## The Third Kingdom
 
-### Mythic Age Legacy
-Silver Dwarven tradition recalls a lost golden age of technology: the unbreakable metal **Mythril**, the long-burning **Dverpi Coal**, and the great **Verobaen Farms**. The legendary king **Hthgart 'to Vernunghaltt'** built the **Royal Roads** from the sacred [Silver Caves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver-Caves) to the Eastern Gate. The holiest city is **Srrøvikkabi**, seat of the **Order of Sennmoggen**, while **Veddabi** — the "City of Knowledge" — is the academic and magical heart of the nation. In the hills dwell the **Gerrmoggen**, or "Mountain Men," esoteric hermit-mages with a magical style found nowhere else in Omniluxia.
+Hartbaltt I Talmoggen rose during renewed Green Valley chaos and sought to emulate Hefdarr. Backed by competent generals, better resources, improved tactics, and the Order of Sennmoggen, he subjugated the valley during the Second Unification Wars and declared himself Togg of the Third Kingdom.
 
-### The Green Valley Kingdoms
-The six nations of the modern Green Valley include the ascendant [Duggmannrum](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Duggmannrum), whose king seeks to restore the Second Kingdom of Srrørum.
+He renamed himself **Hefdarr II**, claiming descent from a lost bastard child of the great king. His reign introduced the Sennfernnen, renewed the Sennjallur, expanded magical research in the Green Valley, and launched an invasion of the Western Forest Elves.
+
+## Reconquest Dream
+
+At its height, the First Kingdom of Srrorum extended beyond the Green Valley, across the Gorrskkoen Forests, along the Southern Sea, and deep into the Dragon's Pass. Reclaiming those lands is the great dream of a reunited valley.
+
+The Green Valley is sealed by two great fortifications: the **Western Gate**, which holds back Elven raiders, and the **Eastern Gate**. Beyond them lie old dwarven cities, dangerous forests, and enemies who inherited former Silver Dwarven territory.
+
+The Western Lungs Forest swallowed cities such as Steffanskkopiabi and Gorrvlikkabi. It is now home to the Admadi Elves and their Three Silokhai, or Silk Cities. The Dragon's Pass contains the Ahualtzi, Droishu and Shoishoni Hobgoblins of Driotrai and Tlazcal, Urhuk nomads, Jishani, and Kanai Goblins of the Inner Dragon's Pass. Ruined Silver Dwarven cities such as Hthgartgerrpiabi, Haejbaenabi, and Asennabi still lie there.
+
+## Mythic Legacy
+
+Silver Dwarven tradition remembers Srrorum's lost golden age through its wonders: Mythril, Dverpi Coal, Verobaen Farms, the Royal Roads, and the sacred city of Srrovikkabi. Veddabi, the City of Knowledge, remains the academic and magical heart of the valley, while the Gerrmoggen, or Mountain Men, preserve esoteric magical styles in the hills.
+
+The six nations of the modern Green Valley include ascendant [Duggmannrum](Duggmannrum), whose king seeks to restore the Second Kingdom and claim Hefdarr's mantle.
+
+*See also: [Silver Dwarves](Silver-Dwarf), [Green Valley](Green-Valley), [Htgarth](Htgarth), [Ferja](Ferja), [Hefdarr](Hefdarr), [Duggmannrum](Duggmannrum), and [Order of Sennmoggen](Order-of-Sennmoggen).*

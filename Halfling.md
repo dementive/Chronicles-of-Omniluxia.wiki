@@ -1,12 +1,19 @@
 # Halflings
 
-**Halflings** are the children of Humans and Dwarves. The most common type, the **Copper Halflings**, can be found in the **Halfling Hills** near the Dwarven Grandlands or the Western Skyreach foothills.
+**Halflings** are the children of [Humans](Human) and [Dwarves](Silver-Dwarf). The most common type, the **Copper Halflings**, can be found in the **Halfling Hills** near the [Dwarven Grandlands](Dwarven-Grandlands) or the western Skyreach foothills.
 
 ### Biology
-Children of Humans and [Copper Dwarves](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Copper-Dwarf), Halflings are short and sturdy.
+
+Most Halflings descend from humans and [Copper Dwarves](Copper-Dwarf). They are short, sturdy, and often physically resilient compared with humans of similar stature. Like [Silver Halflings](Silver-Halfling), they occupy a mixed position between human flexibility and dwarven toughness.
 
 ### Society
-Many Halflings choose to integrate into either Human or Dwarven society, but their status as neither fully human nor dwarf has led many to develop their own kingdoms where they can live among their own kin. Halfling communities can also be found among the [Illorians](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Illorians) of the Marenica Sea, where small counties dream of uniting the realms of South Intermarenica.
 
-### Related Races
-* [Silver Halflings](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Silver-Halfling) — the rare children of Silver Dwarves and Humans
+Many Halflings integrate into either human or dwarven society, but their status as neither fully human nor fully dwarf has led others to develop their own kingdoms and communities. These settlements allow Halflings to live among kin without constantly negotiating outsider status.
+
+Halfling communities can also be found among the [Illorians](Illorians) of the [Marenica Sea](Marenica-Sea), where small counties dream of uniting the realms of South Intermarenica.
+
+### Related Peoples
+
+* [Silver Halflings](Silver-Halfling) - the rare children of Silver Dwarves and Humans.
+
+*See also: [Human](Human), [Copper Dwarf](Copper-Dwarf), [Silver Dwarf](Silver-Dwarf), [Dwarven Grandlands](Dwarven-Grandlands), [Illorians](Illorians), and [Races](Races).*

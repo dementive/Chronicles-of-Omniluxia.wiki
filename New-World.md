@@ -1,26 +1,38 @@
 # The New World
 
-Beyond the horizons known to the peoples of [Luxterra](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Luxterra) and [Morrigon](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Morrigon) lie the lands of the **New World** — a distant continent and its surrounding archipelagos, home to ten ancient races who developed in isolation from the Old World. The New World is dominated by two great landmasses and their island chains: the **Jade Island** and the **Mushroom Isles** (known to some as the **Hebreaden Archipelago**).
+Beyond the horizons known to [Luxterra](Luxterra) and [Morrigon](Morrigon) lie the lands of the **New World**: a distant continent and surrounding archipelagos home to ten ancient races that developed in isolation from the Old World.
 
-Where the Old World reckons its history from the [Great Collapse](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Great-Collapse) and the wars of the [Zani](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Zani-Empire), the races of the New World trace their bloodlines to primordial ancestors — the First Scale, the Hive Queens, the Winged Lords, the Great Mycelium, the Dragon Emperors and others — and each ruling dynasty claims descent from these founders through a sacred **Bloodline**.
+The New World is dominated by two great landmasses and their island chains: the **Jade Island** and the **Mushroom Isles**, also known to some as the **Hebreaden Archipelago**.
 
-## The Peoples of the New World
+## Bloodlines and Memory
+
+Where the Old World reckons history from the [Great Collapse](Great-Collapse), the [Zani](Zani-Empire), and later imperial wars, the peoples of the New World trace legitimacy through primordial ancestors. Ruling dynasties often claim descent from sacred **Bloodlines** such as the First Scale, Hive Queens, Winged Lords, Great Mycelium, Dragon Emperors, and other founder figures.
+
+This makes bloodline politics central to New World power. Kingship, religious authority, formable realms, and cultural identity are tied to descent as much as conquest.
+
+## Peoples of the New World
 
 | Race | Nature | Homeland |
 | --- | --- | --- |
-| [Saurthi](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Saurthi) | Lizardfolk, the eldest race | Swamps and mist-forests |
-| [Chivix](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Chivix) | Insectoid hive-folk | Hive-cities |
-| [Ayrith](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Ayrith) | Winged elves | High mountain aeries |
-| [Mycelar](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Mycelar) | Fungus-folk | Subterranean fungal forests |
-| [Tsaalan](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Tsaalan) | Dragon-kin | Deserts and oasis-cities |
-| [Vothkin](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Vothkin) | Deep-dwelling dwarves | Mountain deep-holds |
-| [Ulvenar](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Ulvenar) | Wolf-kin | Untamed wilds |
-| [Selkanu](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Selkanu) | Tide-folk | Coral cities and coasts |
-| [Khedrim](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Khedrim) | Ember-forged | Volcanic ranges |
-| [Tenmari](https://github.com/dementive/Chronicles-of-Omniluxia/wiki/Tenmari) | Shadow-dwellers | Twilight caverns of jade and gold |
+| [Saurthi](Saurthi) | Lizardfolk, often treated as the eldest race | Swamps and mist-forests |
+| [Chivix](Chivix) | Insectoid hive-folk | Hive-cities |
+| [Ayrith](Ayrith) | Winged Elves | High mountain aeries |
+| [Mycelar](Mycelar) | Fungus-folk | Subterranean fungal forests |
+| [Tsaalan](Tsaalan) | Dragon-kin | Deserts and oasis-cities |
+| [Vothkin](Vothkin) | Deep-dwelling dwarves | Mountain deep-holds |
+| [Ulvenar](Ulvenar) | Wolf-kin | Untamed wilds |
+| [Selkanu](Selkanu) | Tide-folk | Coral cities and coasts |
+| [Khedrim](Khedrim) | Ember-forged | Volcanic ranges |
+| [Tenmari](Tenmari) | Shadow-dwellers | Twilight caverns of jade and gold |
 
 ## Formable Nations
 
-The scattered tribes and city-states of the New World can be united into greater realms. Early **(Tier 1)** kingdoms include the **Mosshide Dominion** (Saurthi), **Cloudwatch** and **Stormpeak** (Ayrith), **Dunescar** and **Ash March** (Tsaalan), **Saltmere** and **Coral Guard** (Selkanu), the **Jade Kingdom** (Tenmari), the **Iron Gate** (Vothkin), **Shadowmoon** (Ulvenar), and the **Silk Court** (Chivix). Greater **(Tier 2)** empires include the **Great Serpent Kingdom**, the **Dust Empire** and **Tide Empire**, the **Magma Kingdom** (Khedrim), the **Wind Empire**, the **Coral Empire**, and the prophesied **Jade Empire** that legend says will one day unite the entire New World.
+The scattered tribes and city-states of the New World can be united into greater realms. Early **Tier 1** kingdoms include the **Mosshide Dominion** of the Saurthi, **Cloudwatch** and **Stormpeak** of the Ayrith, **Dunescar** and **Ash March** of the Tsaalan, **Saltmere** and **Coral Guard** of the Selkanu, the **Jade Kingdom** of the Tenmari, the **Iron Gate** of the Vothkin, **Shadowmoon** of the Ulvenar, and the **Silk Court** of the Chivix.
 
-> *Note: The New World is among the newest additions to Chronicles of Omniluxia (v2.0.x). Its regional geography — particularly on the Jade Island — is still being finalized in the mod.*
+Greater **Tier 2** empires include the **Great Serpent Kingdom**, the **Dust Empire**, the **Tide Empire**, the **Magma Kingdom** of the Khedrim, the **Wind Empire**, the **Coral Empire**, and the prophesied **Jade Empire** that legend says will one day unite the entire New World.
+
+## Current Development Note
+
+The New World is among the newest additions to Chronicles of Omniluxia. Its regional geography, especially on the Jade Island, is still being finalized in the mod.
+
+*See also: [Races](Races), [Countries](Countries), [Saurthi](Saurthi), [Chivix](Chivix), [Ayrith](Ayrith), [Mycelar](Mycelar), [Tsaalan](Tsaalan), [Vothkin](Vothkin), [Ulvenar](Ulvenar), [Selkanu](Selkanu), [Khedrim](Khedrim), and [Tenmari](Tenmari).*
