@@ -1,3 +1,3 @@
-# Sumun The Great
+# Sumun the Great
 
-sumun was the first and longest ruler of the kingdom of the eagelians Shanuzteu Eageli
+This page title is retained for older links. The full article is **[Sumun the Great](Sumun-the-Great)**.

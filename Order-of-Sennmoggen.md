@@ -1,5 +1,23 @@
 # Order of Sennmoggen
 
-The **Order of Sennmoggen** is a Silver Dwarven knightly order associated with the Green Valley. Its knights are remembered as some of the finest troops in the region and remain important to the military traditions of the Srrørum successor kingdoms.
+The **Order of Sennmoggen** is a [Silver Dwarven](Silver-Dwarf) knightly order based at **Srrøvikkabi**, the holiest city of the [Kingdom of Srrørum](Kingdom-of-Srrorum). The order guards the approaches to the sacred [Silver Caves](Silver-Caves) and is remembered throughout the [Green Valley](Green-Valley) for producing some of its finest warriors.
 
-*See also: [Kingdom of Srrørum](Kingdom-of-Srrorum), [Duggmannrum](Duggmannrum), and [Silver Dwarves](Silver-Dwarf).*
+## Foundation and purpose
+
+The order takes its name from the legendary **Olltar “Sennmogg”**, who founded Srrøvikkabi near the Silver Caves in order to defend the **Silver Stones**. Those stones are identified in Silver Dwarven tradition with [Htgarth](Htgarth), [Ferja](Ferja), and the later heroes laid to rest beside them. Protection of the caves therefore carries both military and religious significance.
+
+The order traditionally swore itself to the defense of the Silver Caves and the **Duggmoggen Clan**. Its knights consequently treated intervention in the disputes of other kingdoms as taboo, especially after the death of their patron, [Hefdarr](Hefdarr), and the dissolution of his united realm.
+
+## Knights and training
+
+Sennmoggen knights are chosen from among the strongest and most intelligent young Silver Dwarves. Entire academies are devoted to preparing candidates for entry into the order. Their discipline and battlefield reputation made the Sennmoggen a model for later Silver Dwarven military traditions, which sought to spread their drills and methods beyond the order itself.
+
+This martial culture reflects the harsher northern Green Valley. The Silver Mountains surrounding Srrøvikkabi are described as the valley’s most severe region, a landscape that fostered strong warriors and placed the order close to both its holy charge and the routes by which outsiders might approach it.
+
+## The order in the present age
+
+The order is led by **Grand Master Gerrheltt “to Sott.”** Although the Sennmoggen are traditionally isolationist, Gerrheltt has armed and drilled the knights more aggressively. This has reopened an old question: whether the caves are best protected by remaining outside the valley’s rivalries, by supporting a neighboring ruler, or by establishing direct control over the surrounding lands.
+
+That tension places the order between its ancient oath and the politics of the Srrørum successor kingdoms. Its strength makes neutrality increasingly difficult, while its sacred responsibilities prevent it from becoming merely another army.
+
+*See also: [Kingdom of Srrørum](Kingdom-of-Srrorum), [Duggmannrum](Duggmannrum), [Silver Dwarves](Silver-Dwarf), and [Srrøhebrikk](Srrohebrikk).*
