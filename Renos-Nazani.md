@@ -28,6 +28,10 @@ His admirers praise him as the sword the Nazani Empire needs: decisive, courageo
 
 ## Family
 
-Renos is a cousin of [Martios I Nazani](Martios-Nazani). Their rivalry divides the House of Nazani between the legal emperor and the hero of the army. Because Renos's claim is informal, rooted in blood, military prestige, and veteran loyalty, it is harder to dismiss than an ordinary noble rebellion and harder to resolve without violence.
+Renos is a cousin of [Martios I Nazani](Martios-Nazani) and a prince of the **House of Nazani**, the western imperial family descended from the old Zani inheritance. Like the eastern [Razani](Razani-Empire), the Nazani claim continuity from the shattered Zani Empire, but Renos's political identity is shaped less by court genealogy than by the soldiers who see him as the house's living sword.
+
+His claim is informal. Renos is not the lawful emperor, and his supporters do not rest their hopes on clean succession law. They point instead to his blood, his victories after Telamon, and the belief that the dynasty's right to rule means little if it cannot defend the empire.
+
+That makes him harder to dismiss than an ordinary noble rebel. He is close enough to Martios for his ambition to sound dynastic, popular enough for his discontent to become military politics, and distant enough from the throne for every slight to become proof that the court fears him. The family quarrel therefore divides the House of Nazani between legality and force, palace continuity and battlefield legitimacy.
 
 *See also: [Martios Nazani](Martios-Nazani), [Nazani Empire](Nazani-Empire), [Zani Empire](Zani-Empire), [Borderlands](Borderlands), [Soventeir Empire](Soventeir-Empire), and [Timeline](Timeline).*

@@ -28,6 +28,10 @@ Their feud is therefore not only personal. It represents a split inside the Naza
 
 ## Family
 
-Martios and Renos are cousins within the broader House of Nazani. Martios's claim rests on lawful succession after Aleksios VI, while Renos's influence comes from the army and the prestige of recent victories. Their shared blood makes the rivalry more dangerous, because any challenge from Renos can be framed not as rebellion by an outsider, but as a dispute over which Nazani best embodies the future of the empire.
+Martios and Renos are cousins within the broader **House of Nazani**, the western branch of the old Zani imperial family. The house traces its legitimacy through the same inheritance claimed by the [Razani Empire](Razani-Empire), but the Nazani line has spent three centuries ruling Weagelia and southern Morrigon as a separate western dynasty.
+
+Martios's claim rests on lawful succession after Aleksios VI. He is the legal emperor, the court's chosen continuation of Nazani order, and the ruler recognized by the bureaucracy, priesthood, and palace aristocracy. That legitimacy gives him the Purple Throne, but it also binds him to the caution and compromises that many soldiers blame for the empire's decline.
+
+Renos's influence comes from the army, shared Nazani blood, and the prestige of recent victories. Their kinship makes the rivalry more dangerous: a challenge from Renos can be framed not as rebellion by an outsider, but as a dispute over which Nazani best embodies the future of the empire. In Martios's reign, family has become a battlefield of its own.
 
 *See also: [Renos Nazani](Renos-Nazani), [Nazani Empire](Nazani-Empire), [Borderlands](Borderlands), [Zani Empire](Zani-Empire), [Soventeir Empire](Soventeir-Empire), and [Timeline](Timeline).*
