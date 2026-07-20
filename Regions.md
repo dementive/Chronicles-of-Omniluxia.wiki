@@ -2,6 +2,8 @@
 
 The world of Omniluxia is divided among several great continents, island-worlds, seas, and deep frontiers. This page gives a high-level guide to the major regions. For full continent-scale lore, see [Continents](Continents). For political powers, see [Countries](Countries).
 
+For a province-by-province guide to the places marked by history, faith, or craft, see [Historical Sites](Historical-Sites).
+
 ## The Old World
 
 ### [Luxterra](Luxterra)
@@ -12,7 +14,7 @@ Major subregions include:
 
 * **Zerywani Plains** - origin of humanity and home of horse-nomads descended from the Three Brothers.
 * **World's Lungs Forest** - an ancient [Eldritch Forest](Eldritch-Forest), also called the Primeval Woods, home to Waldonian Wood Elves and dangerous [Fai](Fai).
-* **Peaceful Valley** - homeland of the [Kinones](Kinones) and mythic birthplace of the [Gnomes](Gnome).
+* [Peaceful Valley](Peaceful-Valley) - homeland of the [Kinones](Kinones) and mythic birthplace of the [Gnomes](Gnome).
 * **Northstar Bay** - realm of the [Stellaric](Stellaric) republics, who worship the Visitors that fell from a star.
 * **Skyreach Steppes** - besieged home of the Copper Dwarves of [Qoes](Kingdom-of-Edis).
 

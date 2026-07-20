@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Renos Nazani &mdash; Chronicles of Omniluxia</title>
+<title>Renos Nazani — Chronicles of Omniluxia</title>
 <meta name="description" content="Renos Nazani is a Nazani prince, general, and commander of the Gonessionem VII &quot;Weagalia.&quot; Celebrated by his veterans as the man who restored imperial arms after Telamon, he is the">
 <meta property="og:title" content="Renos Nazani — Chronicles of Omniluxia">
 <meta property="og:description" content="Renos Nazani is a Nazani prince, general, and commander of the Gonessionem VII &quot;Weagalia.&quot; Celebrated by his veterans as the man who restored imperial arms after Telamon, he is the">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Renos Nazani — Chronicles of Omniluxia">
+<meta name="twitter:description" content="Renos Nazani is a Nazani prince, general, and commander of the Gonessionem VII &quot;Weagalia.&quot; Celebrated by his veterans as the man who restored imperial arms after Telamon, he is the">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html" class="on">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -50,18 +58,17 @@
     <div class="hero-in">
       <a class="eyebrow" href="c-characters.html">Characters</a>
       <h1>Renos Nazani</h1>
-      
-      <p class="meta"><span>602 words</span><i>&middot;</i><span>3 min read</span></p>
+
+      <p class="meta"><span>721 words</span><i>&middot;</i><span>3 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#game-reference">Game Reference</a></li><li><a href="#house-of-nazani">House of Nazani</a></li><li><a href="#commander-of-weagalia">Commander of Weagalia</a></li><li><a href="#betrayal-at-peace">Betrayal at Peace</a></li><li><a href="#character-and-legacy">Character and Legacy</a></li><li><a href="#family">Family</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#house-of-nazani">House of Nazani</a></li><li><a href="#commander-of-weagalia">Commander of Weagalia</a></li><li><a href="#betrayal-at-peace">Betrayal at Peace</a></li><li><a href="#character-and-legacy">Character and Legacy</a></li><li><a href="#family">Family</a></li></ol></nav>
     <div class="prose">
+
       <p><strong>Renos Nazani</strong> is a Nazani prince, general, and commander of the Gonessionem VII "Weagalia." Celebrated by his veterans as the man who restored imperial arms after Telamon, he is the most dangerous military figure in the <a href="nazani-empire.html">Nazani Empire</a> and the chief rival of his cousin <a href="martios-nazani.html">Martios I Nazani</a>.</p>
-<h2 id="game-reference">Game Reference<a class="headerlink" href="#game-reference" title="Permanent link">¶</a></h2>
-<p>Renos Nazani is <strong>character ID 30</strong>.</p>
 <h2 id="house-of-nazani">House of Nazani<a class="headerlink" href="#house-of-nazani" title="Permanent link">¶</a></h2>
 <p>Renos belongs to the imperial <strong>House of Nazani</strong>, but his authority was built in the army rather than at court. He is a cousin of Martios, close enough to the Purple Throne for his ambition to matter and far enough from lawful succession for his supporters to speak in the language of merit, destiny, and military necessity.</p>
 <p>Among soldiers, Renos represents the old martial promise of the Western Empire: that the Nazani can still recover what was lost to Marshlanders, Borderlanders, and southern rivals. Among courtiers, he represents the nightmare that a victorious general might decide popularity is a better title than legality.</p>
@@ -73,9 +80,11 @@
 <p>To Renos, the treaty was not prudence but betrayal. He and his veterans believed the empire had paid in blood to regain the initiative, only for Martios to surrender at the negotiating table. The Treaty of Telamon therefore became the wound around which Renos's faction formed: a shared memory of victories spent for nothing, and a belief that the Purple Throne had passed to a ruler unworthy of the men defending it.</p>
 <h2 id="character-and-legacy">Character and Legacy<a class="headerlink" href="#character-and-legacy" title="Permanent link">¶</a></h2>
 <p>Renos is charismatic, disciplined, proud, and dangerously certain of his own judgment. He inspires loyalty by sharing hardship with his soldiers and by remembering the names of men that court officials treat as numbers in a levy list. In council he is blunt, impatient, and contemptuous of compromise that smells like fear.</p>
-<p>His admirers praise him as the sword the Nazani Empire needs: decisive, courageous, and touched by the old fire of Zani conquest. His enemies see the same qualities and call them vanity. Renos does not easily forgive humiliation, and the Treaty of Telamon taught him that the empire's greatest enemy might be weakness inside its own palace.</p>
+<p>His admirers praise him as the sword the <a href="nazani-empire.html">Nazani Empire</a> needs: decisive, courageous, and touched by the old fire of Zani conquest. His enemies see the same qualities and call them vanity. Renos does not easily forgive humiliation, and the Treaty of Telamon taught him that the empire's greatest enemy might be weakness inside its own palace.</p>
 <h2 id="family">Family<a class="headerlink" href="#family" title="Permanent link">¶</a></h2>
-<p>Renos is a cousin of <a href="martios-nazani.html">Martios I Nazani</a>. Their rivalry divides the House of Nazani between the legal emperor and the hero of the army. Because Renos's claim is informal, rooted in blood, military prestige, and veteran loyalty, it is harder to dismiss than an ordinary noble rebellion and harder to resolve without violence.</p>
+<p>Renos is a cousin of <a href="martios-nazani.html">Martios I Nazani</a> and a prince of the <strong>House of Nazani</strong>, the western imperial family descended from the old Zani inheritance. Like the eastern <a href="razani-empire.html">Razani</a>, the Nazani claim continuity from the shattered Zani Empire, but Renos's political identity is shaped less by court genealogy than by the soldiers who see him as the house's living sword.</p>
+<p>His claim is informal. Renos is not the lawful emperor, and his supporters do not rest their hopes on clean succession law. They point instead to his blood, his victories after Telamon, and the belief that the dynasty's right to rule means little if it cannot defend the empire.</p>
+<p>That makes him harder to dismiss than an ordinary noble rebel. He is close enough to Martios for his ambition to sound dynastic, popular enough for his discontent to become military politics, and distant enough from the throne for every slight to become proof that the court fears him. The family quarrel therefore divides the House of Nazani between legality and force, palace continuity and battlefield legitimacy.</p>
 <p><em>See also: <a href="martios-nazani.html">Martios Nazani</a>, <a href="nazani-empire.html">Nazani Empire</a>, <a href="zani-empire.html">Zani Empire</a>, <a href="borderlands.html">Borderlands</a>, <a href="soventeir-empire.html">Soventeir Empire</a>, and <a href="timeline.html">Timeline</a>.</em></p>
     </div>
   </div>
@@ -84,7 +93,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="important-characters.html"><span class="chip-c">Characters</span>Important Characters</a><a class="chip" href="martios-nazani.html"><span class="chip-c">Characters</span>Martios Nazani</a><a class="chip" href="nazani-empire.html"><span class="chip-c">Countries</span>Nazani Empire</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a><a class="chip" href="soventeir-empire.html"><span class="chip-c">Countries</span>Soventeir Empire</a><a class="chip" href="borderlands.html"><span class="chip-c">Regions</span>The Borderlands</a><a class="chip" href="zani-empire.html"><span class="chip-c">Countries</span>Zani Empire</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="borderlands.html"><span class="chip-c">Regions</span>The Borderlands</a><a class="chip" href="martios-nazani.html"><span class="chip-c">Characters</span>Martios Nazani</a><a class="chip" href="nazani-empire.html"><span class="chip-c">Countries</span>Nazani Empire</a><a class="chip" href="razani-empire.html"><span class="chip-c">Countries</span>Razani Empire</a><a class="chip" href="soventeir-empire.html"><span class="chip-c">Countries</span>Soventeir Empire</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a><a class="chip" href="zani-empire.html"><span class="chip-c">Countries</span>Zani Empire</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="onageter.html"><span>Previous</span><strong>Onageter</strong></a><a class="pn next" href="sakhir-totrazi.html"><span>Next</span><strong>Sakhir Totrazi</strong></a></nav>
 </article>
 
@@ -94,7 +103,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

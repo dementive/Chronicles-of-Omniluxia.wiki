@@ -1,5 +1,7 @@
 # Theolosius the Mad
 
+<!-- primary-category: characters -->
+
 **Theolosius the Mad** was the last archmage of the [Northern Empire](Northern-Empire) during the final phase of the [Great Northern War](Great-Northern-War). His attempt to save Petramonis by opening [Melodias](Melodias)'s sealed Well caused the [Great Collapse](Great-Collapse).
 
 ## Last Archmage

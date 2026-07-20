@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Silver Dwarves &mdash; Chronicles of Omniluxia</title>
+<title>Silver Dwarves — Chronicles of Omniluxia</title>
 <meta name="description" content="The Silver Dwarves are the oldest of the three major dwarven branches and originate in the Green Valley. In their written and oral tradition, they descend from the demi-gods Htgart">
 <meta property="og:title" content="Silver Dwarves — Chronicles of Omniluxia">
 <meta property="og:description" content="The Silver Dwarves are the oldest of the three major dwarven branches and originate in the Green Valley. In their written and oral tradition, they descend from the demi-gods Htgart">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Silver Dwarves — Chronicles of Omniluxia">
+<meta name="twitter:description" content="The Silver Dwarves are the oldest of the three major dwarven branches and originate in the Green Valley. In their written and oral tradition, they descend from the demi-gods Htgart">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html" class="on">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -50,7 +58,7 @@
     <div class="hero-in">
       <a class="eyebrow" href="c-races.html">Races</a>
       <h1>Silver Dwarves</h1>
-      
+
       <p class="meta"><span>984 words</span><i>&middot;</i><span>4 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
@@ -59,6 +67,7 @@
   <div class="wrap has-toc" id="main">
     <nav class="toc"><h4>On this page</h4><ol><li><a href="#biology">Biology</a></li><li><a href="#society">Society</a></li><li><a href="#religion-and-ancestors">Religion and Ancestors</a></li><li><a href="#politics-and-cities">Politics and Cities</a></li><li><a href="#craft-and-warfare">Craft and Warfare</a></li><li><a href="#historical-timeline">Historical Timeline</a></li><li><a href="#magical-affinity">Magical Affinity</a></li><li><a href="#cultures-and-figures">Cultures and Figures</a></li></ol></nav>
     <div class="prose">
+
       <p>The <strong>Silver Dwarves</strong> are the oldest of the three major dwarven branches and originate in the <a href="green-valley.html">Green Valley</a>. In their written and oral tradition, they descend from the demi-gods <a href="htgarth.html">Htgarth</a> and <a href="ferja.html">Ferja</a>, who emerged from the sacred <a href="silver-caves.html">Silver Caves</a> during <a href="the-emergence.html">The Emergence</a>.</p>
 <p>Civilized chroniclers sometimes interpret them instead as descendants of ancient Dwarves who once lived deep beneath Omniluxia, but Silver Dwarven identity is inseparable from the sacred pair, the Silver Caves, and the claim that Htgarth and Ferja were the true successors of the <a href="stone-father.html">Stone Father</a>.</p>
 <h2 id="biology">Biology<a class="headerlink" href="#biology" title="Permanent link">¶</a></h2>
@@ -67,13 +76,13 @@
 <p>Silver Dwarven men commonly wear long beards and moustaches, while women often braid their long hair.</p>
 <h2 id="society">Society<a class="headerlink" href="#society" title="Permanent link">¶</a></h2>
 <p>Silver Dwarven society is isolationist, traditional, and strongly family-centered. Most have little contact with foreign races, except for the more open Galmar, and marriage or affairs with outsiders are often taboo.</p>
-<p>Their isolation preserved traditions that other dwarven peoples abandoned, but it also deepened suspicion of outsiders. Harsh terrain, sacred ancestry, and reverence for Htgarth and Ferja all reinforced the importance of kinship and social balance.</p>
+<p>Their isolation preserved traditions that other dwarven peoples abandoned, but it also deepened suspicion of outsiders. Harsh terrain, sacred ancestry, and reverence for <a href="htgarth.html">Htgarth</a> and <a href="ferja.html">Ferja</a> all reinforced the importance of kinship and social balance.</p>
 <p>One important idea is <strong>Litt un Dunn</strong>, a dualistic belief that "Lights" cannot exist without "Darks." This concept supports traditional gender values in which men and women occupy different spheres that must coexist to bring balance.</p>
 <h2 id="religion-and-ancestors">Religion and Ancestors<a class="headerlink" href="#religion-and-ancestors" title="Permanent link">¶</a></h2>
 <p>Most Silver Dwarves follow <a href="srrohebrikk.html">Srrohebrikk</a>, their branch of Hebric ancestor religion. They venerate Htgarth and Ferja above other founding pairs and believe burial in the Silver Caves reunites the honored dead with the Stone Father.</p>
 <p>Ancestor worship shapes politics as much as private devotion. Leaders try to emulate famous figures, claim descent from the great founders, and restore glorious kingdoms of the past. The Second and Third Kingdoms of <a href="kingdom-of-srrorum.html">Srrorum</a> are the clearest examples.</p>
 <h2 id="politics-and-cities">Politics and Cities<a class="headerlink" href="#politics-and-cities" title="Permanent link">¶</a></h2>
-<p>Silver Dwarven rulers sponsor grand works of architecture and infrastructure to display legitimacy. This reflects stories of Htgarth's building projects and the memory of the First Kingdom's roads, aqueducts, and cities.</p>
+<p>Silver Dwarven rulers sponsor grand works of architecture and infrastructure to display legitimacy. This reflects stories of <a href="htgarth.html">Htgarth</a>'s building projects and the memory of the First Kingdom's roads, aqueducts, and cities.</p>
 <p>The greatest urban centers are called <strong>Sorrborrs</strong>, translated as Great Cities or World Cities. Prestigious cities receive the suffix <strong>borr</strong>, major urban centers use <strong>bi</strong>, and small hamlets or villages use <strong>ath</strong>.</p>
 <p>The Green Valley remains divided between kingdoms that remember shared origin but compete for the right to restore Srrorum. <a href="duggmannrum.html">Duggmannrum</a>, Jaraharum, and Saptarum all draw from this legacy in different ways.</p>
 <h2 id="craft-and-warfare">Craft and Warfare<a class="headerlink" href="#craft-and-warfare" title="Permanent link">¶</a></h2>
@@ -101,7 +110,7 @@
 </ul>
 <h2 id="magical-affinity">Magical Affinity<a class="headerlink" href="#magical-affinity" title="Permanent link">¶</a></h2>
 <p>Silver Dwarves inherit the dwarven suspicion of magic and have relatively low mana stores. Current development notes place them at <strong>Level 2</strong> in <a href="development-rankings.html">Development Rankings</a>, with a 7.5 total and a 2/2/1/2 profile.</p>
-<p>The Anvindr and Dolin have very limited magical development, with only a few sorcerers living as hermits in the Green Valley's mountains. The Galmar are somewhat more receptive to magic because of their wider contact with outsiders.</p>
+<p>The Anvindr and Dolin have very limited magical development, with only a few sorcerers living as hermits in the <a href="green-valley.html">Green Valley</a>'s mountains. The Galmar are somewhat more receptive to magic because of their wider contact with outsiders.</p>
 <h2 id="cultures-and-figures">Cultures and Figures<a class="headerlink" href="#cultures-and-figures" title="Permanent link">¶</a></h2>
 <p>Silver Dwarven cultures include <strong>Anvindr</strong>, <strong>Galmar</strong>, and <strong>Dolin</strong>.</p>
 <p>Notable figures include <a href="htgarth.html">Htgarth</a>, <a href="ferja.html">Ferja</a>, <a href="hefdarr.html">Hefdarr Duggmoggen</a>, Hartbaltt Talmoggen, Inarr Aspatta, Krstoff Aspatta, and Ivarr Hrunn.</p>
@@ -113,7 +122,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="copper-dwarf.html"><span class="chip-c">Races</span>Copper Dwarves</a><a class="chip" href="countries.html"><span class="chip-c">Countries</span>Countries</a><a class="chip" href="cultures.html"><span class="chip-c">Cultures</span>Cultures</a><a class="chip" href="ferja.html"><span class="chip-c">Characters</span>Ferja</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="goblin.html"><span class="chip-c">Races</span>Goblins</a><a class="chip" href="gold-dwarf.html"><span class="chip-c">Races</span>Gold Dwarves</a><a class="chip" href="green-valley.html"><span class="chip-c">Races</span>Green Valley</a><a class="chip" href="halfling.html"><span class="chip-c">Races</span>Halflings</a><a class="chip" href="hefdarr.html"><span class="chip-c">Characters</span>Hefdarr</a><a class="chip" href="htgarth.html"><span class="chip-c">Characters</span>Htgarth</a><a class="chip" href="duggmannrum.html"><span class="chip-c">Countries</span>Kingdom of Duggmannrum</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="copper-dwarf.html"><span class="chip-c">Races</span>Copper Dwarves</a><a class="chip" href="development-rankings.html"><span class="chip-c">Magic</span>Magical Development Rankings</a><a class="chip" href="duggmannrum.html"><span class="chip-c">Countries</span>Kingdom of Duggmannrum</a><a class="chip" href="ferja.html"><span class="chip-c">Characters</span>Ferja</a><a class="chip" href="gold-dwarf.html"><span class="chip-c">Races</span>Gold Dwarves</a><a class="chip" href="green-valley.html"><span class="chip-c">Regions</span>Green Valley</a><a class="chip" href="hefdarr.html"><span class="chip-c">Characters</span>Hefdarr</a><a class="chip" href="hobgoblin.html"><span class="chip-c">Races</span>Hobgoblins</a><a class="chip" href="htgarth.html"><span class="chip-c">Characters</span>Htgarth</a><a class="chip" href="human.html"><span class="chip-c">Races</span>Humans</a><a class="chip" href="kingdom-of-srrorum.html"><span class="chip-c">Countries</span>Srrorum</a><a class="chip" href="morrigon.html"><span class="chip-c">Continents</span>Morrigon</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="sea-serpent.html"><span>Previous</span><strong>Sea Serpents</strong></a><a class="pn next" href="silver-halfling.html"><span>Next</span><strong>Silver Halflings</strong></a></nav>
 </article>
 
@@ -123,7 +132,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

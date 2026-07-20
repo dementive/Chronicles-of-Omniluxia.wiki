@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Kingdoms of Rohenoa and Rohevia &mdash; Chronicles of Omniluxia</title>
+<title>The Kingdoms of Rohenoa and Rohevia — Chronicles of Omniluxia</title>
 <meta name="description" content="North of the impassable Rohanoan Mountains lies the Rohenevian Peninsula, a chivalrous land of knights and kings, lords and ladies, castles and cities. Its rival realms are the sub">
 <meta property="og:title" content="The Kingdoms of Rohenoa and Rohevia — Chronicles of Omniluxia">
 <meta property="og:description" content="North of the impassable Rohanoan Mountains lies the Rohenevian Peninsula, a chivalrous land of knights and kings, lords and ladies, castles and cities. Its rival realms are the sub">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Kingdoms of Rohenoa and Rohevia — Chronicles of Omniluxia">
+<meta name="twitter:description" content="North of the impassable Rohanoan Mountains lies the Rohenevian Peninsula, a chivalrous land of knights and kings, lords and ladies, castles and cities. Its rival realms are the sub">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html" class="on">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -50,15 +58,16 @@
     <div class="hero-in">
       <a class="eyebrow" href="c-countries.html">Countries</a>
       <h1>The Kingdoms of Rohenoa and Rohevia</h1>
-      
-      <p class="meta"><span>431 words</span><i>&middot;</i><span>2 min read</span></p>
+
+      <p class="meta"><span>1,311 words</span><i>&middot;</i><span>6 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#the-peninsula">The Peninsula</a></li><li><a href="#the-realms">The Realms</a></li><li><a href="#legacy">Legacy</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#the-peninsula">The Peninsula</a></li><li><a href="#the-realms">The Realms</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#campaign-profile">Campaign Profile</a></li><li><a href="#starting-ruler">Starting Ruler</a></li><li><a href="#peoples-and-cultural-world">Peoples and Cultural World</a></li><li><a href="#religion-in-the-realm">Religion in the Realm</a></li><li><a href="#land-settlements-and-livelihood">Land, Settlements, and Livelihood</a></li><li><a href="#government-and-army">Government and Army</a></li><li><a href="#realm-at-a-glance">Realm at a Glance</a></li><li><a href="#rule-and-scale">Rule and Scale</a></li><li><a href="#people-and-belief">People and Belief</a></li><li><a href="#ways-of-war">Ways of War</a></li></ol></nav>
     <div class="prose">
+
       <!-- country-data:start -->
 <section class="nation-panel">
   <figure>
@@ -68,6 +77,7 @@
   <dl>
     <dt>Game Tag</dt><dd>ARL</dd>
     <dt>Capital</dt><dd>Racgerrac</dd>
+    <dt>Ruler</dt><dd>Merowig Merovingi</dd>
     <dt>Government</dt><dd>Aristocratic Monarchy</dd>
     <dt>Primary Culture</dt><dd>Aralan</dd>
     <dt>Faith</dt><dd>Helluvian</dd>
@@ -89,8 +99,39 @@
 <p>The two strongest Rohenoan kingdoms dominate regional politics: <strong>Bretagne</strong> and the <a href="aralans.html">Aralan</a>-led kingdom. A clash between the two powers and their allies seems imminent. Many distrust the foreign culture of the Aralans, while Bretagne has made enemies since the <a href="great-collapse.html">Great Collapse</a> who would gladly see it fall.</p>
 <p>The arrival of the first Aralan mercenaries in Rohenoa in 578 LC helps explain the later Aralan presence. Over time, skilled soldiers and local fealty systems allowed Aralan elites to become deeply involved in southern Rohenevian politics.</p>
 <h2 id="legacy">Legacy<a class="headerlink" href="#legacy" title="Permanent link">¶</a></h2>
-<p>Rohenoa and Rohevia are important because they show how former Zani client regions developed their own post-imperial identities. Their chivalric culture, rivalry between Bretagne and Aralan-led powers, and memory of tribute rebellion make the peninsula one of Morrigon's most politically charged regions.</p>
+<p>Rohenoa and Rohevia are important because they show how former Zani client regions developed their own post-imperial identities. Their chivalric culture, rivalry between Bretagne and Aralan-led powers, and memory of tribute rebellion make the peninsula one of <a href="morrigon.html">Morrigon</a>'s most politically charged regions.</p>
 <p><em>See also: <a href="aralans.html">Aralans</a>, <a href="morrigon.html">Morrigon</a>, <a href="zani-empire.html">Zani Empire</a>, <a href="kingdom-of-srrorum.html">Kingdom of Srrorum</a>, <a href="timeline.html">Timeline</a>, and <a href="countries.html">Countries</a>.</em></p>
+<!-- campaign-profile:start -->
+<h2 id="campaign-profile">Campaign Profile<a class="headerlink" href="#campaign-profile" title="Permanent link">¶</a></h2>
+<p><strong>The Kingdoms of Rohenoa and Rohevia</strong> begin in <strong>Racgerrac</strong> as an <strong>Aristocratic Monarchy</strong> state led by a <strong>Aralan</strong> political core and professing <a href="helluvianism.html">Helluvian</a>. Its opening position is best understood through the people, ruler, land, and institutions recorded in the game files.</p>
+<h3 id="starting-ruler">Starting Ruler<a class="headerlink" href="#starting-ruler" title="Permanent link">¶</a></h3>
+<p><strong>Merowig Merovingi</strong> is the fixed, authored ruler at campaign start, born in <strong>933 LC</strong>. The setup records <strong>Martial 13</strong>, <strong>Charisma 4</strong>, <strong>Finesse 6</strong>, <strong>Zeal 8</strong>; the authored traits are Tactician, Conqueror, Cruel, Founder, Cancer, Wounded, and Blood of the Merovingi. This is a canonical opening character, not a randomly generated officeholder.</p>
+<h3 id="peoples-and-cultural-world">Peoples and Cultural World<a class="headerlink" href="#peoples-and-cultural-world" title="Permanent link">¶</a></h3>
+<p><strong>Aralan</strong> belongs to the <strong>Aralans culture group</strong>, alongside Aralanoc, Bourges, Poitier, Caerthwaite, Selewine, and Gjiiuloc. The culture definition uses the Aralan ethnicity set for character appearance. Across the realm's starting provinces, population-weighted provincial culture is recorded as <strong>Aralanoc</strong> (38%), <strong>Pademunda</strong> (32%), <strong>Sumanis</strong> (29%), <strong>Thiorais</strong> (2%). The setup additionally grants explicit status to Sumanis (Citizen). Provincial culture is a broad administrative label rather than a census of every household, but it provides firmer evidence than assuming the entire country matches its court.</p>
+<h3 id="religion-in-the-realm">Religion in the Realm<a class="headerlink" href="#religion-in-the-realm" title="Permanent link">¶</a></h3>
+<p>The state faith is <a href="helluvianism.html">Helluvian</a>. Starting provinces are recorded as <strong>Helluvian</strong> (85%), <strong>Patreic</strong> (12%), <strong>Zanisite</strong> (3%). Game localization describes it this way: “The Helluvian Church claims to serve the one true god, the 'Creator of All Things That Can Never Be Known', commonly referred to as 'Hellas'. As well as Hellas, the Helluvians honor Helluvius, the demi-god son of Hellas who preached his word until he ultimately sacrificed his own life to save the souls of all intelligent beings. While the Church has expanded under the guidance of the Shannahs, the spiritual leaders of the faith who reside in the Holy City of Ddu-Nuinop, their authority and faith have been challenged by both heretics and heathens, most…”</p>
+<h3 id="land-settlements-and-livelihood">Land, Settlements, and Livelihood<a class="headerlink" href="#land-settlements-and-livelihood" title="Permanent link">¶</a></h3>
+<p>At the 1000 LC start it controls <strong>25 provinces</strong>, making it a substantial middle power. From <strong>Racgerrac</strong>, its government must turn a meaningful territorial base into durable regional influence. Province count measures the opening political footprint, not the number or worth of its people. The starting provinces contain <strong>5 cities or metropolises</strong>. Their population-weighted terrain is farmland (44%), plains (29%), forest (22%), and mountain (3%); their leading trade goods are porcelain (10%), cloth (9%), amber (9%), grain (9%), wild game (8%), and stone (8%). These records give the country's culture a material setting without inventing unsupported customs.</p>
+<h3 id="government-and-army">Government and Army<a class="headerlink" href="#government-and-army" title="Permanent link">¶</a></h3>
+<p>Its <strong>Aristocratic Monarchy</strong> locates formal power in a crown and dynasty. The title is therefore more than flavor: succession and the standing of the ruling house are central to the realm's continuity.</p>
+<p>The levy is built chiefly around <strong>light infantry (50%)</strong>, supported by heavy infantry (25%), heavy cavalry (15%), light cavalry (10%). This is a statement about the forces available at the campaign opening, not a claim that every inhabitant shares a single martial way of life.</p>
+<p>The army profile should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the province records show the communities and resources supporting that force.</p>
+<p><em>See also: <a href="countries.html">Countries</a>, <a href="cultures.html">Cultures</a>, <a href="races.html">Races</a>, <a href="religions.html">Religions</a>, and <a href="timeline.html">Timeline</a>.</em></p>
+<!-- campaign-profile:end -->
+
+<!-- editorial-country:start -->
+<h2 id="realm-at-a-glance">Realm at a Glance<a class="headerlink" href="#realm-at-a-glance" title="Permanent link">¶</a></h2>
+<p><strong>The Kingdoms of Rohenoa and Rohevia</strong> enters the 1000 LC world from <strong>Racgerrac</strong>, with an <strong>Aralan</strong> political core and <strong>Helluvian</strong> as its recorded faith. Those labels connect the state to <a href="half-elf.html">Half-Elven</a> history and to <a href="helluvianism.html">Helluvian tradition</a>; they describe the court and starting state, not a claim that every subject has the same ancestry, language, or belief.</p>
+<h3 id="rule-and-scale">Rule and Scale<a class="headerlink" href="#rule-and-scale" title="Permanent link">¶</a></h3>
+<p>Its <strong>Aristocratic Monarchy</strong> locates formal power in a crown and dynasty. The title is therefore more than flavor: succession and the standing of the ruling house are central to the realm's continuity.</p>
+<p>At the 1000 LC start it controls <strong>25 provinces</strong>, making it a substantial middle power. From <strong>Racgerrac</strong>, its government must turn a meaningful territorial base into durable regional influence. Province count measures the opening political footprint, not the number or worth of its people.</p>
+<h3 id="people-and-belief">People and Belief<a class="headerlink" href="#people-and-belief" title="Permanent link">¶</a></h3>
+<p>Primary culture and state faith show which traditions possess official standing at the campaign opening. They also provide the safest canon-grounded starting point for understanding daily identity: <strong>Aralan</strong> institutions shape the realm's public face, while <strong>Helluvian</strong> supplies its formal religious vocabulary. Border communities, minorities, and local practice may be more varied than those state labels can show; see <a href="cultures.html">Cultures</a> and <a href="races.html">Races</a> for the distinction between culture and ancestry.</p>
+<h3 id="ways-of-war">Ways of War<a class="headerlink" href="#ways-of-war" title="Permanent link">¶</a></h3>
+<p>The levy is built chiefly around <strong>light infantry (50%)</strong>, supported by heavy infantry (25%), heavy cavalry (15%), light cavalry (10%). This is a statement about the forces available at the campaign opening, not a claim that every inhabitant shares a single martial way of life.</p>
+<p>Together, the capital, territorial footprint, political form, and levy make The Kingdoms of Rohenoa and Rohevia more than a colored patch on the atlas: they define the problems its rulers face and the resources with which its people meet them.</p>
+<p><em>See also: <a href="countries.html">Countries</a>, <a href="timeline.html">Timeline</a>, <a href="half-elf.html">Half-Elven</a>, and <a href="helluvianism.html">Helluvian tradition</a>.</em></p>
+<!-- editorial-country:end -->
     </div>
   </div>
   <section class="related"><div class="rule" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none">
@@ -98,7 +139,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="aralans.html"><span class="chip-c">Races</span>Aralans</a><a class="chip" href="continents.html"><span class="chip-c">Continents</span>Continents</a><a class="chip" href="countries.html"><span class="chip-c">Countries</span>Countries</a><a class="chip" href="esquelian.html"><span class="chip-c">Cultures</span>Esquelians</a><a class="chip" href="morrigon.html"><span class="chip-c">Continents</span>Morrigon</a><a class="chip" href="regions.html"><span class="chip-c">Regions</span>Regions</a><a class="chip" href="zani-empire.html"><span class="chip-c">Countries</span>Zani Empire</a><a class="chip" href="kingdom-of-srrorum.html"><span class="chip-c">Countries</span>Srrorum</a><a class="chip" href="great-collapse.html"><span class="chip-c">History</span>The Great Collapse</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="aralans.html"><span class="chip-c">Races</span>Aralans</a><a class="chip" href="countries.html"><span class="chip-c">Countries</span>Countries</a><a class="chip" href="cultures.html"><span class="chip-c">Cultures</span>Cultures</a><a class="chip" href="great-collapse.html"><span class="chip-c">History</span>The Great Collapse</a><a class="chip" href="half-elf.html"><span class="chip-c">Races</span>Half Elves</a><a class="chip" href="helluvianism.html"><span class="chip-c">Religions</span>Helluvianism</a><a class="chip" href="kingdom-of-srrorum.html"><span class="chip-c">Countries</span>Srrorum</a><a class="chip" href="morrigon.html"><span class="chip-c">Continents</span>Morrigon</a><a class="chip" href="races.html"><span class="chip-c">Races</span>Races</a><a class="chip" href="religions.html"><span class="chip-c">Religions</span>Religions</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a><a class="chip" href="zani-empire.html"><span class="chip-c">Countries</span>Zani Empire</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="dzunge-duny.html"><span>Previous</span><strong>The Five Tribes of Dzunge Duny</strong></a><a class="pn next" href="stellarics.html"><span>Next</span><strong>The Star Lords (Stellarics)</strong></a></nav>
 </article>
 
@@ -108,7 +149,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

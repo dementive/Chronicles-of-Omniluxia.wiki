@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gnome &mdash; Chronicles of Omniluxia</title>
+<title>Gnome — Chronicles of Omniluxia</title>
 <meta name="description" content="Gnomes are short, grey-skinned people of Horteon and Polaria. In Wuskouu they are associated with the Waal, and in Kemi with the Jaam. Although they now live in the arctic, Gnomish">
 <meta property="og:title" content="Gnome — Chronicles of Omniluxia">
 <meta property="og:description" content="Gnomes are short, grey-skinned people of Horteon and Polaria. In Wuskouu they are associated with the Waal, and in Kemi with the Jaam. Although they now live in the arctic, Gnomish">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gnome — Chronicles of Omniluxia">
+<meta name="twitter:description" content="Gnomes are short, grey-skinned people of Horteon and Polaria. In Wuskouu they are associated with the Waal, and in Kemi with the Jaam. Although they now live in the arctic, Gnomish">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html" class="on">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -50,8 +58,8 @@
     <div class="hero-in">
       <a class="eyebrow" href="c-races.html">Races</a>
       <h1>Gnome</h1>
-      
-      <p class="meta"><span>511 words</span><i>&middot;</i><span>2 min read</span></p>
+
+      <p class="meta"><span>513 words</span><i>&middot;</i><span>2 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
@@ -59,13 +67,14 @@
   <div class="wrap has-toc" id="main">
     <nav class="toc"><h4>On this page</h4><ol><li><a href="#biology">Biology</a></li><li><a href="#society-and-faith">Society and Faith</a></li><li><a href="#music-and-festivals">Music and Festivals</a></li><li><a href="#history">History</a></li><li><a href="#magical-affinity">Magical Affinity</a></li><li><a href="#cultures-and-figures">Cultures and Figures</a></li></ol></nav>
     <div class="prose">
-      <p><strong>Gnomes</strong> are short, grey-skinned people of <a href="regions.html#horteon--polaria">Horteon</a> and <a href="regions.html#horteon--polaria">Polaria</a>. In Wuskouu they are associated with the <a href="waal.html">Waal</a>, and in Kemi with the <a href="jaam.html">Jaam</a>. Although they now live in the arctic, Gnomish tradition says they originated in the <a href="green-valley.html">Peaceful Valley</a>, which they call <strong>Jaaltuvesk</strong>.</p>
+
+      <p><strong>Gnomes</strong> are short, grey-skinned people of <a href="regions.html#horteon-and-polaria">Horteon</a> and <a href="regions.html#horteon-and-polaria">Polaria</a>. In Wuskouu they are associated with the <a href="waal.html">Waal</a>, and in Kemi with the <a href="jaam.html">Jaam</a>. Although they now live in the arctic, Gnomish tradition says they originated in the <a href="peaceful-valley.html">Peaceful Valley</a>, which they call <strong>Jaaltuvesk</strong>.</p>
 <p>They are remembered as pious, musical, and communal people whose festivals fill otherwise silent arctic cities with warmth.</p>
 <h2 id="biology">Biology<a class="headerlink" href="#biology" title="Permanent link">¶</a></h2>
 <p>Gnomes are short, with the tallest individuals reaching around four feet and standing slightly shorter than most dwarves. They are not physically imposing, and they tend to have long faces with little facial hair. Their greyish skin remains unexplained in current sources. Their lifespans are broadly similar to humans.</p>
 <h2 id="society-and-faith">Society and Faith<a class="headerlink" href="#society-and-faith" title="Permanent link">¶</a></h2>
 <p>Gnomish society is organized around <a href="kuulvaal.html">Kuulvaal</a>, the worship of <a href="wielkopan.html">Wielkopan</a>, known as <strong>Wekuaa</strong> among the Jaam and <strong>Wekuu</strong> among the Waal. Many Gnomes also carry pendants or icons of the <strong>Taalvut</strong>, angelic servants who aid believers in everyday life.</p>
-<p>Gnomes hold special reverence for hearths. The magical <strong>Iaawu Hearths</strong> are the only things warming many major arctic cities, so the hearth is both sacred and practical. This reverence supports a strong hospitality tradition: families are expected to shelter strangers for several days because Wielkopan may appear in such a form to test them.</p>
+<p>Gnomes hold special reverence for hearths. The magical <strong>Iaawu Hearths</strong> are the only things warming many major arctic cities, so the hearth is both sacred and practical. This reverence supports a strong hospitality tradition: families are expected to shelter strangers for several days because <a href="wielkopan.html">Wielkopan</a> may appear in such a form to test them.</p>
 <h2 id="music-and-festivals">Music and Festivals<a class="headerlink" href="#music-and-festivals" title="Permanent link">¶</a></h2>
 <p>Gnomes preserve an extensive musical tradition. They invented many instruments, including the complex <strong>Snoorskut</strong>, an instrument similar to a saxophone whose difficult training reflects the long winters and large stretches of indoor communal time.</p>
 <p>Festivals bind Gnomish society together throughout the year. The <strong>Waa Festival</strong>, honoring Bvulaar, the Taalvut of Summer, is among the best-known.</p>
@@ -93,7 +102,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="continents.html"><span class="chip-c">Continents</span>Continents</a><a class="chip" href="countries.html"><span class="chip-c">Countries</span>Countries</a><a class="chip" href="cultures.html"><span class="chip-c">Cultures</span>Cultures</a><a class="chip" href="deep-gnome.html"><span class="chip-c">Races</span>Deep Gnomes</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="horteon.html"><span class="chip-c">Continents</span>Horteon</a><a class="chip" href="jaam.html"><span class="chip-c">Cultures</span>Jaam</a><a class="chip" href="kuulvaal.html"><span class="chip-c">Religions</span>Kuulvaal</a><a class="chip" href="polaria.html"><span class="chip-c">Continents</span>Polaria</a><a class="chip" href="polaric.html"><span class="chip-c">Religions</span>Polaric</a><a class="chip" href="races.html"><span class="chip-c">Races</span>Races</a><a class="chip" href="regions.html"><span class="chip-c">Regions</span>Regions</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="deep-gnome.html"><span class="chip-c">Races</span>Deep Gnomes</a><a class="chip" href="development-rankings.html"><span class="chip-c">Magic</span>Magical Development Rankings</a><a class="chip" href="jaam.html"><span class="chip-c">Cultures</span>Jaam</a><a class="chip" href="kuulvaal.html"><span class="chip-c">Religions</span>Kuulvaal</a><a class="chip" href="peaceful-valley.html"><span class="chip-c">Regions</span>Peaceful Valley</a><a class="chip" href="regions.html"><span class="chip-c">Regions</span>Regions</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a><a class="chip" href="waal.html"><span class="chip-c">Cultures</span>Waal</a><a class="chip" href="wielkopan.html"><span class="chip-c">Characters</span>Wielkopan</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="historical-sites.html"><span class="chip-c">Regions</span>Historical Sites</a><a class="chip" href="horteon.html"><span class="chip-c">Continents</span>Horteon</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="forest-elf.html"><span>Previous</span><strong>Forest Elves</strong></a><a class="pn next" href="goblin.html"><span>Next</span><strong>Goblins</strong></a></nav>
 </article>
 
@@ -103,7 +112,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

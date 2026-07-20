@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Home &mdash; Chronicles of Omniluxia</title>
+<title>Chronicles of Omniluxia</title>
 <meta name="description" content="The wiki for Chronicles of Omniluxia, a total-conversion fantasy mod for Imperator: Rome. Races, religions, empires, magic and a thousand years of history.">
-<meta property="og:title" content="Home — Chronicles of Omniluxia">
+<meta property="og:title" content="Chronicles of Omniluxia">
 <meta property="og:description" content="The wiki for Chronicles of Omniluxia, a total-conversion fantasy mod for Imperator: Rome. Races, religions, empires, magic and a thousand years of history.">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
-<meta property="og:type" content="article">
+<meta property="og:type" content="website">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chronicles of Omniluxia">
+<meta name="twitter:description" content="The wiki for Chronicles of Omniluxia, a total-conversion fantasy mod for Imperator: Rome. Races, religions, empires, magic and a thousand years of history.">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -54,13 +62,13 @@
       empire &mdash; three centuries after the Great Collapse shattered the old order.</p>
       <div class="splash-cta">
         <a class="btn primary" href="c-history.html">Enter the Chronicle</a>
-        <a class="btn" href="all.html">Browse all 254 pages</a>
+        <a class="btn" href="all.html">Browse all 245 pages</a>
       </div>
       <div class="splash-stats">
-        <div><strong>254</strong><span>articles</span></div>
-        <div><strong>191k</strong><span>words of lore</span></div>
+        <div><strong>245</strong><span>articles</span></div>
+        <div><strong>241k</strong><span>words indexed</span></div>
         <div><strong>670 LC</strong><span>year of the great collapse</span></div>
-        <div><strong>1001 LC</strong><span>game start date</span></div>
+        <div><strong>1000 LC</strong><span>game start date</span></div>
       </div>
     </div>
     <div class="splash-scroll" aria-hidden="true"><span></span></div>
@@ -69,7 +77,7 @@
   <section class="wrap wide" id="main">
     <header class="sec-head">
       <h2>The Compendium</h2>
-      <p>Ten roads into the world. Follow whichever one calls.</p>
+      <p>11 roads into the world. Follow whichever one calls.</p>
     </header>
     <div class="ccards">
         <a class="ccard" href="c-history.html" style="--tex:url('img/tex-13.jpg')">
@@ -77,7 +85,7 @@
           <div class="ccard-in">
             <h3>History</h3>
             <p>The chronicle of Omniluxia, from the first ages to the fracture of empires.</p>
-            <span class="ccard-n">11 entries</span>
+            <span class="ccard-n">12 entries</span>
           </div>
         </a>
         <a class="ccard" href="c-magic.html" style="--tex:url('img/tex-08.jpg')">
@@ -88,12 +96,28 @@
             <span class="ccard-n">12 entries</span>
           </div>
         </a>
+        <a class="ccard" href="c-items.html" style="--tex:url('img/tex-05.jpg')">
+          <div class="ccard-tex" aria-hidden="true"></div>
+          <div class="ccard-in">
+            <h3>Items</h3>
+            <p>Equipment, artifacts, and the markets where characters outfit themselves and their realms.</p>
+            <span class="ccard-n">5 entries</span>
+          </div>
+        </a>
+        <a class="ccard" href="c-bloodlines.html" style="--tex:url('img/tex-13.jpg')">
+          <div class="ccard-tex" aria-hidden="true"></div>
+          <div class="ccard-in">
+            <h3>Bloodlines</h3>
+            <p>Inherited legacies of legendary dynasties, founders, prophets, conquerors, and sacred lineages.</p>
+            <span class="ccard-n">1 entry</span>
+          </div>
+        </a>
         <a class="ccard" href="c-races.html" style="--tex:url('img/tex-06.jpg')">
           <div class="ccard-tex" aria-hidden="true"></div>
           <div class="ccard-in">
             <h3>Races</h3>
             <p>The peoples of the world, from the near-human to the utterly alien.</p>
-            <span class="ccard-n">41 entries</span>
+            <span class="ccard-n">36 entries</span>
           </div>
         </a>
         <a class="ccard" href="c-religions.html" style="--tex:url('img/tex-08.jpg')">
@@ -101,7 +125,7 @@
           <div class="ccard-in">
             <h3>Religions</h3>
             <p>Gods, prophets, pantheons, and the faiths that move nations.</p>
-            <span class="ccard-n">27 entries</span>
+            <span class="ccard-n">24 entries</span>
           </div>
         </a>
         <a class="ccard" href="c-cultures.html" style="--tex:url('img/tex-06.jpg')">
@@ -109,7 +133,7 @@
           <div class="ccard-in">
             <h3>Cultures</h3>
             <p>Tongues, traditions, and the culture groups that carry them.</p>
-            <span class="ccard-n">10 entries</span>
+            <span class="ccard-n">9 entries</span>
           </div>
         </a>
         <a class="ccard" href="c-continents.html" style="--tex:url('img/tex-00.jpg')">
@@ -125,7 +149,7 @@
           <div class="ccard-in">
             <h3>Regions</h3>
             <p>Continents, seas, forests, and the storied places between them.</p>
-            <span class="ccard-n">4 entries</span>
+            <span class="ccard-n">9 entries</span>
           </div>
         </a>
         <a class="ccard" href="c-countries.html" style="--tex:url('img/tex-10.jpg')">
@@ -133,15 +157,7 @@
           <div class="ccard-in">
             <h3>Countries</h3>
             <p>The realms of the world, standing and fallen alike — from the Zani successor states to the ancient dwarven kingdoms.</p>
-            <span class="ccard-n">92 entries</span>
-          </div>
-        </a>
-        <a class="ccard" href="c-newworld.html" style="--tex:url('img/tex-06.jpg')">
-          <div class="ccard-tex" aria-hidden="true"></div>
-          <div class="ccard-in">
-            <h3>The New World</h3>
-            <p>The Jade Island, the Mushroom Isles, and the ten ancient races beyond the horizon.</p>
-            <span class="ccard-n">11 entries</span>
+            <span class="ccard-n">89 entries</span>
           </div>
         </a>
         <a class="ccard" href="c-characters.html" style="--tex:url('img/tex-13.jpg')">
@@ -149,7 +165,7 @@
           <div class="ccard-in">
             <h3>Characters</h3>
             <p>Gods, demi-gods, emperors, generals, prophets, and rebels who shaped the age.</p>
-            <span class="ccard-n">27 entries</span>
+            <span class="ccard-n">33 entries</span>
           </div>
         </a>
     </div>
@@ -183,6 +199,22 @@
             <p>Magic is the practice of manipulating reality through mana. It exists across Omniluxia, and nearly all sentient races can learn at least some form of &hellip;</p>
           </div>
         </a>
+        <a class="feat" href="items.html" style="--tex:url('img/tex-12.jpg')">
+          <div class="feat-tex" aria-hidden="true"></div>
+          <div class="feat-in">
+            <span class="feat-cat">Items</span>
+            <h3>Items</h3>
+            <p>These are the purchasable market equipment designs used by the Omniluxia item system. The market generates stock from local culture, market quality, w&hellip;</p>
+          </div>
+        </a>
+        <a class="feat" href="bloodlines.html" style="--tex:url('img/tex-09.jpg')">
+          <div class="feat-tex" aria-hidden="true"></div>
+          <div class="feat-in">
+            <span class="feat-cat">Bloodlines</span>
+            <h3>Bloodlines</h3>
+            <p>Bloodlines are inherited status traits carried by legendary dynasties, founders, prophets, conquerors, and sacred lineages. This index uses the game d&hellip;</p>
+          </div>
+        </a>
         <a class="feat" href="zani-empire.html" style="--tex:url('img/tex-01.jpg')">
           <div class="feat-tex" aria-hidden="true"></div>
           <div class="feat-in">
@@ -207,15 +239,29 @@
             <p>Omniluxia is home to diverse faiths ranging from regional pantheons to cross-continental movements. This page indexes the major religions, cults, and &hellip;</p>
           </div>
         </a>
-        <a class="feat" href="new-world.html" style="--tex:url('img/tex-07.jpg')">
+        <a class="feat" href="regions.html" style="--tex:url('img/tex-11.jpg')">
           <div class="feat-tex" aria-hidden="true"></div>
           <div class="feat-in">
-            <span class="feat-cat">The New World</span>
-            <h3>The New World</h3>
-            <p>Beyond the horizons known to Luxterra and Morrigon lie the lands of the New World: a distant continent and surrounding archipelagos home to ten ancien&hellip;</p>
+            <span class="feat-cat">Regions</span>
+            <h3>Regions</h3>
+            <p>The world of Omniluxia is divided among several great continents, island-worlds, seas, and deep frontiers. This page gives a high-level guide to the m&hellip;</p>
           </div>
         </a>
     </div>
+  </section>
+
+  <section class="wrap wide quick-sec">
+    <div class="rule" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none">
+<path d="M0 8 H92" /><path d="M148 8 H240" />
+<path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
+<path d="M104 8 L112 8 M128 8 L136 8"/>
+<circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
+</svg></div>
+    <header class="sec-head">
+      <h2>Orientation</h2>
+      <p>Practical guides for finding your footing.</p>
+    </header>
+    <div class="quick-links"><a class="quick-link" href="getting-started.html"><strong>Getting Started</strong><span>Welcome to the Chronicles of Omniluxia wiki. This is the companion reference for the total-conversion fantasy mod for Imperator: Rome: part atlas, par</span></a><a class="quick-link" href="gameplay-systems.html"><strong>Gameplay Systems</strong><span>The setting is easiest to understand when its lore and game systems are read together. These pages collect the mechanical reference material that sits</span></a><a class="quick-link" href="glossary.html"><strong>Glossary</strong><span>This compact reference defines the calendar, identity, geography, and system terms that recur throughout the wiki. Use it when a page assumes context </span></a><a class="quick-link" href="changelog.html"><strong>Wiki Changelog</strong><span>This page records public-facing wiki and presentation-layer changes. It is intentionally separate from the mod&#x27;s full development changelog.</span></a></div>
   </section>
 
   <section class="wrap closing">
@@ -229,7 +275,8 @@
     <em>Imperator: Rome</em>. Everything here is drawn from the project's own wiki, which
     remains open to contributions.</p>
     <div class="splash-cta">
-      <a class="btn primary" href="https://github.com/dementive/Chronicles-of-Omniluxia" target="_blank" rel="noopener">Get the mod</a>
+      <a class="btn primary" href="https://steamcommunity.com/workshop/filedetails/?id=3154169256" target="_blank" rel="noopener">Subscribe on Steam</a>
+      <a class="btn" href="https://github.com/dementive/Chronicles-of-Omniluxia" target="_blank" rel="noopener">Source &amp; development</a>
       <a class="btn" href="https://github.com/dementive/Chronicles-of-Omniluxia/wiki" target="_blank" rel="noopener">Edit the wiki</a>
     </div>
   </section>
@@ -241,7 +288,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

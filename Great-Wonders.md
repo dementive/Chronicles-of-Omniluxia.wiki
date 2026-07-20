@@ -2,6 +2,8 @@
 
 Great Wonders are the completed ancient monuments present at the start of an Omniluxia campaign. Each entry below lists the wonder's province, its starting controller where available, its construction category, and the active Great Wonder effect selected in the game files.
 
+Some values are preserved in the game's raw decimal form rather than converted to percentages. Confirm the in-game tooltip when comparing a decimal modifier with a displayed percentage.
+
 <div class="data-list wonder-list">
 <article class="data-entry">
 <h2>Tariku Pyramids</h2>
@@ -91,7 +93,7 @@ Great Wonders are the completed ancient monuments present at the start of an Omn
 <h2>Grand Fane of Uttarasmake</h2>
 <p class="data-key">Building · Soveneria · Soventeir Empire</p>
 <p>A completed ancient Great Wonder in Soveneria. Its listed construction piece is Grand Fane of Uttarasmake.</p>
-<p class="mechanics"><strong>Conquering Traditions</strong> (Tier 2)<br><strong>Country:</strong> Agressive Expansion Impact -0.1, War Score Cost -5%</p>
+<p class="mechanics"><strong>Conquering Traditions</strong> (Tier 2)<br><strong>Country:</strong> Aggressive Expansion Impact -0.1, War Score Cost -5%</p>
 </article>
 <article class="data-entry">
 <h2>Temple of the Unconquered Zani</h2>
@@ -115,7 +117,7 @@ Great Wonders are the completed ancient monuments present at the start of an Omn
 <h2>Standing Stones of Dengolo</h2>
 <p class="data-key">Building · Dengolo · Unowned at campaign start</p>
 <p>A completed ancient Great Wonder in Dengolo. Its listed construction piece is Wonder Stonehenge Event.</p>
-<p class="mechanics"><strong>Tribesmen Pop Doctrine</strong> (Tier 3)<br><strong>Country:</strong> Global Tribesmen Output +20%, Global Tribesmen Happyness +0.03</p>
+<p class="mechanics"><strong>Tribesmen Pop Doctrine</strong> (Tier 3)<br><strong>Country:</strong> Global Tribesmen Output +20%, Global Tribesmen Happiness +0.03</p>
 </article>
 <article class="data-entry">
 <h2>Temple to Jarenam the Great</h2>

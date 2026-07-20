@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Waal &mdash; Chronicles of Omniluxia</title>
+<title>Waal — Chronicles of Omniluxia</title>
 <meta name="description" content="Waal is one of the two principal Gnomish languages. It is spoken mainly by the Mudskvas Gnomes, with distinct dialects among the Vdaami and Saav tribes.">
 <meta property="og:title" content="Waal — Chronicles of Omniluxia">
 <meta property="og:description" content="Waal is one of the two principal Gnomish languages. It is spoken mainly by the Mudskvas Gnomes, with distinct dialects among the Vdaami and Saav tribes.">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Waal — Chronicles of Omniluxia">
+<meta name="twitter:description" content="Waal is one of the two principal Gnomish languages. It is spoken mainly by the Mudskvas Gnomes, with distinct dialects among the Vdaami and Saav tribes.">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html" class="on">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -50,8 +58,8 @@
     <div class="hero-in">
       <a class="eyebrow" href="c-cultures.html">Cultures</a>
       <h1>Waal</h1>
-      
-      <p class="meta"><span>201 words</span><i>&middot;</i><span>1 min read</span></p>
+
+      <p class="meta"><span>203 words</span><i>&middot;</i><span>1 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
@@ -59,9 +67,10 @@
   <div class="wrap has-toc" id="main">
     <nav class="toc"><h4>On this page</h4><ol><li><a href="#speakers-and-homeland">Speakers and Homeland</a></li><li><a href="#religious-vocabulary">Religious Vocabulary</a></li><li><a href="#limits-of-the-record">Limits of the Record</a></li></ol></nav>
     <div class="prose">
+
       <p><strong>Waal</strong> is one of the two principal <a href="gnome.html">Gnomish</a> languages. It is spoken mainly by the <strong>Mudskvas Gnomes</strong>, with distinct dialects among the <strong>Vdaami</strong> and <strong>Saav</strong> tribes.</p>
 <h2 id="speakers-and-homeland">Speakers and Homeland<a class="headerlink" href="#speakers-and-homeland" title="Permanent link">¶</a></h2>
-<p>The Gnomes of Horteon use Waal in the cultural world also known as <strong>Wuskouu</strong>. Their ancestors trace their origin to the Peaceful Valley, called <strong>Jaaltuvsk</strong>, before later migrations and divisions produced the Gnomish societies of Horteon and Polaria.</p>
+<p>The Gnomes of Horteon use Waal in the cultural world also known as <strong>Wuskouu</strong>. Their ancestors trace their origin to the <a href="peaceful-valley.html">Peaceful Valley</a>, called <strong>Jaaltuvsk</strong>, before later migrations and divisions produced the Gnomish societies of Horteon and Polaria.</p>
 <p>Waal exists beside <a href="jaam.html">Jaam</a>, the other major Gnomish language. The two are related through shared Gnomish religion and history but are associated with different peoples and dialect networks.</p>
 <h2 id="religious-vocabulary">Religious Vocabulary<a class="headerlink" href="#religious-vocabulary" title="Permanent link">¶</a></h2>
 <p>The <a href="kuulvaal.html">Kuulvaal</a> faith provides one documented comparison between the languages. The creator god <a href="wielkopan.html">Wielkopan</a> is called <strong>Wekuu</strong> in Waal and <strong>Wekuaa</strong> in Jaam. Gnomish religious life also recognizes the <strong>Taalvut</strong>, angels whose icons and pendants are used in everyday devotion.</p>
@@ -75,7 +84,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="continents.html"><span class="chip-c">Continents</span>Continents</a><a class="chip" href="cultures.html"><span class="chip-c">Cultures</span>Cultures</a><a class="chip" href="gnome.html"><span class="chip-c">Races</span>Gnome</a><a class="chip" href="horteon.html"><span class="chip-c">Continents</span>Horteon</a><a class="chip" href="jaam.html"><span class="chip-c">Cultures</span>Jaam</a><a class="chip" href="kuulvaal.html"><span class="chip-c">Religions</span>Kuulvaal</a><a class="chip" href="polaria.html"><span class="chip-c">Continents</span>Polaria</a><a class="chip" href="regions.html"><span class="chip-c">Regions</span>Regions</a><a class="chip" href="wielkopan.html"><span class="chip-c">Races</span>Wielkopan</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="gnome.html"><span class="chip-c">Races</span>Gnome</a><a class="chip" href="jaam.html"><span class="chip-c">Cultures</span>Jaam</a><a class="chip" href="kuulvaal.html"><span class="chip-c">Religions</span>Kuulvaal</a><a class="chip" href="peaceful-valley.html"><span class="chip-c">Regions</span>Peaceful Valley</a><a class="chip" href="regions.html"><span class="chip-c">Regions</span>Regions</a><a class="chip" href="wielkopan.html"><span class="chip-c">Characters</span>Wielkopan</a><a class="chip" href="horteon.html"><span class="chip-c">Continents</span>Horteon</a><a class="chip" href="polaria.html"><span class="chip-c">Continents</span>Polaria</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="werhenlanders.html"><span>Previous</span><strong>The Werhenlanders</strong></a></nav>
 </article>
 
@@ -85,7 +94,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

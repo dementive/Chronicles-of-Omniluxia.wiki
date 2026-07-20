@@ -1,11 +1,16 @@
-### Srrøhebrikk
-Srrøhebrikk is the Silver Dwarven variation of the Hebric religion. The main split between Srrøhebrikk and the other Hebric faiths is the worship of the Silver Dwarven pair, Hthgart and Ferja, as the true heirs of the Stone Father over the other two.\n\nThe most isolated and traditional of the three main groups, the Silver Dwarves have retained many customs and ideas that disappeared as the Gold and Copper dwarves interacted with the other races of Omniluxia. Aside from that, the faith also promotes grand building projects and the promise of godhood in the form of ancestor worship. Due to the majority of their gods being mythical Silver Dwarven heroes, there are few followers of the faith outside of the three main centers of Silver Dwarven civilization. However, interactions with neighboring peoples have led some to converting and venerating their own ancestors alongside dwarven ones.
+# Srrøhebrikk
 
-### Beliefs and Traditions
+**Srrøhebrikk** is the [Silver Dwarven](Silver-Dwarf) form of the Hebric religion. Its defining break with other Hebric faiths is the veneration of **Hthgart** and **Ferja**, the Silver Dwarven founding pair, as the true heirs of the [Stone Father](Stone-Father).
 
-### Deities
+The most isolated and traditional of the three principal Dwarven peoples, the Silver Dwarves preserved customs that faded as [Gold](Gold-Dwarf) and [Copper Dwarves](Copper-Dwarf) interacted more extensively with other peoples. Srrøhebrikk binds those customs to grand building works and ancestor worship: its largely heroic pantheon holds out the possibility that an exceptional life can end in godhood. Most adherents live in the three centers of Silver Dwarven civilization, although neighboring converts sometimes venerate their own ancestors beside Dwarven ones.
+
+## Beliefs and Traditions
+
+The tradition joins three ideas that recur throughout Silver Dwarven history: descent from the Stone Father, the paired authority of Hthgart and Ferja, and the elevation of culture-bearing ancestors. Builders, rulers, defenders, diplomats, scholars, and providers can all enter sacred memory. The pantheon is therefore also a history of what Silver Dwarven communities admire.
+
+## Deities and Honored Ancestors
 * "Ulffgrdd 'tö Jallurr'"
-> "Known as 'the Wall', Ulffgrdd is famous for repelling the Zani assualt at the Siege of Hlivikkabi in Autumn of 620 LC, holding the entrance to the Green Valley until Hefarr's forces could arrive."
+> "Known as 'the Wall', Ulffgrdd is famous for repelling the Zani assault at the Siege of Hlivikkabi in Autumn of 620 LC, holding the entrance to the Green Valley until Hefarr's forces could arrive."
 
 * "Øten 'tö Hrungmögg'"
 > "Known as 'the Martyr', Øten's remains were never found. He fell with the famous Forrj Guard fighting to the last man against the Zani in the Siege of Saptabi of 619 LC. Some say he was buried in the hills near the village of Æmaffath, where his spirit still lingers in the Pjershyian Highlands."
@@ -43,3 +48,4 @@ Srrøhebrikk is the Silver Dwarven variation of the Hebric religion. The main sp
 * "Hldda 'tö Sulgh'"
 > "Similar to how Ferja is revered as an equal to Hthgart, Hldda is revered alongside her husband, Hefdarr. While her husband focused on conquest and his political ambitions, Hldda, 'The Generous', played an important part in bolstering his image among the common people through generous donations and acts, gaining her fame that extended beyond the kingdom's borders."
 
+*See also: [Silver Dwarves](Silver-Dwarf), [Hefdarr](Hefdarr), [Ferja](Ferja), [Stone Father](Stone-Father), [Kingdom of Srrorum](Kingdom-of-Srrorum), and [Green Valley](Green-Valley).*

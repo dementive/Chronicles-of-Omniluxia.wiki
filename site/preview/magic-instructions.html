@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Magic Instructions &mdash; Chronicles of Omniluxia</title>
+<title>Magic Instructions — Chronicles of Omniluxia</title>
 <meta name="description" content="Opens a short guide explaining how characters learn magic, how formal magic academies work, and how special spells are unlocked.">
 <meta property="og:title" content="Magic Instructions — Chronicles of Omniluxia">
 <meta property="og:description" content="Opens a short guide explaining how characters learn magic, how formal magic academies work, and how special spells are unlocked.">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Magic Instructions — Chronicles of Omniluxia">
+<meta name="twitter:description" content="Opens a short guide explaining how characters learn magic, how formal magic academies work, and how special spells are unlocked.">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html" class="on">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -50,7 +58,7 @@
     <div class="hero-in">
       <a class="eyebrow" href="c-magic.html">Magic</a>
       <h1>Magic Instructions</h1>
-      
+
       <p class="meta"><span>282 words</span><i>&middot;</i><span>1 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
@@ -59,13 +67,14 @@
   <div class="wrap has-toc" id="main">
     <nav class="toc"><h4>On this page</h4><ol><li><a href="#opening-the-magic-menu">Opening the magic menu</a></li><li><a href="#learning-magic">Learning magic</a></li><li><a href="#schools-and-tiers">Schools and tiers</a></li><li><a href="#mana-and-cooldowns">Mana and cooldowns</a></li><li><a href="#cities-and-spellbooks">Cities and spellbooks</a></li></ol></nav>
     <div class="prose">
+
       <p>Opens a short guide explaining how characters learn magic, how formal magic academies work, and how special spells are unlocked.</p>
 <h2 id="opening-the-magic-menu">Opening the magic menu<a class="headerlink" href="#opening-the-magic-menu" title="Permanent link">¶</a></h2>
 <p>Use the Magic button on a character to open that character's spell options. The menu can show personal casting, selecting one of your mages to cast on a target, army empowerment, siege magic, and formal study depending on context.</p>
 <h2 id="learning-magic">Learning magic<a class="headerlink" href="#learning-magic" title="Permanent link">¶</a></h2>
 <p>Characters learn through the Study Magic flow, usually from a Magic Academy. A character chooses a school, learns beginner and intermediate spells through academies, and can later seek advanced or master spellbooks from a Mage Tower.</p>
 <h2 id="schools-and-tiers">Schools and tiers<a class="headerlink" href="#schools-and-tiers" title="Permanent link">¶</a></h2>
-<p>Omniluxia uses Omnic, Aldic, Amten, Melodian, and Folk magic. Spell options only appear when the caster knows the spell, has enough mana, and meets the target conditions. Beginner, intermediate, advanced, and master spell purchases use the costs shown in the city spellbook menus.</p>
+<p>Omniluxia uses <a href="omnic.html">Omnic</a>, <a href="aldic.html">Aldic</a>, <a href="amten.html">Amten</a>, <a href="melodian.html">Melodian</a>, and Folk magic. Spell options only appear when the caster knows the spell, has enough mana, and meets the target conditions. Beginner, intermediate, advanced, and master spell purchases use the costs shown in the city spellbook menus.</p>
 <h2 id="mana-and-cooldowns">Mana and cooldowns<a class="headerlink" href="#mana-and-cooldowns" title="Permanent link">¶</a></h2>
 <p>Casting spends mana. The spell menu displays mana requirements through tooltips, and spells have cooldowns by tier: beginner spells are quicker, while higher-tier and special magic take longer before they can be used again.</p>
 <p>Mana-focused character schemes and spellcasting actions are covered in <a href="character-interactions.html">Character Interactions</a>, including Scheme: Mana, Cast Offensive Spells, Cast Plant Growth, and Summon Dryads. If a mana scheme or spell option is missing, check the character's magic training, available mana, cooldowns, and target conditions.</p>
@@ -79,7 +88,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="character-interactions.html"><span class="chip-c">Lore</span>Character Interactions</a><a class="chip" href="city-instructions.html"><span class="chip-c">Lore</span>City Instructions</a><a class="chip" href="magic.html"><span class="chip-c">Magic</span>Magic</a><a class="chip" href="items.html"><span class="chip-c">Lore</span>Items</a><a class="chip" href="spell.html"><span class="chip-c">Magic</span>Spells</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="character-interactions.html"><span class="chip-c">Lore</span>Character Interactions</a><a class="chip" href="city-instructions.html"><span class="chip-c">Items</span>City Instructions</a><a class="chip" href="items.html"><span class="chip-c">Items</span>Items</a><a class="chip" href="magic.html"><span class="chip-c">Magic</span>Magic</a><a class="chip" href="spell.html"><span class="chip-c">Magic</span>Spells</a><a class="chip" href="gameplay-systems.html"><span class="chip-c">Lore</span>Gameplay Systems</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="folk-magic.html"><span>Previous</span><strong>Folk Magic</strong></a><a class="pn next" href="magic-styles.html"><span>Next</span><strong>Magic Styles</strong></a></nav>
 </article>
 
@@ -89,7 +98,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

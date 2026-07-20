@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The New World &mdash; Chronicles of Omniluxia</title>
-<meta name="description" content="Beyond the horizons known to Luxterra and Morrigon lie the lands of the New World: a distant continent and surrounding archipelagos home to ten ancient races that developed in isol">
+<title>The New World — Chronicles of Omniluxia</title>
+<meta name="description" content="Beyond the horizons known to Luxterra and Morrigon lie the lands of the New World: a distant continent and surrounding archipelagos whose regional map is still being finalized.">
 <meta property="og:title" content="The New World — Chronicles of Omniluxia">
-<meta property="og:description" content="Beyond the horizons known to Luxterra and Morrigon lie the lands of the New World: a distant continent and surrounding archipelagos home to ten ancient races that developed in isol">
+<meta property="og:description" content="Beyond the horizons known to Luxterra and Morrigon lie the lands of the New World: a distant continent and surrounding archipelagos whose regional map is still being finalized.">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The New World — Chronicles of Omniluxia">
+<meta name="twitter:description" content="Beyond the horizons known to Luxterra and Morrigon lie the lands of the New World: a distant continent and surrounding archipelagos whose regional map is still being finalized.">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,113 +31,48 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
-        <a href="c-regions.html">Regions</a>
+        <a href="c-regions.html" class="on">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html" class="on">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
 
 <article class="page">
-  <div class="hero has-toc-hero" style="--plate:url('img/hero-07-1280.jpg');--plate-sm:url('img/hero-07-800.jpg')">
+  <div class="hero" style="--plate:url('img/hero-11-1280.jpg');--plate-sm:url('img/hero-11-800.jpg')">
     <div class="hero-art" aria-hidden="true"></div>
     <div class="hero-in">
-      <a class="eyebrow" href="c-newworld.html">The New World</a>
+      <a class="eyebrow" href="c-regions.html">Regions</a>
       <h1>The New World</h1>
-      
-      <p class="meta"><span>411 words</span><i>&middot;</i><span>2 min read</span></p>
+
+      <p class="meta"><span>112 words</span><i>&middot;</i><span>1 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
-  <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#bloodlines-and-memory">Bloodlines and Memory</a></li><li><a href="#peoples-of-the-new-world">Peoples of the New World</a></li><li><a href="#formable-nations">Formable Nations</a></li><li><a href="#current-development-note">Current Development Note</a></li></ol></nav>
+  <div class="wrap" id="main">
+
     <div class="prose">
-      <p>Beyond the horizons known to <a href="luxterra.html">Luxterra</a> and <a href="morrigon.html">Morrigon</a> lie the lands of the <strong>New World</strong>: a distant continent and surrounding archipelagos home to ten ancient races that developed in isolation from the Old World.</p>
+
+      <p>Beyond the horizons known to <a href="luxterra.html">Luxterra</a> and <a href="morrigon.html">Morrigon</a> lie the lands of the <strong>New World</strong>: a distant continent and surrounding archipelagos whose regional map is still being finalized.</p>
 <p>The New World is dominated by two great landmasses and their island chains: the <strong>Jade Island</strong> and the <strong>Mushroom Isles</strong>, also known to some as the <strong>Hebreaden Archipelago</strong>.</p>
-<h2 id="bloodlines-and-memory">Bloodlines and Memory<a class="headerlink" href="#bloodlines-and-memory" title="Permanent link">¶</a></h2>
-<p>Where the Old World reckons history from the <a href="great-collapse.html">Great Collapse</a>, the <a href="zani-empire.html">Zani</a>, and later imperial wars, the peoples of the New World trace legitimacy through primordial ancestors. Ruling dynasties often claim descent from sacred <strong>Bloodlines</strong> such as the First Scale, Hive Queens, Winged Lords, Great Mycelium, Dragon Emperors, and other founder figures.</p>
-<p>This makes bloodline politics central to New World power. Kingship, religious authority, formable realms, and cultural identity are tied to descent as much as conquest.</p>
-<h2 id="peoples-of-the-new-world">Peoples of the New World<a class="headerlink" href="#peoples-of-the-new-world" title="Permanent link">¶</a></h2>
-<table>
-<thead>
-<tr>
-<th>Race</th>
-<th>Nature</th>
-<th>Homeland</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="saurthi.html">Saurthi</a></td>
-<td>Lizardfolk, often treated as the eldest race</td>
-<td>Swamps and mist-forests</td>
-</tr>
-<tr>
-<td><a href="chivix.html">Chivix</a></td>
-<td>Insectoid hive-folk</td>
-<td>Hive-cities</td>
-</tr>
-<tr>
-<td><a href="ayrith.html">Ayrith</a></td>
-<td>Winged Elves</td>
-<td>High mountain aeries</td>
-</tr>
-<tr>
-<td><a href="mycelar.html">Mycelar</a></td>
-<td>Fungus-folk</td>
-<td>Subterranean fungal forests</td>
-</tr>
-<tr>
-<td><a href="tsaalan.html">Tsaalan</a></td>
-<td>Dragon-kin</td>
-<td>Deserts and oasis-cities</td>
-</tr>
-<tr>
-<td><a href="vothkin.html">Vothkin</a></td>
-<td>Deep-dwelling dwarves</td>
-<td>Mountain deep-holds</td>
-</tr>
-<tr>
-<td><a href="ulvenar.html">Ulvenar</a></td>
-<td>Wolf-kin</td>
-<td>Untamed wilds</td>
-</tr>
-<tr>
-<td><a href="selkanu.html">Selkanu</a></td>
-<td>Tide-folk</td>
-<td>Coral cities and coasts</td>
-</tr>
-<tr>
-<td><a href="khedrim.html">Khedrim</a></td>
-<td>Ember-forged</td>
-<td>Volcanic ranges</td>
-</tr>
-<tr>
-<td><a href="tenmari.html">Tenmari</a></td>
-<td>Shadow-dwellers</td>
-<td>Twilight caverns of jade and gold</td>
-</tr>
-</tbody>
-</table>
-<h2 id="formable-nations">Formable Nations<a class="headerlink" href="#formable-nations" title="Permanent link">¶</a></h2>
-<p>The scattered tribes and city-states of the New World can be united into greater realms. Early <strong>Tier 1</strong> kingdoms include the <strong>Mosshide Dominion</strong> of the Saurthi, <strong>Cloudwatch</strong> and <strong>Stormpeak</strong> of the Ayrith, <strong>Dunescar</strong> and <strong>Ash March</strong> of the Tsaalan, <strong>Saltmere</strong> and <strong>Coral Guard</strong> of the Selkanu, the <strong>Jade Kingdom</strong> of the Tenmari, the <strong>Iron Gate</strong> of the Vothkin, <strong>Shadowmoon</strong> of the Ulvenar, and the <strong>Silk Court</strong> of the Chivix.</p>
-<p>Greater <strong>Tier 2</strong> empires include the <strong>Great Serpent Kingdom</strong>, the <strong>Dust Empire</strong>, the <strong>Tide Empire</strong>, the <strong>Magma Kingdom</strong> of the Khedrim, the <strong>Wind Empire</strong>, the <strong>Coral Empire</strong>, and the prophesied <strong>Jade Empire</strong> that legend says will one day unite the entire New World.</p>
 <h2 id="current-development-note">Current Development Note<a class="headerlink" href="#current-development-note" title="Permanent link">¶</a></h2>
-<p>The New World is among the newest additions to Chronicles of Omniluxia. Its regional geography, especially on the Jade Island, is still being finalized in the mod.</p>
-<p><em>See also: <a href="races.html">Races</a>, <a href="countries.html">Countries</a>, <a href="saurthi.html">Saurthi</a>, <a href="chivix.html">Chivix</a>, <a href="ayrith.html">Ayrith</a>, <a href="mycelar.html">Mycelar</a>, <a href="tsaalan.html">Tsaalan</a>, <a href="vothkin.html">Vothkin</a>, <a href="ulvenar.html">Ulvenar</a>, <a href="selkanu.html">Selkanu</a>, <a href="khedrim.html">Khedrim</a>, and <a href="tenmari.html">Tenmari</a>.</em></p>
+<p>The New World is among the newest additions to Chronicles of Omniluxia. Its regional geography, cultures, races, faiths, bloodlines, and political powers are under active revision and are intentionally withheld from the public wiki until that work is ready.</p>
+<p><em>See also: <a href="regions.html">Regions</a>, <a href="continents.html">Continents</a>, and <a href="countries.html">Countries</a>.</em></p>
     </div>
   </div>
   <section class="related"><div class="rule" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none">
@@ -139,8 +80,8 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="ayrith.html"><span class="chip-c">The New World</span>Ayrith</a><a class="chip" href="chivix.html"><span class="chip-c">The New World</span>Chivix</a><a class="chip" href="continents.html"><span class="chip-c">Continents</span>Continents</a><a class="chip" href="countries.html"><span class="chip-c">Countries</span>Countries</a><a class="chip" href="cultures.html"><span class="chip-c">Cultures</span>Cultures</a><a class="chip" href="khedrim.html"><span class="chip-c">The New World</span>Khedrim</a><a class="chip" href="mycelar.html"><span class="chip-c">The New World</span>Mycelar</a><a class="chip" href="races.html"><span class="chip-c">Races</span>Races</a><a class="chip" href="recent-events.html"><span class="chip-c">History</span>Recent Events</a><a class="chip" href="regions.html"><span class="chip-c">Regions</span>Regions</a><a class="chip" href="religions.html"><span class="chip-c">Religions</span>Religions</a><a class="chip" href="saurthi.html"><span class="chip-c">The New World</span>Saurthi</a></div></section>
-  <nav class="pagenav"><a class="pn next" href="ayrith.html"><span>Next</span><strong>Ayrith</strong></a></nav>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="continents.html"><span class="chip-c">Continents</span>Continents</a><a class="chip" href="countries.html"><span class="chip-c">Countries</span>Countries</a><a class="chip" href="luxterra.html"><span class="chip-c">Continents</span>Luxterra</a><a class="chip" href="morrigon.html"><span class="chip-c">Continents</span>Morrigon</a><a class="chip" href="regions.html"><span class="chip-c">Regions</span>Regions</a><a class="chip" href="changelog.html"><span class="chip-c">History</span>Wiki Changelog</a><a class="chip" href="stellaric.html"><span class="chip-c">Religions</span>Stellaric (The Fallen Star Pantheon)</a><a class="chip" href="zorg.html"><span class="chip-c">Races</span>Zorg</a></div></section>
+  <nav class="pagenav"><a class="pn prev" href="marenica-sea.html"><span>Previous</span><strong>The Cities of the Marenica Sea</strong></a></nav>
 </article>
 
 
@@ -149,7 +90,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

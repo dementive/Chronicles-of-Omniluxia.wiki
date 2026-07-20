@@ -26,6 +26,7 @@ import os
 import re
 import shutil
 import sys
+import tempfile
 import unicodedata
 from collections import defaultdict
 
@@ -57,6 +58,10 @@ CATEGORIES = [
      "The chronicle of Omniluxia, from the first ages to the fracture of empires."),
     ("magic",       "Magic",                "Magic",
      "Mana, spellcraft, and the disciplines that bend reality to imagination."),
+    ("items",       "Items",                "Items",
+     "Equipment, artifacts, and the markets where characters outfit themselves and their realms."),
+    ("bloodlines",  "Bloodlines",           "Bloodlines",
+     "Inherited legacies of legendary dynasties, founders, prophets, conquerors, and sacred lineages."),
     ("races",       "Races",                "Races",
      "The peoples of the world, from the near-human to the utterly alien."),
     ("religions",   "Religions",            "Religions",
@@ -84,6 +89,8 @@ CLASSIFY_PRIORITY = [
     "countries",   # but the sea is a region first
     "history",     # essay hubs last: they link everywhere incidentally
     "magic",
+    "items",
+    "bloodlines",
 ]
 
 CATEGORY_LABEL = {k: lbl for k, _h, lbl, _b in CATEGORIES}
@@ -121,6 +128,14 @@ CATEGORY_OVERRIDES = {
     "Amten": "magic",
     "Melodian": "magic",
     "Omnic": "magic",
+
+    # Equipment and item systems
+    "Item-Instructions": "items",
+    "Artifacts-and-Holy-Site-Items": "items",
+    "City-Instructions": "items",
+
+    # Inherited dynasties and legendary lineages
+    "Bloodlines": "bloodlines",
 
     # Polities, standing and fallen
     "Anempanso": "countries",
@@ -179,13 +194,28 @@ CATEGORY_OVERRIDES = {
     # Genuinely miscellaneous
     "Order-of-Sennmoggen": "lore",
     "Sources": "lore",
-    "Bloodlines": "lore",
-    "Artifacts-and-Holy-Site-Items": "lore",
-    "Great-Wonders": "lore",
-    "Items": "lore",
-    "City-Instructions": "lore",
-    "Item-Instructions": "lore",
+    "Great-Wonders": "items",
     "Magic-Instructions": "magic",
+
+    # Explicitly typed pages. Hub links are useful navigation, but must not
+    # silently change the subject of a page when a new cross-reference lands.
+    "Green-Valley": "regions",
+    "Peaceful-Valley": "regions",
+    "Marenica-Sea": "regions",
+    "Kino": "religions",
+    "Theolosius": "characters",
+    "Melodias": "characters",
+    "Wielkopan": "characters",
+    "Wishtheon": "characters",
+    "Naathran": "characters",
+    "Bachin": "characters",
+    "Jaoz": "characters",
+    "Zerywani": "races",
+    "Character-Interactions": "lore",
+    "Getting-Started": "lore",
+    "Gameplay-Systems": "lore",
+    "Glossary": "lore",
+    "Changelog": "history",
 }
 
 # Hero art assignment. The loading screens vary by terrain; each category draws
@@ -194,6 +224,8 @@ CATEGORY_OVERRIDES = {
 CATEGORY_PLATES = {
     "history":    [13, 14, 9, 3],
     "magic":      [8, 12, 7],
+    "items":      [5, 11, 1, 12],
+    "bloodlines": [13, 2, 10, 9],
     "races":      [6, 0, 8, 7, 4],
     "religions":  [8, 7, 5, 12],
     "cultures":   [6, 10, 5, 2],
@@ -204,7 +236,9 @@ CATEGORY_PLATES = {
     "lore":       [5, 11, 1, 12, 0],
 }
 
-FEATURED = ["Timeline", "Magic", "Zani-Empire", "Races", "Religions", "Regions"]
+FEATURED = ["Timeline", "Magic", "Items", "Bloodlines", "Zani-Empire", "Races", "Religions", "Regions"]
+
+ALIASES = {"sumun": "sumun-the-great"}
 
 
 # ---------------------------------------------------------------------------
@@ -254,6 +288,7 @@ class Page:
         self.key = normalize_key(self.name)
         self.slug = slugify(self.name)
         self.is_home = self.key == "home"
+        self.is_alias = self.key in ALIASES
         self.out = "index.html" if self.is_home else f"{self.slug}.html"
         with open(path, encoding="utf-8") as f:
             self.raw = f.read()
@@ -269,11 +304,20 @@ class Page:
         self.summary = ""
         self.words = len(re.findall(r"\w+", self.raw))
         self.mtime = os.path.getmtime(path)
+        self.primary_category = None
 
     # -- parsing ------------------------------------------------------------
     def parse_front(self):
         """Pull the H1 title and a leading blockquote epigraph out of the body."""
         body = self.raw
+
+        # Optional invisible metadata for pages whose subject is broader than
+        # the first hub that happens to link to them. Example:
+        # <!-- primary-category: regions -->
+        category = re.search(r"<!--\s*primary-category:\s*([a-z-]+)\s*-->", body,
+                             re.I)
+        if category:
+            self.primary_category = category.group(1).lower()
 
         m = re.match(r"\s*#\s+(.+?)\s*\n", body)
         if m:
@@ -326,6 +370,48 @@ class Site:
         self.by_key = {}
         self.by_category = defaultdict(list)
 
+    def canonical_for(self, output_name):
+        return f"{self.base}/{output_name}" if self.base else ""
+
+    def public_pages(self):
+        return [p for p in self.pages if not p.is_home and not p.is_alias]
+
+    def clean_output(self):
+        """Remove stale generated files before writing a fresh site.
+
+        The output is always a generated directory inside this repository (or
+        a sibling publish directory inside it). Refusing paths outside the
+        repository prevents an accidental clean of an unrelated directory.
+        """
+        out_abs = os.path.abspath(self.out)
+        root_abs = os.path.abspath(os.path.join(HERE, ".."))
+        try:
+            inside = os.path.commonpath([out_abs, root_abs]) == root_abs
+        except ValueError:
+            inside = False
+        if not inside or out_abs == root_abs:
+            raise SystemExit("Refusing to clean an output directory outside the wiki repository")
+        if not os.path.isdir(out_abs):
+            return
+        # A publish workflow may grade the mod's art into docs/assets/img
+        # immediately before this script runs. Preserve that generated bundle
+        # while removing every other stale output.
+        art_backup = None
+        art_path = os.path.join(out_abs, "assets", "img")
+        if os.path.isdir(art_path):
+            art_backup = tempfile.mkdtemp(prefix="omniluxia-art-")
+            shutil.copytree(art_path, os.path.join(art_backup, "img"))
+        for name in os.listdir(out_abs):
+            path = os.path.join(out_abs, name)
+            if os.path.isdir(path) and not os.path.islink(path):
+                shutil.rmtree(path)
+            else:
+                os.remove(path)
+        if art_backup:
+            os.makedirs(os.path.join(out_abs, "assets"), exist_ok=True)
+            shutil.copytree(os.path.join(art_backup, "img"), art_path)
+            shutil.rmtree(art_backup, ignore_errors=True)
+
     # -- load ---------------------------------------------------------------
     def load(self):
         files = sorted(f for f in os.listdir(self.wiki)
@@ -368,7 +454,7 @@ class Site:
         overrides = {normalize_key(n): c for n, c in CATEGORY_OVERRIDES.items()}
 
         for p in self.pages:
-            if p.is_home:
+            if p.is_home or p.is_alias:
                 p.category = None
                 continue
             if p.key in hub_keys:
@@ -376,6 +462,10 @@ class Site:
                 p.is_hub = True
                 continue
             p.is_hub = False
+
+            if p.primary_category in CATEGORY_LABEL:
+                p.category = p.primary_category
+                continue
 
             if p.key in overrides:
                 p.category = overrides[p.key]
@@ -463,6 +553,14 @@ class Site:
         body = self.promote_era_markers(body)
         out = md.convert(body)
 
+        # The data pages contain hand-authored HTML generated from game
+        # localization. Normalize the few recurring presentation artifacts at
+        # the presentation boundary so the wiki source remains traceable while
+        # the public site stays readable.
+        out = self.clean_generated_markup(out)
+        out = self.enhance_data_entries(out)
+        out = self.link_data_references(out, p)
+
         # External links open in a new tab and get a marker.
         out = re.sub(r'<a href="(https?://[^"]+)"',
                      r'<a href="\1" target="_blank" rel="noopener" class="ext"',
@@ -480,6 +578,81 @@ class Site:
             p.summary = p.epigraph
         return out
 
+    @staticmethod
+    def clean_generated_markup(out):
+        replacements = {
+            "Agressive": "Aggressive",
+            "Happyness": "Happiness",
+            "negative_gw_workrate_percent_svalue_minor": "Great Work Total Workrate Modifier (minor)",
+            "gw_fixed_prestige_svalue_minor": "Great Work Fixed Prestige Modifier (minor)",
+            "Â·": "·",
+            " Â·": " ·",
+        }
+        for old, new in replacements.items():
+            out = out.replace(old, new)
+        out = re.sub(r"\s+([,.;])", r"\1", out)
+        return out
+
+    @staticmethod
+    def enhance_data_entries(out):
+        """Give raw data entries stable anchors and searchable metadata."""
+        seen = set()
+
+        def entry_repl(match):
+            opening, body = match.group(1), match.group(2)
+            title = re.search(r"<h2(?:\s[^>]*)?>(.*?)</h2>", body, re.S)
+            key = re.search(r"<code>(.*?)</code>", body, re.S)
+            raw_id = strip_tags(key.group(1) if key else (title.group(1) if title else "entry"))
+            raw_id = html.unescape(raw_id).strip()
+            ident = slugify(raw_id) or "entry"
+            if ident in seen:
+                n = 2
+                while f"{ident}-{n}" in seen:
+                    n += 1
+                ident = f"{ident}-{n}"
+            seen.add(ident)
+            opening = opening.replace('class="data-entry"',
+                                      f'class="data-entry" id="entry-{ident}" data-entry-key="{html.escape(raw_id, quote=True)}"', 1)
+            if title and ' id="' not in title.group(0):
+                replacement = title.group(0).replace("<h2", f'<h2 id="entry-{ident}"', 1)
+                body = body.replace(title.group(0), replacement, 1)
+            return opening + body + "</article>"
+
+        return re.sub(r'(<article\s+class="data-entry">)(.*?)</article>',
+                      entry_repl, out, flags=re.S)
+
+    def link_data_references(self, out, page):
+        """Link known people, places, and polities inside generated entries.
+
+        Only data-entry headings, descriptions, and location/controller fields
+        are touched. Mechanics and localization keys remain literal game data.
+        """
+        targets = []
+        for target in self.pages:
+            if target is page or target.is_home or target.is_alias or target.is_hub:
+                continue
+            label = target.title.strip()
+            if len(label) < 5 or label.casefold() in {"overview", "history", "magic"}:
+                continue
+            targets.append((label, target.out))
+        targets.sort(key=lambda item: len(item[0]), reverse=True)
+
+        def field_repl(match):
+            tag, attrs, content, closing = match.groups()
+            attrs = attrs or ""
+            if "mechanics" in attrs:
+                return match.group(0)
+            if "<a " in content:
+                return match.group(0)
+            for label, href in targets:
+                pattern = re.compile(rf"(?<![\w>])({re.escape(label)})(?![\w<])")
+                content = pattern.sub(lambda m: f'<a href="{href}">{m.group(1)}</a>', content)
+            return f"<{tag}{attrs}>{content}{closing}"
+
+        entry_re = re.compile(
+            r"<(h2|p)(\s[^>]*)?>(.*?)((?:</h2>|</p>))", re.S | re.I)
+        return entry_re.sub(field_repl, out)
+
     def plate_for(self, p):
         cat = p.category or "lore"
         plates = CATEGORY_PLATES.get(cat, CATEGORY_PLATES["lore"])
@@ -495,9 +668,10 @@ class Site:
         return "\n        ".join(items)
 
     def shell(self, *, title, desc, body, active=None, page_class="",
-              canonical=""):
+              canonical="", og_type="article"):
         year = _dt.date.today().year
         desc_a = html.escape(re.sub(r"\s+", " ", desc or "")[:180], quote=True)
+        full_title = "Chronicles of Omniluxia" if "homepage" in page_class else f"{title} — Chronicles of Omniluxia"
         og = f"{self.base}/assets/img/sigils-800.jpg" if self.base else \
              "assets/img/sigils-800.jpg"
         return f"""<!DOCTYPE html>
@@ -505,12 +679,17 @@ class Site:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{html.escape(title)} &mdash; Chronicles of Omniluxia</title>
+<title>{html.escape(full_title)}</title>
 <meta name="description" content="{desc_a}">
-<meta property="og:title" content="{html.escape(title)} — Chronicles of Omniluxia">
+<meta property="og:title" content="{html.escape(full_title)}">
 <meta property="og:description" content="{desc_a}">
 <meta property="og:image" content="{og}">
-<meta property="og:type" content="article">
+<meta property="og:type" content="{og_type}">
+{f'<meta property="og:url" content="{html.escape(canonical, quote=True)}">' if canonical else ''}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{html.escape(full_title)}">
+<meta name="twitter:description" content="{desc_a}">
+<meta name="twitter:image" content="{og}">
 <meta name="theme-color" content="#0a090e">
 {f'<link rel="canonical" href="{canonical}">' if canonical else ''}
 <link rel="icon" href="assets/img/logo.png">
@@ -518,6 +697,7 @@ class Site:
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -527,12 +707,13 @@ class Site:
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        {self.nav(active)}
-        <a href="all.html">All Pages</a>
-    </nav>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          {self.nav(active)}
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -587,6 +768,7 @@ class Site:
         plate = self.plate_for(p)
         cat = p.category or "lore"
         catlabel = CATEGORY_LABEL.get(cat, "Lore")
+        data_count = len(re.findall(r'<article\s+class="data-entry"', p.html))
 
         epi = ""
         if p.epigraph:
@@ -595,12 +777,25 @@ class Site:
             epi = (f'<blockquote class="epigraph">'
                    f'<p>{html.escape(p.epigraph)}</p>{by}</blockquote>')
 
-        # Sidebar contents. Prefer H2s, but many long pages (Timeline is 8,000
-        # words) are structured entirely with H3s, and those need a TOC most.
+        # Sidebar contents. Prefer the parser's TOC tokens, with an HTML
+        # fallback for raw headings and generated era markers.
         toc_html = ""
-        heads = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', p.html, re.S)
+        heads = []
+
+        def flatten_toc(tokens):
+            for token in tokens:
+                if token.get("level", 0) in (2, 3):
+                    heads.append((token.get("id", ""), token.get("name", "")))
+                flatten_toc(token.get("children", []))
+
+        if data_count < 20:
+            flatten_toc(p.toc)
+        if not heads and data_count < 20:
+            heads = re.findall(r'<h2\b[^>]*\bid="([^"]+)"[^>]*>(.*?)</h2>',
+                               p.html, re.S)
         if len(heads) < 3:
-            h3s = re.findall(r'<h3 id="([^"]+)">(.*?)</h3>', p.html, re.S)
+            h3s = re.findall(r'<h3\b[^>]*\bid="([^"]+)"[^>]*>(.*?)</h3>',
+                             p.html, re.S)
             if len(h3s) >= 4:
                 heads = h3s
         if len(heads) >= 3:
@@ -610,15 +805,18 @@ class Site:
             toc_html = (f'<nav class="toc"><h4>On this page</h4>'
                         f'<ol>{items}</ol></nav>')
 
-        # Related (backlinks + outgoing), capped.
+        # Related: authored outgoing links first, then useful backlinks. Hub
+        # pages are deliberately de-prioritized so cross-references remain
+        # semantic rather than becoming a list of index pages.
         rel = []
         seen = set()
-        for k in sorted(p.links | p.backlinks):
+        ordered_keys = list(sorted(p.links)) + list(sorted(p.backlinks))
+        for k in ordered_keys:
             t = self.by_key.get(k)
-            if t and not t.is_home and t.key not in seen:
+            if (t and not t.is_home and not t.is_alias and t.key not in seen
+                    and (t.key in p.links or not getattr(t, "is_hub", False))):
                 seen.add(t.key)
                 rel.append(t)
-        rel.sort(key=lambda x: (x.key not in p.backlinks, x.title))
         rel = rel[:12]
         rel_html = ""
         if rel:
@@ -646,6 +844,14 @@ class Site:
                          f'<strong>{html.escape(q.title)}</strong></a>')
 
         rt = reading_time(p.raw)
+        data_tools = ""
+        if data_count >= 20:
+            data_tools = f'''<div class="data-tools" role="search">
+  <label for="entry-search"><span>Filter this index</span>
+    <input id="entry-search" type="search" placeholder="Search names, cultures, effects..." autocomplete="off" data-entry-search>
+  </label>
+  <span class="data-count" data-entry-count>{data_count:,} entries</span>
+</div>'''
         body = f"""
 <article class="page">
   <div class="hero{' has-toc-hero' if toc_html else ''}" style="--plate:url('img/hero-{plate:02d}-1280.jpg');--plate-sm:url('img/hero-{plate:02d}-800.jpg')">
@@ -662,6 +868,7 @@ class Site:
   <div class="wrap{' has-toc' if toc_html else ''}" id="main">
     {toc_html}
     <div class="prose">
+      {data_tools}
       {p.html}
     </div>
   </div>
@@ -670,7 +877,8 @@ class Site:
 </article>
 """
         return self.shell(title=p.title, desc=p.summary or p.epigraph or "",
-                          body=body, active=cat, page_class="article")
+                          body=body, active=cat, page_class="article",
+                          canonical=self.canonical_for(p.out))
 
     def render_category(self, ckey):
         pages = self.by_category[ckey]
@@ -706,7 +914,7 @@ class Site:
       <span class="eyebrow static">Compendium</span>
       <h1>{label}</h1>
       <p class="lede">{blurb}</p>
-      <p class="meta"><span>{len(pages)} entries</span></p>
+      <p class="meta"><span>{len(pages)} {'entry' if len(pages) == 1 else 'entries'}</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
@@ -717,24 +925,28 @@ class Site:
 </div>
 """
         return self.shell(title=label, desc=blurb, body=body, active=ckey,
-                          page_class="listing")
+                          page_class="listing",
+                          canonical=self.canonical_for(f"c-{ckey}.html"),
+                          og_type="website")
 
     def render_home(self):
         home = self.by_key.get("home")
-        total = len(self.pages)
-        words = sum(p.words for p in self.pages)
+        public = self.public_pages()
+        total = len(public)
+        words = sum(p.words for p in public)
 
         cats = []
         for ckey, _h, label, blurb in CATEGORIES:
             n = len(self.by_category.get(ckey, []))
             plate = CATEGORY_PLATES[ckey][0]
+            count_word = "entry" if n == 1 else "entries"
             cats.append(f"""
         <a class="ccard" href="c-{ckey}.html" style="--tex:url('img/tex-{plate:02d}.jpg')">
           <div class="ccard-tex" aria-hidden="true"></div>
           <div class="ccard-in">
             <h3>{label}</h3>
             <p>{blurb}</p>
-            <span class="ccard-n">{n} entries</span>
+            <span class="ccard-n">{n} {count_word}</span>
           </div>
         </a>""")
 
@@ -756,6 +968,17 @@ class Site:
           </div>
         </a>""")
 
+        guide_cards = []
+        for name in ("Getting-Started", "Gameplay-Systems", "Glossary", "Changelog"):
+            p = self.by_key.get(normalize_key(name))
+            if not p:
+                continue
+            if not p.summary:
+                self.render_markdown(p)
+            guide_cards.append(
+                f'<a class="quick-link" href="{p.out}"><strong>{html.escape(p.title)}</strong>'
+                f'<span>{html.escape((p.summary or "").strip()[:150])}</span></a>')
+
         body = f"""
 <div class="page home">
   <div class="splash">
@@ -771,9 +994,9 @@ class Site:
       </div>
       <div class="splash-stats">
         <div><strong>{total}</strong><span>articles</span></div>
-        <div><strong>{words // 1000}k</strong><span>words of lore</span></div>
+        <div><strong>{words // 1000}k</strong><span>words indexed</span></div>
         <div><strong>670 LC</strong><span>year of the great collapse</span></div>
-        <div><strong>1001 LC</strong><span>game start date</span></div>
+        <div><strong>1000 LC</strong><span>game start date</span></div>
       </div>
     </div>
     <div class="splash-scroll" aria-hidden="true"><span></span></div>
@@ -782,7 +1005,7 @@ class Site:
   <section class="wrap wide" id="main">
     <header class="sec-head">
       <h2>The Compendium</h2>
-      <p>Ten roads into the world. Follow whichever one calls.</p>
+      <p>{len(CATEGORIES)} roads into the world. Follow whichever one calls.</p>
     </header>
     <div class="ccards">{"".join(cats)}
     </div>
@@ -798,13 +1021,23 @@ class Site:
     </div>
   </section>
 
+  <section class="wrap wide quick-sec">
+    {self.RULE}
+    <header class="sec-head">
+      <h2>Orientation</h2>
+      <p>Practical guides for finding your footing.</p>
+    </header>
+    <div class="quick-links">{"".join(guide_cards)}</div>
+  </section>
+
   <section class="wrap closing">
     {self.RULE}
     <p class="closing-txt">Chronicles of Omniluxia is a total-conversion fantasy mod for
     <em>Imperator: Rome</em>. Everything here is drawn from the project's own wiki, which
     remains open to contributions.</p>
     <div class="splash-cta">
-      <a class="btn primary" href="https://github.com/dementive/Chronicles-of-Omniluxia" target="_blank" rel="noopener">Get the mod</a>
+      <a class="btn primary" href="https://steamcommunity.com/workshop/filedetails/?id=3154169256" target="_blank" rel="noopener">Subscribe on Steam</a>
+      <a class="btn" href="https://github.com/dementive/Chronicles-of-Omniluxia" target="_blank" rel="noopener">Source &amp; development</a>
       <a class="btn" href="https://github.com/dementive/Chronicles-of-Omniluxia/wiki" target="_blank" rel="noopener">Edit the wiki</a>
     </div>
   </section>
@@ -815,7 +1048,8 @@ class Site:
             desc="The wiki for Chronicles of Omniluxia, a total-conversion fantasy "
                  "mod for Imperator: Rome. Races, religions, empires, magic and "
                  "a thousand years of history.",
-            body=body, page_class="homepage")
+            body=body, page_class="homepage",
+            canonical=self.canonical_for("index.html"), og_type="website")
 
     def render_all(self):
         groups = []
@@ -826,7 +1060,7 @@ class Site:
             if not pages:
                 continue
             links = "".join(
-                f'<li><a href="{p.out}">{html.escape(p.title)}</a>'
+                f'<li data-index-item><a href="{p.out}">{html.escape(p.title)}</a>'
                 f'<span>{p.words:,}w</span></li>' for p in pages)
             groups.append(f"""
       <section class="idx-group">
@@ -846,12 +1080,20 @@ class Site:
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
   <div class="wrap wide" id="main">{"".join(groups)}
+    <div class="index-tools" role="search">
+      <label for="index-search"><span>Search the index</span>
+        <input id="index-search" type="search" placeholder="Search pages..." autocomplete="off" data-index-search>
+      </label>
+      <span class="data-count" data-index-count>{len(self.public_pages()):,} pages</span>
+    </div>
   </div>
 </div>
 """
         return self.shell(title="All Pages", desc="Complete index of the "
                           "Chronicles of Omniluxia wiki.", body=body,
-                          page_class="listing")
+                          page_class="listing",
+                          canonical=self.canonical_for("all.html"),
+                          og_type="website")
 
     def render_credits(self):
         body = f"""
@@ -880,8 +1122,10 @@ class Site:
       site is a generated presentation layer over it.</p>
 
       <h2 id="art">Artwork</h2>
-      <p>Every image on this site comes from the mod's own files. Nothing is
-      sourced from anywhere else. Each one is colour-graded at build time so that
+      <p>Every image on this site is taken from the mod files used by the project.
+      Before redistributing the generated site, confirm the project has permission
+      to publish each source image and retain any upstream attribution required by
+      the mod or its contributors. Each one is colour-graded at build time so that
       text stays legible over it, but the underlying art is unaltered:</p>
       <ul>
         <li><strong>Hero backgrounds</strong> &mdash; the fifteen loading screens from
@@ -893,9 +1137,9 @@ class Site:
         <li><strong>Wordmark</strong>, in the header and as the favicon &mdash;
         <code>gfx/interface/frontend/game_logo_main_menu.dds</code>.</li>
       </ul>
-      <p>That is the complete list: three sources, seventeen original files. These
-      assets belong to the Chronicles of Omniluxia project and are used here as part
-      of it.</p>
+      <p>That is the current list: three source locations, seventeen files. The
+      source files remain subject to the permissions and attribution terms that
+      apply to the mod and its credited contributors.</p>
       <p class="callout"><strong>Imperator: Rome.</strong> <em>Imperator: Rome</em>
       is a game developed and published by Paradox Interactive. Imperator: Rome,
       its name, trademarks, and original copyrighted material belong to Paradox
@@ -915,8 +1159,8 @@ class Site:
       <h2 id="build">How this site is built</h2>
       <p>A Python script reads the wiki's markdown files, classifies them from the
       hub pages, rewrites the wiki links, and renders them through a single template.
-      There is no JavaScript and no build framework. To regenerate after editing the
-      wiki:</p>
+      The site uses a tiny progressive-enhancement script for navigation and search,
+      with no build framework. To regenerate after editing the wiki:</p>
       <pre><code>git pull
 python3 site/build.py</code></pre>
       <p>The artwork is only regenerated when the mod's own art changes, and needs to
@@ -929,7 +1173,9 @@ python3 site/build.py</code></pre>
 """
         return self.shell(title="Credits", desc="Art, type, and text credits for "
                           "the Chronicles of Omniluxia wiki site.", body=body,
-                          page_class="article")
+                          page_class="article",
+                          canonical=self.canonical_for("credits.html"),
+                          og_type="website")
 
     def render_404(self):
         body = """
@@ -955,7 +1201,15 @@ python3 site/build.py</code></pre>
 
     # -- write --------------------------------------------------------------
     def write(self):
+        self.clean_output()
         os.makedirs(self.out, exist_ok=True)
+
+        def save(path, content):
+            # Keep generated files clean for diffs and downstream publishing.
+            content = content.replace("\ufffd", "-")
+            content = re.sub(r"[ \t]+(?=\n)", "", content).rstrip() + "\n"
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(content)
 
         # Static assets
         src_assets = os.path.join(HERE, "assets")
@@ -971,29 +1225,36 @@ python3 site/build.py</code></pre>
 
         n = 0
         for p in self.pages:
-            if p.is_home:
+            if p.is_home or p.is_alias:
                 continue
-            with open(os.path.join(self.out, p.out), "w", encoding="utf-8") as f:
-                f.write(self.render_page(p))
+            save(os.path.join(self.out, p.out), self.render_page(p))
+            n += 1
+
+        # Keep legacy links alive without indexing aliases as duplicate
+        # articles.
+        for p in self.pages:
+            if not p.is_alias:
+                continue
+            target = self.by_key.get(ALIASES[p.key])
+            if not target:
+                continue
+            canonical = self.canonical_for(target.out)
+            location = target.out
+            save(os.path.join(self.out, p.out), self.render_redirect(p.title, location, canonical))
             n += 1
 
         for ckey, _h, _l, _b in CATEGORIES:
-            with open(os.path.join(self.out, f"c-{ckey}.html"), "w",
-                      encoding="utf-8") as f:
-                f.write(self.render_category(ckey))
+            save(os.path.join(self.out, f"c-{ckey}.html"), self.render_category(ckey))
             n += 1
         if self.by_category.get(FALLBACK_CATEGORY):
-            with open(os.path.join(self.out, f"c-{FALLBACK_CATEGORY}.html"), "w",
-                      encoding="utf-8") as f:
-                f.write(self.render_category(FALLBACK_CATEGORY))
+            save(os.path.join(self.out, f"c-{FALLBACK_CATEGORY}.html"), self.render_category(FALLBACK_CATEGORY))
             n += 1
 
         for fn, fn_render in [("index.html", self.render_home),
                               ("all.html", self.render_all),
                               ("credits.html", self.render_credits),
                               ("404.html", self.render_404)]:
-            with open(os.path.join(self.out, fn), "w", encoding="utf-8") as f:
-                f.write(fn_render())
+            save(os.path.join(self.out, fn), fn_render())
             n += 1
 
         # Tell GitHub Pages not to run Jekyll over this.
@@ -1004,7 +1265,9 @@ python3 site/build.py</code></pre>
             today = _dt.date.today().isoformat()
             urls = ["index.html", "all.html", "credits.html"]
             urls += [f"c-{c}.html" for c, _h, _l, _b in CATEGORIES]
-            urls += [p.out for p in self.pages if not p.is_home]
+            if self.by_category.get(FALLBACK_CATEGORY):
+                urls.append(f"c-{FALLBACK_CATEGORY}.html")
+            urls += [p.out for p in self.public_pages()]
             xml = ['<?xml version="1.0" encoding="UTF-8"?>',
                    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
             for u in urls:
@@ -1014,9 +1277,25 @@ python3 site/build.py</code></pre>
             with open(os.path.join(self.out, "sitemap.xml"), "w",
                       encoding="utf-8") as f:
                 f.write("\n".join(xml))
+            with open(os.path.join(self.out, "robots.txt"), "w",
+                      encoding="utf-8") as f:
+                f.write(f"User-agent: *\nAllow: /\nSitemap: {self.base}/sitemap.xml\n")
 
         print(f"  wrote {n} html files to {self.out}")
         return n
+
+    def render_redirect(self, title, location, canonical=""):
+        body = f'''<div class="page">
+  <div class="wrap article-redirect" id="main">
+    <div class="prose">
+      <h1>{html.escape(title)}</h1>
+      <p>This legacy address now lives at <a href="{html.escape(location)}">{html.escape(location)}</a>.</p>
+      <p><a class="btn primary" href="{html.escape(location)}">Continue to the article</a></p>
+    </div>
+  </div>
+</div>'''
+        return self.shell(title=title, desc="Legacy article address.", body=body,
+                          page_class="article", canonical=canonical)
 
 
 def main():

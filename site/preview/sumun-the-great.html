@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sumun the Great &mdash; Chronicles of Omniluxia</title>
+<title>Sumun the Great — Chronicles of Omniluxia</title>
 <meta name="description" content="Sumun the Great, also remembered as the Dromedary King, was the founder and first king of the Sumunian Kingdom, later known as the Eagelian Kingdom. His thirty-three-year reign beg">
 <meta property="og:title" content="Sumun the Great — Chronicles of Omniluxia">
 <meta property="og:description" content="Sumun the Great, also remembered as the Dromedary King, was the founder and first king of the Sumunian Kingdom, later known as the Eagelian Kingdom. His thirty-three-year reign beg">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sumun the Great — Chronicles of Omniluxia">
+<meta name="twitter:description" content="Sumun the Great, also remembered as the Dromedary King, was the founder and first king of the Sumunian Kingdom, later known as the Eagelian Kingdom. His thirty-three-year reign beg">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html" class="on">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -50,8 +58,8 @@
     <div class="hero-in">
       <a class="eyebrow" href="c-characters.html">Characters</a>
       <h1>Sumun the Great</h1>
-      
-      <p class="meta"><span>414 words</span><i>&middot;</i><span>2 min read</span></p>
+
+      <p class="meta"><span>447 words</span><i>&middot;</i><span>2 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
@@ -59,8 +67,10 @@
   <div class="wrap has-toc" id="main">
     <nav class="toc"><h4>On this page</h4><ol><li><a href="#unification-of-the-eagelians">Unification of the Eagelians</a></li><li><a href="#the-luxterran-calendar">The Luxterran Calendar</a></li><li><a href="#death-and-succession">Death and succession</a></li><li><a href="#legacy">Legacy</a></li></ol></nav>
     <div class="prose">
+
       <p><strong>Sumun the Great</strong>, also remembered as the <strong>Dromedary King</strong>, was the founder and first king of the <strong>Sumunian Kingdom</strong>, later known as the <a href="eagelian-kingdom.html">Eagelian Kingdom</a>. His thirty-three-year reign began with the kingdom’s foundation in 1 LC and established institutions later inherited by the <a href="zani-empire.html">Zani Empire</a>.</p>
 <h2 id="unification-of-the-eagelians">Unification of the Eagelians<a class="headerlink" href="#unification-of-the-eagelians" title="Permanent link">¶</a></h2>
+<p><strong>Approximate dates:</strong> c. 30 BLC–34 LC. The surviving chronology gives no precise birth year, but places Sumun’s death in 34 LC after a thirty-three-year reign beginning in 1 LC.</p>
 <p>Sumun united the Eagelian peoples under the title <strong>Shanuzteu Eageli</strong>, becoming the first and longest-ruling king of their unified realm. Under him the Sumunian Kingdom developed into a regional power. Later traditions credited him not only with political unification but also with renewing the worship of <strong>Wisheamu Wachumagel</strong>, the Lord of Time, and <strong>Mina</strong>.</p>
 <h2 id="the-luxterran-calendar">The Luxterran Calendar<a class="headerlink" href="#the-luxterran-calendar" title="Permanent link">¶</a></h2>
 <p>Sumun’s most enduring achievement was the adoption and codification of the <a href="luxterran-calendar.html">Luxterran Calendar</a>. The calendar counts 1 LC from the foundation of his kingdom and replaced systems that began anew with each monarch. Sumun’s original calendar named months through numbered, seasonal, and religious associations, including the Yellow Month, Orange Month, and Wolf Month dedicated to Lupegen.</p>
@@ -78,8 +88,8 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="eagelian-kingdom.html"><span class="chip-c">Countries</span>Eagelian Kingdom</a><a class="chip" href="history.html"><span class="chip-c">History</span>History</a><a class="chip" href="human.html"><span class="chip-c">Races</span>Humans</a><a class="chip" href="important-characters.html"><span class="chip-c">Characters</span>Important Characters</a><a class="chip" href="historical-events.html"><span class="chip-c">History</span>Important Historical Events</a><a class="chip" href="luxterran-calendar.html"><span class="chip-c">History</span>Luxterran Calendar</a><a class="chip" href="sumun.html"><span class="chip-c">Characters</span>Sumun</a><a class="chip" href="zani-empire.html"><span class="chip-c">Countries</span>Zani Empire</a><a class="chip" href="zanis.html"><span class="chip-c">Characters</span>Zanis the Great</a><a class="chip" href="great-collapse.html"><span class="chip-c">History</span>The Great Collapse</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a></div></section>
-  <nav class="pagenav"><a class="pn prev" href="sumun.html"><span>Previous</span><strong>Sumun</strong></a><a class="pn next" href="uttarasmake.html"><span>Next</span><strong>Uttarasmake the Great</strong></a></nav>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="eagelian-kingdom.html"><span class="chip-c">Countries</span>Eagelian Kingdom</a><a class="chip" href="great-collapse.html"><span class="chip-c">History</span>The Great Collapse</a><a class="chip" href="luxterran-calendar.html"><span class="chip-c">History</span>Luxterran Calendar</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a><a class="chip" href="zani-empire.html"><span class="chip-c">Countries</span>Zani Empire</a><a class="chip" href="zanis.html"><span class="chip-c">Characters</span>Zanis the Great</a><a class="chip" href="historical-events.html"><span class="chip-c">History</span>Important Historical Events</a><a class="chip" href="human.html"><span class="chip-c">Races</span>Humans</a></div></section>
+  <nav class="pagenav"><a class="pn prev" href="summsir.html"><span>Previous</span><strong>Summsir</strong></a><a class="pn next" href="theolosius.html"><span>Next</span><strong>Theolosius the Mad</strong></a></nav>
 </article>
 
 
@@ -88,7 +98,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Magic Styles &mdash; Chronicles of Omniluxia</title>
+<title>Magic Styles — Chronicles of Omniluxia</title>
 <meta name="description" content="The magical practices of Omniluxia are organized into four broad styles: Omnic, Amten, Aldic, and Melodian. These styles classify the source or object of a spell rather than every ">
 <meta property="og:title" content="Magic Styles — Chronicles of Omniluxia">
 <meta property="og:description" content="The magical practices of Omniluxia are organized into four broad styles: Omnic, Amten, Aldic, and Melodian. These styles classify the source or object of a spell rather than every ">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Magic Styles — Chronicles of Omniluxia">
+<meta name="twitter:description" content="The magical practices of Omniluxia are organized into four broad styles: Omnic, Amten, Aldic, and Melodian. These styles classify the source or object of a spell rather than every ">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html" class="on">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -50,7 +58,7 @@
     <div class="hero-in">
       <a class="eyebrow" href="c-magic.html">Magic</a>
       <h1>Magic Styles</h1>
-      
+
       <p class="meta"><span>281 words</span><i>&middot;</i><span>1 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
@@ -59,6 +67,7 @@
   <div class="wrap has-toc" id="main">
     <nav class="toc"><h4>On this page</h4><ol><li><a href="#omnic-magic">Omnic magic</a></li><li><a href="#amten-magic">Amten magic</a></li><li><a href="#aldic-magic">Aldic magic</a></li><li><a href="#melodian-magic">Melodian magic</a></li><li><a href="#schools-and-overlap">Schools and overlap</a></li></ol></nav>
     <div class="prose">
+
       <p>The magical practices of Omniluxia are organized into four broad styles: <strong>Omnic</strong>, <strong>Amten</strong>, <strong>Aldic</strong>, and <strong>Melodian</strong>. These styles classify the source or object of a spell rather than every local method of casting. <a href="folk-magic.html">Folk Magic</a> exists alongside them as a collection of regional practices.</p>
 <h2 id="omnic-magic">Omnic magic<a class="headerlink" href="#omnic-magic" title="Permanent link">¶</a></h2>
 <p><a href="omnic.html">Omnic</a> magic is divine magic granted through gods, worship, and sacred authority. Its schools include the Hierophant and Oracle traditions. Recorded effects include exorcism, divine blessings, revelation, and the power to confront Melodian beings.</p>
@@ -69,7 +78,7 @@
 <h2 id="melodian-magic">Melodian magic<a class="headerlink" href="#melodian-magic" title="Permanent link">¶</a></h2>
 <p><a href="melodian.html">Melodian</a> magic channels power associated with <a href="melodias.html">Melodias</a>. It is among the most powerful and dangerous styles because its techniques commonly require sacrifice or a pact. Necromancers inflict curses and summon Warborn, while Warlocks trade pain, health, or life for martial and destructive power.</p>
 <h2 id="schools-and-overlap">Schools and overlap<a class="headerlink" href="#schools-and-overlap" title="Permanent link">¶</a></h2>
-<p>Schools are specialized traditions within the wider styles. The spell lists show that a style can contain constructive, healing, military, and offensive practices at once. A style therefore does not define a caster’s morality or profession by itself, although Melodian sacrifice and domination make that tradition especially feared.</p>
+<p>Schools are specialized traditions within the wider styles. The spell lists show that a style can contain constructive, healing, military, and offensive practices at once. A style therefore does not define a caster’s morality or profession by itself, although <a href="melodian.html">Melodian</a> sacrifice and domination make that tradition especially feared.</p>
 <p><em>See also: <a href="magic.html">Magic</a>, <a href="spell.html">Spells</a>, <a href="development-rankings.html">Development Rankings</a>, and <a href="folk-magic.html">Folk Magic</a>.</em></p>
     </div>
   </div>
@@ -78,7 +87,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="aldic.html"><span class="chip-c">Magic</span>Aldic</a><a class="chip" href="amten.html"><span class="chip-c">Magic</span>Amten</a><a class="chip" href="character-interactions.html"><span class="chip-c">Lore</span>Character Interactions</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="magic.html"><span class="chip-c">Magic</span>Magic</a><a class="chip" href="development-rankings.html"><span class="chip-c">Magic</span>Magical Development Rankings</a><a class="chip" href="magonis-the-wise.html"><span class="chip-c">Magic</span>Magonis the Wise</a><a class="chip" href="melodian.html"><span class="chip-c">Magic</span>Melodian</a><a class="chip" href="omnic.html"><span class="chip-c">Magic</span>Omnic</a><a class="chip" href="polaria.html"><span class="chip-c">Continents</span>Polaria</a><a class="chip" href="spell.html"><span class="chip-c">Magic</span>Spells</a><a class="chip" href="melodias.html"><span class="chip-c">Races</span>Melodias</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="aldic.html"><span class="chip-c">Magic</span>Aldic</a><a class="chip" href="amten.html"><span class="chip-c">Magic</span>Amten</a><a class="chip" href="development-rankings.html"><span class="chip-c">Magic</span>Magical Development Rankings</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="magic.html"><span class="chip-c">Magic</span>Magic</a><a class="chip" href="melodian.html"><span class="chip-c">Magic</span>Melodian</a><a class="chip" href="melodias.html"><span class="chip-c">Characters</span>Melodias</a><a class="chip" href="omnic.html"><span class="chip-c">Magic</span>Omnic</a><a class="chip" href="spell.html"><span class="chip-c">Magic</span>Spells</a><a class="chip" href="character-interactions.html"><span class="chip-c">Lore</span>Character Interactions</a><a class="chip" href="gameplay-systems.html"><span class="chip-c">Lore</span>Gameplay Systems</a><a class="chip" href="magonis-the-wise.html"><span class="chip-c">Magic</span>Magonis the Wise</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="magic-instructions.html"><span>Previous</span><strong>Magic Instructions</strong></a><a class="pn next" href="development-rankings.html"><span>Next</span><strong>Magical Development Rankings</strong></a></nav>
 </article>
 
@@ -88,7 +97,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

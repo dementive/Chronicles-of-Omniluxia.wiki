@@ -20,6 +20,16 @@ Silver Dwarven mages are few and often distrusted. To grow that community, Duggm
 
 The king also funds the academies of **Veddabi**, expands the great wonder of the **Gerrbaen**, rebuilds the fallen **Hthgart Brewery** of Hlffstten, and raises his capital into a **Sorrborr**, or Great City.
 
+## Campaign Profile
+
+Duggmannrum is a current playable country under tag **SV3**, holding five provinces around **Gorgerrabi** as a feudal monarchy. Its ambitious scholar-king is not random: **Hartbaltt Talmoggen**, born in **980 LC**, is the fixed ruler at the campaign opening.
+
+Hartbaltt's authored attributes are **Martial 11**, **Charisma 9**, **Finesse 7**, and **Zeal 4**. He is prominent, ambitious, assertive, a benefactor, a scholar, and magically inept. Those values substantiate the article's political portrait: he is simultaneously an excellent commander, persuasive dynast, capable reformer, and intellectual patron, while his low relative zeal and magical ineptitude help explain why foreign magical learning is a tool of policy rather than his personal vocation.
+
+The starting population is recorded as entirely **Anvindr**, part of the [Silver Dwarven](Silver-Dwarf) culture group with the **Dolin** and **Galmar**, and its provinces follow [Srrøhebrikk](Srrohebrikk). Nearly two-thirds of the recorded population lives in hilly provinces, with the remainder divided between farmland and mountains. Vegetables are the leading trade good, followed by grain, livestock, lapis lazuli, and base metals: Duggmannrum's bid for hegemony rests on a working agrarian base as well as mines and prestigious stone.
+
+Its levy is **45% light infantry, 40% heavy infantry, and 15% light cavalry**. That infantry-heavy force is well matched to the hills of its homeland and to Hartbaltt's program of reviving disciplined Sennjallurr warfare.
+
 ## Claim to Srrorum
 
 The king's program culminates in dynastic revelation. Following Hefdarr's example, he reveals his supposed true ancestry and ties his line back to the [Mythic Age](History). Whether accepted as truth or propaganda, the claim is meant to make Duggmannrum the natural core of a restored Srrorum.

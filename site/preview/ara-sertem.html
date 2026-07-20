@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ara Sertem &mdash; Chronicles of Omniluxia</title>
+<title>Ara Sertem — Chronicles of Omniluxia</title>
 <meta name="description" content="Ara Sertem is the young queen of the Sertemic dynasty of Baetep. She rules at the intersection of Zanic legacy, Baetepian restoration, dynastic legitimacy, and the instability left">
 <meta property="og:title" content="Ara Sertem — Chronicles of Omniluxia">
 <meta property="og:description" content="Ara Sertem is the young queen of the Sertemic dynasty of Baetep. She rules at the intersection of Zanic legacy, Baetepian restoration, dynastic legitimacy, and the instability left">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ara Sertem — Chronicles of Omniluxia">
+<meta name="twitter:description" content="Ara Sertem is the young queen of the Sertemic dynasty of Baetep. She rules at the intersection of Zanic legacy, Baetepian restoration, dynastic legitimacy, and the instability left">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html" class="on">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -50,7 +58,7 @@
     <div class="hero-in">
       <a class="eyebrow" href="c-characters.html">Characters</a>
       <h1>Ara Sertem</h1>
-      
+
       <p class="meta"><span>478 words</span><i>&middot;</i><span>2 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
@@ -59,6 +67,7 @@
   <div class="wrap has-toc" id="main">
     <nav class="toc"><h4>On this page</h4><ol><li><a href="#house-of-sertem">House of Sertem</a></li><li><a href="#rivalry-with-dune">Rivalry With Dune</a></li><li><a href="#character-and-legacy">Character and Legacy</a></li><li><a href="#family">Family</a></li></ol></nav>
     <div class="prose">
+
       <p><strong>Ara Sertem</strong> is the young queen of the Sertemic dynasty of Baetep. She rules at the intersection of Zanic legacy, Baetepian restoration, dynastic legitimacy, and the instability left by <a href="jarenam.html">Jarenam</a>'s conquests.</p>
 <h2 id="house-of-sertem">House of Sertem<a class="headerlink" href="#house-of-sertem" title="Permanent link">¶</a></h2>
 <p>The Sertem bloodline began with <strong>Srandenr Sertem</strong>, an admiral who proved his worth to <a href="zanis.html">Zanis the Great</a>. After years of faithful service at sea, he was granted the governorship of the rich Baetep province in his elder years. Once appointed to the position, Srandenr worked with a passion that belied his advanced years and did everything he could to entrench his dynasty's personal authority.</p>
@@ -67,7 +76,7 @@
 <p>The <a href="kingdom-of-dune.html">Kingdom of Dune</a>, governed by the Djedhid dynasty, once sat on the Pomegrante Throne and ruled over Baetep, but the family was deposed almost nine hundred years ago and have lived in shameful exile ever since. The rulers of Dune, believing that the moment to reclaim the throne is at hand, have openly stated that they will destroy the Sertem once and for all. </p>
 <p>Ara's conflict with Dune is therefore more than a border war; it is a struggle over whether Baetep belongs to the native peoples, the family that has ruled it for centuries, or new, post-Jarenamid warlords who can seize opportunity from imperial weakness. </p>
 <h2 id="character-and-legacy">Character and Legacy<a class="headerlink" href="#character-and-legacy" title="Permanent link">¶</a></h2>
-<p>Ara is clever, ambitious, lustful and cruel, known as much for her biting wit and she is for her piercing glare. She is physically beautiful and indulges her body whenever the opportunity arises. From her earliest days, she has been raised knowing that the hopes of her family's survival are in her hands, and while some people might wither under the pressure, Ara is determined to succeed where others have failed. She is willing to destroy all challengers to her power by whatever means are necessary, making her one of the most dangerous rulers in the Baetepian south.</p>
+<p>Ara is clever, ambitious, lustful and cruel, known as much for her biting wit and she is for her piercing glare. She is physically beautiful and indulges her body whenever the opportunity arises. From her earliest days, she has been raised knowing that the hopes of her family's survival are in her hands, and while some people might wither under the pressure, Ara is determined to succeed where others have failed. She is willing to destroy all challengers to her power by whatever means are necessary, making her one of the most dangerous rulers in the <a href="baetepian.html">Baetepian</a> south.</p>
 <h2 id="family">Family<a class="headerlink" href="#family" title="Permanent link">¶</a></h2>
 <p>Ara is married to Ozam Obennan, a quiet, soft-spoken scholar that is a world-renowned authority on Phrytherian naval tactics. Ara and Ozam have twin children, sons Tedere Sertem and Ok-Ubpomse Sertem. </p>
 <p><em>See also: <a href="kingdom-of-baetep.html">Kingdom of Baetep</a>, <a href="kingdom-of-dune.html">Kingdom of Dune</a>, <a href="baetepian.html">Baetepian</a>, <a href="zanis.html">Zanis the Great</a>, and <a href="jarenam.html">Jarenam the Formidable</a>.</em></p>
@@ -78,7 +87,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="important-characters.html"><span class="chip-c">Characters</span>Important Characters</a><a class="chip" href="kingdom-of-baetep.html"><span class="chip-c">Countries</span>Kingdom of Baetep</a><a class="chip" href="kingdom-of-dune.html"><span class="chip-c">Countries</span>Kingdom of Dune</a><a class="chip" href="baetepian.html"><span class="chip-c">Religions</span>Baetepian</a><a class="chip" href="jarenam.html"><span class="chip-c">Characters</span>Jarenam the Formidable</a><a class="chip" href="razani-empire.html"><span class="chip-c">Countries</span>Razani Empire</a><a class="chip" href="zani-empire.html"><span class="chip-c">Countries</span>Zani Empire</a><a class="chip" href="zanis.html"><span class="chip-c">Characters</span>Zanis the Great</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="baetepian.html"><span class="chip-c">Religions</span>Baetepian</a><a class="chip" href="jarenam.html"><span class="chip-c">Characters</span>Jarenam the Formidable</a><a class="chip" href="kingdom-of-baetep.html"><span class="chip-c">Countries</span>Kingdom of Baetep</a><a class="chip" href="kingdom-of-dune.html"><span class="chip-c">Countries</span>Kingdom of Dune</a><a class="chip" href="razani-empire.html"><span class="chip-c">Countries</span>Razani Empire</a><a class="chip" href="zani-empire.html"><span class="chip-c">Countries</span>Zani Empire</a><a class="chip" href="zanis.html"><span class="chip-c">Characters</span>Zanis the Great</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="important-characters.html"><span>Previous</span><strong>Important Characters</strong></a><a class="pn next" href="artheous.html"><span>Next</span><strong>Artheous</strong></a></nav>
 </article>
 
@@ -88,7 +97,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

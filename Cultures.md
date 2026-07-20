@@ -34,6 +34,10 @@ Native Morrigonian and western peoples including Borderlanders, Celticans, Etare
 
 Northern, middle, and western Arteonians; Horteonians; Eptelonians; and Polarians. These cultures sit between High Elven colonial power, Gnomish survival, and native island politics.
 
+### Yedidyah
+
+The **Jedidyah**, **Wedidyah**, and **Yedidyah** form a shared culture group associated with the hills of Yehya and the [Yedidyhan](Yedidyhan) vampire cult. Their related identity should not be confused with universal vampirism: some Yedidyah are pureblood [Vampires](Vampire), while the Wedidyah court of [Virfigoriaa](Virfigoriaa) rules a broader and explicitly multicultural kingdom.
+
 ### Zainudian, Zaraken, and Selaskuzian
 
 Eastern faithful and steppe peoples, including Zinduidians, [Zarakens](Zarakens), Selaskuzians, and Hazalars.

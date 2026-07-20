@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>History &mdash; Chronicles of Omniluxia</title>
+<title>History — Chronicles of Omniluxia</title>
 <meta name="description" content="The chronicle of Omniluxia, from the first ages to the fracture of empires.">
 <meta property="og:title" content="History — Chronicles of Omniluxia">
 <meta property="og:description" content="The chronicle of Omniluxia, from the first ages to the fracture of empires.">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
-<meta property="og:type" content="article">
+<meta property="og:type" content="website">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="History — Chronicles of Omniluxia">
+<meta name="twitter:description" content="The chronicle of Omniluxia, from the first ages to the fracture of empires.">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html" class="on">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html" class="on">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -51,7 +59,7 @@
       <span class="eyebrow static">Compendium</span>
       <h1>History</h1>
       <p class="lede">The chronicle of Omniluxia, from the first ages to the fracture of empires.</p>
-      <p class="meta"><span>11 entries</span></p>
+      <p class="meta"><span>12 entries</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
@@ -145,6 +153,14 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
+      <a class="card" href="changelog.html" style="--tex:url('img/tex-09.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Wiki Changelog</h3>
+          <p>This page records public-facing wiki and presentation-layer changes. It is intentionally separate from the mod&#x27;s full development changelog.</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
     </div>
   </div>
 </div>
@@ -155,7 +171,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

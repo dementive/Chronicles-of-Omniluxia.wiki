@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Races &mdash; Chronicles of Omniluxia</title>
+<title>Races — Chronicles of Omniluxia</title>
 <meta name="description" content="The peoples of the world, from the near-human to the utterly alien.">
 <meta property="og:title" content="Races — Chronicles of Omniluxia">
 <meta property="og:description" content="The peoples of the world, from the near-human to the utterly alien.">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
-<meta property="og:type" content="article">
+<meta property="og:type" content="website">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Races — Chronicles of Omniluxia">
+<meta name="twitter:description" content="The peoples of the world, from the near-human to the utterly alien.">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html" class="on">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -51,7 +59,7 @@
       <span class="eyebrow static">Compendium</span>
       <h1>Races</h1>
       <p class="lede">The peoples of the world, from the near-human to the utterly alien.</p>
-      <p class="meta"><span>41 entries</span></p>
+      <p class="meta"><span>36 entries</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
@@ -61,7 +69,7 @@
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Overview</h3>
-          <p>Omniluxia is home to many intelligent races, each with its own cultures, subcultures, religions, and historical wounds. This page is a navigation index for the major peoples of the Old World&hellip;</p>
+          <p>Omniluxia is home to many intelligent races, each with its own cultures, subcultures, religions, and historical wounds. This page is a navigation index for the major peoples currently docume&hellip;</p>
           <span class="card-more">Read Races &rarr;</span>
         </div>
       </a>
@@ -169,14 +177,6 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="green-valley.html" style="--tex:url('img/tex-08.jpg')">
-        <div class="card-tex" aria-hidden="true"></div>
-        <div class="card-in">
-          <h3>Green Valley</h3>
-          <p>The Green Valley, known in Srroskku as Gordal, is a series of valleys and hills near the center of Morrigon, between the Dragon&#x27;s Back Mountains and the Vetalian Mountains. It is the homelan&hellip;</p>
-          <span class="card-more">Read &rarr;</span>
-        </div>
-      </a>
       <a class="card" href="half-elf.html" style="--tex:url('img/tex-06.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
@@ -217,14 +217,6 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="kino.html" style="--tex:url('img/tex-04.jpg')">
-        <div class="card-tex" aria-hidden="true"></div>
-        <div class="card-in">
-          <h3>Kino (The Faith of Kon)</h3>
-          <p>Kino is the philosophical faith of the Kinones of the Peaceful Valley, centered on the all-powerful god Kon and the ethical concept of a person&#x27;s Kino: their way, spirit, and moral conduct.</p>
-          <span class="card-more">Read &rarr;</span>
-        </div>
-      </a>
       <a class="card" href="kinones.html" style="--tex:url('img/tex-00.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
@@ -238,22 +230,6 @@
         <div class="card-in">
           <h3>Kosmic Beings</h3>
           <p>The Kosmic Beings were the oldest known creators of Omniluxia. They belong to the deep Omnic Age, before the rise of the Primordials, the Four Great Gods, or the mortal races.</p>
-          <span class="card-more">Read &rarr;</span>
-        </div>
-      </a>
-      <a class="card" href="mega-erpons.html" style="--tex:url('img/tex-06.jpg')">
-        <div class="card-tex" aria-hidden="true"></div>
-        <div class="card-in">
-          <h3>Mega-Erpons</h3>
-          <p>The Mega-Erpons were immense reptiles that dominated the earliest natural history of Omniluxia. They belong to the Omnic Age, when the Kosmic Beings developed the world and the later races a&hellip;</p>
-          <span class="card-more">Read &rarr;</span>
-        </div>
-      </a>
-      <a class="card" href="melodias.html" style="--tex:url('img/tex-04.jpg')">
-        <div class="card-tex" aria-hidden="true"></div>
-        <div class="card-in">
-          <h3>Melodias</h3>
-          <p>Melodias, also called Melodius or Ydes in different traditions, is one of the Four Great Gods and the most consistently destructive force in Omniluxian mythology. Her influence runs from the&hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -329,11 +305,11 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="theolosius.html" style="--tex:url('img/tex-07.jpg')">
+      <a class="card" href="zerywani.html" style="--tex:url('img/tex-00.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
-          <h3>Theolosius the Mad</h3>
-          <p>Theolosius the Mad was the last archmage of the Northern Empire during the final phase of the Great Northern War. His attempt to save Petramonis by opening Melodias&#x27;s sealed Well caused the &hellip;</p>
+          <h3>The Zerywani</h3>
+          <p>The Zerywani are horse-nomads of the vast plains of Luxterra. The Zerywani Plains are considered the ancestral origin of humanity itself, and Zerywani identity is tied to the Three Brothers:&hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -358,14 +334,6 @@
         <div class="card-in">
           <h3>Wendaghan</h3>
           <p>Wendaghan are extremely rare Fai formed from transformed Humans. Because the transformation is slow and humans have only average mana reserves, most accounts claim that a human would need ro&hellip;</p>
-          <span class="card-more">Read &rarr;</span>
-        </div>
-      </a>
-      <a class="card" href="wielkopan.html" style="--tex:url('img/tex-06.jpg')">
-        <div class="card-tex" aria-hidden="true"></div>
-        <div class="card-in">
-          <h3>Wielkopan</h3>
-          <p>Wielkopan is one of the Four Great Gods, associated with the south, knowledge, creation, and the fate of the gnomes. He emerged through his Primordial Well around 59,000 BLC.</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -395,7 +363,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

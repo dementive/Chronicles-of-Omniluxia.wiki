@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aneic &mdash; Chronicles of Omniluxia</title>
+<title>Aneic — Chronicles of Omniluxia</title>
 <meta name="description" content="Aneic represents the beliefs of the Wood Elves, centered on worship of the forest and Mother Earth, known to them as Cafea. The faith teaches the Oneness of Nature and encourages c">
 <meta property="og:title" content="Aneic — Chronicles of Omniluxia">
 <meta property="og:description" content="Aneic represents the beliefs of the Wood Elves, centered on worship of the forest and Mother Earth, known to them as Cafea. The faith teaches the Oneness of Nature and encourages c">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aneic — Chronicles of Omniluxia">
+<meta name="twitter:description" content="Aneic represents the beliefs of the Wood Elves, centered on worship of the forest and Mother Earth, known to them as Cafea. The faith teaches the Oneness of Nature and encourages c">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,44 +31,47 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html" class="on">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
 
 <article class="page">
-  <div class="hero" style="--plate:url('img/hero-12-1280.jpg');--plate-sm:url('img/hero-12-800.jpg')">
+  <div class="hero has-toc-hero" style="--plate:url('img/hero-12-1280.jpg');--plate-sm:url('img/hero-12-800.jpg')">
     <div class="hero-art" aria-hidden="true"></div>
     <div class="hero-in">
       <a class="eyebrow" href="c-religions.html">Religions</a>
       <h1>Aneic</h1>
-      
+
       <p class="meta"><span>286 words</span><i>&middot;</i><span>1 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
-  <div class="wrap" id="main">
-    
+  <div class="wrap has-toc" id="main">
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#beliefs-and-traditions">Beliefs and Traditions</a></li><li><a href="#deities">Deities</a></li><li><a href="#legacy">Legacy</a></li></ol></nav>
     <div class="prose">
+
       <p><strong>Aneic</strong> represents the beliefs of the <a href="forest-elf.html">Wood Elves</a>, centered on worship of the forest and <a href="mother-earth.html">Mother Earth</a>, known to them as <strong>Cafea</strong>. The faith teaches the <strong>Oneness of Nature</strong> and encourages ceremonies beneath the canopy rather than inside temples of stone.</p>
 <h3 id="beliefs-and-traditions">Beliefs and Traditions<a class="headerlink" href="#beliefs-and-traditions" title="Permanent link">¶</a></h3>
 <p>Aneids are traditionally pacifists who fight only defensive wars. However, Wood Elven tribes preserve a wide variety of beliefs, and some cults emphasize particular divine aspects, practices, or local traditions.</p>
-<p>Most deities are <strong>Idrasil</strong>, aspects of Mother Cafea that preside over specific areas of everyday life. The great forest at the heart of Mother Earth is both sacred place and living theology.</p>
+<p>Most deities are <strong>Idrasil</strong>, aspects of Mother Cafea that preside over specific areas of everyday life. The great forest at the heart of <a href="mother-earth.html">Mother Earth</a> is both sacred place and living theology.</p>
 <h3 id="deities">Deities<a class="headerlink" href="#deities" title="Permanent link">¶</a></h3>
 <p>The major divine branches include:</p>
 <ul>
@@ -88,7 +97,7 @@
 <li><strong>Savelora</strong> - god of faith.</li>
 </ul>
 <h3 id="legacy">Legacy<a class="headerlink" href="#legacy" title="Permanent link">¶</a></h3>
-<p>Aneic faith preserves Forest Elven closeness to the World's Lungs Forest, the cycle of life and tree-transformation, and the older worship of Mother Earth under the name Cafea.</p>
+<p>Aneic faith preserves Forest Elven closeness to the World's Lungs Forest, the cycle of life and tree-transformation, and the older worship of <a href="mother-earth.html">Mother Earth</a> under the name Cafea.</p>
 <p><em>See also: <a href="forest-elf.html">Forest Elf</a>, <a href="mother-earth.html">Mother Earth</a>, <a href="fai.html">Fai</a>, <a href="eldritch-forest.html">Eldritch Forest</a>, and <a href="religions.html">Religions</a>.</em></p>
     </div>
   </div>
@@ -97,8 +106,8 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="countries.html"><span class="chip-c">Countries</span>Countries</a><a class="chip" href="cultures.html"><span class="chip-c">Cultures</span>Cultures</a><a class="chip" href="forest-elf.html"><span class="chip-c">Races</span>Forest Elves</a><a class="chip" href="high-elf.html"><span class="chip-c">Races</span>High Elves</a><a class="chip" href="religions.html"><span class="chip-c">Religions</span>Religions</a><a class="chip" href="sun-religion.html"><span class="chip-c">Religions</span>The Sun Religion</a><a class="chip" href="eldritch-forest.html"><span class="chip-c">Regions</span>Eldritch Forests</a><a class="chip" href="fai.html"><span class="chip-c">Races</span>Fai</a><a class="chip" href="mother-earth.html"><span class="chip-c">Characters</span>Mother Earth</a></div></section>
-  <nav class="pagenav"><a class="pn prev" href="aentora.html"><span>Previous</span><strong>Aentora</strong></a><a class="pn next" href="bachin.html"><span>Next</span><strong>Bachin, Lord of Dui-Pattar</strong></a></nav>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="eldritch-forest.html"><span class="chip-c">Regions</span>Eldritch Forests</a><a class="chip" href="fai.html"><span class="chip-c">Races</span>Fai</a><a class="chip" href="forest-elf.html"><span class="chip-c">Races</span>Forest Elves</a><a class="chip" href="mother-earth.html"><span class="chip-c">Characters</span>Mother Earth</a><a class="chip" href="religions.html"><span class="chip-c">Religions</span>Religions</a><a class="chip" href="high-elf.html"><span class="chip-c">Races</span>High Elves</a><a class="chip" href="historical-sites.html"><span class="chip-c">Regions</span>Historical Sites</a><a class="chip" href="sun-religion.html"><span class="chip-c">Religions</span>The Sun Religion</a></div></section>
+  <nav class="pagenav"><a class="pn prev" href="aentora.html"><span>Previous</span><strong>Aentora</strong></a><a class="pn next" href="baetepian.html"><span>Next</span><strong>Baetepian</strong></a></nav>
 </article>
 
 
@@ -107,7 +116,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

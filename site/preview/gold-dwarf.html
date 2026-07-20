@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gold Dwarves &mdash; Chronicles of Omniluxia</title>
+<title>Gold Dwarves — Chronicles of Omniluxia</title>
 <meta name="description" content="The Gold Dwarves, or Azari, are the middle children of dwarven kind. Their mythic ancestors are Summsir and Ava, the golden pair who emerged from the caves of Rinekkud and led thei">
 <meta property="og:title" content="Gold Dwarves — Chronicles of Omniluxia">
 <meta property="og:description" content="The Gold Dwarves, or Azari, are the middle children of dwarven kind. Their mythic ancestors are Summsir and Ava, the golden pair who emerged from the caves of Rinekkud and led thei">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gold Dwarves — Chronicles of Omniluxia">
+<meta name="twitter:description" content="The Gold Dwarves, or Azari, are the middle children of dwarven kind. Their mythic ancestors are Summsir and Ava, the golden pair who emerged from the caves of Rinekkud and led thei">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html" class="on">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -50,7 +58,7 @@
     <div class="hero-in">
       <a class="eyebrow" href="c-races.html">Races</a>
       <h1>Gold Dwarves</h1>
-      
+
       <p class="meta"><span>468 words</span><i>&middot;</i><span>2 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
@@ -59,19 +67,20 @@
   <div class="wrap has-toc" id="main">
     <nav class="toc"><h4>On this page</h4><ol><li><a href="#origins">Origins</a></li><li><a href="#the-golden-empire">The Golden Empire</a></li><li><a href="#fall">Fall</a></li><li><a href="#religion-war-and-restoration">Religion, War, and Restoration</a></li><li><a href="#notable-realms">Notable Realms</a></li></ol></nav>
     <div class="prose">
+
       <p>The <strong>Gold Dwarves</strong>, or <strong>Azari</strong>, are the middle children of dwarven kind. Their mythic ancestors are <a href="summsir.html">Summsir</a> and <a href="ava.html">Ava</a>, the golden pair who emerged from the caves of <strong>Rinekkud</strong> and led their children into the lands of Azaria.</p>
 <h2 id="origins">Origins<a class="headerlink" href="#origins" title="Permanent link">¶</a></h2>
 <p>In <a href="the-emergence.html">The Emergence</a>, Summsir and Ava were created by the <a href="stone-father.html">Stone Father</a> from gold-bearing clay. They founded the Azari line and established the sacred legitimacy later claimed by Gold Dwarven kings, hierophants, and war priests.</p>
 <p>Their origin places the Gold Dwarves between the elder <a href="silver-dwarf.html">Silver Dwarves</a> and younger <a href="copper-dwarf.html">Copper Dwarves</a>, giving them a distinct place in the Old Father traditions.</p>
 <h2 id="the-golden-empire">The Golden Empire<a class="headerlink" href="#the-golden-empire" title="Permanent link">¶</a></h2>
 <p>The Gold Dwarves once ruled the vast <strong>Mahdad Sho-Tan'Maat Ma'Azari</strong>, the Golden Empire, from <strong>Tiuban</strong>. At its height, Tiuban's skyline was crowned by the Great Ziggurat of <strong>Etemenazari</strong>, the beating heart of Azari civilization.</p>
-<p>Azari power reached across much of western Luxterra. Their empire challenged northerners, held back steppe riders, and drew wealth from the Iron Foothills, the gold-paved <strong>Aureate</strong> forum, the <strong>Golden Road</strong>, and the rare <strong>Kaffarian Peppercorn</strong>, a prized spice grown in a single city.</p>
+<p>Azari power reached across much of western <a href="luxterra.html">Luxterra</a>. Their empire challenged northerners, held back steppe riders, and drew wealth from the Iron Foothills, the gold-paved <strong>Aureate</strong> forum, the <strong>Golden Road</strong>, and the rare <strong>Kaffarian Peppercorn</strong>, a prized spice grown in a single city.</p>
 <h2 id="fall">Fall<a class="headerlink" href="#fall" title="Permanent link">¶</a></h2>
 <p>Their fall came in two blows. First came the <strong>Betrayal at Ruzel</strong>, when Kidin-Rihat, governor of Ruzel and member of the ruling dynasty of Lrs, allowed an invading <a href="zani-empire.html">Zani</a> army safe passage in exchange for a king's crown. His descendants still rule lands the Azari consider rightful clay.</p>
 <p>Later, <a href="zanis.html">Zanis</a> besieged Tiuban and destroyed Etemenazari brick by brick. Though the Azari rebuilt Tiuban and reconquered parts of the capital's hinterland, they still yearn for the glory of the past. Some whisper that the King of Akkan seeks to reclaim the Golden Kingdom.</p>
 <h2 id="religion-war-and-restoration">Religion, War, and Restoration<a class="headerlink" href="#religion-war-and-restoration" title="Permanent link">¶</a></h2>
-<p>Azari faith is a Hebric tradition led by hierophants and war priests who venerate Summsir and Ava. Its elite warriors are the <strong>Da Ash-Hebriq Knights of Azar</strong>, better known as the <strong>Swords of Ava</strong>. These heavy infantry are trained in magic, and their cuirasses are sewn with soulgems that let them move with unnatural purple-glowing speed.</p>
-<p>The great Azari ambition is to reform the <strong>Golden Kingdom</strong>, the <strong>Makdid Sho-Tan Azari</strong>. Restoration means rebuilding Etemenazari, expanding Tiuban's ancient canals, restoring dawn worship of the Solar Disc, renewing the rites of Summsir, returning War Priests to authority, and earning the ancient honorific <strong>Viceroy of Summsir</strong>.</p>
+<p>Azari faith is a Hebric tradition led by hierophants and war priests who venerate <a href="summsir.html">Summsir</a> and Ava. Its elite warriors are the <strong>Da Ash-Hebriq Knights of Azar</strong>, better known as the <strong>Swords of Ava</strong>. These heavy infantry are trained in magic, and their cuirasses are sewn with soulgems that let them move with unnatural purple-glowing speed.</p>
+<p>The great Azari ambition is to reform the <strong>Golden Kingdom</strong>, the <strong>Makdid Sho-Tan Azari</strong>. Restoration means rebuilding Etemenazari, expanding Tiuban's ancient canals, restoring dawn worship of the Solar Disc, renewing the rites of <a href="summsir.html">Summsir</a>, returning War Priests to authority, and earning the ancient honorific <strong>Viceroy of Summsir</strong>.</p>
 <p>In reclaiming the <strong>Karksm</strong> regions and their Mekian tribes, the Azari also fight spreading Zainudian heresies in order to restore the true Hebric faith.</p>
 <h2 id="notable-realms">Notable Realms<a class="headerlink" href="#notable-realms" title="Permanent link">¶</a></h2>
 <ul>
@@ -87,8 +96,8 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="ava.html"><span class="chip-c">Characters</span>Ava</a><a class="chip" href="copper-dwarf.html"><span class="chip-c">Races</span>Copper Dwarves</a><a class="chip" href="countries.html"><span class="chip-c">Countries</span>Countries</a><a class="chip" href="cultures.html"><span class="chip-c">Cultures</span>Cultures</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="kaffira.html"><span class="chip-c">Countries</span>Kaffira Kingdom</a><a class="chip" href="luxterra.html"><span class="chip-c">Continents</span>Luxterra</a><a class="chip" href="races.html"><span class="chip-c">Races</span>Races</a><a class="chip" href="silver-dwarf.html"><span class="chip-c">Races</span>Silver Dwarves</a><a class="chip" href="stone-father.html"><span class="chip-c">Characters</span>Stone Father</a><a class="chip" href="summsir.html"><span class="chip-c">Characters</span>Summsir</a><a class="chip" href="the-emergence.html"><span class="chip-c">History</span>The Emergence</a></div></section>
-  <nav class="pagenav"><a class="pn prev" href="goblin.html"><span>Previous</span><strong>Goblins</strong></a><a class="pn next" href="green-valley.html"><span>Next</span><strong>Green Valley</strong></a></nav>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="ava.html"><span class="chip-c">Characters</span>Ava</a><a class="chip" href="copper-dwarf.html"><span class="chip-c">Races</span>Copper Dwarves</a><a class="chip" href="luxterra.html"><span class="chip-c">Continents</span>Luxterra</a><a class="chip" href="old-father.html"><span class="chip-c">Religions</span>The Old Father Faiths</a><a class="chip" href="silver-dwarf.html"><span class="chip-c">Races</span>Silver Dwarves</a><a class="chip" href="stone-father.html"><span class="chip-c">Characters</span>Stone Father</a><a class="chip" href="summsir.html"><span class="chip-c">Characters</span>Summsir</a><a class="chip" href="the-emergence.html"><span class="chip-c">History</span>The Emergence</a><a class="chip" href="zani-empire.html"><span class="chip-c">Countries</span>Zani Empire</a><a class="chip" href="zanis.html"><span class="chip-c">Characters</span>Zanis the Great</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="historical-sites.html"><span class="chip-c">Regions</span>Historical Sites</a></div></section>
+  <nav class="pagenav"><a class="pn prev" href="goblin.html"><span>Previous</span><strong>Goblins</strong></a><a class="pn next" href="half-elf.html"><span>Next</span><strong>Half Elves</strong></a></nav>
 </article>
 
 
@@ -97,7 +106,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

@@ -1,6 +1,6 @@
 # High Elves
 
-The **High Elves** came from a continent far from the rest of Omniluxia and appear to be distant relatives of the [Forest Elves](Forest-Elf), including the [Aneic](Aneic). For much of recorded history they have been a colonizing and slaving power whose invasions shaped [Arteon](Regions#arteon), [Eptelon](Regions#eptelon), [Horteon](Regions#horteon--polaria), and the Melodian continents.
+The **High Elves** came from a continent far from the rest of Omniluxia and appear to be distant relatives of the [Forest Elves](Forest-Elf), including the [Aneic](Aneic). For much of recorded history they have been a colonizing and slaving power whose invasions shaped [Arteon](Regions#arteon), [Eptelon](Regions#eptelon), [Horteon](Regions#horteon-and-polaria), and the Melodian continents.
 
 ## Biology
 

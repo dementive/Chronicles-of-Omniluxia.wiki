@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cultures &mdash; Chronicles of Omniluxia</title>
+<title>Cultures — Chronicles of Omniluxia</title>
 <meta name="description" content="Omniluxia contains hundreds of cultures and culture groups. Many peoples share a race while differing sharply in faith, language, class structure, political memory, and relationshi">
 <meta property="og:title" content="Cultures — Chronicles of Omniluxia">
 <meta property="og:description" content="Omniluxia contains hundreds of cultures and culture groups. Many peoples share a race while differing sharply in faith, language, class structure, political memory, and relationshi">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cultures — Chronicles of Omniluxia">
+<meta name="twitter:description" content="Omniluxia contains hundreds of cultures and culture groups. Many peoples share a race while differing sharply in faith, language, class structure, political memory, and relationshi">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html" class="on">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -50,15 +58,16 @@
     <div class="hero-in">
       <a class="eyebrow" href="c-cultures.html">Cultures</a>
       <h1>Cultures</h1>
-      
-      <p class="meta"><span>532 words</span><i>&middot;</i><span>2 min read</span></p>
+
+      <p class="meta"><span>527 words</span><i>&middot;</i><span>2 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#human-and-near-human">Human and Near-Human</a></li><li><a href="#elven">Elven</a></li><li><a href="#dwarven">Dwarven</a></li><li><a href="#goblinoid-and-orcish">Goblinoid and Orcish</a></li><li><a href="#other-peoples">Other Peoples</a></li><li><a href="#new-world-cultures">New World Cultures</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#human-and-near-human">Human and Near-Human</a></li><li><a href="#geallian-gellaiaus">Geallian (Gellaiaus)</a></li><li><a href="#zerywanic">Zerywanic</a></li><li><a href="#illorian-and-intermarenican">Illorian and Intermarenican</a></li><li><a href="#baetepian-and-phanician">Baetepian and Phanician</a></li><li><a href="#werhenlander-and-northlander">Werhenlander and Northlander</a></li><li><a href="#borderlander-marshlander-and-celtican">Borderlander, Marshlander, and Celtican</a></li><li><a href="#arteonian-and-horteonian">Arteonian and Horteonian</a></li><li><a href="#yedidyah">Yedidyah</a></li><li><a href="#zainudian-zaraken-and-selaskuzian">Zainudian, Zaraken, and Selaskuzian</a></li><li><a href="#elven">Elven</a></li><li><a href="#dwarven">Dwarven</a></li><li><a href="#goblinoid-and-orcish">Goblinoid and Orcish</a></li><li><a href="#other-peoples">Other Peoples</a></li></ol></nav>
     <div class="prose">
+
       <p>Omniluxia contains hundreds of cultures and culture groups. Many peoples share a race while differing sharply in faith, language, class structure, political memory, and relationship to empire.</p>
 <p>This page is a cultural index. For biological ancestry, see <a href="races.html">Races</a>. For political states, see <a href="countries.html">Countries</a>.</p>
 <h2 id="human-and-near-human">Human and Near-Human<a class="headerlink" href="#human-and-near-human" title="Permanent link">¶</a></h2>
@@ -69,13 +78,15 @@
 <h3 id="illorian-and-intermarenican"><a href="illorians.html">Illorian</a> and Intermarenican<a class="headerlink" href="#illorian-and-intermarenican" title="Permanent link">¶</a></h3>
 <p>Mercantile city-state peoples of the <a href="marenica-sea.html">Marenica Sea</a>, including Intermarenican and Lidyan cultures.</p>
 <h3 id="baetepian-and-phanician"><a href="baetepian.html">Baetepian</a> and Phanician<a class="headerlink" href="#baetepian-and-phanician" title="Permanent link">¶</a></h3>
-<p>Southern peoples of Baetep, Upper Baetep, and the seafaring Phanician world. Their politics are shaped by the conflict between ancient Baetepian gods, Zanicized Sertemic rule, and Djehid restoration.</p>
+<p>Southern peoples of Baetep, Upper Baetep, and the seafaring Phanician world. Their politics are shaped by the conflict between ancient <a href="baetepian.html">Baetepian</a> gods, Zanicized Sertemic rule, and Djehid restoration.</p>
 <h3 id="werhenlander-and-northlander"><a href="werhenlanders.html">Werhenlander</a> and Northlander<a class="headerlink" href="#werhenlander-and-northlander" title="Permanent link">¶</a></h3>
 <p>Werhenssian, Flusenlander, Northlander, Errnorfallian, and Norrfallian peoples of the north and east.</p>
 <h3 id="borderlander-marshlander-and-celtican">Borderlander, Marshlander, and Celtican<a class="headerlink" href="#borderlander-marshlander-and-celtican" title="Permanent link">¶</a></h3>
 <p>Native Morrigonian and western peoples including Borderlanders, Celticans, Etaredicans, and <a href="esquelian.html">Esquelians</a>, often caught between Nazani, Orcish, and local powers.</p>
 <h3 id="arteonian-and-horteonian">Arteonian and Horteonian<a class="headerlink" href="#arteonian-and-horteonian" title="Permanent link">¶</a></h3>
 <p>Northern, middle, and western Arteonians; Horteonians; Eptelonians; and Polarians. These cultures sit between High Elven colonial power, Gnomish survival, and native island politics.</p>
+<h3 id="yedidyah">Yedidyah<a class="headerlink" href="#yedidyah" title="Permanent link">¶</a></h3>
+<p>The <strong>Jedidyah</strong>, <strong>Wedidyah</strong>, and <strong>Yedidyah</strong> form a shared culture group associated with the hills of Yehya and the <a href="yedidyhan.html">Yedidyhan</a> vampire cult. Their related identity should not be confused with universal vampirism: some Yedidyah are pureblood <a href="vampire.html">Vampires</a>, while the Wedidyah court of <a href="virfigoriaa.html">Virfigoriaa</a> rules a broader and explicitly multicultural kingdom.</p>
 <h3 id="zainudian-zaraken-and-selaskuzian">Zainudian, Zaraken, and Selaskuzian<a class="headerlink" href="#zainudian-zaraken-and-selaskuzian" title="Permanent link">¶</a></h3>
 <p>Eastern faithful and steppe peoples, including Zinduidians, <a href="zarakens.html">Zarakens</a>, Selaskuzians, and Hazalars.</p>
 <h2 id="elven">Elven<a class="headerlink" href="#elven" title="Permanent link">¶</a></h2>
@@ -109,8 +120,6 @@
 <li><a href="dragkhan.html">Dragkhans</a> - eastern, western, and Jarenamid Dragkhanic cultures.</li>
 <li><a href="zorg.html">Zorg</a>, Dissolved, and other Eldritch peoples - cultures shaped by cosmic or post-Incident transformation.</li>
 </ul>
-<h2 id="new-world-cultures">New World Cultures<a class="headerlink" href="#new-world-cultures" title="Permanent link">¶</a></h2>
-<p>The ten races of the <a href="new-world.html">New World</a> each contain several cultures. Examples include Saurthi <strong>kazthan</strong> and <strong>volssk</strong>, Chivix <strong>chivixi</strong>, <strong>mantheen</strong>, and <strong>hkkru</strong>, and Tenmari <strong>tenmarii</strong> and <strong>soluun</strong>. See <a href="saurthi.html">Saurthi</a>, <a href="chivix.html">Chivix</a>, <a href="ayrith.html">Ayrith</a>, <a href="mycelar.html">Mycelar</a>, <a href="tsaalan.html">Tsaalan</a>, <a href="vothkin.html">Vothkin</a>, <a href="ulvenar.html">Ulvenar</a>, <a href="selkanu.html">Selkanu</a>, <a href="khedrim.html">Khedrim</a>, and <a href="tenmari.html">Tenmari</a> for race-specific detail.</p>
     </div>
   </div>
   <section class="related"><div class="rule" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none">
@@ -118,7 +127,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="aralans.html"><span class="chip-c">Races</span>Aralans</a><a class="chip" href="geallian.html"><span class="chip-c">Cultures</span>Geallians</a><a class="chip" href="sun-religion.html"><span class="chip-c">Religions</span>The Sun Religion</a><a class="chip" href="aneic.html"><span class="chip-c">Religions</span>Aneic</a><a class="chip" href="ayrith.html"><span class="chip-c">The New World</span>Ayrith</a><a class="chip" href="baetepian.html"><span class="chip-c">Religions</span>Baetepian</a><a class="chip" href="chivix.html"><span class="chip-c">The New World</span>Chivix</a><a class="chip" href="copper-dwarf.html"><span class="chip-c">Races</span>Copper Dwarves</a><a class="chip" href="countries.html"><span class="chip-c">Countries</span>Countries</a><a class="chip" href="deep-gnome.html"><span class="chip-c">Races</span>Deep Gnomes</a><a class="chip" href="dragkhan.html"><span class="chip-c">Races</span>Dragkhans</a><a class="chip" href="drow.html"><span class="chip-c">Races</span>Drow</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="aneic.html"><span class="chip-c">Religions</span>Aneic</a><a class="chip" href="aralans.html"><span class="chip-c">Races</span>Aralans</a><a class="chip" href="baetepian.html"><span class="chip-c">Religions</span>Baetepian</a><a class="chip" href="blood-stained.html"><span class="chip-c">Religions</span>The Blood-Stained Faith</a><a class="chip" href="copper-dwarf.html"><span class="chip-c">Races</span>Copper Dwarves</a><a class="chip" href="countries.html"><span class="chip-c">Countries</span>Countries</a><a class="chip" href="deep-gnome.html"><span class="chip-c">Races</span>Deep Gnomes</a><a class="chip" href="dragkhan.html"><span class="chip-c">Races</span>Dragkhans</a><a class="chip" href="drow.html"><span class="chip-c">Races</span>Drow</a><a class="chip" href="esquelian.html"><span class="chip-c">Cultures</span>Esquelians</a><a class="chip" href="forest-elf.html"><span class="chip-c">Races</span>Forest Elves</a><a class="chip" href="geallian.html"><span class="chip-c">Cultures</span>Geallians</a></div></section>
   <nav class="pagenav"><a class="pn next" href="esquelian.html"><span>Next</span><strong>Esquelians</strong></a></nav>
 </article>
 
@@ -128,7 +137,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

@@ -32,7 +32,7 @@ from PIL import Image, ImageFilter, ImageEnhance
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 MOD_ROOT = os.environ.get("OMNI_MOD")
-OUT = os.path.join(HERE, "preview", "assets", "img")
+OUT = os.path.join(HERE, "assets", "img")
 
 # --- palette -----------------------------------------------------------------
 # Sampled from gfx/interface/frontend/main_menu_background.dds: the mod's own
@@ -152,14 +152,14 @@ def main():
     if not MOD_ROOT:
         sys.exit("This script needs the mod repo for its source art. Pass "
                  "--mod PATH or set OMNI_MOD.\n"
-                 "The already-graded images in site/preview/assets/img/ are "
+                "The already-graded images in site/assets/img/ are "
                  "committed, so you only need this when the art changes.")
 
     if not os.path.isdir(os.path.join(MOD_ROOT, "gfx", "loadingscreens")):
         sys.exit(f"No gfx/loadingscreens/ under: {MOD_ROOT}\n"
                  f"This script needs the mod repo for its source art. Pass "
                  f"--mod PATH or set OMNI_MOD.\n"
-                 f"The already-graded images in site/preview/assets/img/ are "
+                f"The already-graded images in site/assets/img/ are "
                  f"committed, so you only need this when the art changes.")
 
     os.makedirs(OUT, exist_ok=True)

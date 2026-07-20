@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Credits &mdash; Chronicles of Omniluxia</title>
+<title>Credits — Chronicles of Omniluxia</title>
 <meta name="description" content="Art, type, and text credits for the Chronicles of Omniluxia wiki site.">
 <meta property="og:title" content="Credits — Chronicles of Omniluxia">
 <meta property="og:description" content="Art, type, and text credits for the Chronicles of Omniluxia wiki site.">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
-<meta property="og:type" content="article">
+<meta property="og:type" content="website">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Credits — Chronicles of Omniluxia">
+<meta name="twitter:description" content="Art, type, and text credits for the Chronicles of Omniluxia wiki site.">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -69,8 +77,10 @@
       site is a generated presentation layer over it.</p>
 
       <h2 id="art">Artwork</h2>
-      <p>Every image on this site comes from the mod's own files. Nothing is
-      sourced from anywhere else. Each one is colour-graded at build time so that
+      <p>Every image on this site is taken from the mod files used by the project.
+      Before redistributing the generated site, confirm the project has permission
+      to publish each source image and retain any upstream attribution required by
+      the mod or its contributors. Each one is colour-graded at build time so that
       text stays legible over it, but the underlying art is unaltered:</p>
       <ul>
         <li><strong>Hero backgrounds</strong> &mdash; the fifteen loading screens from
@@ -82,9 +92,9 @@
         <li><strong>Wordmark</strong>, in the header and as the favicon &mdash;
         <code>gfx/interface/frontend/game_logo_main_menu.dds</code>.</li>
       </ul>
-      <p>That is the complete list: three sources, seventeen original files. These
-      assets belong to the Chronicles of Omniluxia project and are used here as part
-      of it.</p>
+      <p>That is the current list: three source locations, seventeen files. The
+      source files remain subject to the permissions and attribution terms that
+      apply to the mod and its credited contributors.</p>
       <p class="callout"><strong>Imperator: Rome.</strong> <em>Imperator: Rome</em>
       is a game developed and published by Paradox Interactive. Imperator: Rome,
       its name, trademarks, and original copyrighted material belong to Paradox
@@ -104,8 +114,8 @@
       <h2 id="build">How this site is built</h2>
       <p>A Python script reads the wiki's markdown files, classifies them from the
       hub pages, rewrites the wiki links, and renders them through a single template.
-      There is no JavaScript and no build framework. To regenerate after editing the
-      wiki:</p>
+      The site uses a tiny progressive-enhancement script for navigation and search,
+      with no build framework. To regenerate after editing the wiki:</p>
       <pre><code>git pull
 python3 site/build.py</code></pre>
       <p>The artwork is only regenerated when the mod's own art changes, and needs to
@@ -122,7 +132,7 @@ python3 site/build.py</code></pre>
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

@@ -4,7 +4,7 @@
 
 ## Speakers and Homeland
 
-The Gnomes of Horteon use Waal in the cultural world also known as **Wuskouu**. Their ancestors trace their origin to the Peaceful Valley, called **Jaaltuvsk**, before later migrations and divisions produced the Gnomish societies of Horteon and Polaria.
+The Gnomes of Horteon use Waal in the cultural world also known as **Wuskouu**. Their ancestors trace their origin to the [Peaceful Valley](Peaceful-Valley), called **Jaaltuvsk**, before later migrations and divisions produced the Gnomish societies of Horteon and Polaria.
 
 Waal exists beside [Jaam](Jaam), the other major Gnomish language. The two are related through shared Gnomish religion and history but are associated with different peoples and dialect networks.
 

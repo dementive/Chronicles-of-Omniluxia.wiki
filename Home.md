@@ -1,6 +1,17 @@
 # Chronicles of Omniluxia Wiki 🌟
 
-Welcome to the Chronicles of Omniluxia Wiki. Here you'll find a wealth of information about the captivating world of Omniluxia. From mystical magic to the vibrant cultures and histories that define this realm, immerse yourself in the stories that bring this universe to life.
+Welcome to **Omniluxia in 1000 LC**: a world still living in the shadow of the [Great Collapse](Great-Collapse), where the [Zani Empire](Zani-Empire) survives through rival heirs, old gods contend with new revelations, and peoples driven apart by sea, steppe, mountain, and magic are writing the next age of history.
+
+This wiki is both an atlas and a chronicle. Follow a country from its flag and borders into the culture, ancestry, and faith of its people; trace a ruler back through a bloodline; or begin with a spell, artifact, ruin, or war and follow the links outward until the whole setting comes into view.
+
+## Where Should I Begin?
+
+* **For the grand story:** start with the [Timeline](Timeline), then read the [Great Collapse](Great-Collapse), [Great Northern War](Great-Northern-War), and [Recent Events](Recent-Events).
+* **For the world at campaign start:** open [Countries](Countries), [Continents](Continents), and [Regions](Regions). Country articles connect their maps and game data to the peoples and beliefs behind them.
+* **For people and identity:** compare [Cultures](Cultures) with [Races](Races), then explore [Religions](Religions) and [Important Characters](Important-Characters).
+* **For the strange and wondrous:** enter through [Magic](Magic), [Divine Wells](Divine-Wells), [Great Wonders](Great-Wonders), or [Artifacts and Holy Site Items](Artifacts-and-Holy-Site-Items).
+* **For practical help:** start with [Getting Started](Getting-Started), [Gameplay Systems](Gameplay-Systems), or the [Glossary](Glossary).
+* **For a story inside the story:** read [Tales from the Zanic Age](Tales-from-the-Zanic-Age), Zorgolis's partisan and incomplete account of the world that followed the Collapse.
 
 ## Explore Omniluxia 🌍
 

@@ -17,7 +17,7 @@ This makes Polaria one of Omniluxia's most distinctive sacred geographies. The l
 
 ## Gnomish Exile
 
-Gnomish tradition says the people originated in the [Peaceful Valley](Green-Valley), which they call **Jaaltuvesk**. Around 20,000 BLC, [Wielkopan](Wielkopan) created the Gnomes to live with him there. Around 18,000 BLC, King Skol Skuuva committed the Great Sin by gazing upon Wielkopan's true form.
+Gnomish tradition says the people originated in the [Peaceful Valley](Peaceful-Valley), which they call **Jaaltuvesk**. Around 20,000 BLC, [Wielkopan](Wielkopan) created the Gnomes to live with him there. Around 18,000 BLC, King Skol Skuuva committed the Great Sin by gazing upon Wielkopan's true form.
 
 Wielkopan banished the Gnomes north and rained fire over Jaaltuvesk. The ancestors of the [Deep Gnomes](Deep-Gnome) escaped into the caverns of the Deep Rift Valley, while other Gnomes carried their sacred memory toward the northern world that would become Polaria's cultural heart.
 

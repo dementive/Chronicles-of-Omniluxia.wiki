@@ -4,6 +4,8 @@
 
 ## Unification Wars
 
+**Approximate dates:** c. 570–669 LC. His birth year is not preserved, but he was already able to ascend the throne and lead the Unification Wars in 602 LC. He died in 669 LC, after which the Second Kingdom of Srrorum dissolved into smaller realms.
+
 Hefdarr ascended to the throne of Duggmannri in 602 LC and began the Unification Wars of the Anvindr Silver Dwarves. The goal was not merely personal conquest: the Silver Dwarves were entering a dangerous age in which the [Zani Empire](Zani-Empire) was reaching north and old client systems were beginning to strain.
 
 By 610 LC, Hefdarr had formed the Second Kingdom of Srrorum. His unification gave the Silver Dwarves a central authority just before the Zani campaigns against Saptarum and Srrorum.

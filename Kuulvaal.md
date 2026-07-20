@@ -6,7 +6,7 @@
 
 Wielkopan is known to the Gnomes as **Wekuaa** among the [Jaam](Jaam) and **Wekuu** among the [Waal](Waal). He is the one true god of Kuulvaal and the creator of the Gnomish race.
 
-The Gnomes offer him daily prayers of thanks for their continued survival in the harsh arctic. Their worship is shaped by gratitude, endurance, hospitality, and the memory of exile from the warmer [Peaceful Valley](Green-Valley), known in Gnomish tradition as **Jaaltuvesk**.
+The Gnomes offer him daily prayers of thanks for their continued survival in the harsh arctic. Their worship is shaped by gratitude, endurance, hospitality, and the memory of exile from the warmer [Peaceful Valley](Peaceful-Valley), known in Gnomish tradition as **Jaaltuvesk**.
 
 Wielkopan is unique among the [Four Great Gods](Four-Great-Gods). Unlike [Wishtheon](Wishtheon), [Naathran](Naathran), and [Melodias](Melodias), he is native to Omniluxia, so his power was never attached to a [Divine Well](Divine-Wells).
 

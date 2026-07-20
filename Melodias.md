@@ -1,5 +1,7 @@
 # Melodias
 
+<!-- primary-category: characters -->
+
 **Melodias**, also called **Melodius** or **Ydes** in different traditions, is one of the [Four Great Gods](Four-Great-Gods) and the most consistently destructive force in Omniluxian mythology. Her influence runs from the Great Primordial War to the [Great Collapse](Great-Collapse).
 
 ## Northern Great God

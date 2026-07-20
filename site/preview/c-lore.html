@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lore &mdash; Chronicles of Omniluxia</title>
+<title>Lore — Chronicles of Omniluxia</title>
 <meta name="description" content="Deeper cuts of the setting: institutions, artefacts, and the odd corners of the world that resist tidy filing.">
 <meta property="og:title" content="Lore — Chronicles of Omniluxia">
 <meta property="og:description" content="Deeper cuts of the setting: institutions, artefacts, and the odd corners of the world that resist tidy filing.">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
-<meta property="og:type" content="article">
+<meta property="og:type" content="website">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lore — Chronicles of Omniluxia">
+<meta name="twitter:description" content="Deeper cuts of the setting: institutions, artefacts, and the odd corners of the world that resist tidy filing.">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -51,28 +59,12 @@
       <span class="eyebrow static">Compendium</span>
       <h1>Lore</h1>
       <p class="lede">Deeper cuts of the setting: institutions, artefacts, and the odd corners of the world that resist tidy filing.</p>
-      <p class="meta"><span>10 entries</span></p>
+      <p class="meta"><span>7 entries</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
   <div class="wrap wide" id="main">
     <div class="cards">
-      <a class="card" href="artifacts-and-holy-site-items.html" style="--tex:url('img/tex-12.jpg')">
-        <div class="card-tex" aria-hidden="true"></div>
-        <div class="card-in">
-          <h3>Artifacts and Holy Site Items</h3>
-          <p>This index covers character artifacts and holy-site treasures. Artifact artwork is intentionally omitted; entries list the in-game description and powers in text form.</p>
-          <span class="card-more">Read &rarr;</span>
-        </div>
-      </a>
-      <a class="card" href="bloodlines.html" style="--tex:url('img/tex-05.jpg')">
-        <div class="card-tex" aria-hidden="true"></div>
-        <div class="card-in">
-          <h3>Bloodlines</h3>
-          <p>Bloodlines are inherited status traits carried by legendary dynasties, founders, prophets, conquerors, and sacred lineages. This index uses the game data for each trait&#x27;s description and mec&hellip;</p>
-          <span class="card-more">Read &rarr;</span>
-        </div>
-      </a>
       <a class="card" href="character-interactions.html" style="--tex:url('img/tex-00.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
@@ -81,35 +73,35 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="city-instructions.html" style="--tex:url('img/tex-01.jpg')">
+      <a class="card" href="gameplay-systems.html" style="--tex:url('img/tex-11.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
-          <h3>City Instructions</h3>
-          <p>A character can visit a city when they are physically located there. Select the character, ruler, or army commander and press the Visit City button in the character window. The same menu can&hellip;</p>
+          <h3>Gameplay Systems</h3>
+          <p>The setting is easiest to understand when its lore and game systems are read together. These pages collect the mechanical reference material that sits beside the historical and geographic ar&hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="great-wonders.html" style="--tex:url('img/tex-12.jpg')">
+      <a class="card" href="getting-started.html" style="--tex:url('img/tex-12.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
-          <h3>Great Wonders</h3>
-          <p>Great Wonders are the completed ancient monuments present at the start of an Omniluxia campaign. Each entry below lists the wonder&#x27;s province, its starting controller where available, its co&hellip;</p>
+          <h3>Getting Started</h3>
+          <p>Welcome to the Chronicles of Omniluxia wiki. This is the companion reference for the total-conversion fantasy mod for Imperator: Rome: part atlas, part historical chronicle, and part guide t&hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="item-instructions.html" style="--tex:url('img/tex-01.jpg')">
+      <a class="card" href="glossary.html" style="--tex:url('img/tex-00.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
-          <h3>Item Instructions</h3>
-          <p>Items are equipment designs that give a character a personal bonus and can also outfit the realm&#x27;s armies. A character can carry individual gear, while the country&#x27;s current loadout supplies&hellip;</p>
+          <h3>Glossary</h3>
+          <p>This compact reference defines the calendar, identity, geography, and system terms that recur throughout the wiki. Use it when a page assumes context that the opening sentence does not spell&hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="items.html" style="--tex:url('img/tex-01.jpg')">
+      <a class="card" href="mega-erpons.html" style="--tex:url('img/tex-05.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
-          <h3>Items</h3>
-          <p>These are the purchasable market equipment designs used by the Omniluxia item system. The market generates stock from local culture, market quality, wealth, population, civilization, and inf&hellip;</p>
+          <h3>Mega-Erpons</h3>
+          <p>The Mega-Erpons were immense reptiles that dominated the earliest natural history of Omniluxia. They belong to the Omnic Age, when the Kosmic Beings developed the world and the later races a&hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -129,14 +121,6 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="zerywani.html" style="--tex:url('img/tex-11.jpg')">
-        <div class="card-tex" aria-hidden="true"></div>
-        <div class="card-in">
-          <h3>The Zerywani</h3>
-          <p>The Zerywani are horse-nomads of the vast plains of Luxterra. The Zerywani Plains are considered the ancestral origin of humanity itself, and Zerywani identity is tied to the Three Brothers:&hellip;</p>
-          <span class="card-more">Read &rarr;</span>
-        </div>
-      </a>
     </div>
   </div>
 </div>
@@ -147,7 +131,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

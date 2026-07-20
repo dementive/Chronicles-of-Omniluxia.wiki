@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Deep Gnomes &mdash; Chronicles of Omniluxia</title>
+<title>Deep Gnomes — Chronicles of Omniluxia</title>
 <meta name="description" content="The Deep Gnomes are a cursed offshoot of the Gnomes, dwelling in the caverns of the Deep Rift Valley. Their history begins with the destruction of Jaaltuvesk and the wrath of Wielk">
 <meta property="og:title" content="Deep Gnomes — Chronicles of Omniluxia">
 <meta property="og:description" content="The Deep Gnomes are a cursed offshoot of the Gnomes, dwelling in the caverns of the Deep Rift Valley. Their history begins with the destruction of Jaaltuvesk and the wrath of Wielk">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Deep Gnomes — Chronicles of Omniluxia">
+<meta name="twitter:description" content="The Deep Gnomes are a cursed offshoot of the Gnomes, dwelling in the caverns of the Deep Rift Valley. Their history begins with the destruction of Jaaltuvesk and the wrath of Wielk">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,49 +31,52 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html" class="on">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
 
 <article class="page">
-  <div class="hero" style="--plate:url('img/hero-07-1280.jpg');--plate-sm:url('img/hero-07-800.jpg')">
+  <div class="hero has-toc-hero" style="--plate:url('img/hero-07-1280.jpg');--plate-sm:url('img/hero-07-800.jpg')">
     <div class="hero-art" aria-hidden="true"></div>
     <div class="hero-in">
       <a class="eyebrow" href="c-races.html">Races</a>
       <h1>Deep Gnomes</h1>
-      
+
       <p class="meta"><span>259 words</span><i>&middot;</i><span>1 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
-  <div class="wrap" id="main">
-    
+  <div class="wrap has-toc" id="main">
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#biology">Biology</a></li><li><a href="#history">History</a></li><li><a href="#legacy">Legacy</a></li></ol></nav>
     <div class="prose">
+
       <p>The <strong>Deep Gnomes</strong> are a cursed offshoot of the <a href="gnome.html">Gnomes</a>, dwelling in the caverns of the <strong>Deep Rift Valley</strong>. Their history begins with the destruction of Jaaltuvesk and the wrath of <a href="wielkopan.html">Wielkopan</a>.</p>
 <h3 id="biology">Biology<a class="headerlink" href="#biology" title="Permanent link">¶</a></h3>
 <p>Deep Gnomes are described as having burning purple skin and a fierce hostility toward outsiders. They are often compared to the <a href="drow.html">Drow</a> because both peoples are tied to subterranean life, aggression toward foreigners, and the corrupting influence of <a href="melodias.html">Melodias</a>.</p>
 <h3 id="history">History<a class="headerlink" href="#history" title="Permanent link">¶</a></h3>
-<p>The ancestors of the Deep Gnomes lived in <strong>Jaaltuvesk</strong>, the Peaceful Valley created by Wielkopan for the gnomes around 20,000 BLC. After a millennium of divine rule, the gnomes demanded a king, and Wielkopan allowed Skaal Skuuva to rule them.</p>
-<p>Around 18,000 BLC, King Skol Skuuva, son of Skaal Skuuva, committed the Great Sin by gazing upon Wielkopan's true form. Wielkopan banished the gnomes north and rained fire over Jaaltuvesk. The future Deep Gnomes escaped into the caverns of the Deep Rift Valley.</p>
-<p>Around 17,500 BLC, Wielkopan discovered them. He cursed them never to see the sun and left their fate to Melodias. This curse explains both their subterranean isolation and their reputation as one of the more dangerous gnomish branches.</p>
+<p>The ancestors of the Deep Gnomes lived in <strong>Jaaltuvesk</strong>, the <a href="peaceful-valley.html">Peaceful Valley</a> created by <a href="wielkopan.html">Wielkopan</a> for the gnomes around 20,000 BLC. After a millennium of divine rule, the gnomes demanded a king, and <a href="wielkopan.html">Wielkopan</a> allowed Skaal Skuuva to rule them.</p>
+<p>Around 18,000 BLC, King Skol Skuuva, son of Skaal Skuuva, committed the Great Sin by gazing upon <a href="wielkopan.html">Wielkopan</a>'s true form. <a href="wielkopan.html">Wielkopan</a> banished the gnomes north and rained fire over Jaaltuvesk. The future Deep Gnomes escaped into the caverns of the Deep Rift Valley.</p>
+<p>Around 17,500 BLC, <a href="wielkopan.html">Wielkopan</a> discovered them. He cursed them never to see the sun and left their fate to <a href="melodias.html">Melodias</a>. This curse explains both their subterranean isolation and their reputation as one of the more dangerous gnomish branches.</p>
 <h3 id="legacy">Legacy<a class="headerlink" href="#legacy" title="Permanent link">¶</a></h3>
-<p>Deep Gnomes preserve the darkest consequence of gnomish rebellion against divine rule. Where surface gnomes remember exile and lost paradise, Deep Gnomes embody the curse itself: banished from the sun, bound to caverns, and shaped by Melodias's shadow.</p>
+<p>Deep Gnomes preserve the darkest consequence of gnomish rebellion against divine rule. Where surface gnomes remember exile and lost paradise, Deep Gnomes embody the curse itself: banished from the sun, bound to caverns, and shaped by <a href="melodias.html">Melodias</a>'s shadow.</p>
 <p><em>See also: <a href="gnome.html">Gnome</a>, <a href="wielkopan.html">Wielkopan</a>, <a href="melodias.html">Melodias</a>, <a href="drow.html">Drow</a>, <a href="timeline.html">Timeline</a>, and <a href="races.html">Races</a>.</em></p>
     </div>
   </div>
@@ -76,7 +85,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="cultures.html"><span class="chip-c">Cultures</span>Cultures</a><a class="chip" href="gnome.html"><span class="chip-c">Races</span>Gnome</a><a class="chip" href="kinones.html"><span class="chip-c">Races</span>Kinones</a><a class="chip" href="melodias.html"><span class="chip-c">Races</span>Melodias</a><a class="chip" href="polaria.html"><span class="chip-c">Continents</span>Polaria</a><a class="chip" href="races.html"><span class="chip-c">Races</span>Races</a><a class="chip" href="wielkopan.html"><span class="chip-c">Races</span>Wielkopan</a><a class="chip" href="drow.html"><span class="chip-c">Races</span>Drow</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="drow.html"><span class="chip-c">Races</span>Drow</a><a class="chip" href="gnome.html"><span class="chip-c">Races</span>Gnome</a><a class="chip" href="melodias.html"><span class="chip-c">Characters</span>Melodias</a><a class="chip" href="races.html"><span class="chip-c">Races</span>Races</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a><a class="chip" href="wielkopan.html"><span class="chip-c">Characters</span>Wielkopan</a><a class="chip" href="kinones.html"><span class="chip-c">Races</span>Kinones</a><a class="chip" href="polaria.html"><span class="chip-c">Continents</span>Polaria</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="copper-dwarf.html"><span>Previous</span><strong>Copper Dwarves</strong></a><a class="pn next" href="dragkhan.html"><span>Next</span><strong>Dragkhans</strong></a></nav>
 </article>
 
@@ -86,7 +95,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

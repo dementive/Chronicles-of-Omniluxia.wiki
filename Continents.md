@@ -8,7 +8,7 @@ This page covers the continents and continent-scale lands already central to the
 
 ### [Luxterra](Luxterra)
 
-[Luxterra](Luxterra) is the eastern continent and the densest archive of Omniluxian history. It holds the [Peaceful Valley](Green-Valley) remembered in Gnomish tradition, the Zerywani heartlands of early humanity, the Gold and Copper Dwarven inheritances, the [Zani Empire](Zani-Empire)'s eastern core, and the later [Razani Empire](Razani-Empire), [Zainudian World](Zainudian-World), [Zarakens](Zarakens), [Jarenam Empire](Jarenam-Empire), [Kingdom of Baetep](Kingdom-of-Baetep), and [Kingdom of Dune](Kingdom-of-Dune).
+[Luxterra](Luxterra) is the eastern continent and the densest archive of Omniluxian history. It holds the [Peaceful Valley](Peaceful-Valley) remembered in Gnomish tradition, the Zerywani heartlands of early humanity, the Gold and Copper Dwarven inheritances, the [Zani Empire](Zani-Empire)'s eastern core, and the later [Razani Empire](Razani-Empire), [Zainudian World](Zainudian-World), [Zarakens](Zarakens), [Jarenam Empire](Jarenam-Empire), [Kingdom of Baetep](Kingdom-of-Baetep), and [Kingdom of Dune](Kingdom-of-Dune).
 
 Its lore is inseparable from the [Timeline](Timeline): the Primordial War, Old Dragkhan invasions, elven migrations, the rise of human civilizations, [Zainudianism](Zainudianism), the [Jarenam Invasion](Jarenam-Invasion), and the long eastern struggle after the [Great Collapse](Great-Collapse).
 

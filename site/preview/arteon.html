@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arteon &mdash; Chronicles of Omniluxia</title>
+<title>Arteon — Chronicles of Omniluxia</title>
 <meta name="description" content="Arteon is the Island of Eternal War, a continent-scale island west of the old imperial centers and near Eptelon and Austropetolia. It is best understood as a violent meeting ground">
 <meta property="og:title" content="Arteon — Chronicles of Omniluxia">
 <meta property="og:description" content="Arteon is the Island of Eternal War, a continent-scale island west of the old imperial centers and near Eptelon and Austropetolia. It is best understood as a violent meeting ground">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Arteon — Chronicles of Omniluxia">
+<meta name="twitter:description" content="Arteon is the Island of Eternal War, a continent-scale island west of the old imperial centers and near Eptelon and Austropetolia. It is best understood as a violent meeting ground">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html" class="on">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -50,7 +58,7 @@
     <div class="hero-in">
       <a class="eyebrow" href="c-continents.html">Continents</a>
       <h1>Arteon</h1>
-      
+
       <p class="meta"><span>678 words</span><i>&middot;</i><span>3 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
@@ -59,6 +67,7 @@
   <div class="wrap has-toc" id="main">
     <nav class="toc"><h4>On this page</h4><ol><li><a href="#the-island-of-eternal-war">The Island of Eternal War</a></li><li><a href="#high-elven-invasions">High Elven Invasions</a></li><li><a href="#aralans-and-half-elven-power">Aralans and Half-Elven Power</a></li><li><a href="#the-unholy-pact">The Unholy Pact</a></li><li><a href="#neighbors-and-sea-lanes">Neighbors and Sea Lanes</a></li><li><a href="#game-relevant-connections">Game-Relevant Connections</a></li></ol></nav>
     <div class="prose">
+
       <!-- continent-atlas:start -->
 <figure class="country-map continent-map">
   <img src="assets/maps/continents/arteon.png" alt="Map silhouette of Arteon">
@@ -68,7 +77,7 @@
 <p><strong>Arteon</strong> is the Island of Eternal War, a continent-scale island west of the old imperial centers and near <a href="eptelon.html">Eptelon</a> and <a href="austropetolia.html">Austropetolia</a>. It is best understood as a violent meeting ground: native Arteonian powers, <a href="high-elf.html">High Elven</a> colonies, <a href="half-elf.html">Half-Elven</a> societies, <a href="aralans.html">Aralan</a> militarists, mountain houses, mercenary princes, and hidden vampire traditions all struggle over the same scarred land.</p>
 <h2 id="the-island-of-eternal-war">The Island of Eternal War<a class="headerlink" href="#the-island-of-eternal-war" title="Permanent link">¶</a></h2>
 <p>Arteon's epithet is not ornamental. The <a href="regions.html">Regions</a> overview describes it as ravaged by centuries of High Elven invasion, native strife, and half-Elven power struggles. The island's political culture therefore tends toward fortress rule, local autonomy, hardened warrior classes, and old grudges that outlive individual dynasties.</p>
-<p>The High Elves brought colonial citadels, slavery, and extraction. Native powers answered with resistance and rival strategies of survival. Mixed communities emerged wherever occupation, alliance, coercion, and intermarriage blurred the lines between conqueror and conquered.</p>
+<p>The <a href="high-elf.html">High Elves</a> brought colonial citadels, slavery, and extraction. Native powers answered with resistance and rival strategies of survival. Mixed communities emerged wherever occupation, alliance, coercion, and intermarriage blurred the lines between conqueror and conquered.</p>
 <h2 id="high-elven-invasions">High Elven Invasions<a class="headerlink" href="#high-elven-invasions" title="Permanent link">¶</a></h2>
 <p><a href="high-elf.html">High Elves</a> came from a distant continent and became one of Omniluxia's most important colonizing and slaving powers. Their invasions shaped Arteon, Eptelon, Horteon, and the wider Melodian continents.</p>
 <p>On Arteon, High Elven power should be read through three linked structures:</p>
@@ -86,7 +95,7 @@
 <p>The island's wars are fought by armies, citadels, princes, and raiders; its deeper politics are also shaped by secrecy, blood, and supernatural bargains. This makes <a href="vampire.html">Vampires</a> and other hidden powers especially plausible forces in Arteon's mountain hinterlands.</p>
 <h2 id="neighbors-and-sea-lanes">Neighbors and Sea Lanes<a class="headerlink" href="#neighbors-and-sea-lanes" title="Permanent link">¶</a></h2>
 <p>Arteon sits near <a href="eptelon.html">Eptelon</a> and the <a href="austropetolia.html">Austropetolian</a> Archipelago. That position exposes it to raiding, slaving, trade, and refugee movement. Eptelonian peoples have been pushed inward by Arteonian raiders as well as High Elves and <a href="ular-pria.html">Ular-Pria</a> slavers, so Arteon's violence radiates beyond its own coast.</p>
-<p>The island also participates in a larger western oceanic world that includes the Snake Isles, Bloody Isles, Melodian routes, and High Elven colonial traffic.</p>
+<p>The island also participates in a larger western oceanic world that includes the Snake Isles, Bloody Isles, <a href="melodian.html">Melodian</a> routes, and High Elven colonial traffic.</p>
 <h2 id="game-relevant-connections">Game-Relevant Connections<a class="headerlink" href="#game-relevant-connections" title="Permanent link">¶</a></h2>
 <p>Arteon is most relevant to players as a continent of fractured power and inherited war. Its likely storylines connect:</p>
 <ul>
@@ -104,7 +113,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="austropetolia.html"><span class="chip-c">Continents</span>Austropetolia</a><a class="chip" href="continents.html"><span class="chip-c">Continents</span>Continents</a><a class="chip" href="eptelon.html"><span class="chip-c">Continents</span>Eptelon</a><a class="chip" href="regions.html"><span class="chip-c">Regions</span>Regions</a><a class="chip" href="aralans.html"><span class="chip-c">Races</span>Aralans</a><a class="chip" href="atheus-dominion.html"><span class="chip-c">Countries</span>Atheus Dominion</a><a class="chip" href="atheus.html"><span class="chip-c">Characters</span>Atheus the Conqueror</a><a class="chip" href="half-elf.html"><span class="chip-c">Races</span>Half Elves</a><a class="chip" href="high-elven-civil-war.html"><span class="chip-c">History</span>High Elven Civil War</a><a class="chip" href="high-elf.html"><span class="chip-c">Races</span>High Elves</a><a class="chip" href="great-collapse.html"><span class="chip-c">History</span>The Great Collapse</a><a class="chip" href="ular-pria.html"><span class="chip-c">Races</span>Ular-Pria</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="aralans.html"><span class="chip-c">Races</span>Aralans</a><a class="chip" href="atheus.html"><span class="chip-c">Characters</span>Atheus the Conqueror</a><a class="chip" href="atheus-dominion.html"><span class="chip-c">Countries</span>Atheus Dominion</a><a class="chip" href="austropetolia.html"><span class="chip-c">Continents</span>Austropetolia</a><a class="chip" href="continents.html"><span class="chip-c">Continents</span>Continents</a><a class="chip" href="eptelon.html"><span class="chip-c">Continents</span>Eptelon</a><a class="chip" href="great-collapse.html"><span class="chip-c">History</span>The Great Collapse</a><a class="chip" href="half-elf.html"><span class="chip-c">Races</span>Half Elves</a><a class="chip" href="high-elf.html"><span class="chip-c">Races</span>High Elves</a><a class="chip" href="high-elven-civil-war.html"><span class="chip-c">History</span>High Elven Civil War</a><a class="chip" href="regions.html"><span class="chip-c">Regions</span>Regions</a><a class="chip" href="ular-pria.html"><span class="chip-c">Races</span>Ular-Pria</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="continents.html"><span>Previous</span><strong>Continents</strong></a><a class="pn next" href="austropetolia.html"><span>Next</span><strong>Austropetolia</strong></a></nav>
 </article>
 
@@ -114,7 +123,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

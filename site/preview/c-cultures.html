@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cultures &mdash; Chronicles of Omniluxia</title>
+<title>Cultures — Chronicles of Omniluxia</title>
 <meta name="description" content="Tongues, traditions, and the culture groups that carry them.">
 <meta property="og:title" content="Cultures — Chronicles of Omniluxia">
 <meta property="og:description" content="Tongues, traditions, and the culture groups that carry them.">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
-<meta property="og:type" content="article">
+<meta property="og:type" content="website">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cultures — Chronicles of Omniluxia">
+<meta name="twitter:description" content="Tongues, traditions, and the culture groups that carry them.">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html" class="on">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -51,7 +59,7 @@
       <span class="eyebrow static">Compendium</span>
       <h1>Cultures</h1>
       <p class="lede">Tongues, traditions, and the culture groups that carry them.</p>
-      <p class="meta"><span>10 entries</span></p>
+      <p class="meta"><span>9 entries</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
@@ -85,7 +93,7 @@
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Illorians</h3>
-          <p>Call themselves the Aentora-Torr, or Children/Descendants of Aentora Called the Illorians by the Zani after the old Illorian Empire that dominated Intermarenica before it&#x27;s fall and the begi&hellip;</p>
+          <p>The Illorians call themselves the Aentora-Torr, the Children or Descendants of Aentora. Their more familiar name comes from the Zani, who associated them with the old Illorian Empire that do&hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -110,14 +118,6 @@
         <div class="card-in">
           <h3>Srroskku</h3>
           <p>Srroskku is the native language of the Silver Dwarves, spoken mainly in the Green Valley. It preserves many archaic terms connected to Silver Dwarven settlement patterns, sacred geography, s&hellip;</p>
-          <span class="card-more">Read &rarr;</span>
-        </div>
-      </a>
-      <a class="card" href="marenica-sea.html" style="--tex:url('img/tex-06.jpg')">
-        <div class="card-tex" aria-hidden="true"></div>
-        <div class="card-in">
-          <h3>The Cities of the Marenica Sea</h3>
-          <p>The shores of the Marenica Sea, also called the Great Green Sea, are home to the various Illorian peoples as well as Halflings, Geallians, Werhenlanders, and Phanicians. Its coast is one of &hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -147,7 +147,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

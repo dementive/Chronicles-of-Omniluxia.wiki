@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kinones &mdash; Chronicles of Omniluxia</title>
+<title>Kinones — Chronicles of Omniluxia</title>
 <meta name="description" content="The Kinones, or Kino, are distant cousins of Humanity who dwell in the Peaceful Valley. They are among the most misunderstood races of Omniluxia, largely because they keep to thems">
 <meta property="og:title" content="Kinones — Chronicles of Omniluxia">
 <meta property="og:description" content="The Kinones, or Kino, are distant cousins of Humanity who dwell in the Peaceful Valley. They are among the most misunderstood races of Omniluxia, largely because they keep to thems">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kinones — Chronicles of Omniluxia">
+<meta name="twitter:description" content="The Kinones, or Kino, are distant cousins of Humanity who dwell in the Peaceful Valley. They are among the most misunderstood races of Omniluxia, largely because they keep to thems">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html" class="on">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -50,7 +58,7 @@
     <div class="hero-in">
       <a class="eyebrow" href="c-races.html">Races</a>
       <h1>Kinones</h1>
-      
+
       <p class="meta"><span>300 words</span><i>&middot;</i><span>1 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
@@ -59,6 +67,7 @@
   <div class="wrap has-toc" id="main">
     <nav class="toc"><h4>On this page</h4><ol><li><a href="#origins">Origins</a></li><li><a href="#biology">Biology</a></li><li><a href="#society">Society</a></li><li><a href="#political-future">Political Future</a></li></ol></nav>
     <div class="prose">
+
       <p>The <strong>Kinones</strong>, or <strong>Kino</strong>, are distant cousins of <a href="human.html">Humanity</a> who dwell in the <strong>Peaceful Valley</strong>. They are among the most misunderstood races of Omniluxia, largely because they keep to themselves and prefer agriculture, trade, and communal order over conquest.</p>
 <h3 id="origins">Origins<a class="headerlink" href="#origins" title="Permanent link">¶</a></h3>
 <p>The Kinones evolved from proto-humans around 15,500 BLC, beginning the Kinones First Age. Around 14,500 BLC they moved into the Peaceful Valley, beginning the Second Age. Later Kinones ages are recorded around 10,000 BLC, 2,000 BLC, and after the <a href="great-collapse.html">Great Collapse</a>.</p>
@@ -66,8 +75,8 @@
 <h3 id="biology">Biology<a class="headerlink" href="#biology" title="Permanent link">¶</a></h3>
 <p>Kinones are often confused with <a href="halfling.html">Halflings</a> because of their short stature and strong build. They are distinguished by long faces, peaceful temperament, and a tendency to avoid conflict unless no other option remains.</p>
 <h3 id="society">Society<a class="headerlink" href="#society" title="Permanent link">¶</a></h3>
-<p>Kinones clans are spread across the valleys and forests of the Peaceful Valley. Each clan has its own <strong>Kino</strong>, a concept of communal way, spirit, and interest, yet all submit to the will of <strong>Kon</strong>.</p>
-<p>The great city of the <strong>White Faced Clan</strong> dominates the Central Valley. Their rivals, the expansionist <strong>Mlo'n Clan</strong>, rule the western slopes. Southern city-states are known for trade, agriculture, and hospitality, while the north and east are wary of foreigners because of raids by Northlanders and Deep Gnomes.</p>
+<p>Kinones clans are spread across the valleys and forests of the <a href="peaceful-valley.html">Peaceful Valley</a>. Each clan has its own <strong>Kino</strong>, a concept of communal way, spirit, and interest, yet all submit to the will of <strong>Kon</strong>.</p>
+<p>The great city of the <strong>White Faced Clan</strong> dominates the Central Valley. Their rivals, the expansionist <strong>Mlo'n Clan</strong>, rule the western slopes. Southern city-states are known for trade, agriculture, and hospitality, while the north and east are wary of foreigners because of raids by Northlanders and <a href="deep-gnome.html">Deep Gnomes</a>.</p>
 <h3 id="political-future">Political Future<a class="headerlink" href="#political-future" title="Permanent link">¶</a></h3>
 <p>Some Kinones now call for a <strong>Great League</strong> to unite all Kinones under one Kino and defend their way of life. The question facing the race is whether their traditional local balance can survive in an age of raids, empires, and religious expansion.</p>
 <p><em>See also: <a href="kino.html">Kino</a>, <a href="human.html">Human</a>, <a href="halfling.html">Halfling</a>, <a href="zerywani.html">Zerywani</a>, <a href="deep-gnome.html">Deep Gnome</a>, and <a href="timeline.html">Timeline</a>.</em></p>
@@ -78,8 +87,8 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="countries.html"><span class="chip-c">Countries</span>Countries</a><a class="chip" href="cultures.html"><span class="chip-c">Cultures</span>Cultures</a><a class="chip" href="kino.html"><span class="chip-c">Races</span>Kino (The Faith of Kon)</a><a class="chip" href="luxterra.html"><span class="chip-c">Continents</span>Luxterra</a><a class="chip" href="races.html"><span class="chip-c">Races</span>Races</a><a class="chip" href="regions.html"><span class="chip-c">Regions</span>Regions</a><a class="chip" href="religions.html"><span class="chip-c">Religions</span>Religions</a><a class="chip" href="deep-gnome.html"><span class="chip-c">Races</span>Deep Gnomes</a><a class="chip" href="halfling.html"><span class="chip-c">Races</span>Halflings</a><a class="chip" href="human.html"><span class="chip-c">Races</span>Humans</a><a class="chip" href="great-collapse.html"><span class="chip-c">History</span>The Great Collapse</a><a class="chip" href="zerywani.html"><span class="chip-c">Lore</span>The Zerywani</a></div></section>
-  <nav class="pagenav"><a class="pn prev" href="kino.html"><span>Previous</span><strong>Kino (The Faith of Kon)</strong></a><a class="pn next" href="kosmic.html"><span>Next</span><strong>Kosmic Beings</strong></a></nav>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="deep-gnome.html"><span class="chip-c">Races</span>Deep Gnomes</a><a class="chip" href="great-collapse.html"><span class="chip-c">History</span>The Great Collapse</a><a class="chip" href="halfling.html"><span class="chip-c">Races</span>Halflings</a><a class="chip" href="human.html"><span class="chip-c">Races</span>Humans</a><a class="chip" href="kino.html"><span class="chip-c">Religions</span>Kino (The Faith of Kon)</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a><a class="chip" href="zerywani.html"><span class="chip-c">Races</span>The Zerywani</a><a class="chip" href="luxterra.html"><span class="chip-c">Continents</span>Luxterra</a><a class="chip" href="peaceful-valley.html"><span class="chip-c">Regions</span>Peaceful Valley</a></div></section>
+  <nav class="pagenav"><a class="pn prev" href="human.html"><span>Previous</span><strong>Humans</strong></a><a class="pn next" href="kosmic.html"><span>Next</span><strong>Kosmic Beings</strong></a></nav>
 </article>
 
 
@@ -88,7 +97,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

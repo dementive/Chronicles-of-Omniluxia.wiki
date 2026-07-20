@@ -1,6 +1,6 @@
 /* ==========================================================================
    Chronicles of Omniluxia - wiki site
-   Obsidian & gold. Zero JavaScript.
+   Obsidian & gold. Minimal progressive enhancement.
 
    The palette is sampled directly from the mod's own main menu background:
    glowing gold sigil rings on near-black. Everything else follows from that.
@@ -73,6 +73,11 @@ img { max-width: 100%; height: auto; display: block; }
   font-family: var(--f-display); letter-spacing: .06em;
 }
 .skip:focus { left: 0; }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
 
 :focus-visible {
   outline: 2px solid var(--gold);
@@ -316,7 +321,7 @@ a { color: var(--gold); text-decoration: none; }
   background: linear-gradient(90deg, transparent, rgba(232,185,106,.55), transparent);
 }
 .topbar-in {
-  max-width: 1280px; margin: 0 auto;
+  max-width: 1480px; margin: 0 auto;
   padding: .6rem 1.5rem;
   display: flex; align-items: center; gap: 1.5rem;
 }
@@ -331,7 +336,10 @@ a { color: var(--gold); text-decoration: none; }
 .brand:hover img { filter: drop-shadow(0 0 20px rgba(255,216,155,.6)) brightness(1.6)
                           sepia(.4) saturate(1.6) hue-rotate(-8deg); }
 
-.nav { display: flex; gap: .15rem; margin-left: auto; flex-wrap: wrap; }
+.nav-menu { margin-left: auto; }
+.nav-menu > summary { list-style: none; }
+.nav-menu > summary::-webkit-details-marker { display: none; }
+.nav-menu > .nav { display: flex; gap: .15rem; flex-wrap: wrap; }
 .nav a {
   position: relative;
   font-family: var(--f-display);
@@ -350,7 +358,7 @@ a { color: var(--gold); text-decoration: none; }
 .nav a:hover::after, .nav a.on::after { left: .72rem; right: .72rem; }
 .nav a.on { color: var(--gold); }
 
-.navtoggle, .navburger { display: none; }
+.navburger { display: none; }
 
 /* ---------------------------------------------------------------- hero --- */
 
@@ -706,6 +714,15 @@ a.eyebrow:hover { background: rgba(232,185,106,.16); border-color: var(--gold); 
   font-size: .78rem;
   text-align: center;
 }
+/* Country atlases need more room for map labels on desktop than the prose
+   measure provides. Keep the comfortable reading width, but let the figure
+   breathe into the surrounding space on wider screens. */
+@media (min-width: 1080px) {
+  .country-map {
+    width: calc(100% + 8rem);
+    margin-left: -4rem;
+  }
+}
 .data-list {
   display: grid;
   gap: 1rem;
@@ -725,11 +742,37 @@ a.eyebrow:hover { background: rgba(232,185,106,.16); border-color: var(--gold); 
   margin: 0 0 .25rem;
   font-size: clamp(1.05rem, 1.6vw, 1.45rem);
 }
+.data-entry[hidden],
+.idx-list li[hidden] { display: none; }
+.data-entry h2[id] { scroll-margin-top: 6.5rem; }
 .data-key {
   margin: 0 0 .65rem;
   color: var(--gold-deep);
   font-size: .78rem;
 }
+.data-tools,
+.index-tools {
+  display: flex; align-items: end; justify-content: space-between; gap: 1rem;
+  padding: 1rem 1.1rem; margin: 0 0 1.5rem;
+  border: 1px solid var(--line); border-radius: var(--radius);
+  background: rgba(20,17,28,.78);
+}
+.data-tools label,
+.index-tools label { display: grid; gap: .35rem; flex: 1; }
+.data-tools label span,
+.index-tools label span {
+  color: var(--gold-deep); font-family: var(--f-display);
+  font-size: .68rem; letter-spacing: .16em; text-transform: uppercase;
+}
+.data-tools input,
+.index-tools input {
+  width: 100%; border: 1px solid var(--line); border-radius: 2px;
+  padding: .65rem .8rem; background: var(--ink); color: var(--text);
+  font: inherit; font-size: .92rem;
+}
+.data-tools input:focus,
+.index-tools input:focus { border-color: var(--gold-deep); outline: 2px solid rgba(232,185,106,.2); }
+.data-count { color: var(--text-dim); font-size: .78rem; white-space: nowrap; }
 .mechanics {
   border-top: 1px solid var(--line);
   margin-top: .8rem;
@@ -990,7 +1033,11 @@ a.eyebrow:hover { background: rgba(232,185,106,.16); border-color: var(--gold); 
   columns: 3; column-gap: 2.5rem;
 }
 @media (max-width: 900px) { .idx-list { columns: 2; } }
-@media (max-width: 560px) { .idx-list { columns: 1; } }
+@media (max-width: 860px) { .quick-links { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
+@media (max-width: 560px) {
+  .idx-list { columns: 1; }
+  .quick-links { grid-template-columns: 1fr !important; }
+}
 .idx-list li {
   break-inside: avoid;
   display: flex; align-items: baseline; gap: .6rem;
@@ -1001,6 +1048,18 @@ a.eyebrow:hover { background: rgba(232,185,106,.16); border-color: var(--gold); 
 .idx-list li:hover a { color: var(--gold-hi); padding-left: .35rem; }
 .idx-list span { font-size: .7rem; color: var(--text-dim); font-variant-numeric: tabular-nums; }
 
+.quick-links {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem;
+}
+.quick-link {
+  display: grid; gap: .45rem; padding: 1.1rem;
+  border: 1px solid var(--line); border-radius: var(--radius);
+  background: linear-gradient(165deg, rgba(22,18,28,.78), rgba(8,7,11,.92));
+  transition: border-color .2s, transform .2s var(--ease), background .2s;
+}
+.quick-link:hover { border-color: var(--gold-deep); transform: translateY(-2px); background: var(--panel); }
+.quick-link strong { color: var(--gold-hi); font-family: var(--f-display); font-size: .92rem; }
+.quick-link span { color: var(--text-dim); font-size: .88rem; line-height: 1.5; }
 .closing { text-align: center; padding-bottom: 6rem; }
 .closing-txt {
   font-family: var(--f-accent); font-size: 1.25rem;
@@ -1074,35 +1133,37 @@ a.eyebrow:hover { background: rgba(232,185,106,.16); border-color: var(--gold); 
 
 /* ------------------------------------------------------------- responsive */
 
-@media (max-width: 860px) {
+@media (max-width: 1300px) {
   .topbar-in { flex-wrap: wrap; padding: .5rem 1rem; gap: .8rem; }
   .brand img { width: 84px; }
   .brand-txt { font-size: .66rem; }
 
   .navburger {
-    display: block; margin-left: auto; cursor: pointer;
+    display: block; cursor: pointer;
     width: 2.6rem; height: 2.6rem; position: relative;
-    border: 1px solid var(--line); border-radius: 2px;
+    border: 1px solid var(--line); border-radius: 2px; cursor: pointer;
   }
-  .navburger span,
-  .navburger span::before,
-  .navburger span::after {
+  .navburger > span:first-child,
+  .navburger > span:first-child::before,
+  .navburger > span:first-child::after {
     content: ""; position: absolute; left: 50%; width: 1.1rem; height: 1px;
     background: var(--gold); transform: translateX(-50%);
     transition: transform .3s var(--ease), opacity .2s;
   }
-  .navburger span { top: 50%; }
-  .navburger span::before { top: -6px; left: 0; transform: none; }
-  .navburger span::after  { top: 6px;  left: 0; transform: none; }
+  .navburger > span:first-child { top: 50%; }
+  .navburger > span:first-child::before { top: -6px; left: 0; transform: none; }
+  .navburger > span:first-child::after  { top: 6px;  left: 0; transform: none; }
 
-  .nav {
-    display: none; width: 100%; flex-direction: column; gap: 0;
+  .nav-menu { width: 100%; }
+  .nav-menu:not([open]) .nav { display: none; }
+  .nav-menu[open] .nav {
+    display: flex; width: 100%; flex-direction: column; gap: 0;
     border-top: 1px solid var(--line); padding-top: .5rem;
   }
-  .navtoggle:checked ~ .nav { display: flex; animation: riseIn .3s var(--ease) both; }
-  .navtoggle:checked ~ .navburger span { background: transparent; }
-  .navtoggle:checked ~ .navburger span::before { transform: rotate(45deg); top: 0; }
-  .navtoggle:checked ~ .navburger span::after  { transform: rotate(-45deg); top: 0; }
+  .nav-menu[open] .nav { animation: riseIn .3s var(--ease) both; }
+  .nav-menu[open] .navburger > span:first-child { background: transparent; }
+  .nav-menu[open] .navburger > span:first-child::before { transform: rotate(45deg); top: 0; }
+  .nav-menu[open] .navburger > span:first-child::after  { transform: rotate(-45deg); top: 0; }
   .nav a { padding: .8rem .4rem; font-size: .78rem; border-bottom: 1px solid rgba(42,35,53,.5); }
   .nav a::after { display: none; }
 
@@ -1116,6 +1177,7 @@ a.eyebrow:hover { background: rgba(232,185,106,.16); border-color: var(--gold); 
   .wrap { padding: 2.5rem 1.25rem 3rem; }
   .prose > p:first-of-type::first-letter { font-size: 3.2em; }
   .pn.next { text-align: left; grid-column: auto; }
+  .data-tools, .index-tools { align-items: stretch; flex-direction: column; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1135,4 +1197,13 @@ a.eyebrow:hover { background: rgba(232,185,106,.16); border-color: var(--gold); 
   body { background: #fff; color: #000; }
   .prose a { color: #000; border: 0; }
   .hero h1 { -webkit-text-fill-color: #000; color: #000; }
+}
+
+/* Keep orientation cards to two columns on compact screens; this follows the
+   base quick-links rule so it cannot be overridden by source-order changes. */
+@media (max-width: 860px) {
+  .quick-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .quick-links { grid-template-columns: 1fr; }
 }

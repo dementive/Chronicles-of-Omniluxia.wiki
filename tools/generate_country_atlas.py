@@ -39,6 +39,11 @@ SLUG_OVERRIDES = {
     "SR4": "Kingdom-of-Edis",
 }
 
+DISPLAY_NAME_FIXES = {
+    "AKS": "Aksãklakr",
+    "DNY": "Gokruç",
+}
+
 
 def slugify(text: str) -> str:
     text = re.sub(r"[^A-Za-z0-9]+", "-", text).strip("-")
@@ -97,6 +102,13 @@ def parse_cultures() -> dict[str, str]:
         if not levy or not cultures:
             continue
         for c in re.finditer(r"^\s*([A-Za-z0-9_]+)\s*=", cultures.group("body"), re.M):
+            # These localization buckets live beside the culture definitions
+            # in some mod files; they are not cultures and must not leak into
+            # country prose as peers of the primary culture.
+            if c.group(1).casefold() in {
+                "male_names", "female_names", "family_and_relationships",
+            }:
+                continue
             mapping[c.group(1)] = levy.group(1)
     return mapping
 
@@ -647,7 +659,7 @@ def copy_flags(countries: list[dict], flags: dict[str, dict]) -> None:
 def parse_countries(loc: dict[str, str], province_names: dict[int, str], culture_levies, levies):
     countries = []
     for tag, block in parse_blocks(MOD / "setup" / "main" / "02_countries.txt"):
-        name = loc.get(tag, tag)
+        name = DISPLAY_NAME_FIXES.get(tag, loc.get(tag, tag))
         cap = re.search(r"capital\s*=\s*(\d+)", block)
         own = re.search(r"own_control_core\s*=\s*\{([^}]*)\}", block, re.S)
         provinces = [int(x) for x in re.findall(r"\d+", own.group(1))] if own else []

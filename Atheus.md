@@ -4,6 +4,8 @@
 
 ## Arrival in the West
 
+**Approximate dates:** c. 1,100 BLC–197 LC. His birth is not recorded; this estimate reflects his leadership of the fleet’s settlement around 1,050 BLC and his unusually long life. He died at the siege of Saousvad’E in 197 LC.
+
 Around 1,150 BLC, the Great Slaver Ship Fleet set out to find a new homeland. By 1,050 BLC the fleet was raiding the coasts of [Luxterra](Luxterra) and Polaria. After being pushed back, Atheus led the survivors into Ousred'Eson, where they invaded and settled.
 
 This settlement created the base of later Atheusian power. The fleet's failure to continue westward also mattered: a second fleet shipwrecked on the Central Omniluxian Isles around 900 BLC and was never heard from again, leaving Atheus's western colony as the successful line of expansion.

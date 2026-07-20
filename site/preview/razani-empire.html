@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Razani Empire &mdash; Chronicles of Omniluxia</title>
+<title>Razani Empire — Chronicles of Omniluxia</title>
 <meta name="description" content="The Razani Empire is a Geallian empire and one of the two principal successors of the Zani Empire. Its rulers claim to be the true heirs of Zanis, preserving Imperial Zanic at cour">
 <meta property="og:title" content="Razani Empire — Chronicles of Omniluxia">
 <meta property="og:description" content="The Razani Empire is a Geallian empire and one of the two principal successors of the Zani Empire. Its rulers claim to be the true heirs of Zanis, preserving Imperial Zanic at cour">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Razani Empire — Chronicles of Omniluxia">
+<meta name="twitter:description" content="The Razani Empire is a Geallian empire and one of the two principal successors of the Zani Empire. Its rulers claim to be the true heirs of Zanis, preserving Imperial Zanic at cour">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html" class="on">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -50,15 +58,16 @@
     <div class="hero-in">
       <a class="eyebrow" href="c-countries.html">Countries</a>
       <h1>Razani Empire</h1>
-      
-      <p class="meta"><span>612 words</span><i>&middot;</i><span>3 min read</span></p>
+
+      <p class="meta"><span>1,451 words</span><i>&middot;</i><span>7 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#formation">Formation</a></li><li><a href="#society-and-government">Society and Government</a></li><li><a href="#decline">Decline</a></li><li><a href="#situation-at-1000-lc">Situation at 1000 LC</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#formation">Formation</a></li><li><a href="#society-and-government">Society and Government</a></li><li><a href="#decline">Decline</a></li><li><a href="#situation-at-1000-lc">Situation at 1000 LC</a></li><li><a href="#campaign-profile">Campaign Profile</a></li><li><a href="#starting-ruler">Starting Ruler</a></li><li><a href="#peoples-and-cultural-world">Peoples and Cultural World</a></li><li><a href="#religion-in-the-realm">Religion in the Realm</a></li><li><a href="#land-settlements-and-livelihood">Land, Settlements, and Livelihood</a></li><li><a href="#government-and-army">Government and Army</a></li><li><a href="#realm-at-a-glance">Realm at a Glance</a></li><li><a href="#rule-and-scale">Rule and Scale</a></li><li><a href="#people-and-belief">People and Belief</a></li><li><a href="#ways-of-war">Ways of War</a></li></ol></nav>
     <div class="prose">
+
       <!-- country-data:start -->
 <section class="nation-panel">
   <figure>
@@ -68,6 +77,7 @@
   <dl>
     <dt>Game Tag</dt><dd>EGA</dd>
     <dt>Capital</dt><dd>Durobaeraste</dd>
+    <dt>Ruler</dt><dd>Rhuzemes Razani</dd>
     <dt>Government</dt><dd>Imperium</dd>
     <dt>Primary Culture</dt><dd>Eagelian</dd>
     <dt>Faith</dt><dd>The First Emperor</dd>
@@ -86,7 +96,7 @@
 <p>The Razani-Nazani split began after <a href="theolosius.html">The Incident</a> in 670 LC shattered the old imperial order. Emperor Zzunnon and his heir died in the destruction of Petramonis, and the Imperial Council declared O-Dzunn of the Razani branch emperor in Durobaeste.</p>
 <p>In 671 LC, O-Bunn of the Nazani branch declared himself emperor in Bharamuntacho Zani. The formal division hardened in 690 LC, when Rozunse Razani purged the Imperial Council and was declared Emperor of the Razani while Obsrubtu married into the Nazani line and claimed the Zani throne. From that point, the old empire existed as competing eastern and western inheritances.</p>
 <h2 id="society-and-government">Society and Government<a class="headerlink" href="#society-and-government" title="Permanent link">¶</a></h2>
-<p>The Razani present themselves as "true" Geallians and true Zani. Their economy is bloated by great slave estates run by wealthy patrons, and their imperial structure depends on <strong>Esemamshauzas</strong> and <strong>Gonessemshoms</strong> whose authority has grown increasingly hereditary and vassal-like.</p>
+<p>The Razani present themselves as "true" <a href="geallian.html">Geallians</a> and true Zani. Their economy is bloated by great slave estates run by wealthy patrons, and their imperial structure depends on <strong>Esemamshauzas</strong> and <strong>Gonessemshoms</strong> whose authority has grown increasingly hereditary and vassal-like.</p>
 <p>The <strong>Theon System</strong> and later <strong>THEME Reforms</strong> attempted to preserve military and administrative control by tying border defense to local landed power. In 929 LC, Emperor Ozpunnz II established THEMES as the primary method of government, promoting slave-estate manors and legion themes to defend the frontiers.</p>
 <h2 id="decline">Decline<a class="headerlink" href="#decline" title="Permanent link">¶</a></h2>
 <p>The Razani spent the centuries after the split losing and reconquering territory. In 697 LC, they lost Etaredican clients and the Iron Foothills. The Zinduidians attacked the weakened empire in 708 LC, pressed into Bhaxnmrechtem, and forced yearly tribute before renewed wars in 718 and 725 LC.</p>
@@ -95,6 +105,37 @@
 <p>At the campaign start, the <em>Eastern Empire of the Zani</em> is led by the aging Razani wing of the Zani family from the <strong>Unconquered City</strong>. It is still reeling from near-destruction by <a href="jarenam.html">Jarenam the Formidable Dragon</a>, who led the Yarenamian slave revolt in 977 LC and devastated Razani territory before being defeated at Gesma in 989 LC.</p>
 <p>The empire faces a looming succession crisis. The emperor has no clear heir, and the Imperial Council is split between his adopted non-Zani son and a young Uzani war hero raised to Gonessemshom. With wealthy <a href="baetepian.html">Baetep</a> lost to the House of Sertem, non-Geallian subjects slipping away, and Helluvian faith eroding religious unity, the Razani must brace for civil war and invasion at once.</p>
 <p><em>See also: <a href="zani-empire.html">Zani Empire</a>, <a href="nazani-empire.html">Nazani Empire</a>, <a href="geallian.html">Geallian</a>, <a href="helluvianism.html">Helluvianism</a>, <a href="jarenam.html">Jarenam</a>, and <a href="baetepian.html">Baetepian</a>.</em></p>
+<!-- campaign-profile:start -->
+<h2 id="campaign-profile">Campaign Profile<a class="headerlink" href="#campaign-profile" title="Permanent link">¶</a></h2>
+<p><strong>Razani Empire</strong> begins in <strong>Durobaeraste</strong> as an <strong>Imperium</strong> state led by a <strong>Eagelian</strong> political core and professing <a href="zanisite.html">The First Emperor</a>. Its opening position is best understood through the people, ruler, land, and institutions recorded in the game files.</p>
+<h3 id="starting-ruler">Starting Ruler<a class="headerlink" href="#starting-ruler" title="Permanent link">¶</a></h3>
+<p><strong>Rhuzemes Razani</strong> is the fixed, authored ruler at campaign start, born in <strong>918 LC</strong>. The setup records <strong>Martial 2</strong>, <strong>Charisma 1</strong>, <strong>Finesse 5</strong>, <strong>Zeal 1</strong>; the authored traits are Blood of Zanis, Tactician, Depressed, In Mourning, Maniac, and Victorious. This is a canonical opening character, not a randomly generated officeholder.</p>
+<h3 id="peoples-and-cultural-world">Peoples and Cultural World<a class="headerlink" href="#peoples-and-cultural-world" title="Permanent link">¶</a></h3>
+<p><strong>Eagelian</strong> belongs to the <strong>Geallian culture group</strong>, alongside Eageli, Ytali, Enentan, Gunstris, Shwi, Shewesnep, Weageli, Ularian, Fideli, Yizerritha, and Shanuza. The culture definition uses the Gellaian ethnicity set for character appearance. Across the realm's starting provinces, population-weighted provincial culture is recorded as <strong>Eageli</strong> (48%), <strong>Ytali</strong> (18%), <strong>Enentan</strong> (15%), <strong>Shwi</strong> (14%), <strong>Gunstris</strong> (5%). The setup additionally grants explicit status to Ytali (Citizen), Gunstris (Citizen), and Enentan (Citizen). Provincial culture is a broad administrative label rather than a census of every household, but it provides firmer evidence than assuming the entire country matches its court.</p>
+<h3 id="religion-in-the-realm">Religion in the Realm<a class="headerlink" href="#religion-in-the-realm" title="Permanent link">¶</a></h3>
+<p>The state faith is <a href="zanisite.html">The First Emperor</a>. Starting provinces are recorded as <strong>Zanisite</strong> (78%), <strong>Helluvian</strong> (22%), <strong>Kka-Shatothui</strong> (0%). Game localization describes it this way: “The Imperial Pantheon of Zanis, the first Emperor of the Zani, persists in the Zani peoples who descend from him. Zanis continues to protect his people as a half-god, and the Zanisite Faith focuses upon honoring the memory and achievements of the greatest Zani Emperor with a series of rituals that ensures his divine presence remains within the land.”</p>
+<h3 id="land-settlements-and-livelihood">Land, Settlements, and Livelihood<a class="headerlink" href="#land-settlements-and-livelihood" title="Permanent link">¶</a></h3>
+<p>At the 1000 LC start it controls <strong>149 provinces</strong>, making it a great territorial power. From <strong>Durobaeraste</strong>, its government must administer distant communities as well as defend a long frontier. Province count measures the opening political footprint, not the number or worth of its people. The starting provinces contain <strong>15 cities or metropolises</strong>. Their population-weighted terrain is plains (26%), farmland (23%), hills (21%), and mountain (16%); their leading trade goods are wood (8%), stone (7%), cloth (6%), glass (6%), livestock (6%), and grain (5%). These records give the country's culture a material setting without inventing unsupported customs.</p>
+<h3 id="government-and-army">Government and Army<a class="headerlink" href="#government-and-army" title="Permanent link">¶</a></h3>
+<p>Its <strong>Imperium</strong> locates formal power in a crown and dynasty. The title is therefore more than flavor: succession and the standing of the ruling house are central to the realm's continuity.</p>
+<p>The levy is built chiefly around <strong>light infantry (55%)</strong>, supported by heavy infantry (30%), light cavalry (15%). This is a statement about the forces available at the campaign opening, not a claim that every inhabitant shares a single martial way of life.</p>
+<p>The army profile should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the province records show the communities and resources supporting that force.</p>
+<p><em>See also: <a href="countries.html">Countries</a>, <a href="cultures.html">Cultures</a>, <a href="races.html">Races</a>, <a href="religions.html">Religions</a>, and <a href="timeline.html">Timeline</a>.</em></p>
+<!-- campaign-profile:end -->
+
+<!-- editorial-country:start -->
+<h2 id="realm-at-a-glance">Realm at a Glance<a class="headerlink" href="#realm-at-a-glance" title="Permanent link">¶</a></h2>
+<p><strong>Razani Empire</strong> enters the 1000 LC world from <strong>Durobaeraste</strong>, with an <strong>Eagelian</strong> political core and <strong>The First Emperor</strong> as its recorded faith. Those labels connect the state to <a href="geallian.html">Geallian</a> history and to <a href="zanisite.html">Zanic tradition</a>; they describe the court and starting state, not a claim that every subject has the same ancestry, language, or belief.</p>
+<h3 id="rule-and-scale">Rule and Scale<a class="headerlink" href="#rule-and-scale" title="Permanent link">¶</a></h3>
+<p>Its <strong>Imperium</strong> locates formal power in a crown and dynasty. The title is therefore more than flavor: succession and the standing of the ruling house are central to the realm's continuity.</p>
+<p>At the 1000 LC start it controls <strong>149 provinces</strong>, making it a great territorial power. From <strong>Durobaeraste</strong>, its government must administer distant communities as well as defend a long frontier. Province count measures the opening political footprint, not the number or worth of its people.</p>
+<h3 id="people-and-belief">People and Belief<a class="headerlink" href="#people-and-belief" title="Permanent link">¶</a></h3>
+<p>Primary culture and state faith show which traditions possess official standing at the campaign opening. They also provide the safest canon-grounded starting point for understanding daily identity: <strong>Eagelian</strong> institutions shape the realm's public face, while <strong>The First Emperor</strong> supplies its formal religious vocabulary. Border communities, minorities, and local practice may be more varied than those state labels can show; see <a href="cultures.html">Cultures</a> and <a href="races.html">Races</a> for the distinction between culture and ancestry.</p>
+<h3 id="ways-of-war">Ways of War<a class="headerlink" href="#ways-of-war" title="Permanent link">¶</a></h3>
+<p>The levy is built chiefly around <strong>light infantry (55%)</strong>, supported by heavy infantry (30%), light cavalry (15%). This is a statement about the forces available at the campaign opening, not a claim that every inhabitant shares a single martial way of life.</p>
+<p>Together, the capital, territorial footprint, political form, and levy make Razani Empire more than a colored patch on the atlas: they define the problems its rulers face and the resources with which its people meet them.</p>
+<p><em>See also: <a href="countries.html">Countries</a>, <a href="timeline.html">Timeline</a>, <a href="geallian.html">Geallian</a>, and <a href="zanisite.html">Zanic tradition</a>.</em></p>
+<!-- editorial-country:end -->
     </div>
   </div>
   <section class="related"><div class="rule" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none">
@@ -102,8 +143,8 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="ara-sertem.html"><span class="chip-c">Characters</span>Ara Sertem</a><a class="chip" href="continents.html"><span class="chip-c">Continents</span>Continents</a><a class="chip" href="countries.html"><span class="chip-c">Countries</span>Countries</a><a class="chip" href="cyrogelos.html"><span class="chip-c">Characters</span>Cyrogelos the Loyal</a><a class="chip" href="esquelian.html"><span class="chip-c">Cultures</span>Esquelians</a><a class="chip" href="geallian.html"><span class="chip-c">Cultures</span>Geallians</a><a class="chip" href="gevanni.html"><span class="chip-c">Countries</span>Gevanni</a><a class="chip" href="helluvianism.html"><span class="chip-c">Religions</span>Helluvianism</a><a class="chip" href="imperial-zanic.html"><span class="chip-c">Cultures</span>Imperial Zanic</a><a class="chip" href="jarenam-invasion.html"><span class="chip-c">History</span>Invasions of Jarenam the Formidable</a><a class="chip" href="jarenam-empire.html"><span class="chip-c">Countries</span>Jarenam Empire</a><a class="chip" href="jarenam.html"><span class="chip-c">Characters</span>Jarenam the Formidable</a></div></section>
-  <nav class="pagenav"><a class="pn prev" href="ptahemkhia.html"><span>Previous</span><strong>Ptahemkhia</strong></a><a class="pn next" href="red-command.html"><span>Next</span><strong>Red Command</strong></a></nav>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="baetepian.html"><span class="chip-c">Religions</span>Baetepian</a><a class="chip" href="countries.html"><span class="chip-c">Countries</span>Countries</a><a class="chip" href="cultures.html"><span class="chip-c">Cultures</span>Cultures</a><a class="chip" href="geallian.html"><span class="chip-c">Cultures</span>Geallians</a><a class="chip" href="helluvianism.html"><span class="chip-c">Religions</span>Helluvianism</a><a class="chip" href="jarenam.html"><span class="chip-c">Characters</span>Jarenam the Formidable</a><a class="chip" href="nazani-empire.html"><span class="chip-c">Countries</span>Nazani Empire</a><a class="chip" href="races.html"><span class="chip-c">Races</span>Races</a><a class="chip" href="religions.html"><span class="chip-c">Religions</span>Religions</a><a class="chip" href="theolosius.html"><span class="chip-c">Characters</span>Theolosius the Mad</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a><a class="chip" href="zani-empire.html"><span class="chip-c">Countries</span>Zani Empire</a></div></section>
+  <nav class="pagenav"><a class="pn prev" href="ptahemkhia.html"><span>Previous</span><strong>Ptahemkhia</strong></a><a class="pn next" href="rilsidhiar.html"><span>Next</span><strong>Rilsidhiar</strong></a></nav>
 </article>
 
 
@@ -112,7 +153,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

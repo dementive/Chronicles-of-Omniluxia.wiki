@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Characters &mdash; Chronicles of Omniluxia</title>
+<title>Characters — Chronicles of Omniluxia</title>
 <meta name="description" content="Gods, demi-gods, emperors, generals, prophets, and rebels who shaped the age.">
 <meta property="og:title" content="Characters — Chronicles of Omniluxia">
 <meta property="og:description" content="Gods, demi-gods, emperors, generals, prophets, and rebels who shaped the age.">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
-<meta property="og:type" content="article">
+<meta property="og:type" content="website">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Characters — Chronicles of Omniluxia">
+<meta name="twitter:description" content="Gods, demi-gods, emperors, generals, prophets, and rebels who shaped the age.">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html" class="on">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -51,7 +59,7 @@
       <span class="eyebrow static">Compendium</span>
       <h1>Characters</h1>
       <p class="lede">Gods, demi-gods, emperors, generals, prophets, and rebels who shaped the age.</p>
-      <p class="meta"><span>27 entries</span></p>
+      <p class="meta"><span>33 entries</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
@@ -97,6 +105,14 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
+      <a class="card" href="bachin.html" style="--tex:url('img/tex-13.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Bachin, Lord of Dui-Pattar</h3>
+          <p>Bachin, Lord of Dui-Pattar was a philosopher-prince and one of the two founding prophets of Zainudianism. Born in 662 LC, he rejected princely luxury in 697 LC and climbed into the mountains&hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
       <a class="card" href="cyrogelos.html" style="--tex:url('img/tex-02.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
@@ -117,7 +133,7 @@
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Edis the Grim</h3>
-          <p>Edis the Grim was the adventurer and founder of the premier city of the Skyreach Steppes, Bad-Furqorin. Forced to abandon his homeland due to the political machinations of his enemies, Edis &hellip;</p>
+          <p>Edis the Grim was a Copper Dwarf adventurer and the founder of Bad-Furqorin, the premier city of the Skyreach Steppes. Forced from his homeland by the political maneuvers of his enemies, he &hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -161,6 +177,14 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
+      <a class="card" href="jaoz.html" style="--tex:url('img/tex-02.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Jaoz the Bold</h3>
+          <p>Jaoz the Bold was a noble of Dui-Ttaushu, a warrior and tactician, and one of the two founding prophets of Zainudianism. He became Bachin&#x27;s first convert in 698 LC and helped turn Bachin&#x27;s r&hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
       <a class="card" href="jarenam.html" style="--tex:url('img/tex-02.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
@@ -177,11 +201,27 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
+      <a class="card" href="melodias.html" style="--tex:url('img/tex-13.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Melodias</h3>
+          <p>Melodias, also called Melodius or Ydes in different traditions, is one of the Four Great Gods and the most consistently destructive force in Omniluxian mythology. Her influence runs from the&hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
       <a class="card" href="mother-earth.html" style="--tex:url('img/tex-13.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Mother Earth</h3>
           <p>Mother Earth is one of the great Primordial powers of Omniluxia. Alongside the Stone Father, she shaped the early world and became the creator or protector of several mortal races, most impo&hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="naathran.html" style="--tex:url('img/tex-13.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Naathran</h3>
+          <p>Naathran, also written Na&#x27;athran, is one of the Four Great Gods and the divine power associated with the eastern regions of Omniluxia. He developed around 70,000 BLC, when the last Kosmonic &hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -233,14 +273,6 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="sumun.html" style="--tex:url('img/tex-10.jpg')">
-        <div class="card-tex" aria-hidden="true"></div>
-        <div class="card-in">
-          <h3>Sumun</h3>
-          <p>This page title is retained for older links. The full article is Sumun the Great.</p>
-          <span class="card-more">Read &rarr;</span>
-        </div>
-      </a>
       <a class="card" href="sumun-the-great.html" style="--tex:url('img/tex-09.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
@@ -249,11 +281,35 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
+      <a class="card" href="theolosius.html" style="--tex:url('img/tex-09.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Theolosius the Mad</h3>
+          <p>Theolosius the Mad was the last archmage of the Northern Empire during the final phase of the Great Northern War. His attempt to save Petramonis by opening Melodias&#x27;s sealed Well caused the &hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
       <a class="card" href="uttarasmake.html" style="--tex:url('img/tex-13.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Uttarasmake the Great</h3>
           <p>Uttarasmake the Great was the Qhan who united the Sovenerians and founded the Soventeir Empire. He ascended in 868 LC, ruled in the image of the old Zani emperors, and accelerated the Zanici&hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="wielkopan.html" style="--tex:url('img/tex-09.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Wielkopan</h3>
+          <p>Wielkopan is one of the Four Great Gods, associated with the south, knowledge, creation, and the fate of the gnomes. He emerged through his Primordial Well around 59,000 BLC.</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="wishtheon.html" style="--tex:url('img/tex-02.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Wishtheon</h3>
+          <p>Wishtheon is one of the Four Great Gods and one of the most widespread primordial figures in Omniluxian religion. He is associated with the west, creation, ambition, agriculture, and the tro&hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -283,7 +339,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

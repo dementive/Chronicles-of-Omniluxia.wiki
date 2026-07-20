@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Esquelians &mdash; Chronicles of Omniluxia</title>
+<title>Esquelians — Chronicles of Omniluxia</title>
 <meta name="description" content="The Esquelians are distant relatives of the Celticans, Rohenoans, Vetalians, and Borderlanders. Their political culture preserves older tribal assemblies, but centuries of Zanic in">
 <meta property="og:title" content="Esquelians — Chronicles of Omniluxia">
 <meta property="og:description" content="The Esquelians are distant relatives of the Celticans, Rohenoans, Vetalians, and Borderlanders. Their political culture preserves older tribal assemblies, but centuries of Zanic in">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Esquelians — Chronicles of Omniluxia">
+<meta name="twitter:description" content="The Esquelians are distant relatives of the Celticans, Rohenoans, Vetalians, and Borderlanders. Their political culture preserves older tribal assemblies, but centuries of Zanic in">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html" class="on">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -50,7 +58,7 @@
     <div class="hero-in">
       <a class="eyebrow" href="c-cultures.html">Cultures</a>
       <h1>Esquelians</h1>
-      
+
       <p class="meta"><span>262 words</span><i>&middot;</i><span>1 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
@@ -59,13 +67,14 @@
   <div class="wrap has-toc" id="main">
     <nav class="toc"><h4>On this page</h4><ol><li><a href="#political-tradition">Political Tradition</a></li><li><a href="#zanic-influence">Zanic Influence</a></li><li><a href="#later-history">Later History</a></li></ol></nav>
     <div class="prose">
+
       <p>The <strong>Esquelians</strong> are distant relatives of the Celticans, Rohenoans, Vetalians, and Borderlanders. Their political culture preserves older tribal assemblies, but centuries of Zanic influence pushed many communities toward hereditary rule and more autocratic chiefs.</p>
 <h2 id="political-tradition">Political Tradition<a class="headerlink" href="#political-tradition" title="Permanent link">¶</a></h2>
 <p>Esquelian communities traditionally elected chieftains as military leaders rather than civic rulers. Authority depended on public persuasion, personal reputation, and the ability to defend oneself before the tribe.</p>
 <p>The central ritual of that older system was the <strong>Rezishus</strong>, which tested whether a leader could defend himself orally as well as militarily. It rewarded quick thinking, rhetoric, and public accountability.</p>
 <h2 id="zanic-influence">Zanic Influence<a class="headerlink" href="#zanic-influence" title="Permanent link">¶</a></h2>
 <p>Under Zanic influence, Esquelian chiefs began seeking broader authority and turning their offices into hereditary positions. The Rezishus survived, but its meaning changed. Instead of a real test of leadership, it became a managed performance where supporters raised simple criticisms that the chief could defeat with elaborate language.</p>
-<p>Despite this decline, mock Rezishus training remained popular. Geallians even adopted parts of the practice, despite opposition from traditional Geallian orators.</p>
+<p>Despite this decline, mock Rezishus training remained popular. <a href="geallian.html">Geallians</a> even adopted parts of the practice, despite opposition from traditional Geallian orators.</p>
 <h2 id="later-history">Later History<a class="headerlink" href="#later-history" title="Permanent link">¶</a></h2>
 <p>The Esquelians were deeply affected by <a href="jarenam.html">Jarenam</a>'s revolt. In 977 LC, Jarenam's armies pushed back both the <a href="razani-empire.html">Razani</a> and loyal Esquelians, and Esquelians were driven from their coastal homeland into Etaredican lands. In 924 LC, before Jarenam's rise, Esquelians had also joined revolts against Zaraken rule with Razani support.</p>
 <p>Their history therefore sits between tribal autonomy, Zanic political imitation, and the violence of later imperial collapse.</p>
@@ -77,7 +86,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="cultures.html"><span class="chip-c">Cultures</span>Cultures</a><a class="chip" href="jarenam.html"><span class="chip-c">Characters</span>Jarenam the Formidable</a><a class="chip" href="viktreic.html"><span class="chip-c">Religions</span>Viktreic (The Victory Pantheon)</a><a class="chip" href="geallian.html"><span class="chip-c">Cultures</span>Geallians</a><a class="chip" href="jarenam-invasion.html"><span class="chip-c">History</span>Invasions of Jarenam the Formidable</a><a class="chip" href="razani-empire.html"><span class="chip-c">Countries</span>Razani Empire</a><a class="chip" href="rohenoa-and-rohevia.html"><span class="chip-c">Countries</span>The Kingdoms of Rohenoa and Rohevia</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="geallian.html"><span class="chip-c">Cultures</span>Geallians</a><a class="chip" href="jarenam.html"><span class="chip-c">Characters</span>Jarenam the Formidable</a><a class="chip" href="jarenam-invasion.html"><span class="chip-c">History</span>Invasions of Jarenam the Formidable</a><a class="chip" href="razani-empire.html"><span class="chip-c">Countries</span>Razani Empire</a><a class="chip" href="rohenoa-and-rohevia.html"><span class="chip-c">Countries</span>The Kingdoms of Rohenoa and Rohevia</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a><a class="chip" href="viktreic.html"><span class="chip-c">Religions</span>Viktreic (The Victory Pantheon)</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="cultures.html"><span>Previous</span><strong>Cultures</strong></a><a class="pn next" href="geallian.html"><span>Next</span><strong>Geallians</strong></a></nav>
 </article>
 
@@ -87,7 +96,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

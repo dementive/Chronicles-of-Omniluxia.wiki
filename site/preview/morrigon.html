@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Morrigon &mdash; Chronicles of Omniluxia</title>
+<title>Morrigon — Chronicles of Omniluxia</title>
 <meta name="description" content="Morrigon is the western continent of the modern world, separated from Luxterra when the Great Collapse split ancient Omniluxia. It is a land shaped by dwarven kingdoms, dragon and ">
 <meta property="og:title" content="Morrigon — Chronicles of Omniluxia">
 <meta property="og:description" content="Morrigon is the western continent of the modern world, separated from Luxterra when the Great Collapse split ancient Omniluxia. It is a land shaped by dwarven kingdoms, dragon and ">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Morrigon — Chronicles of Omniluxia">
+<meta name="twitter:description" content="Morrigon is the western continent of the modern world, separated from Luxterra when the Great Collapse split ancient Omniluxia. It is a land shaped by dwarven kingdoms, dragon and ">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html" class="on">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -50,7 +58,7 @@
     <div class="hero-in">
       <a class="eyebrow" href="c-continents.html">Continents</a>
       <h1>Morrigon</h1>
-      
+
       <p class="meta"><span>415 words</span><i>&middot;</i><span>2 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
@@ -59,6 +67,7 @@
   <div class="wrap has-toc" id="main">
     <nav class="toc"><h4>On this page</h4><ol><li><a href="#early-history">Early History</a></li><li><a href="#zanic-and-post-zanic-morrigon">Zanic and Post-Zanic Morrigon</a></li><li><a href="#later-powers">Later Powers</a></li><li><a href="#regions-and-nations">Regions and Nations</a></li></ol></nav>
     <div class="prose">
+
       <!-- continent-atlas:start -->
 <figure class="country-map continent-map">
   <img src="assets/maps/continents/morrigon.png" alt="Map silhouette of Morrigon">
@@ -67,14 +76,14 @@
 <!-- continent-atlas:end -->
 <p><strong>Morrigon</strong> is the western continent of the modern world, separated from <a href="luxterra.html">Luxterra</a> when the <a href="great-collapse.html">Great Collapse</a> split ancient Omniluxia. It is a land shaped by dwarven kingdoms, dragon and Dragkhan migrations, Zani imperial rule, Nazani succession, and the rise of the <a href="soventeir-empire.html">Soventeir Empire</a>.</p>
 <h3 id="early-history">Early History<a class="headerlink" href="#early-history" title="Permanent link">¶</a></h3>
-<p>Before the Great Collapse, Morrigon was part of the single continent of Omniluxia. Its deep past includes serpentine settlements, Silver Dwarven Srrorum, the Sky Kingdom or Ulraa of the Blaze Dragons, Copper Dwarven migrations, and the violence of the Great Primordial War.</p>
-<p>Old Dragkhan and elven invasions shaped the early continent. Around 18,000 BLC, Udanalankar, Last of the Dragons, used his blood to create the modern Dragkhans and led them away from the Dragon Mountains toward the Zainddian Steppes. The same era saw final serpentine settlements driven from the continents by Old Dragkhan hordes, while orcs skirmished with Dragkhans across northern Morrigon.</p>
+<p>Before the Great Collapse, Morrigon was part of the single continent of Omniluxia. Its deep past includes serpentine settlements, Silver Dwarven <a href="kingdom-of-srrorum.html">Srrorum</a>, the Sky Kingdom or Ulraa of the Blaze <a href="dragon.html">Dragons</a>, Copper Dwarven migrations, and the violence of the Great Primordial War.</p>
+<p>Old Dragkhan and elven invasions shaped the early continent. Around 18,000 BLC, Udanalankar, Last of the <a href="dragon.html">Dragons</a>, used his blood to create the modern <a href="dragkhan.html">Dragkhans</a> and led them away from the Dragon Mountains toward the Zainddian Steppes. The same era saw final serpentine settlements driven from the continents by Old Dragkhan hordes, while orcs skirmished with <a href="dragkhan.html">Dragkhans</a> across northern Morrigon.</p>
 <h3 id="zanic-and-post-zanic-morrigon">Zanic and Post-Zanic Morrigon<a class="headerlink" href="#zanic-and-post-zanic-morrigon" title="Permanent link">¶</a></h3>
 <p>Morrigon later became a major frontier of the <a href="zani-empire.html">Zani Empire</a>. Zani power fought Dragkhanic peoples, settled colonies, and ruled through provinces and client systems. After the Incident in 670 LC split Omniluxia, the western imperial core could no longer rely on eastern aid.</p>
 <p>In 671 LC, O-Bunn of the Nazani branch declared himself Emperor of the Zani in Bharamuntacho Zani, beginning the Razani-Nazani split. By 690 LC, the empire had formally divided into the <a href="razani-empire.html">Razani</a> and <a href="nazani-empire.html">Nazani</a> successor states.</p>
 <h3 id="later-powers">Later Powers<a class="headerlink" href="#later-powers" title="Permanent link">¶</a></h3>
-<p>Post-Collapse Morrigon became a fractured field of successor states, border peoples, and rising powers. The Nazani lost and regained territories around the Marshlands and Borderlands; orcish refugees founded colonies on the mainland; and Sovenerian Dragkhan tribes expanded until the Soventeir Empire became one of Morrigon's great powers.</p>
-<p>By the later timeline, southern Morrigon was heavily shaped by Sovenerian rule, Helluvian expansion, orcish trade ports, and conflicts with Borderlanders, Marshlanders, Zarakens, and Zani successor states.</p>
+<p>Post-Collapse Morrigon became a fractured field of successor states, border peoples, and rising powers. The Nazani lost and regained territories around the Marshlands and Borderlands; orcish refugees founded colonies on the mainland; and Sovenerian Dragkhan tribes expanded until the <a href="soventeir-empire.html">Soventeir Empire</a> became one of Morrigon's great powers.</p>
+<p>By the later timeline, southern Morrigon was heavily shaped by Sovenerian rule, Helluvian expansion, orcish trade ports, and conflicts with Borderlanders, Marshlanders, <a href="zarakens.html">Zarakens</a>, and Zani successor states.</p>
 <h3 id="regions-and-nations">Regions and Nations<a class="headerlink" href="#regions-and-nations" title="Permanent link">¶</a></h3>
 <p>Important Morrigon-linked pages include <a href="nazani-empire.html">Nazani Empire</a>, <a href="soventeir-empire.html">Soventeir Empire</a>, <a href="borderlands.html">Borderlands</a>, <a href="werhenlanders.html">Werhenlanders</a>, <a href="dragkhan.html">Dragkhan</a>, <a href="orc.html">Orc</a>, <a href="rohenoa-and-rohevia.html">Rohenoa and Rohevia</a>, and <a href="zani-empire.html">Zani Empire</a>.</p>
 <p><em>See also: <a href="luxterra.html">Luxterra</a>, <a href="great-collapse.html">Great Collapse</a>, <a href="timeline.html">Timeline</a>, <a href="regions.html">Regions</a>, and <a href="countries.html">Countries</a>.</em></p>
@@ -85,7 +94,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="aralans.html"><span class="chip-c">Races</span>Aralans</a><a class="chip" href="austropetolia.html"><span class="chip-c">Continents</span>Austropetolia</a><a class="chip" href="continents.html"><span class="chip-c">Continents</span>Continents</a><a class="chip" href="dragkhan.html"><span class="chip-c">Races</span>Dragkhans</a><a class="chip" href="geallian.html"><span class="chip-c">Cultures</span>Geallians</a><a class="chip" href="green-valley.html"><span class="chip-c">Races</span>Green Valley</a><a class="chip" href="hobgoblin.html"><span class="chip-c">Races</span>Hobgoblins</a><a class="chip" href="kingdom-of-edis.html"><span class="chip-c">Countries</span>Kingdom of Edis (Qoes)</a><a class="chip" href="luxterra.html"><span class="chip-c">Continents</span>Luxterra</a><a class="chip" href="luxterran-calendar.html"><span class="chip-c">History</span>Luxterran Calendar</a><a class="chip" href="orc.html"><span class="chip-c">Races</span>Orcs</a><a class="chip" href="recent-events.html"><span class="chip-c">History</span>Recent Events</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="borderlands.html"><span class="chip-c">Regions</span>The Borderlands</a><a class="chip" href="countries.html"><span class="chip-c">Countries</span>Countries</a><a class="chip" href="dragkhan.html"><span class="chip-c">Races</span>Dragkhans</a><a class="chip" href="great-collapse.html"><span class="chip-c">History</span>The Great Collapse</a><a class="chip" href="luxterra.html"><span class="chip-c">Continents</span>Luxterra</a><a class="chip" href="nazani-empire.html"><span class="chip-c">Countries</span>Nazani Empire</a><a class="chip" href="orc.html"><span class="chip-c">Races</span>Orcs</a><a class="chip" href="razani-empire.html"><span class="chip-c">Countries</span>Razani Empire</a><a class="chip" href="regions.html"><span class="chip-c">Regions</span>Regions</a><a class="chip" href="rohenoa-and-rohevia.html"><span class="chip-c">Countries</span>The Kingdoms of Rohenoa and Rohevia</a><a class="chip" href="soventeir-empire.html"><span class="chip-c">Countries</span>Soventeir Empire</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="luxterra.html"><span>Previous</span><strong>Luxterra</strong></a><a class="pn next" href="polaria.html"><span>Next</span><strong>Polaria</strong></a></nav>
 </article>
 
@@ -95,7 +104,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

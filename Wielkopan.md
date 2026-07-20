@@ -1,5 +1,7 @@
 # Wielkopan
 
+<!-- primary-category: characters -->
+
 **Wielkopan** is one of the [Four Great Gods](Four-Great-Gods), associated with the south, knowledge, creation, and the fate of the gnomes. He emerged through his [Primordial Well](Divine-Wells) around 59,000 BLC.
 
 ## Southern Great God

@@ -1,6 +1,8 @@
 # Kino (The Faith of Kon)
 
-**Kino** is the philosophical faith of the [Kinones](Kinones) of the [Peaceful Valley](Green-Valley), centered on the all-powerful god **Kon** and the ethical concept of a person's *Kino*: their way, spirit, and moral conduct.
+<!-- primary-category: religions -->
+
+**Kino** is the philosophical faith of the [Kinones](Kinones) of the [Peaceful Valley](Peaceful-Valley), centered on the all-powerful god **Kon** and the ethical concept of a person's *Kino*: their way, spirit, and moral conduct.
 
 ## Kon
 
@@ -29,4 +31,4 @@ Kino helped the Kinones imagine themselves as a people even when they were divid
 
 The faith also explains why Kinones politics can seem contradictory to outsiders. A merchant city, a warrior state, and a mountain clan may all claim to be faithful to Kon while disagreeing sharply over what righteous conduct requires.
 
-*See also: [Kinones](Kinones), [Wielkopan](Wielkopan), [Green Valley](Green-Valley), and [Timeline](Timeline).*
+*See also: [Kinones](Kinones), [Wielkopan](Wielkopan), [Peaceful Valley](Peaceful-Valley), and [Timeline](Timeline).*

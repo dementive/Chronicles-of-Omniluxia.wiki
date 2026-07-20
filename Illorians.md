@@ -1,41 +1,45 @@
 # Illorians
 
-Call themselves the Aentora-Torr, or Children/Descendants of Aentora
-Called the Illorians by the Zani after the old Illorian Empire that dominated Intermarenica before it's fall and the beginning of the First Illorian Age of Cities.
+The **Illorians** call themselves the **Aentora-Torr**, the Children or Descendants of [Aentora](Aentora). Their more familiar name comes from the [Zani](Zani-Empire), who associated them with the old Illorian Empire that dominated Intermarenica before its fall and the beginning of the First Illorian Age of Cities.
 
-They're split into three main groups: the Western Aollans of Ar-Marrenica, the Central Ytollans of Yr-Marrenica, and the Eastern Ullydians of Ur-Marrenica.
+They are divided into three broad peoples: the western **Aollans** of Ar-Marrenica, the central **Ytollans** of Yr-Marrenica, and the eastern **Ullydians** of Ur-Marrenica. These are related societies, not interchangeable labels; each carries a distinct political memory and relationship to religion and war.
 
-The Aollans represent what most think of when someone mentions the Illorians, independent urban settlements with distinct identities that focused on sciences, philosophy, and war. They're the most traditional and many faithful Helluvians still maintain aspects of the old faith.
+### Aollans
 
-The Ytollans are defined by the Helluvian religion, which was founded in their lands. They are a wartorn people who are divided between several urban centers and manors, typically fighting the Western Aollans and Geallians, southern Dwarves and Halflings, and invading Eastern Ullydians and Werhenlanders. For that reason, the peaceful pan-Illorian Helluvian religion has been seen as bringing peace to a divided land as well as being defiantly anti-Zanic, who imposed their similar pantheon on the Illorians.
+The Aollans most closely match the image outsiders usually mean by “Illorian”: independent urban settlements with strong local identities and traditions of science, philosophy, and war. They are the most culturally traditional of the three groups. Even faithful [Helluvians](Helluvianism) may retain elements of the old religion.
 
-The Ullydians have been mainly wiped out by the incoming Werhenlanders. They are the most warlike out of all the Illorians, descendants of Pthellanne the Invincible. While most of them are Helluvians, there are still those that carry around small necklaces with Pthellanne's shield to protect them in battle, and there are still small communities that worship the old ways.
+### Ytollans
+
+The Ytollans are inseparable from Helluvianism, which arose in their lands. Their country is divided among urban centers and manors and has been repeatedly contested by western Aollans, [Geallians](Geallian), southern [Dwarves](Races) and [Halflings](Halfling), eastern Ullydians, and [Werhenlanders](Werhenlanders). In that setting, a peaceful pan-Illorian religion offered more than private consolation: it promised unity to a divided people while rejecting the Zanic pantheon imposed upon them.
+
+### Ullydians
+
+Incoming Werhenlanders destroyed or displaced most Ullydian communities. Remembered as the most warlike Illorians, the survivors claim descent from **Pthellanne the Invincible**. Most are Helluvian, yet some carry small necklaces bearing Pthellanne's shield for protection in battle, and isolated communities continue to worship in the old ways.
 
 
-### Native Faith
+## Native Faith
 The Illorians worshipped multiple deities corresponding to either ancient heroes or forces of nature, with the most important being Aentora, Murthos, and Kulnnona the Everything-King and his two sons Kyrranno and Pthellanne.
 
-Aentora and Murthos are twin goddesses representing the sky and the earth, creation and destruction, and life and death. They're tied into the ancient Illorian concept of duality. 
+Aentora and Murthos are divine twins representing sky and earth, creation and destruction, and life and death. Together they express the ancient Illorian principle of duality.
 
-Long Ago Aentora created all things, and brought forth humanity. However, to counterract her sister, Murthos birthed her own children who spread disease, death, the Muerthans. Large scaled beasts with incredible strength, the Muerthans spread across the land promised to the Aentora-Torr, Marrenica.
+In the sacred account, Aentora created all things and brought forth [Humanity](Human). Murthos answered by bearing the **Muerthans**, immense scaled beings who carried disease and death across Marrenica, the land promised to the Aentora-Torr.
 
-However, one tribe, the Illorians, under their King Kulnnona, used his cunning and guile to exploit the beasts' weakness, their low intelligence. He pitted the three Great Hordes against each other, and utilized more advanced military tactics to win staggering victories until he drove them to the edges of Marrenica.
+King **Kulnnona** exploited the creatures' lack of intelligence, turning the three Great Hordes against one another and using superior tactics to drive the survivors to Marrenica's margins.
 
-Declaring himself the Everything-King, ruler of the known world, he divided his lands between himself and his two sons, eventually forming the three main groups of Illorians, the Western Aollans of Ar-Marrenica, the Central Ytollans of Yr-Marrenica, and the Eastern Ullydans of Ur-Marrenica.
+Kulnnona then declared himself the **Everything-King**, ruler of the known world, and divided the land between himself and his sons. Illorian tradition traces the Aollans, Ytollans, and Ullydians to that division, joining sacred genealogy to the cultural map of Marrenica.
 
-### History
+## History
 
-Illorians arrive in Intermarenica
+The Illorian historical sequence moves through repeated cycles of unity, conquest, and urban independence:
 
-Illorian Empire under King Kulnnona drives out the Old Dragkhans
+1. Illorians arrive in Intermarenica.
+2. King Kulnnona's Illorian Empire drives out the [Old Dragkhans](Old-Dragkhan).
+3. The empire collapses, beginning the **First Illorian Age of Cities**.
+4. The Shuthonians form the Arcanian League.
+5. The Zani Empire invades during the First Intermarenican Wars.
+6. [Helluvianism](Helluvianism) is founded.
+7. The Great Intermarenican Revolt begins the **Second Illorian Age of Cities**.
 
-Illorian Empire collapses, beginning the First Illorian Age of Cities
+This history explains the apparent contradiction at the heart of Illorian identity: an inherited memory of the Everything-King exists alongside fierce loyalty to individual cities. Helluvianism could speak to both traditions by offering a faith shared across Marrenica without simply restoring Zanic imperial rule.
 
-Arcanian League forms under the Shuthonians
-
-Zani Empire invades, First Intermarenican Wars
-
-[Helluvianism](Helluvianism) founded
-
-Great Intermarenican Revolt, beginning the Second Illorian Age of Cities
-
+*See also: [Aentora](Aentora), [Helluvianism](Helluvianism), [Marenica Sea](Marenica-Sea), [Geallians](Geallian), [Werhenlanders](Werhenlanders), and [Cultures](Cultures).*

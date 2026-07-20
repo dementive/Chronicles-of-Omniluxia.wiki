@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Character Interactions &mdash; Chronicles of Omniluxia</title>
+<title>Character Interactions — Chronicles of Omniluxia</title>
 <meta name="description" content="This page lists current Omniluxia-specific character interactions verified against the local mod files. It intentionally excludes inherited vanilla or Invictus interactions unless ">
 <meta property="og:title" content="Character Interactions — Chronicles of Omniluxia">
 <meta property="og:description" content="This page lists current Omniluxia-specific character interactions verified against the local mod files. It intentionally excludes inherited vanilla or Invictus interactions unless ">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Character Interactions — Chronicles of Omniluxia">
+<meta name="twitter:description" content="This page lists current Omniluxia-specific character interactions verified against the local mod files. It intentionally excludes inherited vanilla or Invictus interactions unless ">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -50,7 +58,7 @@
     <div class="hero-in">
       <a class="eyebrow" href="c-lore.html">Lore</a>
       <h1>Character Interactions</h1>
-      
+
       <p class="meta"><span>1,347 words</span><i>&middot;</i><span>6 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
@@ -59,6 +67,7 @@
   <div class="wrap has-toc" id="main">
     <nav class="toc"><h4>On this page</h4><ol><li><a href="#scheme-mana">Scheme: Mana</a></li><li><a href="#seduce">Seduce</a></li><li><a href="#imperial-blinding">Imperial Blinding</a></li><li><a href="#go-raiding">Go Raiding</a></li><li><a href="#go-on-a-hushunga">Go On A Hushunga</a></li><li><a href="#consume-mana">Consume Man'a</a></li><li><a href="#educate-child">Educate Child</a></li><li><a href="#cast-offensive-spells">Cast Offensive Spells</a></li><li><a href="#cast-plant-growth">Cast Plant Growth</a></li><li><a href="#summon-dryads">Summon Dryads</a></li><li><a href="#access-notes">Access Notes</a></li></ol></nav>
     <div class="prose">
+
       <p>This page lists current Omniluxia-specific character interactions verified against the local mod files. It intentionally excludes inherited vanilla or Invictus interactions unless Omniluxia has a distinct current implementation for them.</p>
 <p>Open a character and press the character interactions button. If an option is missing, the target usually fails an access rule: the wrong country, status, age, trait, prisoner state, loyalty, cooldown, government, religion, culture, magic training, mana amount, or war/peace condition. City services are covered in <a href="city-instructions.html">City Instructions</a>, while broader spellcasting and study are covered in <a href="magic-instructions.html">Magic Instructions</a>.</p>
 <h2 id="scheme-mana">Scheme: Mana<a class="headerlink" href="#scheme-mana" title="Permanent link">¶</a></h2>
@@ -71,11 +80,11 @@
 <p>The event chain lets the ruler choose approaches such as gifts, flattery, bold advances, caution, daring escalation, or bribing a servant. These choices trade ruler wealth, popularity, corruption, exposure risk, and acceptance chance. Success can create an ongoing affair and loyalty effects, while rejection blocks repeat pursuit for a time. Exposure can damage popularity, add corruption, and trigger spouse consequences.</p>
 <h2 id="imperial-blinding">Imperial Blinding<a class="headerlink" href="#imperial-blinding" title="Permanent link">¶</a></h2>
 <p><strong>Imperial Blinding</strong> is a <a href="nazani-empire.html">Nazani Empire</a> punishment interaction for the western Zani realm. It targets characters employed by that country and is available against qualifying adult prisoners.</p>
-<p>The target must be valid, imprisoned, not already blind, and not protected by the disloyal-successor safeguard. Using it gives the country tyranny. The target gains the Blind and Wounded traits plus the permanent Imperial Blinding modifier, making them unable to lead armies or hold office in the Nazani Empire.</p>
+<p>The target must be valid, imprisoned, not already blind, and not protected by the disloyal-successor safeguard. Using it gives the country tyranny. The target gains the Blind and Wounded traits plus the permanent Imperial Blinding modifier, making them unable to lead armies or hold office in the <a href="nazani-empire.html">Nazani Empire</a>.</p>
 <p>Use it as a harsh political neutralization tool within the fractured <a href="zani-empire.html">Zani Empire</a>, especially when execution would not fit the situation.</p>
 <h2 id="go-raiding">Go Raiding<a class="headerlink" href="#go-raiding" title="Permanent link">¶</a></h2>
 <p><strong>Go Raiding</strong> is the Omniluxia nomadic raid interaction. It targets your own ruler and is available only to player countries at peace.</p>
-<p>The country must be a nomadic tribe, tribal chiefdom, Orcish culture group, or Eptelon culture group. The ruler must be a living adult, and the interaction applies a five-year cooldown. The raid target must be another landholding country in diplomatic range, not your subject, not your ally, not your own country, and not protected by the anti-repeat-raiding marker.</p>
+<p>The country must be a nomadic tribe, tribal chiefdom, Orcish culture group, or <a href="eptelon.html">Eptelon</a> culture group. The ruler must be a living adult, and the interaction applies a five-year cooldown. The raid target must be another landholding country in diplomatic range, not your subject, not your ally, not your own country, and not protected by the anti-repeat-raiding marker.</p>
 <p>The interaction starts the raid event chain. It belongs especially with <a href="orc.html">Orc</a>, Eptelon, and nomadic or tribal play.</p>
 <h2 id="go-on-a-hushunga">Go On A Hushunga<a class="headerlink" href="#go-on-a-hushunga" title="Permanent link">¶</a></h2>
 <p><strong>Go On A Hushunga</strong> is the Orcish ruler adventure interaction from <code>OMNI_orc_adventure</code>. It targets your own ruler and is available only to player countries at peace.</p>
@@ -94,11 +103,11 @@
 <p>The target must be a living enemy general whose employer is not a mercenary, barbarian, rebel, pirate, or The Revant. Your country must be at war with the target's employer, and you must have a valid caster, such as a ruler, general, physician, apothecary, or other character with qualifying magical training or folk unlocks.</p>
 <p>The interaction opens the hostile magic event menu. Actual spell availability still depends on the caster's school, known spells, mana, cooldowns, and the target situation. See <a href="magic-instructions.html">Magic Instructions</a>, <a href="spell.html">Spell</a>, and <a href="magic-styles.html">Magic Styles</a>.</p>
 <h2 id="cast-plant-growth">Cast Plant Growth<a class="headerlink" href="#cast-plant-growth" title="Permanent link">¶</a></h2>
-<p><strong>Cast Plant Growth</strong> is an Amten/Druidic province-targeted magic interaction from <code>OMNI_magic</code>.</p>
+<p><strong>Cast Plant Growth</strong> is an <a href="amten.html">Amten</a>/Druidic province-targeted magic interaction from <code>OMNI_magic</code>.</p>
 <p>The caster must be your own living adult character with the pending spell variable and the Druid tier requirement. The target province must be owned by your country and cannot be sea or uninhabitable. Casting spends the Plant Growth mana cost and applies a temporary province growth modifier.</p>
 <p>This belongs with <a href="amten.html">Amten</a> and druidic magic development.</p>
 <h2 id="summon-dryads">Summon Dryads<a class="headerlink" href="#summon-dryads" title="Permanent link">¶</a></h2>
-<p><strong>Summon Dryads</strong> is an Amten/Druidic province-targeted magic interaction from <code>OMNI_magic</code>.</p>
+<p><strong>Summon Dryads</strong> is an <a href="amten.html">Amten</a>/Druidic province-targeted magic interaction from <code>OMNI_magic</code>.</p>
 <p>The caster must be your own living adult character with the pending spell variable and the Druid tier requirement. The province must be owned or controlled by your country, must be forest, jungle, or eldritch forest terrain, and cannot be sea or uninhabitable.</p>
 <p>Casting spends the Summon Dryads mana cost, creates a temporary Dryad auxiliary army, and applies a province cooldown modifier. See <a href="amten.html">Amten</a>, <a href="fai.html">Fai</a>, and <a href="magic.html">Magic</a>.</p>
 <h2 id="access-notes">Access Notes<a class="headerlink" href="#access-notes" title="Permanent link">¶</a></h2>
@@ -112,8 +121,8 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="city-instructions.html"><span class="chip-c">Lore</span>City Instructions</a><a class="chip" href="item-instructions.html"><span class="chip-c">Lore</span>Item Instructions</a><a class="chip" href="magic-instructions.html"><span class="chip-c">Magic</span>Magic Instructions</a><a class="chip" href="aldic.html"><span class="chip-c">Magic</span>Aldic</a><a class="chip" href="amten.html"><span class="chip-c">Magic</span>Amten</a><a class="chip" href="fai.html"><span class="chip-c">Races</span>Fai</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="goblin.html"><span class="chip-c">Races</span>Goblins</a><a class="chip" href="magic.html"><span class="chip-c">Magic</span>Magic</a><a class="chip" href="magic-styles.html"><span class="chip-c">Magic</span>Magic Styles</a><a class="chip" href="melodian.html"><span class="chip-c">Magic</span>Melodian</a><a class="chip" href="nazani-empire.html"><span class="chip-c">Countries</span>Nazani Empire</a></div></section>
-  <nav class="pagenav"><a class="pn prev" href="bloodlines.html"><span>Previous</span><strong>Bloodlines</strong></a><a class="pn next" href="city-instructions.html"><span>Next</span><strong>City Instructions</strong></a></nav>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="aldic.html"><span class="chip-c">Magic</span>Aldic</a><a class="chip" href="amten.html"><span class="chip-c">Magic</span>Amten</a><a class="chip" href="city-instructions.html"><span class="chip-c">Items</span>City Instructions</a><a class="chip" href="fai.html"><span class="chip-c">Races</span>Fai</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="goblin.html"><span class="chip-c">Races</span>Goblins</a><a class="chip" href="item-instructions.html"><span class="chip-c">Items</span>Item Instructions</a><a class="chip" href="magic.html"><span class="chip-c">Magic</span>Magic</a><a class="chip" href="magic-instructions.html"><span class="chip-c">Magic</span>Magic Instructions</a><a class="chip" href="magic-styles.html"><span class="chip-c">Magic</span>Magic Styles</a><a class="chip" href="melodian.html"><span class="chip-c">Magic</span>Melodian</a><a class="chip" href="nazani-empire.html"><span class="chip-c">Countries</span>Nazani Empire</a></div></section>
+  <nav class="pagenav"><a class="pn next" href="gameplay-systems.html"><span>Next</span><strong>Gameplay Systems</strong></a></nav>
 </article>
 
 
@@ -122,7 +131,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

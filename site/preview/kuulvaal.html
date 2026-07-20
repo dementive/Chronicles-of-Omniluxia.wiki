@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kuulvaal &mdash; Chronicles of Omniluxia</title>
+<title>Kuulvaal — Chronicles of Omniluxia</title>
 <meta name="description" content="Kuulvaal is the faith of the Gnomes, a devout monolatristic religion centered on Wielkopan, their creator god, and on the veneration of his angelic servants.">
 <meta property="og:title" content="Kuulvaal — Chronicles of Omniluxia">
 <meta property="og:description" content="Kuulvaal is the faith of the Gnomes, a devout monolatristic religion centered on Wielkopan, their creator god, and on the veneration of his angelic servants.">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kuulvaal — Chronicles of Omniluxia">
+<meta name="twitter:description" content="Kuulvaal is the faith of the Gnomes, a devout monolatristic religion centered on Wielkopan, their creator god, and on the veneration of his angelic servants.">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html" class="on">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -50,7 +58,7 @@
     <div class="hero-in">
       <a class="eyebrow" href="c-religions.html">Religions</a>
       <h1>Kuulvaal</h1>
-      
+
       <p class="meta"><span>413 words</span><i>&middot;</i><span>2 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
@@ -59,26 +67,27 @@
   <div class="wrap has-toc" id="main">
     <nav class="toc"><h4>On this page</h4><ol><li><a href="#the-one-god">The One God</a></li><li><a href="#the-taalvut">The Taalvut</a></li><li><a href="#practice">Practice</a></li><li><a href="#historical-memory">Historical Memory</a></li></ol></nav>
     <div class="prose">
+
       <p><strong>Kuulvaal</strong> is the faith of the <a href="gnome.html">Gnomes</a>, a devout monolatristic religion centered on <a href="wielkopan.html">Wielkopan</a>, their creator god, and on the veneration of his angelic servants.</p>
 <h2 id="the-one-god">The One God<a class="headerlink" href="#the-one-god" title="Permanent link">¶</a></h2>
 <p>Wielkopan is known to the Gnomes as <strong>Wekuaa</strong> among the <a href="jaam.html">Jaam</a> and <strong>Wekuu</strong> among the <a href="waal.html">Waal</a>. He is the one true god of Kuulvaal and the creator of the Gnomish race.</p>
-<p>The Gnomes offer him daily prayers of thanks for their continued survival in the harsh arctic. Their worship is shaped by gratitude, endurance, hospitality, and the memory of exile from the warmer <a href="green-valley.html">Peaceful Valley</a>, known in Gnomish tradition as <strong>Jaaltuvesk</strong>.</p>
+<p>The Gnomes offer him daily prayers of thanks for their continued survival in the harsh arctic. Their worship is shaped by gratitude, endurance, hospitality, and the memory of exile from the warmer <a href="peaceful-valley.html">Peaceful Valley</a>, known in Gnomish tradition as <strong>Jaaltuvesk</strong>.</p>
 <p>Wielkopan is unique among the <a href="four-great-gods.html">Four Great Gods</a>. Unlike <a href="wishtheon.html">Wishtheon</a>, <a href="naathran.html">Naathran</a>, and <a href="melodias.html">Melodias</a>, he is native to Omniluxia, so his power was never attached to a <a href="divine-wells.html">Divine Well</a>.</p>
 <h2 id="the-taalvut">The Taalvut<a class="headerlink" href="#the-taalvut" title="Permanent link">¶</a></h2>
-<p>Beyond Wielkopan, the Gnomes venerate the <strong>Taalvut</strong>, or angels. Their icons and pendants are carried for aid in everyday life:</p>
+<p>Beyond <a href="wielkopan.html">Wielkopan</a>, the Gnomes venerate the <strong>Taalvut</strong>, or angels. Their icons and pendants are carried for aid in everyday life:</p>
 <ul>
 <li><strong>Akoo</strong> - the Taalvut of War, who revealed the secrets of <strong>Projection Magic</strong> to the Jemskoo and fights beside those who pray for guidance.</li>
 <li><strong>Maa</strong> - the Taalvut of Craftsmen, honored in workshops across Gnomish cities as a patron of self-reliance and artistic beauty.</li>
 <li><strong>Taavku</strong> - the cold and pragmatic Taalvut of Winter, whose strength is sought by warriors.</li>
 <li><strong>Bvulaar</strong> - the Taalvut of Summer, honored at the <strong>Waa Festival</strong>.</li>
 </ul>
-<p>The Taalvut do not replace Wielkopan. They function as servants, models, and intermediaries whose virtues help Gnomes interpret the will of their creator in ordinary life.</p>
+<p>The Taalvut do not replace <a href="wielkopan.html">Wielkopan</a>. They function as servants, models, and intermediaries whose virtues help Gnomes interpret the will of their creator in ordinary life.</p>
 <h2 id="practice">Practice<a class="headerlink" href="#practice" title="Permanent link">¶</a></h2>
 <p>Central to Gnomish worship is reverence for the magical <strong>Iaawu Hearths</strong> that warm arctic cities. Hearths are not merely infrastructure; they are sacred centers of home, survival, and communal obligation.</p>
-<p>Kuulvaal also preserves a strong tradition of hospitality. Wielkopan is said to test families by appearing as a stranger seeking shelter, so refusing warmth to a traveler risks refusing the god himself.</p>
+<p>Kuulvaal also preserves a strong tradition of hospitality. <a href="wielkopan.html">Wielkopan</a> is said to test families by appearing as a stranger seeking shelter, so refusing warmth to a traveler risks refusing the god himself.</p>
 <h2 id="historical-memory">Historical Memory<a class="headerlink" href="#historical-memory" title="Permanent link">¶</a></h2>
 <p>Kuulvaal carries the trauma of Gnomish displacement. The <a href="timeline.html">Timeline</a> records that Wielkopan created the Gnomes around 20,000 BLC to live with him in Jaaltuvesk. After King Skol Skuuva committed the Great Sin by gazing upon Wielkopan's true form, the god banished the Gnomes north and rained fire over their old home.</p>
-<p>The faith therefore combines love and fear: Wielkopan is savior and creator, but he is also too vast to be treated lightly.</p>
+<p>The faith therefore combines love and fear: <a href="wielkopan.html">Wielkopan</a> is savior and creator, but he is also too vast to be treated lightly.</p>
 <p><em>See also: <a href="gnome.html">Gnome</a>, <a href="jaam.html">Jaam</a>, <a href="waal.html">Waal</a>, <a href="wielkopan.html">Wielkopan</a>, and <a href="divine-wells.html">Divine Wells</a>.</em></p>
     </div>
   </div>
@@ -87,8 +96,8 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="continents.html"><span class="chip-c">Continents</span>Continents</a><a class="chip" href="gnome.html"><span class="chip-c">Races</span>Gnome</a><a class="chip" href="horteon.html"><span class="chip-c">Continents</span>Horteon</a><a class="chip" href="jaam.html"><span class="chip-c">Cultures</span>Jaam</a><a class="chip" href="polaria.html"><span class="chip-c">Continents</span>Polaria</a><a class="chip" href="religions.html"><span class="chip-c">Religions</span>Religions</a><a class="chip" href="waal.html"><span class="chip-c">Cultures</span>Waal</a><a class="chip" href="divine-wells.html"><span class="chip-c">Magic</span>Divine Wells</a><a class="chip" href="four-great-gods.html"><span class="chip-c">Religions</span>Four Great Gods of Omniluxia</a><a class="chip" href="green-valley.html"><span class="chip-c">Races</span>Green Valley</a><a class="chip" href="melodias.html"><span class="chip-c">Races</span>Melodias</a><a class="chip" href="naathran.html"><span class="chip-c">Religions</span>Naathran</a></div></section>
-  <nav class="pagenav"><a class="pn prev" href="jaoz.html"><span>Previous</span><strong>Jaoz the Bold</strong></a><a class="pn next" href="lupinite.html"><span>Next</span><strong>Lupinite</strong></a></nav>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="divine-wells.html"><span class="chip-c">Magic</span>Divine Wells</a><a class="chip" href="four-great-gods.html"><span class="chip-c">Religions</span>Four Great Gods of Omniluxia</a><a class="chip" href="gnome.html"><span class="chip-c">Races</span>Gnome</a><a class="chip" href="jaam.html"><span class="chip-c">Cultures</span>Jaam</a><a class="chip" href="melodias.html"><span class="chip-c">Characters</span>Melodias</a><a class="chip" href="naathran.html"><span class="chip-c">Characters</span>Naathran</a><a class="chip" href="peaceful-valley.html"><span class="chip-c">Regions</span>Peaceful Valley</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a><a class="chip" href="waal.html"><span class="chip-c">Cultures</span>Waal</a><a class="chip" href="wielkopan.html"><span class="chip-c">Characters</span>Wielkopan</a><a class="chip" href="wishtheon.html"><span class="chip-c">Characters</span>Wishtheon</a><a class="chip" href="horteon.html"><span class="chip-c">Continents</span>Horteon</a></div></section>
+  <nav class="pagenav"><a class="pn prev" href="kino.html"><span>Previous</span><strong>Kino (The Faith of Kon)</strong></a><a class="pn next" href="lupinite.html"><span>Next</span><strong>Lupinite</strong></a></nav>
 </article>
 
 
@@ -97,7 +106,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

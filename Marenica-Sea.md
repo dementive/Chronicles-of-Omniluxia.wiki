@@ -1,5 +1,7 @@
 # The Cities of the Marenica Sea
 
+<!-- primary-category: regions -->
+
 The shores of the **Marenica Sea**, also called the **Great Green Sea**, are home to the various [Illorian](Illorians) peoples as well as [Halflings](Halfling), [Geallians](Geallian), [Werhenlanders](Werhenlanders), and Phanicians. Its coast is one of the most commercially important and politically fractured regions of western Omniluxia.
 
 ## Historical Background

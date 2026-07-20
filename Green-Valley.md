@@ -1,5 +1,7 @@
 # Green Valley
 
+<!-- primary-category: regions -->
+
 The **Green Valley**, known in [Srroskku](Srroskku) as **Gordal**, is a series of valleys and hills near the center of [Morrigon](Morrigon), between the Dragon's Back Mountains and the Vetalian Mountains. It is the homeland of the [Silver Dwarves](Silver-Dwarf) and the sacred heartland of the kingdoms of [Srrorum](Kingdom-of-Srrorum).
 
 ## Geography

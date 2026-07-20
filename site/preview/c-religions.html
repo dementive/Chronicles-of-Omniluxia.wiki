@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Religions &mdash; Chronicles of Omniluxia</title>
+<title>Religions — Chronicles of Omniluxia</title>
 <meta name="description" content="Gods, prophets, pantheons, and the faiths that move nations.">
 <meta property="og:title" content="Religions — Chronicles of Omniluxia">
 <meta property="og:description" content="Gods, prophets, pantheons, and the faiths that move nations.">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
-<meta property="og:type" content="article">
+<meta property="og:type" content="website">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Religions — Chronicles of Omniluxia">
+<meta name="twitter:description" content="Gods, prophets, pantheons, and the faiths that move nations.">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html" class="on">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -51,7 +59,7 @@
       <span class="eyebrow static">Compendium</span>
       <h1>Religions</h1>
       <p class="lede">Gods, prophets, pantheons, and the faiths that move nations.</p>
-      <p class="meta"><span>27 entries</span></p>
+      <p class="meta"><span>24 entries</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
@@ -78,14 +86,6 @@
         <div class="card-in">
           <h3>Aneic</h3>
           <p>Aneic represents the beliefs of the Wood Elves, centered on worship of the forest and Mother Earth, known to them as Cafea. The faith teaches the Oneness of Nature and encourages ceremonies &hellip;</p>
-          <span class="card-more">Read &rarr;</span>
-        </div>
-      </a>
-      <a class="card" href="bachin.html" style="--tex:url('img/tex-08.jpg')">
-        <div class="card-tex" aria-hidden="true"></div>
-        <div class="card-in">
-          <h3>Bachin, Lord of Dui-Pattar</h3>
-          <p>Bachin, Lord of Dui-Pattar was a philosopher-prince and one of the two founding prophets of Zainudianism. Born in 662 LC, he rejected princely luxury in 697 LC and climbed into the mountains&hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -121,11 +121,11 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="jaoz.html" style="--tex:url('img/tex-07.jpg')">
+      <a class="card" href="kino.html" style="--tex:url('img/tex-07.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
-          <h3>Jaoz the Bold</h3>
-          <p>Jaoz the Bold was a noble of Dui-Ttaushu, a warrior and tactician, and one of the two founding prophets of Zainudianism. He became Bachin&#x27;s first convert in 698 LC and helped turn Bachin&#x27;s r&hellip;</p>
+          <h3>Kino (The Faith of Kon)</h3>
+          <p>Kino is the philosophical faith of the Kinones of the Peaceful Valley, centered on the all-powerful god Kon and the ethical concept of a person&#x27;s Kino: their way, spirit, and moral conduct.</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -142,14 +142,6 @@
         <div class="card-in">
           <h3>Lupinite</h3>
           <p>The Lupinite faith is an ancient pantheon centered on the worship of the great wolf-god Lula, whose many aspects govern the virtues of the pack. It predates and influenced later Geallian wol&hellip;</p>
-          <span class="card-more">Read &rarr;</span>
-        </div>
-      </a>
-      <a class="card" href="naathran.html" style="--tex:url('img/tex-08.jpg')">
-        <div class="card-tex" aria-hidden="true"></div>
-        <div class="card-in">
-          <h3>Naathran</h3>
-          <p>Naathran, also written Na&#x27;athran, is one of the Four Great Gods and the divine power associated with the eastern regions of Omniluxia. He developed around 70,000 BLC, when the last Kosmonic &hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -180,8 +172,8 @@
       <a class="card" href="srrohebrikk.html" style="--tex:url('img/tex-07.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
-          <h3>Srrohebrikk</h3>
-          <p>Srrøhebrikk is the Silver Dwarven variation of the Hebric religion. The main split between Srrøhebrikk and the other Hebric faiths is the worship of the Silver Dwarven pair, Hthgart and Ferj&hellip;</p>
+          <h3>Srrøhebrikk</h3>
+          <p>Srrøhebrikk is the Silver Dwarven form of the Hebric religion. Its defining break with other Hebric faiths is the veneration of Hthgart and Ferja, the Silver Dwarven founding pair, as the tr&hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -233,19 +225,11 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="wishtheon.html" style="--tex:url('img/tex-07.jpg')">
-        <div class="card-tex" aria-hidden="true"></div>
-        <div class="card-in">
-          <h3>Wishtheon</h3>
-          <p>Wishtheon is one of the Four Great Gods and one of the most widespread primordial figures in Omniluxian religion. He is associated with the west, creation, ambition, agriculture, and the tro&hellip;</p>
-          <span class="card-more">Read &rarr;</span>
-        </div>
-      </a>
       <a class="card" href="yedidyhan.html" style="--tex:url('img/tex-07.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Yedidyhan</h3>
-          <p>The Yedidyhan faith is a dark religion centered on the vampire-god Yedidyhan, the Dark Lord of the Vampires, worshipped by certain Yedidyah tribes.</p>
+          <p>The Yedidyhan faith is a dark religion centered on the vampire-god Yedidyhan, the Dark Lord of the Vampires, and practiced by Yedizi faithful among the related Yedidyah peoples. Its few but &hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -283,7 +267,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

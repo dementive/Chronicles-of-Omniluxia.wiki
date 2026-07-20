@@ -5,7 +5,7 @@ A designed static site generated from this wiki's markdown.
 
 This file is deliberately a .txt and not a .md. GitHub turns markdown files in a
 wiki repository into wiki pages, and a stray "README" page in the sidebar next
-to the 169 real ones would be noise. Nothing in this folder uses a markup
+to the 245 public article pages would be noise. Nothing in this folder uses a markup
 extension, so none of it appears in the wiki itself.
 
 
@@ -14,7 +14,7 @@ WHAT'S HERE
 
   build.py                       The generator: markdown in, designed HTML out.
   build_art.py                   Grades the mod's .dds art into web images.
-  assets/style.css               The entire design. No framework, no JavaScript.
+  assets/style.css               The entire visual design. No framework.
   preview/                       Build output. Open preview/index.html.
   publish-workflow.yml.reference A GitHub Actions workflow, kept for later.
                                  It does nothing here (see PUBLISHING below).
@@ -27,7 +27,7 @@ Open this file in a browser:
 
   site/preview/index.html
 
-Just double-click it. The site is static with no JavaScript and all links are
+Just double-click it. The site is static and all links are
 relative, so file:// renders it exactly as a web server would. The only
 difference is that the three fonts load from Google Fonts, so offline you get
 fallback serifs and it looks plainer than it should.
@@ -94,7 +94,7 @@ from the wiki's Home page so people can find it.
 HOW PAGES ARE CATEGORISED
 -------------------------
 
-Every page is filed under one of nine categories plus a "Lore" catch-all,
+Every page is filed under the displayed subject categories plus a "Lore" catch-all,
 worked out from the hub pages: if Races.md links to Drow.md, Drow is a race.
 
 Hubs are consulted in the order set by CLASSIFY_PRIORITY in build.py, which is
@@ -147,9 +147,10 @@ DESIGN NOTES
     (CATEGORY_PLATES) so a category looks coherent without every page being
     identical.
 
-  * No JavaScript anywhere. Scroll reveals use animation-timeline: view()
-    behind an @supports guard, so browsers without it simply show the content.
-    The mobile menu is a checkbox. prefers-reduced-motion is respected.
+  * A tiny progressive-enhancement script powers only search fields and the
+    mobile navigation details element. Scroll reveals use animation-timeline:
+    view() behind an @supports guard, so browsers without it simply show the
+    content. prefers-reduced-motion is respected.
 
   * About 2.6 MB of art for the whole site, shared across every page.
 
@@ -165,7 +166,7 @@ Every image on the site is currently the mod's own: the fifteen loading screens,
 the main menu background and the wordmark. Seventeen source files, nothing
 external. Keep it that way where you can.
 
-Put new images in preview/assets/img/ and reference them from a page or from
+Put new images in site/assets/img/ and reference them from a page or from
 style.css. If you add anything, add a line to the Artwork section of
 preview/credits.html describing what it is and where it came from. Credit only
 what is actually on the site - a credits page listing sources that go unused is

@@ -29,7 +29,7 @@ The [Great Collapse](Great-Collapse) later brought the High Elven Peace, when ri
 
 ## Gnomes and the Northern Memory
 
-[Gnomes](Gnome) are tied to both Horteon and [Polaria](Polaria). Their traditions remember an origin in the [Peaceful Valley](Green-Valley), which they call Jaaltuvesk, followed by banishment north after the Great Sin. Some Gnomes remained associated with Horteon, while many modern Gnomish traditions center on Polaria, Kemi, Wuskouu, [Waal](Waal), and [Jaam](Jaam).
+[Gnomes](Gnome) are tied to both Horteon and [Polaria](Polaria). Their traditions remember an origin in the [Peaceful Valley](Peaceful-Valley), which they call Jaaltuvesk, followed by banishment north after the Great Sin. Some Gnomes remained associated with Horteon, while many modern Gnomish traditions center on Polaria, Kemi, Wuskouu, [Waal](Waal), and [Jaam](Jaam).
 
 This gives Horteon a layered Gnomish role: it is not only a colonial battlefield, but part of a sacred geography of exile, survival, and possible return.
 

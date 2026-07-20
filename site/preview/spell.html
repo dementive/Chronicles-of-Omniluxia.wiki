@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spells &mdash; Chronicles of Omniluxia</title>
+<title>Spells — Chronicles of Omniluxia</title>
 <meta name="description" content="Spells are active magical workings used by trained mages, folk casters, and divine traditions in Omniluxia. In game terms, most spells spend a caster&#x27;s mana, then apply an immediat">
 <meta property="og:title" content="Spells — Chronicles of Omniluxia">
 <meta property="og:description" content="Spells are active magical workings used by trained mages, folk casters, and divine traditions in Omniluxia. In game terms, most spells spend a caster&#x27;s mana, then apply an immediat">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Spells — Chronicles of Omniluxia">
+<meta name="twitter:description" content="Spells are active magical workings used by trained mages, folk casters, and divine traditions in Omniluxia. In game terms, most spells spend a caster&#x27;s mana, then apply an immediat">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html" class="on">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -50,15 +58,16 @@
     <div class="hero-in">
       <a class="eyebrow" href="c-magic.html">Magic</a>
       <h1>Spells</h1>
-      
+
       <p class="meta"><span>1,993 words</span><i>&middot;</i><span>9 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#how-spell-effects-work">How Spell Effects Work</a></li><li><a href="#omnic-spells">Omnic Spells</a></li><li><a href="#aldic-spells">Aldic Spells</a></li><li><a href="#amten-spells">Amten Spells</a></li><li><a href="#melodian-spells">Melodian Spells</a></li><li><a href="#folk-and-divine-spells">Folk And Divine Spells</a></li><li><a href="#friendly-battle-spells">Friendly Battle Spells</a></li><li><a href="#siege-spells">Siege Spells</a></li><li><a href="#source-notes">Source Notes</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#how-spell-effects-work">How Spell Effects Work</a></li><li><a href="#omnic-spells">Omnic Spells</a></li><li><a href="#aldic-spells">Aldic Spells</a></li><li><a href="#amten-spells">Amten Spells</a></li><li><a href="#melodian-spells">Melodian Spells</a></li><li><a href="#folk-and-divine-spells">Folk And Divine Spells</a></li><li><a href="#divine-blessings">Divine Blessings</a></li><li><a href="#friendly-battle-spells">Friendly Battle Spells</a></li><li><a href="#siege-spells">Siege Spells</a></li><li><a href="#source-notes">Source Notes</a></li></ol></nav>
     <div class="prose">
+
       <p>Spells are active magical workings used by trained mages, folk casters, and divine traditions in Omniluxia. In game terms, most spells spend a caster's <strong>mana</strong>, then apply an immediate effect, a timed modifier, or both.</p>
 <p>See also: <a href="magic.html">Magic</a>, <a href="magic-styles.html">Magic Styles</a>, <a href="aldic.html">Aldic</a>, <a href="amten.html">Amten</a>, <a href="melodian.html">Melodian</a>, <a href="omnic.html">Omnic</a>, and <a href="folk-magic.html">Folk Magic</a>.</p>
 <h2 id="how-spell-effects-work">How Spell Effects Work<a class="headerlink" href="#how-spell-effects-work" title="Permanent link">¶</a></h2>
@@ -855,7 +864,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="aldic.html"><span class="chip-c">Magic</span>Aldic</a><a class="chip" href="amten.html"><span class="chip-c">Magic</span>Amten</a><a class="chip" href="character-interactions.html"><span class="chip-c">Lore</span>Character Interactions</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="magic.html"><span class="chip-c">Magic</span>Magic</a><a class="chip" href="magic-instructions.html"><span class="chip-c">Magic</span>Magic Instructions</a><a class="chip" href="magic-styles.html"><span class="chip-c">Magic</span>Magic Styles</a><a class="chip" href="development-rankings.html"><span class="chip-c">Magic</span>Magical Development Rankings</a><a class="chip" href="melodian.html"><span class="chip-c">Magic</span>Melodian</a><a class="chip" href="helluvianism.html"><span class="chip-c">Religions</span>Helluvianism</a><a class="chip" href="omnic.html"><span class="chip-c">Magic</span>Omnic</a><a class="chip" href="zainudianism.html"><span class="chip-c">Religions</span>Zainudianism</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="aldic.html"><span class="chip-c">Magic</span>Aldic</a><a class="chip" href="amten.html"><span class="chip-c">Magic</span>Amten</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="helluvianism.html"><span class="chip-c">Religions</span>Helluvianism</a><a class="chip" href="magic.html"><span class="chip-c">Magic</span>Magic</a><a class="chip" href="magic-styles.html"><span class="chip-c">Magic</span>Magic Styles</a><a class="chip" href="melodian.html"><span class="chip-c">Magic</span>Melodian</a><a class="chip" href="omnic.html"><span class="chip-c">Magic</span>Omnic</a><a class="chip" href="zainudianism.html"><span class="chip-c">Religions</span>Zainudianism</a><a class="chip" href="character-interactions.html"><span class="chip-c">Lore</span>Character Interactions</a><a class="chip" href="development-rankings.html"><span class="chip-c">Magic</span>Magical Development Rankings</a><a class="chip" href="magic-instructions.html"><span class="chip-c">Magic</span>Magic Instructions</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="omnic.html"><span>Previous</span><strong>Omnic</strong></a></nav>
 </article>
 
@@ -865,7 +874,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>

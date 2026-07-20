@@ -4,6 +4,8 @@
 
 ## Unification of the Eagelians
 
+**Approximate dates:** c. 30 BLC–34 LC. The surviving chronology gives no precise birth year, but places Sumun’s death in 34 LC after a thirty-three-year reign beginning in 1 LC.
+
 Sumun united the Eagelian peoples under the title **Shanuzteu Eageli**, becoming the first and longest-ruling king of their unified realm. Under him the Sumunian Kingdom developed into a regional power. Later traditions credited him not only with political unification but also with renewing the worship of **Wisheamu Wachumagel**, the Lord of Time, and **Mina**.
 
 ## The Luxterran Calendar

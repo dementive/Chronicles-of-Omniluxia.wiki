@@ -4,6 +4,8 @@
 
 ## Founder of the Soventeir Empire
 
+**Approximate dates:** c. 835–902 LC. The records do not preserve his birth year; this estimate places it a generation before his accession in 868 LC. He died in 902 LC, by which time the Soventeir Empire had become a major power.
+
 Uttarasmake rose during a period when the Nazani were struggling with Marshlander and Borderlander revolts and the Razani were fighting to hold the remnants of their old imperial world. In 868 LC he became Qhan of the Sovenerians and founded the Soventeir Empire.
 
 His rule deliberately imitated Zani imperial models. The timeline states that he ruled like a Zani emperor and greatly promoted the Zanicization of the Sovenerians, giving his Dragkhanic empire a claim to imperial continuity despite its non-Geallian origins.

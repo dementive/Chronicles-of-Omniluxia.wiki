@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Goblins &mdash; Chronicles of Omniluxia</title>
+<title>Goblins — Chronicles of Omniluxia</title>
 <meta name="description" content="Goblins are cave-dwelling peoples found deep within Omniluxia. They are infamous as bloodthirsty savages, but that reputation comes from a long history of magical deformity, feral ">
 <meta property="og:title" content="Goblins — Chronicles of Omniluxia">
 <meta property="og:description" content="Goblins are cave-dwelling peoples found deep within Omniluxia. They are infamous as bloodthirsty savages, but that reputation comes from a long history of magical deformity, feral ">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Goblins — Chronicles of Omniluxia">
+<meta name="twitter:description" content="Goblins are cave-dwelling peoples found deep within Omniluxia. They are infamous as bloodthirsty savages, but that reputation comes from a long history of magical deformity, feral ">
+<meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
@@ -16,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,21 +31,23 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
-    <input type="checkbox" id="navtoggle" class="navtoggle">
-    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
-    <nav class="nav">
-        <a href="c-history.html">History</a>
+    <details class="nav-menu" open>
+      <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
+        <a href="c-items.html">Items</a>
+        <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html" class="on">Races</a>
         <a href="c-religions.html">Religions</a>
         <a href="c-cultures.html">Cultures</a>
         <a href="c-continents.html">Continents</a>
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
-        <a href="c-newworld.html">The New World</a>
         <a href="c-characters.html">Characters</a>
-        <a href="all.html">All Pages</a>
-    </nav>
+          <a href="all.html">All Pages</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -50,7 +58,7 @@
     <div class="hero-in">
       <a class="eyebrow" href="c-races.html">Races</a>
       <h1>Goblins</h1>
-      
+
       <p class="meta"><span>601 words</span><i>&middot;</i><span>3 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
@@ -59,16 +67,17 @@
   <div class="wrap has-toc" id="main">
     <nav class="toc"><h4>On this page</h4><ol><li><a href="#origin">Origin</a></li><li><a href="#biology">Biology</a></li><li><a href="#society">Society</a></li><li><a href="#history">History</a></li><li><a href="#magical-affinity">Magical Affinity</a></li><li><a href="#cultures-and-figures">Cultures and Figures</a></li></ol></nav>
     <div class="prose">
+
       <p><strong>Goblins</strong> are cave-dwelling peoples found deep within Omniluxia. They are infamous as bloodthirsty savages, but that reputation comes from a long history of magical deformity, feral collapse, and survival under <a href="melodias.html">Melodias</a>'s influence rather than simple nature.</p>
 <h2 id="origin">Origin<a class="headerlink" href="#origin" title="Permanent link">¶</a></h2>
 <p>Goblins began as <a href="wishtheon.html">Wishtheon</a>'s first attempt to create humanity. <a href="mother-earth.html">Mother Earth</a>, fearing for her own creations, disfigured the attempt and cast the resulting beings into the caves of Omniluxia as demonic creatures.</p>
-<p>Abandoned and almost animalistic, the Goblins were later pitied by Melodias. She gave them a terrible gift: the ability to absorb mana from sentient creatures by consuming their hearts. This bargain cost them lifespan and gave them their brutal legacy, but over millennia it also allowed Goblins to become more sentient and civilized.</p>
+<p>Abandoned and almost animalistic, the Goblins were later pitied by <a href="melodias.html">Melodias</a>. She gave them a terrible gift: the ability to absorb mana from sentient creatures by consuming their hearts. This bargain cost them lifespan and gave them their brutal legacy, but over millennia it also allowed Goblins to become more sentient and civilized.</p>
 <h2 id="biology">Biology<a class="headerlink" href="#biology" title="Permanent link">¶</a></h2>
-<p>Goblins are short, green-skinned, and have much shorter lifespans than humans because of their pact with Melodias. Their mana stores were badly damaged at creation. Pure-blood Goblins cannot restore mana by eating, making ordinary spellcasting physically impossible.</p>
+<p>Goblins are short, green-skinned, and have much shorter lifespans than humans because of their pact with <a href="melodias.html">Melodias</a>. Their mana stores were badly damaged at creation. Pure-blood Goblins cannot restore mana by eating, making ordinary spellcasting physically impossible.</p>
 <p>When Goblins become too low in mana, they risk becoming feral. This is one reason Goblin societies place great importance on mana, status, and controlled access to life-force. Feral Goblins are now less common in settled communities but may persist in deeper caverns, especially in the Inner Dragon's Pass.</p>
 <p>Recent interbreeding with Dolin <a href="silver-dwarf.html">Silver Dwarves</a> has produced mixed-blood Goblins who are still born Goblinic but inherit mana reserves and the ability to regain mana through food. This has created new hope for a people long treated as forsaken.</p>
 <h2 id="society">Society<a class="headerlink" href="#society" title="Permanent link">¶</a></h2>
-<p>Goblin society is mostly tribal, organized around huts, villages, and small settlements rather than large cities. Chariots are symbols of power. Treaties are treated as sacred, a pattern believed to reflect their old pact with Melodias and the seriousness of oath-making among demonic or Melodian-touched peoples.</p>
+<p>Goblin society is mostly tribal, organized around huts, villages, and small settlements rather than large cities. Chariots are symbols of power. Treaties are treated as sacred, a pattern believed to reflect their old pact with <a href="melodias.html">Melodias</a> and the seriousness of oath-making among demonic or <a href="melodian.html">Melodian</a>-touched peoples.</p>
 <p>Goblins with greater mana reserves often hold more prestige. Nobles may boast large reserves in the same way other peoples boast ancestry, land, or martial glory.</p>
 <h2 id="history">History<a class="headerlink" href="#history" title="Permanent link">¶</a></h2>
 <ul>
@@ -84,7 +93,7 @@
 </ul>
 <h2 id="magical-affinity">Magical Affinity<a class="headerlink" href="#magical-affinity" title="Permanent link">¶</a></h2>
 <p>Current development notes rate Goblins at <strong>Level 1</strong> in <a href="development-rankings.html">Development Rankings</a>, with a 6 total and a 1/1/1/2 profile.</p>
-<p>Pure-blood Goblins have no ordinary magical community because they cannot restore mana by eating and therefore cannot safely practice spellcasting. Their unique mana absorption through hearts is not a school of magic so much as a Melodian curse-gift.</p>
+<p>Pure-blood Goblins have no ordinary magical community because they cannot restore mana by eating and therefore cannot safely practice spellcasting. Their unique mana absorption through hearts is not a school of magic so much as a <a href="melodian.html">Melodian</a> curse-gift.</p>
 <h2 id="cultures-and-figures">Cultures and Figures<a class="headerlink" href="#cultures-and-figures" title="Permanent link">¶</a></h2>
 <p>Known Goblin cultures include <strong>Ta'ata</strong>, <strong>Klumik</strong>, and <strong>Kanai</strong>. The best-known figure in current sources is <strong>Mahinaua</strong>, founder of the Kanai Hui'ui.</p>
 <p><em>See also: <a href="melodias.html">Melodias</a>, <a href="wishtheon.html">Wishtheon</a>, <a href="hobgoblin.html">Hobgoblin</a>, <a href="silver-dwarf.html">Silver Dwarves</a>, <a href="magic.html">Magic</a>, and <a href="development-rankings.html">Development Rankings</a>.</em></p>
@@ -95,7 +104,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="character-interactions.html"><span class="chip-c">Lore</span>Character Interactions</a><a class="chip" href="copper-dwarf.html"><span class="chip-c">Races</span>Copper Dwarves</a><a class="chip" href="cultures.html"><span class="chip-c">Cultures</span>Cultures</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="hobgoblin.html"><span class="chip-c">Races</span>Hobgoblins</a><a class="chip" href="human.html"><span class="chip-c">Races</span>Humans</a><a class="chip" href="kingdom-of-edis.html"><span class="chip-c">Countries</span>Kingdom of Edis (Qoes)</a><a class="chip" href="mother-earth.html"><span class="chip-c">Characters</span>Mother Earth</a><a class="chip" href="omniscient.html"><span class="chip-c">Races</span>Omniscients</a><a class="chip" href="races.html"><span class="chip-c">Races</span>Races</a><a class="chip" href="regions.html"><span class="chip-c">Regions</span>Regions</a><a class="chip" href="old-pantheon.html"><span class="chip-c">Religions</span>The Old Pantheon</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="development-rankings.html"><span class="chip-c">Magic</span>Magical Development Rankings</a><a class="chip" href="hobgoblin.html"><span class="chip-c">Races</span>Hobgoblins</a><a class="chip" href="magic.html"><span class="chip-c">Magic</span>Magic</a><a class="chip" href="melodias.html"><span class="chip-c">Characters</span>Melodias</a><a class="chip" href="mother-earth.html"><span class="chip-c">Characters</span>Mother Earth</a><a class="chip" href="silver-dwarf.html"><span class="chip-c">Races</span>Silver Dwarves</a><a class="chip" href="wishtheon.html"><span class="chip-c">Characters</span>Wishtheon</a><a class="chip" href="character-interactions.html"><span class="chip-c">Lore</span>Character Interactions</a><a class="chip" href="copper-dwarf.html"><span class="chip-c">Races</span>Copper Dwarves</a><a class="chip" href="edis-the-grim.html"><span class="chip-c">Characters</span>Edis the Grim</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="human.html"><span class="chip-c">Races</span>Humans</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="gnome.html"><span>Previous</span><strong>Gnome</strong></a><a class="pn next" href="gold-dwarf.html"><span>Next</span><strong>Gold Dwarves</strong></a></nav>
 </article>
 
@@ -105,7 +114,7 @@
     <div class="footer-cols">
       <div>
         <h4>The World</h4>
-        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-items.html">Items</a><a href="c-bloodlines.html">Bloodlines</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-characters.html">Characters</a>
       </div>
       <div>
         <h4>The Wiki</h4>
