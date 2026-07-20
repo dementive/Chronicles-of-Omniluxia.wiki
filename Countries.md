@@ -14,7 +14,6 @@ These entries are generated from the current playable start data and include fla
 * [Ayrakheta](Ayrakheta)
 * [Azar](Azar)
 * [Bel-bani](Bel-bani)
-* [Blue Command](Blue-Command)
 * [Bokrospuszta](Bokrospuszta)
 * [Boraspos](Boraspos)
 * [Butjupi Confederation](Butjupi-Confederation)
@@ -27,7 +26,6 @@ These entries are generated from the current playable start data and include fla
 * [Gokruç](Gokru)
 * [Gorashera](Gorashera)
 * [Gosztola](Gosztola)
-* [Great Purple Imperium](Great-Purple-Imperium)
 * [Hazarlars](Hazarlars)
 * [Jarenam Empire](Jarenam-Empire)
 * [Kadashman](Kadashman)
@@ -61,7 +59,6 @@ These entries are generated from the current playable start data and include fla
 * [Pileser](Pileser)
 * [Ptahemkhia](Ptahemkhia)
 * [Razani Empire](Razani-Empire)
-* [Red Command](Red-Command)
 * [Rilsidhiar](Rilsidhiar)
 * [The Kingdoms of Rohenoa and Rohevia](Rohenoa-and-Rohevia)
 * [Såasamenn](S-asamenn)
@@ -144,6 +141,3 @@ The two halves of the fractured [Zani Empire](Zani-Empire) remain the dominant c
 * [Kinones](Kinones) - clans and city-states of the Peaceful Valley, bound by faith in Kon.
 * Wood Elves - Waldonian, [Aneic](Aneic), and other dwellers of the World's Lungs and scattered Eldritch woods.
 
-## The New World
-
-Across the ocean lie the powers of the [New World](New-World): [Saurthi](Saurthi), [Chivix](Chivix), [Ayrith](Ayrith), [Mycelar](Mycelar), [Tsaalan](Tsaalan), [Vothkin](Vothkin), [Ulvenar](Ulvenar), [Selkanu](Selkanu), [Khedrim](Khedrim), and [Tenmari](Tenmari). Each has its own formable kingdoms, empires, and mythic inheritance.

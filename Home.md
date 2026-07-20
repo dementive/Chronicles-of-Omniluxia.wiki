@@ -38,10 +38,6 @@ Learn about the spiritual beliefs that guide the people of Omniluxia.
 
 Experience the rich cultural traditions and practices of Omniluxia.
 
-### <a href="New-World">The New World</a> 🌋
-
-Sail beyond the horizon to the Jade Island and the Mushroom Isles, home to the ten ancient races of the New World.
-
 ### <a href="Important-Characters">Important Characters</a> 🧭
 
 Meet the gods, emperors, generals, prophets, rebels, and other named figures who shape Omniluxian history.

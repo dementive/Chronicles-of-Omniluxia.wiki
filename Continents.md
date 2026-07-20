@@ -2,7 +2,7 @@
 
 Omniluxia's Old World is a broken inheritance. Before the [Great Collapse](Great-Collapse), the great lands of [Luxterra](Luxterra) and [Morrigon](Morrigon) belonged to a single supercontinent; after the Incident of 670 LC, oceans, storms, famine, and magical disaster remade the map. Around them lie island-continents and archipelagic worlds whose histories are no less important: [Arteon](Arteon), [Eptelon](Eptelon), [Horteon](Horteon), [Polaria](Polaria), and [Austropetolia](Austropetolia).
 
-This page covers the continents and continent-scale lands already central to the game's Old World. For smaller regions, seas, forests, valleys, and frontiers, see [Regions](Regions). For political powers, see [Countries](Countries). The New World landmasses remain gathered under [New World](New-World).
+This page covers the continents and continent-scale lands already central to the game's Old World. For smaller regions, seas, forests, valleys, and frontiers, see [Regions](Regions). For political powers, see [Countries](Countries). The New World remains gathered with regional geography while its lore is under development.
 
 ## The Old World Continents
 
@@ -58,4 +58,4 @@ The continents are not only geography. They organize the game's major historical
 * **Sacred geography** - [Wielkopan](Wielkopan), [Zanis](Zanis), [Zain'ud](Zainudianism), [Helluvianism](Helluvianism), and the [Old Pantheon](Old-Pantheon) all mark lands with religious memory.
 * **Frontier violence** - the [Borderlands](Borderlands), [Marenica Sea](Marenica-Sea), Arteonian interior, Eptelonian marshes, Horteonian colonies, and Snake Isles turn geography into war.
 
-*See also: [Regions](Regions), [Countries](Countries), [Races](Races), [Timeline](Timeline), [Great Collapse](Great-Collapse), and [New World](New-World).*
+*See also: [Regions](Regions), [Countries](Countries), [Races](Races), [Timeline](Timeline), and [Great Collapse](Great-Collapse).*

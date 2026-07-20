@@ -19,4 +19,4 @@ The faith's emphasis on fraternity and loyalty also fits Geallian ideals of mili
 
 Lupinite is important because it shows that Geallian wolf symbolism was not invented by the empire. It drew on older forest and pack traditions, later polished into Zanic religious language.
 
-*See also: [Geallian](Geallian), [Zanisite](Zanisite), [Zani Empire](Zani-Empire), [Religions](Religions), and [Ulvenar](Ulvenar).*
+*See also: [Geallian](Geallian), [Zanisite](Zanisite), [Zani Empire](Zani-Empire), and [Religions](Religions).*

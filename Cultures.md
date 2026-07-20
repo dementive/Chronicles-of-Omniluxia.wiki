@@ -68,7 +68,3 @@ Eastern faithful and steppe peoples, including Zinduidians, [Zarakens](Zarakens)
 * [Kinones](Kinones) - clans and city-states of the Peaceful Valley.
 * [Dragkhans](Dragkhan) - eastern, western, and Jarenamid Dragkhanic cultures.
 * [Zorg](Zorg), Dissolved, and other Eldritch peoples - cultures shaped by cosmic or post-Incident transformation.
-
-## New World Cultures
-
-The ten races of the [New World](New-World) each contain several cultures. Examples include Saurthi **kazthan** and **volssk**, Chivix **chivixi**, **mantheen**, and **hkkru**, and Tenmari **tenmarii** and **soluun**. See [Saurthi](Saurthi), [Chivix](Chivix), [Ayrith](Ayrith), [Mycelar](Mycelar), [Tsaalan](Tsaalan), [Vothkin](Vothkin), [Ulvenar](Ulvenar), [Selkanu](Selkanu), [Khedrim](Khedrim), and [Tenmari](Tenmari) for race-specific detail.

@@ -52,10 +52,10 @@ The Marenica Sea is home to mercantile [Illorian](Illorians) city-states, the He
 
 ### [The Jade Island](New-World)
 
-The Jade Island is the great landmass of the New World. Its regional map is still being charted in the mod, but it is already tied to several of the ten New World races and their bloodline traditions.
+The Jade Island is the great landmass of the New World. Its regional map is still being charted in the mod, and detailed cultural material is being withheld until the rework is ready.
 
 ### [The Mushroom Isles](New-World)
 
 The Mushroom Isles, also called the **Hebreaden Archipelago**, include the Great Mushroom Island and the regions of Shomoshir, Kamushir, Aimoshir, and Skamoshir, along with the Inner and Outer Hebreades.
 
-*See also: [Continents](Continents), [New World](New-World), [Luxterra](Luxterra), [Morrigon](Morrigon), [Countries](Countries), and [Races](Races).*
+*See also: [Continents](Continents), [New World](New-World), [Luxterra](Luxterra), [Morrigon](Morrigon), and [Countries](Countries).*

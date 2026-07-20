@@ -42,7 +42,3 @@ Other regional and folk pantheons include Lupinite variants, Yedidyhan, Dragkhan
 Above the mortal faiths stand the [Four Great Gods](Four-Great-Gods): [Wishtheon](Wishtheon), [Wielkopan](Wielkopan), [Naathran](Naathran), and [Melodias](Melodias). They are the strongest [Omniscients](Omniscient) remaining after the age of the [Primordials](Primordial).
 
 The [Divine Wells](Divine-Wells) explain why Wishtheon, Naathran, and Melodias were sealed away while Wielkopan remained an exception native to Omniluxia itself.
-
-## New World Faiths
-
-The ten races of the [New World](New-World) each keep their own pantheons and bloodline cults. Their traditions are documented mainly through the New World race pages and the game's deity files.

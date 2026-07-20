@@ -1,6 +1,6 @@
 # Races
 
-Omniluxia is home to many intelligent races, each with its own cultures, subcultures, religions, and historical wounds. This page is a navigation index for the major peoples of the Old World, the Eldritch lineages, and the isolated races of the [New World](New-World).
+Omniluxia is home to many intelligent races, each with its own cultures, subcultures, religions, and historical wounds. This page is a navigation index for the major peoples currently documented in the public wiki.
 
 ## Near Human
 
@@ -53,21 +53,5 @@ Omniluxia is home to many intelligent races, each with its own cultures, subcult
 * [Zorg](Zorg) - Eldritch survivors and Dissolved peoples.
 * [Fai](Fai) - creatures transformed by Eldritch Forest mana.
 * [Omniscient](Omniscient) - powerful beings above mortal races.
-* [Mega-Erpons](Mega-Erpons) - immense eldritch forms from the New World sphere.
 * [Primordial](Primordial) - the oldest creator-beings remembered in myth.
 * [Kosmic](Kosmic) - cosmic beings tied to creation-scale events.
-
-## New World Races
-
-The distant [New World](New-World), including the Jade Island and Mushroom Isles, is home to ten ancient races who developed in isolation from the Old World:
-
-* [Saurthi](Saurthi) - lizardfolk, often treated as the eldest New World race.
-* [Chivix](Chivix) - insectoid hive-folk.
-* [Ayrith](Ayrith) - winged Elves.
-* [Mycelar](Mycelar) - fungus-folk.
-* [Tsaalan](Tsaalan) - dragon-kin.
-* [Vothkin](Vothkin) - deep-dwelling dwarves.
-* [Ulvenar](Ulvenar) - wolf-kin.
-* [Selkanu](Selkanu) - tide-folk.
-* [Khedrim](Khedrim) - ember-forged peoples.
-* [Tenmari](Tenmari) - shadow-dwellers.

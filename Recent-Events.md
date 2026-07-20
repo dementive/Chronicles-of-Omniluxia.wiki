@@ -4,7 +4,6 @@ This page summarizes major events in the last few generations before the campaig
 
 ## World-Spanning Events
 
-* **Discovery of the [New World](New-World)** - contact with the Jade Island, the Mushroom Isles, and the ten ancient races that developed beyond Old World history.
 * **Death of [Zorgolis of Gevanni](Zorgolis)** - the execution of the writer and orator in the Razani capital sparks riots and fires, widening the divide between common people and landed aristocracy.
 
 ## Luxterra
@@ -43,4 +42,4 @@ This page summarizes major events in the last few generations before the campaig
 * **Rise of the Euryalid Kingdom** - a new power emerges in Austropetolia.
 * **Rebuilding of the Snake Isles** - the [Ular-Pria](Ular-Pria) rebuild after the Great Collapse nearly destroys their old empire.
 
-*See also: [Timeline](Timeline), [Great Collapse](Great-Collapse), [Countries](Countries), [Luxterra](Luxterra), [Morrigon](Morrigon), and [New World](New-World).*
+*See also: [Timeline](Timeline), [Great Collapse](Great-Collapse), [Countries](Countries), [Luxterra](Luxterra), and [Morrigon](Morrigon).*
