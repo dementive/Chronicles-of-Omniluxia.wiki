@@ -22,6 +22,8 @@ This section collects the named figures who shape the history, religions, and le
 * [Uttarasmake the Great](Uttarasmake) — founder of the Soventeir Empire and a major force in the Zanicization of the Sovenerians.
 * [Jarenam the Formidable](Jarenam) — enslaved Yarenamian general who led a revolt and conquered much of Western Luxterra.
 * [Sakhir Totrazi](Sakhir-Totrazi) — Qhagan who seized control after Jarenam's death.
+* [Martios Nazani](Martios-Nazani) - Nazani emperor whose Treaty of Telamon ended the Marshlander war and split the court from the army.
+* [Renos Nazani](Renos-Nazani) - commander of the Gonessionem VII "Weagalia" and charismatic rival of Martios.
 
 ## Prophets and saints
 

@@ -1,5 +1,6 @@
 # Tenmari
 
+
 The **Tenmari** are the shadow-dwellers of the [New World](New-World), masters of intrigue and commerce who built the first cities of jade and gold in twilight realms beneath the sun. Cunning and ambitious, they bind rivals with silk, coin, secrecy, and old bloodlines.
 
 ### Society

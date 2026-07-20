@@ -1,6 +1,6 @@
 # Regions
 
-The world of Omniluxia is divided among several great continents, island-worlds, seas, and deep frontiers. This page gives a high-level guide to the major regions. For political powers, see [Countries](Countries).
+The world of Omniluxia is divided among several great continents, island-worlds, seas, and deep frontiers. This page gives a high-level guide to the major regions. For full continent-scale lore, see [Continents](Continents). For political powers, see [Countries](Countries).
 
 ## The Old World
 
@@ -28,19 +28,19 @@ Major subregions include:
 * [Borderlands and Marshlands](Borderlands) - lands of native Morrigonian and Marshlander tribes.
 * **Saptan Valley** - home of the Galmar Silver Dwarves.
 
-### Arteon
+### [Arteon](Arteon)
 
 Arteon is the "Island of Eternal War," ravaged by centuries of [High Elven](High-Elf) invasion, native strife, and half-Elven power struggles. It is also associated with the [Aralans](Aralans) and the Unholy Pact of Arteon.
 
-### Eptelon
+### [Eptelon](Eptelon)
 
 Eptelon is a beleaguered island near Arteon and the Austropetolian Archipelago. Its tribes have been pushed inland by foreign colonists, Arteonian raiders, High Elves, and Ular-Pria slavers.
 
-### Horteon and Polaria
+### [Horteon](Horteon) and [Polaria](Polaria)
 
 Horteon and Polaria are the Melodian continents, a land of fire and ice where Horteonians, Eptelonians, native [Gnomes](Gnome), and the Atheusian High Elven slaver-empire contend. To the north lies the arctic homeland of the Gnomes, known in different traditions as Kemi, Wuskouu, [Waal](Waal), and [Jaam](Jaam).
 
-### [Austropetolia](Austropetolian)
+### [Austropetolia](Austropetolia)
 
 Austropetolia is the archipelago of the Snake Isles and Bloody Isles. It includes the rebuilt [Ular-Pria](Ular-Pria) Snakefolk cities and the Orcish homelands of Rendun and Remun.
 
@@ -58,4 +58,4 @@ The Jade Island is the great landmass of the New World. Its regional map is stil
 
 The Mushroom Isles, also called the **Hebreaden Archipelago**, include the Great Mushroom Island and the regions of Shomoshir, Kamushir, Aimoshir, and Skamoshir, along with the Inner and Outer Hebreades.
 
-*See also: [New World](New-World), [Luxterra](Luxterra), [Morrigon](Morrigon), [Countries](Countries), and [Races](Races).*
+*See also: [Continents](Continents), [New World](New-World), [Luxterra](Luxterra), [Morrigon](Morrigon), [Countries](Countries), and [Races](Races).*

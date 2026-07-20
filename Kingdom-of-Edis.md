@@ -1,5 +1,28 @@
 # Kingdom of Edis (Qoes)
 
+
+<!-- country-data:start -->
+<section class="nation-panel">
+  <figure>
+    <img src="assets/flags/kingdom-of-edis.png" alt="Flag of Qoes">
+    <figcaption>Qoes flag</figcaption>
+  </figure>
+  <dl>
+    <dt>Game Tag</dt><dd>SR4</dd>
+    <dt>Capital</dt><dd>Bad-Furqorin</dd>
+    <dt>Government</dt><dd>Despotic Monarchy</dd>
+    <dt>Primary Culture</dt><dd>Qoesindu</dd>
+    <dt>Faith</dt><dd>The Old Father Stone</dd>
+    <dt>Territory</dt><dd>3 controlled provinces at start.</dd>
+    <dt>Levy Composition</dt><dd>Light Infantry 35%, Chariots 23%, Archers 23%, Heavy Infantry 19%</dd>
+  </dl>
+</section>
+
+<figure class="country-map">
+  <img src="assets/maps/countries/kingdom-of-edis.png" alt="Map silhouette of Qoes">
+  <figcaption>Starting realm atlas with province borders, capital, cities, holy sites, neighbors, locator inset, and mileage scale.</figcaption>
+</figure>
+<!-- country-data:end -->
 The **Kingdom of Edis**, also called **Qoes**, is the realm of the [Copper Dwarves](Copper-Dwarf) on the **Skyreach Steppes**. It survives behind the walls of **Bad-Furqorin**, a wealthy but vulnerable city built where the steppes meet the [Skyreach Mountains](Dwarven-Grandlands).
 
 ## Founding

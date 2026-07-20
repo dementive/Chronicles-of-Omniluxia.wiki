@@ -805,11 +805,14 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 * 990 LC
 > [Jarenam](Jarenam) is decisively defeated by the Razani at the Battle of Gesma, and is forced to put down rebellions for the rest of his reign; The brothers take Dawaon and Owantersnord is on the backfoot and has been pushed to the southern domains; the brothers, believing they were about to be victorious, begin to plot against each other and further split the realm between each other
 
+* 991 LC
+> After embarrassing setbacks during the siege of Telamon and a catastrophic Nazani defeat at the Battle of Telamon, Emperor Aleksios VI empowers [Renos Nazani](Renos-Nazani) to assume total control of the army; Renos takes command of the Gonessionem VII "Weagalia" and leads the legion to victory after victory, reversing many of the losses suffered by the [Nazani Empire](Nazani-Empire) during the previous three decades
+
 * 993 LC
 > [Jarenam](Jarenam) the Formidable dies to illness without naming a successor, and a large succession crisis begins between his generals and nobles over who will be the new Qhagan; many conquered territories break away such as the Phanicians and the Baetepians with the Razani too weak to reconquer them; the Drow invade and decisively defeat the weakened order and hastily formed coalition at the Battle of Dalskiaengd, forcing the Order back and exposing them as weak; various northern tribes invade the order and convert to blood-stained
 
 * 994 LC
-> Martios I Nazani ascends to the throne, finally forming a truce with the Marshlanders
+> Emperor Aleksios VI dies at the age of sixty-five under mysterious circumstances, and [Martios I Nazani](Martios-Nazani) ascends to the Purple Throne; one of his first acts is to sign the Treaty of Telamon, ending the war with the Marshlanders in a settlement many veterans consider a shameful surrender; [Renos Nazani](Renos-Nazani) and the soldiers of the Gonessionem VII "Weagalia" feel betrayed by Martios's political expediency and begin nursing grudges against their imperial cousin
 
 * 996 LC
 > Sapta buys surrounding lands from neighboring Borderlanders and establishes the city of Aspata; a coalition of the Herulians and Order defeats the drow but at great cost; Eirdorsnor wins more popularity

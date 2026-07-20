@@ -63,6 +63,8 @@ CATEGORIES = [
      "Gods, prophets, pantheons, and the faiths that move nations."),
     ("cultures",    "Cultures",             "Cultures",
      "Tongues, traditions, and the culture groups that carry them."),
+    ("continents",  "Continents",           "Continents",
+     "Luxterra, Morrigon, Arteon, Eptelon, Horteon, Polaria, and Austropetolia."),
     ("regions",     "Regions",              "Regions",
      "Continents, seas, forests, and the storied places between them."),
     ("countries",   "Countries",            "Countries",
@@ -80,6 +82,7 @@ CLASSIFY_PRIORITY = [
     "religions",
     "cultures",
     "characters",
+    "continents",
     "regions",     # places before polities: a country page can mention a sea,
     "countries",   # but the sea is a region first
     "history",     # essay hubs last: they link everywhere incidentally
@@ -127,8 +130,11 @@ CATEGORY_OVERRIDES = {
     "Dwarven-Grandlands": "countries",
     "Eagelian-Kingdom": "countries",
     "Jarenam-Empire": "countries",
+    "Kingdom-of-Edis": "countries",
     "Northern-Empire": "countries",
+    "Rohenoa-and-Rohevia": "countries",
     "Gevanni": "countries",
+    "Zainudian-World": "countries",
 
     # The dwarven founding pairs and the primordial parents are mythic figures
     "Ava": "characters",
@@ -147,10 +153,17 @@ CATEGORY_OVERRIDES = {
     "Waal": "cultures",
     "Jaam": "cultures",
 
-    # Places. Luxterra and Morrigon are Old World continents; the New World hub
-    # names them only to say the New World lies beyond them.
-    "Luxterra": "regions",
-    "Morrigon": "regions",
+    # Old World continents and continent-scale lands.
+    "Luxterra": "continents",
+    "Morrigon": "continents",
+    "Arteon": "continents",
+    "Eptelon": "continents",
+    "Horteon": "continents",
+    "Polaria": "continents",
+    "Austropetolia": "continents",
+
+    # Places below continental scale.
+    "Borderlands": "regions",
     "Silver-Caves": "regions",
     "Eldritch-Forest": "regions",
 
@@ -168,6 +181,13 @@ CATEGORY_OVERRIDES = {
     # Genuinely miscellaneous
     "Order-of-Sennmoggen": "lore",
     "Sources": "lore",
+    "Bloodlines": "lore",
+    "Artifacts-and-Holy-Site-Items": "lore",
+    "Great-Wonders": "lore",
+    "Items": "lore",
+    "City-Instructions": "lore",
+    "Item-Instructions": "lore",
+    "Magic-Instructions": "magic",
 }
 
 # Hero art assignment. The loading screens vary by terrain; each category draws
@@ -179,6 +199,7 @@ CATEGORY_PLATES = {
     "races":      [6, 0, 8, 7, 4],
     "religions":  [8, 7, 5, 12],
     "cultures":   [6, 10, 5, 2],
+    "continents": [0, 11, 4, 12, 2],
     "regions":    [0, 4, 12, 2, 11],
     "countries":  [10, 13, 3, 1, 14],
     "newworld":   [6, 0, 7, 4],
@@ -361,6 +382,9 @@ class Site:
 
             if p.key in overrides:
                 p.category = overrides[p.key]
+                continue
+            if "<!-- country-data:start -->" in p.raw:
+                p.category = "countries"
                 continue
 
             cat = None
@@ -664,14 +688,16 @@ class Site:
             summ = html.escape((p.summary or "")[:190])
             if len(p.summary or "") > 190:
                 summ += "&hellip;"
-            hubbadge = '<span class="badge">Overview</span>' if getattr(p, "is_hub", False) else ""
+            is_hub = getattr(p, "is_hub", False)
+            card_title = "Overview" if is_hub else p.title
+            action = f"Read {label}" if is_hub else "Read"
             cards.append(f"""
       <a class="card" href="{p.out}" style="--tex:url('img/tex-{self.plate_for(p):02d}.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
-          <h3>{html.escape(p.title)}{hubbadge}</h3>
+          <h3>{html.escape(card_title)}</h3>
           <p>{summ}</p>
-          <span class="card-more">Read &rarr;</span>
+          <span class="card-more">{html.escape(action)} &rarr;</span>
         </div>
       </a>""")
 
@@ -759,7 +785,7 @@ class Site:
   <section class="wrap wide" id="main">
     <header class="sec-head">
       <h2>The Compendium</h2>
-      <p>Nine roads into the world. Follow whichever one calls.</p>
+      <p>Ten roads into the world. Follow whichever one calls.</p>
     </header>
     <div class="ccards">{"".join(cats)}
     </div>
@@ -844,6 +870,12 @@ class Site:
   </div>
   <div class="wrap" id="main">
     <div class="prose">
+      <h2 id="contributors">Omniluxia Contributors</h2>
+      <p>Credits adapted from the
+      <a href="https://steamcommunity.com/workshop/filedetails/?id=3154169256" target="_blank" rel="noopener" class="ext">Steam Workshop page</a>.</p>
+      <p><strong>Current Developers.</strong> Dementive, Izn, Zorgoball,
+      MurderChicken, Starlord, Pureon, Anbeeld, Primal Aspid, Dulac14, Ratatosk.</p>
+
       <h2 id="text">Text</h2>
       <p>All lore on this site is written by the contributors to the
       <a href="https://github.com/dementive/Chronicles-of-Omniluxia/wiki" target="_blank" rel="noopener" class="ext">Chronicles of Omniluxia wiki</a>
@@ -867,12 +899,14 @@ class Site:
       <p>That is the complete list: three sources, seventeen original files. These
       assets belong to the Chronicles of Omniluxia project and are used here as part
       of it.</p>
-      <p class="callout"><strong>Game assets.</strong> Some of this artwork derives
-      from <em>Imperator: Rome</em>, which is a trademark of Paradox Interactive.
-      Chronicles of Omniluxia is an unofficial fan project, not affiliated with or
-      endorsed by Paradox, and is distributed under the terms that apply to mods for
-      their games. If you add imagery to the wiki, keep it to the project's own work
-      or to material that is public domain or CC0, and record it here.</p>
+      <p class="callout"><strong>Imperator: Rome.</strong> <em>Imperator: Rome</em>
+      is a game developed and published by Paradox Interactive. Imperator: Rome,
+      its name, trademarks, and original copyrighted material belong to Paradox
+      Interactive and their respective rights holders. Chronicles of Omniluxia is
+      an unofficial fan project, not affiliated with or endorsed by Paradox, and is
+      distributed under the terms that apply to mods for their games. If you add
+      imagery to the wiki, keep it to the project's own work or to material that is
+      public domain or CC0, and record it here.</p>
 
       <h2 id="type">Typography</h2>
       <ul>
@@ -931,7 +965,12 @@ python3 site/build.py</code></pre>
         dst_assets = os.path.join(self.out, "assets")
         os.makedirs(dst_assets, exist_ok=True)
         for f in os.listdir(src_assets):
-            shutil.copy2(os.path.join(src_assets, f), os.path.join(dst_assets, f))
+            src = os.path.join(src_assets, f)
+            dst = os.path.join(dst_assets, f)
+            if os.path.isdir(src):
+                shutil.copytree(src, dst, dirs_exist_ok=True)
+            else:
+                shutil.copy2(src, dst)
 
         n = 0
         for p in self.pages:

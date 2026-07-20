@@ -1,5 +1,28 @@
 # Razani Empire
 
+
+<!-- country-data:start -->
+<section class="nation-panel">
+  <figure>
+    <img src="assets/flags/razani-empire.png" alt="Flag of Razani Empire">
+    <figcaption>Razani Empire flag</figcaption>
+  </figure>
+  <dl>
+    <dt>Game Tag</dt><dd>EGA</dd>
+    <dt>Capital</dt><dd>Durobaeraste</dd>
+    <dt>Government</dt><dd>Imperium</dd>
+    <dt>Primary Culture</dt><dd>Eagelian</dd>
+    <dt>Faith</dt><dd>The First Emperor</dd>
+    <dt>Territory</dt><dd>149 controlled provinces at start.</dd>
+    <dt>Levy Composition</dt><dd>Light Infantry 55%, Heavy Infantry 30%, Light Cavalry 15%</dd>
+  </dl>
+</section>
+
+<figure class="country-map">
+  <img src="assets/maps/countries/razani-empire.png" alt="Map silhouette of Razani Empire">
+  <figcaption>Starting realm atlas with province borders, capital, cities, holy sites, neighbors, locator inset, and mileage scale.</figcaption>
+</figure>
+<!-- country-data:end -->
 The **Razani Empire** is a [Geallian](Geallian) empire and one of the two principal successors of the [Zani Empire](Zani-Empire). Its rulers claim to be the true heirs of [Zanis](Zanis), preserving Imperial Zanic at court even as the rival [Nazani Empire](Nazani-Empire) increasingly used the local Nazani language.
 
 ## Formation

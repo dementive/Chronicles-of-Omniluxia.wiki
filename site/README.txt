@@ -56,7 +56,7 @@ The artwork only needs regenerating when the mod's own art changes:
 
 That one needs the mod repository because the source images are .dds files in
 the mod's gfx/ folder. It also reads OMNI_MOD from the environment, or you can
-edit DEFAULT_MOD at the top of the script. Pillow is required for this step.
+set OMNI_MOD or pass --mod to the script. Pillow is required for this step.
 
 
 PUBLISHING  -- IMPORTANT

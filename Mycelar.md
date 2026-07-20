@@ -1,5 +1,6 @@
 # Mycelar
 
+
 The **Mycelar** are the fungus-folk of the [New World](New-World), living beings whose consciousness is intertwined with the great fungal networks beneath the earth. Patient, resilient, and deeply spiritual, they measure civilization in centuries rather than years.
 
 ### Society

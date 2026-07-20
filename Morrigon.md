@@ -1,5 +1,12 @@
 # Morrigon
 
+
+<!-- continent-atlas:start -->
+<figure class="country-map continent-map">
+  <img src="assets/maps/continents/morrigon.png" alt="Map silhouette of Morrigon">
+  <figcaption>Western Old World continent: Silver Dwarves, Dragkhans, Rohenoans, Borderlanders, Orcish colonies, and Nazani heirs.</figcaption>
+</figure>
+<!-- continent-atlas:end -->
 **Morrigon** is the western continent of the modern world, separated from [Luxterra](Luxterra) when the [Great Collapse](Great-Collapse) split ancient Omniluxia. It is a land shaped by dwarven kingdoms, dragon and Dragkhan migrations, Zani imperial rule, Nazani succession, and the rise of the [Soventeir Empire](Soventeir-Empire).
 
 ### Early History

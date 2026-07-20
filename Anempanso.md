@@ -1,5 +1,25 @@
 # Anempanso
 
+<section class="nation-panel">
+  <figure>
+    <img src="assets/flags/kingdom-of-edis.png" alt="Flag of the Kingdom of Edis, modern Qoes">
+    <figcaption>Modern Qoes flag</figcaption>
+  </figure>
+  <dl>
+    <dt>Political Type</dt><dd>Ancient realm and formable restoration claim.</dd>
+    <dt>Formable Tag</dt><dd>SKY / Nvey-Anempanso.</dd>
+    <dt>Modern Heir</dt><dd>Qoes, the Kingdom of Edis.</dd>
+    <dt>Current Capital</dt><dd>Bad-Furqorin under Qoes; restored Anempanso claims the wider Skyreach Passages.</dd>
+    <dt>Founder Tradition</dt><dd>Frei and Dwadais, the Copper Dwarven first pair.</dd>
+    <dt>Levy Reference</dt><dd>Modern Qoes uses Copper Dwarven levies: light infantry, chariots, archers, and heavy infantry.</dd>
+  </dl>
+</section>
+
+<figure class="country-map">
+  <img src="assets/maps/countries/kingdom-of-edis.png" alt="Map silhouette of the modern Qoes realm">
+  <figcaption>Modern Qoes, the current start-country heir to the Anempanso restoration claim.</figcaption>
+</figure>
+
 **Anempanso**, translated as **Skyreach**, was the semi-mythical realm of the [Copper Dwarves](Copper-Dwarf) in the [Dwarven Grandlands](Dwarven-Grandlands). Dwarven tradition places its foundation in the Mythic Age and remembers it as one of the three great civilizations of the Dwarven Golden Age.
 
 ## Mythic foundation

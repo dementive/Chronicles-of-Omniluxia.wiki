@@ -16,7 +16,7 @@ it needs to be told where that is. In order of preference:
 
     python3 site/build_art.py --mod "C:/path/to/mod/Omniluxia"
     set OMNI_MOD=C:/path/to/mod/Omniluxia   (env var)
-    edit DEFAULT_MOD below
+    pass --mod explicitly when running this script locally
 
 The graded output is committed alongside the site, so this only needs re-running
 when the mod's artwork itself changes.
@@ -31,10 +31,7 @@ from PIL import Image, ImageFilter, ImageEnhance
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
-# Local convenience default. Edit this to wherever the mod repo sits.
-DEFAULT_MOD = r"C:\Users\Joshua\Documents\Paradox Interactive\Imperator\mod\Omniluxia"
-
-MOD_ROOT = os.environ.get("OMNI_MOD", DEFAULT_MOD)
+MOD_ROOT = os.environ.get("OMNI_MOD")
 OUT = os.path.join(HERE, "preview", "assets", "img")
 
 # --- palette -----------------------------------------------------------------
@@ -152,10 +149,16 @@ def main():
     a = ap.parse_args()
     MOD_ROOT, OUT = a.mod, a.out
 
+    if not MOD_ROOT:
+        sys.exit("This script needs the mod repo for its source art. Pass "
+                 "--mod PATH or set OMNI_MOD.\n"
+                 "The already-graded images in site/preview/assets/img/ are "
+                 "committed, so you only need this when the art changes.")
+
     if not os.path.isdir(os.path.join(MOD_ROOT, "gfx", "loadingscreens")):
         sys.exit(f"No gfx/loadingscreens/ under: {MOD_ROOT}\n"
                  f"This script needs the mod repo for its source art. Pass "
-                 f"--mod PATH, set OMNI_MOD, or edit DEFAULT_MOD in this file.\n"
+                 f"--mod PATH or set OMNI_MOD.\n"
                  f"The already-graded images in site/preview/assets/img/ are "
                  f"committed, so you only need this when the art changes.")
 

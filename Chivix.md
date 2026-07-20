@@ -1,5 +1,6 @@
 # Chivix
 
+
 The **Chivix** are the insectoid people of the [New World](New-World), bound together by the collective consciousness of the **Hive Concord**. Industrious and organized, their society functions with the seamless efficiency of a well-tended hive.
 
 ### Biology

@@ -17,9 +17,9 @@ The video is a compact visual reference for the Zani Empire's late history. It i
 * **671-690 LC:** the oceanic separation of the empire, competing emperors, regional revolts and invasions, the restoration campaigns of O-Punnzen, and the final division into the Razani and Nazani empires.
 * **697-1001 LC:** the changing borders of the successor states, the rise of Zainudianism and Helluvianism, the growth of the Soventeir and Zakara powers, and the crises that precede the modern setting.
 
-## Local Omniluxia Mod Files
+## Omniluxia Mod Files
 
-The wiki also cross-checks lore against the local Imperator: Rome mod files in `C:\Users\Joshua\Documents\Paradox Interactive\Imperator\mod\Omniluxia`. These files are useful for short canonical notes that may not yet have full prose pages.
+The wiki also cross-checks lore against private development copies of the Imperator: Rome mod files. These files are useful for short canonical notes that may not yet have full prose pages.
 
 ### Zanis and the Early Empire
 

@@ -1,5 +1,28 @@
 # The Kingdoms of Rohenoa and Rohevia
 
+
+<!-- country-data:start -->
+<section class="nation-panel">
+  <figure>
+    <img src="assets/flags/rohenoa-and-rohevia.png" alt="Flag of Aralans Kingdom">
+    <figcaption>Aralans Kingdom flag</figcaption>
+  </figure>
+  <dl>
+    <dt>Game Tag</dt><dd>ARL</dd>
+    <dt>Capital</dt><dd>Racgerrac</dd>
+    <dt>Government</dt><dd>Aristocratic Monarchy</dd>
+    <dt>Primary Culture</dt><dd>Aralan</dd>
+    <dt>Faith</dt><dd>Helluvian</dd>
+    <dt>Territory</dt><dd>25 controlled provinces at start.</dd>
+    <dt>Levy Composition</dt><dd>Light Infantry 50%, Heavy Infantry 25%, Heavy Cavalry 15%, Light Cavalry 10%</dd>
+  </dl>
+</section>
+
+<figure class="country-map">
+  <img src="assets/maps/countries/rohenoa-and-rohevia.png" alt="Map silhouette of Aralans Kingdom">
+  <figcaption>Starting realm atlas with province borders, capital, cities, holy sites, neighbors, locator inset, and mileage scale.</figcaption>
+</figure>
+<!-- country-data:end -->
 North of the impassable **Rohanoan Mountains** lies the **Rohenevian Peninsula**, a chivalrous land of knights and kings, lords and ladies, castles and cities. Its rival realms are the subject of hundreds of songs, ballads, and courtly tales.
 
 ## The Peninsula

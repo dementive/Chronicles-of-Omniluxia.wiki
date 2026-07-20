@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" class="article">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Character Interactions &mdash; Chronicles of Omniluxia</title>
+<meta name="description" content="This page lists current Omniluxia-specific character interactions verified against the local mod files. It intentionally excludes inherited vanilla or Invictus interactions unless ">
+<meta property="og:title" content="Character Interactions — Chronicles of Omniluxia">
+<meta property="og:description" content="This page lists current Omniluxia-specific character interactions verified against the local mod files. It intentionally excludes inherited vanilla or Invictus interactions unless ">
+<meta property="og:image" content="assets/img/sigils-800.jpg">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#0a090e">
+
+<link rel="icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
+      <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
+    </a>
+    <input type="checkbox" id="navtoggle" class="navtoggle">
+    <label for="navtoggle" class="navburger" aria-label="Menu"><span></span></label>
+    <nav class="nav">
+        <a href="c-history.html">History</a>
+        <a href="c-magic.html">Magic</a>
+        <a href="c-races.html">Races</a>
+        <a href="c-religions.html">Religions</a>
+        <a href="c-cultures.html">Cultures</a>
+        <a href="c-continents.html">Continents</a>
+        <a href="c-regions.html">Regions</a>
+        <a href="c-countries.html">Countries</a>
+        <a href="c-newworld.html">The New World</a>
+        <a href="c-characters.html">Characters</a>
+        <a href="all.html">All Pages</a>
+    </nav>
+  </div>
+</header>
+
+
+<article class="page">
+  <div class="hero has-toc-hero" style="--plate:url('img/hero-00-1280.jpg');--plate-sm:url('img/hero-00-800.jpg')">
+    <div class="hero-art" aria-hidden="true"></div>
+    <div class="hero-in">
+      <a class="eyebrow" href="c-lore.html">Lore</a>
+      <h1>Character Interactions</h1>
+      
+      <p class="meta"><span>1,347 words</span><i>&middot;</i><span>6 min read</span></p>
+    </div>
+    <div class="hero-fade" aria-hidden="true"></div>
+  </div>
+
+  <div class="wrap has-toc" id="main">
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#scheme-mana">Scheme: Mana</a></li><li><a href="#seduce">Seduce</a></li><li><a href="#imperial-blinding">Imperial Blinding</a></li><li><a href="#go-raiding">Go Raiding</a></li><li><a href="#go-on-a-hushunga">Go On A Hushunga</a></li><li><a href="#consume-mana">Consume Man'a</a></li><li><a href="#educate-child">Educate Child</a></li><li><a href="#cast-offensive-spells">Cast Offensive Spells</a></li><li><a href="#cast-plant-growth">Cast Plant Growth</a></li><li><a href="#summon-dryads">Summon Dryads</a></li><li><a href="#access-notes">Access Notes</a></li></ol></nav>
+    <div class="prose">
+      <p>This page lists current Omniluxia-specific character interactions verified against the local mod files. It intentionally excludes inherited vanilla or Invictus interactions unless Omniluxia has a distinct current implementation for them.</p>
+<p>Open a character and press the character interactions button. If an option is missing, the target usually fails an access rule: the wrong country, status, age, trait, prisoner state, loyalty, cooldown, government, religion, culture, magic training, mana amount, or war/peace condition. City services are covered in <a href="city-instructions.html">City Instructions</a>, while broader spellcasting and study are covered in <a href="magic-instructions.html">Magic Instructions</a>.</p>
+<h2 id="scheme-mana">Scheme: Mana<a class="headerlink" href="#scheme-mana" title="Permanent link">¶</a></h2>
+<p><strong>Scheme: Mana</strong> is a mana-development scheme for magical characters. It appears through the character interaction path as <strong>Scheme: Mana</strong> and starts the <code>scheme_mana</code> ambition.</p>
+<p>The target must be an adult employed character in your country, available for court action, not a prisoner, not indisposed, and not already running the scheme. They must have access to magic through a mage path or magical condition, such as mage, archmage, warlock, cleric, necromancer, lich, druid, elementalist, diviner, hierophant, illusionist, vampire, blood-angel curse, or <a href="folk-magic.html">Folk Magic</a>. Characters already near maximum mana cannot use it.</p>
+<p>The scheme lasts about a year. During it, the character loses health each month, may receive meditation events worth small, medium, or large mana gains, and gains a final mana reward when the scheme completes. It is best used on spellcasters who need reserves for <a href="spell.html">Spell</a> use, academy study, or higher-tier magic described in <a href="magic-instructions.html">Magic Instructions</a>.</p>
+<h2 id="seduce">Seduce<a class="headerlink" href="#seduce" title="Permanent link">¶</a></h2>
+<p><strong>Seduce</strong> is Omniluxia's active seduction chain. It is not the old governor-enticing land transfer interaction; the current Omniluxia interaction is <code>omni_seduce_character</code>.</p>
+<p>The seducer is your current ruler. The target must be a living adult who is not a mercenary, rebel, barbarian, pirate, or your current ruler. The seducer must be available for court action, not imprisoned, not indisposed, not already on the seduction cooldown, and either married to the target or lustful and not a close relative of the target. Foreign targets are limited by relationship context, such as allied, subject, overlord, ruler, royal spouse, spouse, or court access rules.</p>
+<p>The event chain lets the ruler choose approaches such as gifts, flattery, bold advances, caution, daring escalation, or bribing a servant. These choices trade ruler wealth, popularity, corruption, exposure risk, and acceptance chance. Success can create an ongoing affair and loyalty effects, while rejection blocks repeat pursuit for a time. Exposure can damage popularity, add corruption, and trigger spouse consequences.</p>
+<h2 id="imperial-blinding">Imperial Blinding<a class="headerlink" href="#imperial-blinding" title="Permanent link">¶</a></h2>
+<p><strong>Imperial Blinding</strong> is a <a href="nazani-empire.html">Nazani Empire</a> punishment interaction for the western Zani realm. It targets characters employed by that country and is available against qualifying adult prisoners.</p>
+<p>The target must be valid, imprisoned, not already blind, and not protected by the disloyal-successor safeguard. Using it gives the country tyranny. The target gains the Blind and Wounded traits plus the permanent Imperial Blinding modifier, making them unable to lead armies or hold office in the Nazani Empire.</p>
+<p>Use it as a harsh political neutralization tool within the fractured <a href="zani-empire.html">Zani Empire</a>, especially when execution would not fit the situation.</p>
+<h2 id="go-raiding">Go Raiding<a class="headerlink" href="#go-raiding" title="Permanent link">¶</a></h2>
+<p><strong>Go Raiding</strong> is the Omniluxia nomadic raid interaction. It targets your own ruler and is available only to player countries at peace.</p>
+<p>The country must be a nomadic tribe, tribal chiefdom, Orcish culture group, or Eptelon culture group. The ruler must be a living adult, and the interaction applies a five-year cooldown. The raid target must be another landholding country in diplomatic range, not your subject, not your ally, not your own country, and not protected by the anti-repeat-raiding marker.</p>
+<p>The interaction starts the raid event chain. It belongs especially with <a href="orc.html">Orc</a>, Eptelon, and nomadic or tribal play.</p>
+<h2 id="go-on-a-hushunga">Go On A Hushunga<a class="headerlink" href="#go-on-a-hushunga" title="Permanent link">¶</a></h2>
+<p><strong>Go On A Hushunga</strong> is the Orcish ruler adventure interaction from <code>OMNI_orc_adventure</code>. It targets your own ruler and is available only to player countries at peace.</p>
+<p>The country must follow an Orcish faith, and the ruler must be a living adult. The action starts the Hushunga event chain and applies a five-year cooldown. Its flavor centers on Orcish personal trial, glory, and inner flame development.</p>
+<p>See <a href="orc.html">Orc</a> for the broader people and culture context.</p>
+<h2 id="consume-mana">Consume Man'a<a class="headerlink" href="#consume-mana" title="Permanent link">¶</a></h2>
+<p><strong>Consume Man'a</strong> is a prisoner interaction for rulers with the goblin or lich condition. It is defined as <code>eat_soul_char</code>.</p>
+<p>The target must be a valid prisoner who is not a ruler, co-ruler, mercenary, rebel, barbarian, pirate, or protected disloyal successor. The actor's current ruler must be available for court action and must have the required soul-eating identity. The country must not already be on the recent soul-eating cooldown and must have room to gain tyranny.</p>
+<p>Using it costs stability, adds tyranny scaled from the victim's power base, starts a short cooldown, and fires the soul-consumption event. The interaction is tied most directly to <a href="goblin.html">Goblin</a> and darker magical ruler paths connected to <a href="magic.html">Magic</a>.</p>
+<h2 id="educate-child">Educate Child<a class="headerlink" href="#educate-child" title="Permanent link">¶</a></h2>
+<p><strong>Educate Child</strong> is Omniluxia's child education interaction. It targets a living non-adult character in your country who has not already been educated.</p>
+<p>The target needs enough loyalty to accept. On use, the child receives the education marker and gains increased magic, maximum magic, and monthly magic growth. The code comments note that the ordinary focuses provide a modest mana reserve, while a magical focus expands capacity without granting free spells.</p>
+<p>Use this early on heirs and promising minors if you want them to grow into stronger magical characters. For school access and later spell study, see <a href="magic-instructions.html">Magic Instructions</a>, <a href="magic-styles.html">Magic Styles</a>, <a href="omnic.html">Omnic</a>, <a href="aldic.html">Aldic</a>, <a href="amten.html">Amten</a>, <a href="melodian.html">Melodian</a>, and <a href="folk-magic.html">Folk Magic</a>.</p>
+<h2 id="cast-offensive-spells">Cast Offensive Spells<a class="headerlink" href="#cast-offensive-spells" title="Permanent link">¶</a></h2>
+<p><strong>Cast Offensive Spells</strong> opens Omniluxia's hostile spellcasting flow against an enemy commander. It is defined as <code>offensive_magic</code>.</p>
+<p>The target must be a living enemy general whose employer is not a mercenary, barbarian, rebel, pirate, or The Revant. Your country must be at war with the target's employer, and you must have a valid caster, such as a ruler, general, physician, apothecary, or other character with qualifying magical training or folk unlocks.</p>
+<p>The interaction opens the hostile magic event menu. Actual spell availability still depends on the caster's school, known spells, mana, cooldowns, and the target situation. See <a href="magic-instructions.html">Magic Instructions</a>, <a href="spell.html">Spell</a>, and <a href="magic-styles.html">Magic Styles</a>.</p>
+<h2 id="cast-plant-growth">Cast Plant Growth<a class="headerlink" href="#cast-plant-growth" title="Permanent link">¶</a></h2>
+<p><strong>Cast Plant Growth</strong> is an Amten/Druidic province-targeted magic interaction from <code>OMNI_magic</code>.</p>
+<p>The caster must be your own living adult character with the pending spell variable and the Druid tier requirement. The target province must be owned by your country and cannot be sea or uninhabitable. Casting spends the Plant Growth mana cost and applies a temporary province growth modifier.</p>
+<p>This belongs with <a href="amten.html">Amten</a> and druidic magic development.</p>
+<h2 id="summon-dryads">Summon Dryads<a class="headerlink" href="#summon-dryads" title="Permanent link">¶</a></h2>
+<p><strong>Summon Dryads</strong> is an Amten/Druidic province-targeted magic interaction from <code>OMNI_magic</code>.</p>
+<p>The caster must be your own living adult character with the pending spell variable and the Druid tier requirement. The province must be owned or controlled by your country, must be forest, jungle, or eldritch forest terrain, and cannot be sea or uninhabitable.</p>
+<p>Casting spends the Summon Dryads mana cost, creates a temporary Dryad auxiliary army, and applies a province cooldown modifier. See <a href="amten.html">Amten</a>, <a href="fai.html">Fai</a>, and <a href="magic.html">Magic</a>.</p>
+<h2 id="access-notes">Access Notes<a class="headerlink" href="#access-notes" title="Permanent link">¶</a></h2>
+<p>Several older magic interactions have been removed or replaced by scripted buttons and menus. Use the Magic button, spell icons, city Magic Academy services, and Mage Tower spellbook purchases rather than looking for obsolete interactions like the old generic Cast Spell On or Study Magic entries.</p>
+<p>If a current Omniluxia interaction does not appear, check both the character and the context: peace or war state, prisoner status, ruler availability, faith, culture group, mana, spell tier, cooldowns, and whether the target is in your country, an enemy army, or a valid province.</p>
+<p><em>See also: <a href="magic.html">Magic</a>, <a href="spell.html">Spell</a>, <a href="magic-instructions.html">Magic Instructions</a>, <a href="city-instructions.html">City Instructions</a>, <a href="item-instructions.html">Item Instructions</a>, <a href="nazani-empire.html">Nazani Empire</a>, <a href="zani-empire.html">Zani Empire</a>, <a href="orc.html">Orc</a>, <a href="goblin.html">Goblin</a>, and <a href="folk-magic.html">Folk Magic</a>.</em></p>
+    </div>
+  </div>
+  <section class="related"><div class="rule" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none">
+<path d="M0 8 H92" /><path d="M148 8 H240" />
+<path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
+<path d="M104 8 L112 8 M128 8 L136 8"/>
+<circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="city-instructions.html"><span class="chip-c">Lore</span>City Instructions</a><a class="chip" href="item-instructions.html"><span class="chip-c">Lore</span>Item Instructions</a><a class="chip" href="magic-instructions.html"><span class="chip-c">Magic</span>Magic Instructions</a><a class="chip" href="aldic.html"><span class="chip-c">Magic</span>Aldic</a><a class="chip" href="amten.html"><span class="chip-c">Magic</span>Amten</a><a class="chip" href="fai.html"><span class="chip-c">Races</span>Fai</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="goblin.html"><span class="chip-c">Races</span>Goblins</a><a class="chip" href="magic.html"><span class="chip-c">Magic</span>Magic</a><a class="chip" href="magic-styles.html"><span class="chip-c">Magic</span>Magic Styles</a><a class="chip" href="melodian.html"><span class="chip-c">Magic</span>Melodian</a><a class="chip" href="nazani-empire.html"><span class="chip-c">Countries</span>Nazani Empire</a></div></section>
+  <nav class="pagenav"><a class="pn prev" href="bloodlines.html"><span>Previous</span><strong>Bloodlines</strong></a><a class="pn next" href="city-instructions.html"><span>Next</span><strong>City Instructions</strong></a></nav>
+</article>
+
+
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-cols">
+      <div>
+        <h4>The World</h4>
+        <a href="c-history.html">History</a><a href="c-magic.html">Magic</a><a href="c-races.html">Races</a><a href="c-religions.html">Religions</a><a href="c-cultures.html">Cultures</a><a href="c-continents.html">Continents</a><a href="c-regions.html">Regions</a><a href="c-countries.html">Countries</a><a href="c-newworld.html">The New World</a><a href="c-characters.html">Characters</a>
+      </div>
+      <div>
+        <h4>The Wiki</h4>
+        <a href="index.html">Home</a>
+        <a href="all.html">All Pages</a>
+        <a href="credits.html">Credits &amp; Licences</a>
+        <a href="sources.html">Sources</a>
+      </div>
+      <div>
+        <h4>The Mod</h4>
+        <a href="https://github.com/dementive/Chronicles-of-Omniluxia" target="_blank" rel="noopener">Repository</a>
+        <a href="https://github.com/dementive/Chronicles-of-Omniluxia/wiki" target="_blank" rel="noopener">Edit the wiki</a>
+        <a href="https://www.youtube.com/watch?v=IlOfHsAzH1U" target="_blank" rel="noopener">Visual History</a>
+      </div>
+    </div>
+    <div class="footer-rule"></div>
+    <p class="footer-note">
+      <strong>Chronicles of Omniluxia</strong> is a total-conversion fantasy mod for
+      <em>Imperator: Rome</em>. This wiki is community-maintained &mdash; corrections and
+      additions are welcome.<br>
+      Site generated from the project wiki &middot; 2026. Artwork from the mod's own
+      assets; see <a href="credits.html">credits</a>.
+    </p>
+  </div>
+</footer>
+</body>
+</html>

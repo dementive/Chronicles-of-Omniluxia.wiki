@@ -1,5 +1,12 @@
 # Luxterra
 
+
+<!-- continent-atlas:start -->
+<figure class="country-map continent-map">
+  <img src="assets/maps/continents/luxterra.png" alt="Map silhouette of Luxterra">
+  <figcaption>Eastern Old World continent: Zani, Zainudian, Jarenamid, dwarven, human, and elven heartlands.</figcaption>
+</figure>
+<!-- continent-atlas:end -->
 **Luxterra** is the eastern continent of the modern world, separated from [Morrigon](Morrigon) when the [Great Collapse](Great-Collapse) split ancient Omniluxia. It contains many of the oldest human, dwarven, elven, Zanic, Zainudian, and Jarenamid histories.
 
 ### Deep History

@@ -22,6 +22,10 @@ Meet the diverse races that populate the lands of Omniluxia.
 
 Explore the varied landscapes and territories of Omniluxia.
 
+### <a href="Continents">Continents</a>
+
+Survey Luxterra, Morrigon, Arteon, Eptelon, Horteon, Polaria, and Austropetolia, the Old World continents and continent-scale lands that anchor the game's lore.
+
 ### <a href="Countries">Countries</a> 🏳
 
 Delve into the unique nations that form the backbone of Omniluxian society.
@@ -41,6 +45,38 @@ Sail beyond the horizon to the Jade Island and the Mushroom Isles, home to the t
 ### <a href="Important-Characters">Important Characters</a> 🧭
 
 Meet the gods, emperors, generals, prophets, rebels, and other named figures who shape Omniluxian history.
+
+### <a href="Bloodlines">Bloodlines</a>
+
+Review inherited legendary lineages, their lore, icons, and game effects.
+
+### <a href="Artifacts-and-Holy-Site-Items">Artifacts and Holy Site Items</a>
+
+Browse character artifacts and holy-site treasures, with descriptions and mechanical powers listed in text.
+
+### <a href="Great-Wonders">Great Wonders</a>
+
+Study the ancient monuments present at campaign start, including where they stand and which Great Wonder effects they grant.
+
+### <a href="Items">Items</a>
+
+Review purchasable market equipment, item types, rarity, and the bonuses each design grants.
+
+### <a href="City-Instructions">City Instructions</a>
+
+Learn how to visit cities, which buildings unlock services, and how markets, academies, taverns, and hostile-city options work.
+
+### <a href="Magic-Instructions">Magic Instructions</a>
+
+Learn how characters interact with the magic menu, study spells, use academies, and buy spellbooks.
+
+### <a href="Character-Interactions">Character Interactions</a>
+
+Learn how current Omniluxia character interactions work, including Scheme: Mana, Seduce, Imperial Blinding, Go Raiding, Go On A Hushunga, Consume Man'a, Educate Child, and targeted magic actions.
+
+### <a href="Item-Instructions">Item Instructions</a>
+
+Learn how characters buy, equip, unequip, sell, and replace personal gear and national army loadouts.
 
 ### <a href="Sources">Sources</a> 🔎
 

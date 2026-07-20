@@ -23,7 +23,7 @@ The two halves of the fractured [Zani Empire](Zani-Empire) remain the dominant c
 
 * [Zainudian Tribes](Zainudian-World) - faithful of Zain'ud, splintered after the collapse of the cruel Zakara Kephal in the Great Zinduidian Revolt of 934 LC.
 * [Zarakens of Kyaxares](Zarakens) - the rump state of the ancient House of Zakara, rebuilding amid hostile neighbors.
-* Kaffira - an emergent expansionist kingdom threatening the holy cities.
+* [Kaffira Kingdom](Kaffira) - an emergent expansionist kingdom threatening the holy cities and the Iron Foothills.
 
 ## Morrigon
 
