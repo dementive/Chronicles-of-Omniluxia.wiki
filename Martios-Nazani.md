@@ -2,10 +2,6 @@
 
 **Martios I Nazani** is the emperor of the [Nazani Empire](Nazani-Empire) at the opening of the later Middle Age. Remembered by his enemies as the emperor who surrendered at Telamon and by his defenders as the ruler who ended an unwinnable frontier war, Martios sits at the center of the empire's most bitter modern dispute.
 
-## Game Reference
-
-Martios Nazani is **character ID 18**.
-
 ## House of Nazani
 
 Martios belongs to the imperial **House of Nazani**, the western branch of the old Zanic inheritance. His family rules from Bharamuntacho Zani and presents itself as the legitimate line of the Emperors of the West, heirs to [Zanis the Great](Zanis) through three centuries of Weagelian rule.

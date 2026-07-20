@@ -2,10 +2,6 @@
 
 **Renos Nazani** is a Nazani prince, general, and commander of the Gonessionem VII "Weagalia." Celebrated by his veterans as the man who restored imperial arms after Telamon, he is the most dangerous military figure in the [Nazani Empire](Nazani-Empire) and the chief rival of his cousin [Martios I Nazani](Martios-Nazani).
 
-## Game Reference
-
-Renos Nazani is **character ID 30**.
-
 ## House of Nazani
 
 Renos belongs to the imperial **House of Nazani**, but his authority was built in the army rather than at court. He is a cousin of Martios, close enough to the Purple Throne for his ambition to matter and far enough from lawful succession for his supporters to speak in the language of merit, destiny, and military necessity.
