@@ -4,25 +4,25 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 The late Zanic period is also summarized in the [Visual History of the Zani Empire, 619–1001 LC](https://www.youtube.com/watch?v=IlOfHsAzH1U); see the [source record](Sources) for context.
 
 ### Ages
-* Omnic Age ( CHANGE?)
+* Omnic Age
 > 300 million BLC to 70,000 BLC
 * Mythic Age
 > 70,000 BLC to 30,000 BLC
-* Wonder Age (CHANGE?)
+* Wonder Age
 > 30,000 BLC to 10,000 BLC
-* Human Age (CHANGE?)
+* Human Age
 > 7,500 BLC to 140 BLC
 * Zanic Age
 > 140 BLC to 670 LC
 * Post-Zanic Age
 > 670 LC to 957 LC
-* Middle (Changing) Age  (CHANGE?)
+* Middle Age
 > 957 LC to Revant Invasion
 * Age of Invasions
 > Revant Invasion
 
 ### Timeline
--Omnic Age ( CHANGE?)-
+-Omnic Age-
 * 300 mil - 100,000 BLC
 > Kosmonic Beings develop and create the world; Age of Reptiles begins; Mega-Erpons reign
 
@@ -171,7 +171,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 * ~7,800 BLC
 > Most Serpents are expelled or eliminated from Eptelon
 
--Human Age (CHANGE?)-
+-Human Age-
 * ~7,500 BLC
 > First major human settlements rise near the Tetepic River
 
@@ -789,7 +789,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 * 963 LC
 > Zorhuzes Razani "the Mourner" dies, having witnessed the escalating Yarenamian reliance and court decay.
 
--Middle (Changing) Age  (CHANGE?)-
+-Middle Age-
 * 957 LC
 > [Jarenam](Jarenam) the Formidable is born to as a slave to a noble Bhaxian family in Zemmairthia, he is educated to be trained as both a general and statesman; by this point the majority of administrative and military positions in Bhaxnmrechtem are held either directly or indirectly by enslaved Yarenamians as Bhaxian and Esquelian nobles become more corrupt and comfortable; the Marshlander coalition falls apart
 
