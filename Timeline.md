@@ -273,7 +273,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 > The Ytalians are subjugated by [Zanis](Zanis), who declares himself Emperor of the Geallians; an assassination attempt is made on his life by his guards, but [Cyrogelos](Cyrogelos) the Loyal saves him, and is promoted to second in command of his legions
 
 * 58 LC
-> [Zanis](Zanis) conquers the Baetep, putting the Sertem Family in charge of its administration. The Pomegranate Throne of Baetep is smuggled out of the country and taken to the Old Kingdom of Dune.
+> [Zanis](Zanis) conquers the Baetep, rewarding his loyal admiral Srandenr Sertem with the governorship and putting the Sertem Family in charge of its administration. The Pomegranate Throne of Baetep is smuggled out of the country and taken to the Old Kingdom of Dune.
 
 * 61 LC
 > [Zanis](Zanis) vassalizes the Phanician city-states and finally conquers the Mâkdid Sho-Tan Azarî, the Kingdom of the Azari Golden Dwarves, and he begins to push into Weagelia. The Great Ziggurat of the Azari, Etemenazari, is destroyed.
@@ -399,7 +399,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 > The Atheusians push deeper into South Arteonian territory and the highlands, sparking conflicts with the various Myahudyan tribes, are pushed back by the combined Sarians and Alusians
 
 * 500 LC
-> Pax Zanica begins; Zani Empire becomes the undisputed greatest power on Omniluxia
+> Pax Zanica begins under Emperor Zennobun Zani "the Golden"; Zani Empire becomes the undisputed greatest power on Omniluxia
 
 * 518 LC
 > Magonis the Wise founds the first organized Magic Guild, as well as the Magonis Magic School of Summoning to serve as a center for magical research and teaching
@@ -417,7 +417,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 > First Aralans mercenaries arrive in Rohenoa
 
 * 581 LC
-> Zezani line founded
+> Zezani line founded under Emperor Zezun Zani "the Unready"
 
 * 587 LC
 > The relatively large colonies dislike their status as second-class citizens and fodder to be used for imperial armies, and demand better rights and privileges only to be repressed by Atheusian troops, sparking the Second Great Arteonian War
@@ -505,7 +505,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 
 -Post-Zanic Age-
 * 670 LC
-> The Incident; [Theolosius](Theolosius) the Mad tempted by [Melodias](Melodias) to open her well to save his people, but the release of her power destroys Petramonis (final capital) in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and Sea Elves; Helluvius is burned at the stake by the Zani at Ddu-Nuinop, when he finally burns on the third day the Incident occurs and his followers store his ashes; Pouirruipa becomes the spiritual head of the new religion, known as the Shannah, leading the Helluvian faithful; Unshackled, [Melodias](Melodias) re-awakens the Goblins, beginning the Great Goblin Awakening, reawakens (empowers) the Drow, and brings life to Yedidyhan, the First Vampire; High Elven kingdoms stop fighting to recover; The Kinones Fifth Age begins; Emperor Zzunnon dies in the explosion alongside his appointed heir, starting the Crisis of the 7th Century; O-Dzunn of the Razani branch is declared Emperor of the Zani in Durobaeste by the Imperial Council and ruled as a puppet emperor, but with a grand portion of the royal legions lost in the explosion and chaos erupting across the empire local governors hold more control
+> The Incident; [Theolosius](Theolosius) the Mad tempted by [Melodias](Melodias) to open her well to save his people, but the release of her power destroys Petramonis (final capital) in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and Sea Elves; Helluvius is burned at the stake by the Zani at Ddu-Nuinop, when he finally burns on the third day the Incident occurs and his followers store his ashes; Pouirruipa becomes the spiritual head of the new religion, known as the Shannah, leading the Helluvian faithful; Unshackled, [Melodias](Melodias) re-awakens the Goblins, beginning the Great Goblin Awakening, reawakens (empowers) the Drow, and brings life to Yedidyhan, the First Vampire; High Elven kingdoms stop fighting to recover; The Kinones Fifth Age begins; Emperor Zzunnon Zani "the Northern Hammer" dies in the explosion alongside his appointed heir, starting the Crisis of the 7th Century; O-Dzunn Razani "the Council's Emperor" of the Razani branch is declared Emperor of the Zani in Durobaeste by the Imperial Council and ruled as a puppet emperor, but with a grand portion of the royal legions lost in the explosion and chaos erupting across the empire local governors hold more control
 
 * 671 LC
 > With a new ocean stopping imperial aid and attention to the west, O-Bunn of the Nazani branch declares himself Emperor of the Zani in Bharamuntacho Zani, beginning the Razani-Nazani split; The remaining Dragkhans in Luxterra declare themselves the true Second Great Ulus and continue to terrorize the region; general O-Tunnon, recieving no help from the Imperial core, is declared Emperor of the Karksmi Empire by his southern legion
@@ -526,7 +526,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 > Werhenlanders, recieving no support from the Imperial core and still expected to pay taxes while being attacked from northern Northlanders and Wildlanders begin small regional revolts that spiral into a larger movement
 
 * 678 LC
-> The Great Werhenlander Revolt is at its peak and destabilizes the Zani Empire as 2 Gonessionem are lost; Western Emperor O-Bunn rushes to face the goblins before they arrive in core Nazani lands and is killed and eaten at the Battle of Rantatotum; with the Western Empire now in chaos, Bharamuntacho Zani pillaged by goblinic invaders due to a disorganized defense; The Drow Re-emerge from their caves due to overpopulation and lack of food caused by partial destruction of some cave systems, beginning the Drow Invasions of the North (Great Ierlandior); O-Punnzen is sent to Werhen
+> The Great Werhenlander Revolt is at its peak and destabilizes the Zani Empire as 2 Gonessionem are lost; Western Emperor O-Bunn Nazani "the Sea-Cut" rushes to face the goblins before they arrive in core Nazani lands and is killed and eaten at the Battle of Rantatotum; with the Western Empire now in chaos, Bharamuntacho Zani pillaged by goblinic invaders due to a disorganized defense; The Drow Re-emerge from their caves due to overpopulation and lack of food caused by partial destruction of some cave systems, beginning the Drow Invasions of the North (Great Ierlandior); O-Punnzen Razani "the Western Shield" is sent to Werhen
 
 * 680 LC
 > O-Punnzen puts down the revolt, but ultimately retreats west due to lack of soldiers and supplies and sets up a line of defensive outposts in a more defendable region
@@ -559,7 +559,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 > O-punnz meets with Rozunse, who declares his allegiance to him and his support for him as Emperor of the Zani (nobody knows if it was genuine or because he knew the Imperial Council would never accept someone without Zani blood)
 
 * 690 LC
-> O-punnz the Great Restorer returns to Durobaeste where he coronates himself as Emperor of the Zani; the Imperial Council, upset at losing power and with a plausible reason to do so (O-punnz was not of any royal Zani lines and had no claim to connection with [Zanis](Zanis) Zani) turn their armies on him and kill O-punnz; Rozunse uses the populaces' outrage to purge the Imperial Council and replace its members with loyal families that declare him Emperor of the Razani; seeing what happened to O-punnz in the east, Obsrubtu marries into the Nazani line and declares himself Emperor of the Zani; the Zani Empire divides into two: the Razani and Nazani, ruled by Zani dynasties
+> O-punnz the Great Restorer returns to Durobaeste where he coronates himself as Emperor of the Zani; the Imperial Council, upset at losing power and with a plausible reason to do so (O-punnz was not of any royal Zani lines and had no claim to connection with [Zanis](Zanis) Zani) turn their armies on him and kill O-punnz; Rozunse Razani "the Avenger" uses the populaces' outrage to purge the Imperial Council and replace its members with loyal families that declare him First Emperor of the Razani; seeing what happened to O-punnz in the east, Obsrubtu Nazani "the Survivor" marries into the Nazani line and declares himself Emperor of the Zani; the Zani Empire divides into two: the Razani and Nazani, ruled by Zani dynasties
 
 * 694 LC
 > Ozani line founded
@@ -607,6 +607,9 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 > The Zinduidians make peace with the Razani, taking large swathes of Southern and Central Bhaxnmrechtem, the prophets decide to transfer power to their right-hand man, Kharib Zi'had, who establishes the Zi'had Kephal and spiritually succeeds the prophets as Kalif.
 
 * 726 LC
+> Rozunse Razani "the Avenger" dies.
+
+* 726 LC
 > [Jaoz](Jaoz) falls ill crushing a Zakaren revolt and dies at 54, he is buried at Kyaxares; [Bachin](Bachin) writes The Musings while mourning his friend's death
 
 * 729 LC
@@ -644,6 +647,9 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 
 * 755 LC
 > Victory Goddess allows Zornakyan family to win various battles that leads to the rize of the Yeza Kingdom
+
+* 761 LC
+> Basilakios Nazani "the Bastion" dies, having successfully rebuilt Bharamuntacho Zani after the goblinic devastation.
 
 * 771 LC
 > The Saptan Council of Elders is usurped by wealthy merchant families who establish their own council; The Zarakens unite once again and declare the Zakara Kephal under Daros Zakara
@@ -691,10 +697,13 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 > The Great Northern Army of the Saguine Confederacy is decisively defeated at the Battle of Engwad; the Drow Invasions of the North (Great Ierlandior) come to an end and every battle from this point forward in the Svardenni will have the Drow on the backfoot
 
 * 819 LC
+> Nikephoros Nazani "the Marsh-Binder" dies, having repeatedly pacified the Marshlands.
+
+* 819 LC
 > Crackdowns on [Helluvianism](Helluvianism) in intermarenica lead to the Great Helluvian Uprising
 
 * 823 LC
-> The Heruevi tribes under King Norraksgaelg conquer the capital of the the Iolsim Kingdom, the greatest Drow kingdom of the north, Minerik, and founded the Kingdom of Herue and renamed the capital Dawaon (Great Star); they settle and eventually become the Herulians; the Great Helluvian Uprising is put down and the first Palace of the Shannah is destroyed
+> The Heruevi tribes under King Norraksgaelg conquer the capital of the the Iolsim Kingdom, the greatest Drow kingdom of the north, Minerik, and founded the Kingdom of Herue and renamed the capital Dawaon (Great Star); they settle and eventually become the Herulians; the Great Helluvian Uprising is put down and the first Palace of the Shannah is destroyed; Brenzun Razani "the Wall-Maker" dies, remembered for his defensive works and the early shape of the Theon System.
 
 * 827 LC
 > The Marshlands are once again pacified at great cost; Punnzani line founded
@@ -757,7 +766,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 > The Etaredicans revolt against Zaraken rule, followed by the Esquelians and the Bhaxians supported by the Razani who take back lost territory; The Marshlanders are once again pacficied by Nazani forces
 
 * 929 LC
-> The Gold Dwarves stop paying tribute; Razani Emperor Ozpunnz II implements the THEME Reforms, establishing THEMES as the primary method of government, promoting slave-estate manors who defend their local lands and LEGION THEMES to defend the borders; Ophani line founded
+> The Gold Dwarves stop paying tribute; Razani Emperor Ozpunnz II "the Thematic" implements the THEME Reforms, establishing THEMES as the primary method of government, promoting slave-estate manors who defend their local lands and LEGION THEMES to defend the borders; Ophani line founded
 
 * 934 LC
 > The Great Zinduidian Revolt begins starting with the Mekian Gunextnut family; the Orcish colonies expand to conquer some of their competing ports, Celtican-Orc Wars & skirmishes are the norm for the rest of the decade
@@ -776,6 +785,9 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 
 * 956 LC
 > Marshlanders revolt from Nazani rule, this time working together in a large coalition
+
+* 963 LC
+> Zorhuzes Razani "the Mourner" dies, having witnessed the escalating Yarenamian reliance and court decay.
 
 -Middle (Changing) Age  (CHANGE?)-
 * 957 LC
@@ -812,13 +824,13 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 > [Jarenam](Jarenam) the Formidable dies to illness without naming a successor, and a large succession crisis begins between his generals and nobles over who will be the new Qhagan; many conquered territories break away such as the Phanicians and the Baetepians with the Razani too weak to reconquer them; the Drow invade and decisively defeat the weakened order and hastily formed coalition at the Battle of Dalskiaengd, forcing the Order back and exposing them as weak; various northern tribes invade the order and convert to blood-stained
 
 * 994 LC
-> Emperor Aleksios VI dies at the age of sixty-five under mysterious circumstances, and [Martios I Nazani](Martios-Nazani) ascends to the Purple Throne; one of his first acts is to sign the Treaty of Telamon, ending the war with the Marshlanders in a settlement many veterans consider a shameful surrender; [Renos Nazani](Renos-Nazani) and the soldiers of the Gonessionem VII "Weagalia" feel betrayed by Martios's political expediency and begin nursing grudges against their imperial cousin
+> Emperor Aleksios VI Nazani "the Wise" dies at the age of sixty-five under mysterious circumstances, and [Martios I Nazani](Martios-Nazani) ascends to the Purple Throne; one of his first acts is to sign the Treaty of Telamon, ending the war with the Marshlanders in a settlement many veterans consider a shameful surrender; [Renos Nazani](Renos-Nazani) and the soldiers of the Gonessionem VII "Weagalia" feel betrayed by Martios's political expediency and begin nursing grudges against their imperial cousin
 
 * 996 LC
 > Sapta buys surrounding lands from neighboring Borderlanders and establishes the city of Aspata; a coalition of the Herulians and Order defeats the drow but at great cost; Eirdorsnor wins more popularity
 
 * 997 LC
-> Balkar Zalthu unites the Hobgoblins under Droyoiyan; The Nazani begin to secretly supply the Orcish colonies in hopes that they destabilize the Borderlanders and Marshlanders; Eirdorsnor makes a play for the throne and crushes the walanidottir in battle; the southern cities, detecting weakness in the unpopular Owantersnord, declare independence
+> Balkar Zalthu unites the Hobgoblins under Droyoiyan; The Nazani begin to secretly supply the Orcish colonies in hopes that they destabilize the Borderlanders and Marshlanders; Eirdorsnor makes a play for the throne and crushes the walanidottir in battle; the southern cities, detecting weakness in the unpopular Owantersnord, declare independence; Sran Sertem, Prince of Baetep, dies, having turned the ancient Baetepian governorship into a royal inheritance for his daughter Ara Sertem.
 
 * 998 LC
 > The House of Totrazi manages to seize control fo the empire under Qhagan Sakhir Totrazi, however the empire remains unstable with many of [Jarenam](Jarenam)’s generals, pretenders, and conquered peoples hostile
