@@ -18,6 +18,6 @@ In 704 LC, the Zainudians arrived at Makok. Local pagans greeted them as foreign
 
 Jaoz fell ill while crushing a Zakaren revolt and died in 726 LC at the age of 54. He was buried at Kyaxares. In 946 LC, after Kyaxares fell to coalition forces and much of the royal Zakara family was slaughtered, the Tomb of Jaoz was carried to Makok.
 
-His moved tomb became a powerful Zainudian monument, linking the faith's prophetic origins to later struggles over Karksm, Kyaxares, and Makok.
+The relocation of his tomb created a powerful Zainudian monument, linking the faith's prophetic origins to later struggles over Karksm, Kyaxares, and Makok.
 
 *See also: [Bachin](Bachin), [Zainudianism](Zainudianism), [Zainudian World](Zainudian-World), [Zarakens](Zarakens), and [Timeline](Timeline).*

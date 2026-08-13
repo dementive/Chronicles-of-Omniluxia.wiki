@@ -54,27 +54,3 @@ The army profile should be read together with the terrain and economy above: it 
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->
-
-<!-- editorial-country:start -->
-## Realm at a Glance
-
-**Bel-bani** enters the 1000 LC world from **Jakkishtu**, with a **Pileseri** political core and **The Old Father Gold** as its recorded faith. Those labels connect the state to [the wider cultural record](Cultures) history and to [Dwarven religious tradition](Religions); they describe the court and starting state, not a claim that every subject has the same ancestry, language, or belief.
-
-### Rule and Scale
-
-Its **Despotic Monarchy** locates formal power in a crown and dynasty. The title is therefore more than flavor: succession and the standing of the ruling house are central to the realm's continuity.
-
-At the 1000 LC start it controls **6 provinces**, making it a small and exposed polity. From **Jakkishtu**, its government must survive through concentration, timing, and selective expansion. Province count measures the opening political footprint, not the number or worth of its people.
-
-### People and Belief
-
-Primary culture and state faith show which traditions possess official standing at the campaign opening. They also provide the safest canon-grounded starting point for understanding daily identity: **Pileseri** institutions shape the realm's public face, while **The Old Father Gold** supplies its formal religious vocabulary. Border communities, minorities, and local practice may be more varied than those state labels can show; see [Cultures](Cultures) and [Races](Races) for the distinction between culture and ancestry.
-
-### Ways of War
-
-The levy is built chiefly around **light infantry (36%)**, supported by archers (27%), heavy infantry (18%), light cavalry (9%), chariots (9%). This is a statement about the forces available at the campaign opening, not a claim that every inhabitant shares a single martial way of life.
-
-Together, the capital, territorial footprint, political form, and levy make Bel-bani more than a colored patch on the atlas: they define the problems its rulers face and the resources with which its people meet them.
-
-*See also: [Countries](Countries), [Timeline](Timeline), [the wider cultural record](Cultures), and [Dwarven religious tradition](Religions).*
-<!-- editorial-country:end -->

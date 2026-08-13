@@ -55,27 +55,3 @@ The army profile should be read together with the terrain and economy above: it 
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->
-
-<!-- editorial-country:start -->
-## Realm at a Glance
-
-**Myahudya Kingdom** enters the 1000 LC world from **Yeza**, with a **Myahudyan** political core and **Victory Pantheon** as its recorded faith. Those labels connect the state to [the wider cultural record](Cultures) history and to [the religious landscape of Omniluxia](Religions); they describe the court and starting state, not a claim that every subject has the same ancestry, language, or belief.
-
-### Rule and Scale
-
-Its **Theocratic Monarchy** locates formal power in a crown and dynasty. The title is therefore more than flavor: succession and the standing of the ruling house are central to the realm's continuity.
-
-At the 1000 LC start it controls **27 provinces**, making it a substantial middle power. From **Yeza**, its government must turn a meaningful territorial base into durable regional influence. Province count measures the opening political footprint, not the number or worth of its people.
-
-### People and Belief
-
-Primary culture and state faith show which traditions possess official standing at the campaign opening. They also provide the safest canon-grounded starting point for understanding daily identity: **Myahudyan** institutions shape the realm's public face, while **Victory Pantheon** supplies its formal religious vocabulary. Border communities, minorities, and local practice may be more varied than those state labels can show; see [Cultures](Cultures) and [Races](Races) for the distinction between culture and ancestry.
-
-### Ways of War
-
-The levy is built chiefly around **light infantry (50%)**, supported by archers (30%), heavy infantry (20%). This is a statement about the forces available at the campaign opening, not a claim that every inhabitant shares a single martial way of life.
-
-Together, the capital, territorial footprint, political form, and levy make Myahudya Kingdom more than a colored patch on the atlas: they define the problems its rulers face and the resources with which its people meet them.
-
-*See also: [Countries](Countries), [Timeline](Timeline), [the wider cultural record](Cultures), and [the religious landscape of Omniluxia](Religions).*
-<!-- editorial-country:end -->

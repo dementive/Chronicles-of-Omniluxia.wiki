@@ -12,7 +12,7 @@ By the late tenth century, Bhaxian and Esquelian nobles were corrupt and comfort
 
 In 977 LC, Jarenam led the Yarenamian slaves in revolt at Zemmairthia, sacked the city, and began a sweeping conquest of western [Luxterra](Luxterra). His armies pushed back the [Razani](Razani-Empire) and loyal [Esquelians](Esquelian), accepted Etaredican support, and conquered much of Lower Baetep.
 
-At its height, his empire rivaled the Zani successor states and permanently changed the political and cultural map of the west. The [Jarenam Invasion](Jarenam‐Invasion) displaced peoples, created new successor states, and shattered Razani control over several regions.
+At its height, his empire rivaled the Zani successor states and permanently changed the political and cultural map of the west. The [Jarenam Invasion](Jarenam-Invasion) displaced peoples, created new successor states, and shattered Razani control over several regions.
 
 ## Defeat and Succession
 
@@ -20,4 +20,4 @@ Jarenam was decisively defeated by the Razani at the Battle of Gesma in 989 LC. 
 
 He died of illness in 993 LC without naming a successor. The resulting crisis allowed conquered peoples, generals, nobles, and rival houses to break the empire apart. In 998 LC, the House of Totrazi seized control under [Sakhir Totrazi](Sakhir-Totrazi), but the realm remained unstable.
 
-*See also: [Jarenam Invasion](Jarenam‐Invasion), [Jarenam Empire](Jarenam-Empire), [Sakhir Totrazi](Sakhir-Totrazi), [Razani Empire](Razani-Empire), [Esquelians](Esquelian), and [Timeline](Timeline).*
+*See also: [Jarenam Invasion](Jarenam-Invasion), [Jarenam Empire](Jarenam-Empire), [Sakhir Totrazi](Sakhir-Totrazi), [Razani Empire](Razani-Empire), [Esquelians](Esquelian), and [Timeline](Timeline).*

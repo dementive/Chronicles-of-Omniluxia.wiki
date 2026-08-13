@@ -116,8 +116,8 @@ The generator adapts to how this wiki is actually written:
     bare [text](Page-Name), and raw <a href="Page"> - are rewritten to local
     pages, with anchors preserved.
 
-  * Unicode hyphens. Some filenames use U+2010 (Blood-Stained.md) while links
-    to them use an ASCII hyphen. Both resolve to the same page.
+  * Unicode hyphens in legacy or incoming links are folded to ASCII hyphens,
+    so older links continue to resolve after filename normalization.
 
   * A leading blockquote becomes the epigraph in the page header.
 

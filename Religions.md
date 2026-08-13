@@ -29,6 +29,10 @@ Omniluxia is home to diverse faiths ranging from regional pantheons to cross-con
 
 Other regional and folk pantheons include Lupinite variants, Yedidyhan, Dragkhanic, Artheousan, Celtican, Velkopic, Orcanite, Hebric, Da Ash-Hebriq, Ascendic, Vetalian, Karric, Aramic, Eptelenic, Hortenic, and Elemenic traditions.
 
+## New World Faiths
+
+The [New World Faiths](New-World-Faiths) include the communal **Hive Concord**, the Naathran-loyal **Wardenite Pact**, the competing Mycelar canons of the **Hundred Schools of Kagayamashko** and **Kyoshii Kagayamashko**, the Arame dream-faith of **Ijminga**, the coastal Mothers cults, the anti-tyrannical **Maenuskartli**, and the Jade Dwarven **Destwa Hebred**.
+
 ## Cults and Divergent Faiths
 
 * [Zanisite](Zanisite) - the imperial Cult of [Zanis](Zanis).

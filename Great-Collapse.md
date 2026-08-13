@@ -16,7 +16,7 @@ The explosion split Greater Luxterra into [Morrigon](Morrigon) and Luxterra. The
 
 The climate changed sharply for years afterward. Harvests failed, temperatures fell, and plant growth was disrupted across the world. The Yaga Trees of the [Eldritch Forests](Eldritch-Forest) were especially affected. Their mana weakened, making the forests less hostile to non-Elves and allowing widespread raids into the World's Lungs, Western World's Lungs, and Southern World's Lungs forests.
 
-The blast also sent tsunamis, hurricanes, typhoons, and other storms across the coasts of Luxterra and [Eptelon](Regions#eptelon). The [Ular-Pria](Ular-Pria) of [Austropetolia](Austropetolian) and the [Sea Elves](Sea-Elf) of the Central Omniluxian Isles were almost completely destroyed.
+The blast also sent tsunamis, hurricanes, typhoons, and other storms across the coasts of Luxterra and [Eptelon](Eptelon). The [Ular-Pria](Ular-Pria) of [Austropetolia](Austropetolia) and the [Sea Elves](Sea-Elf) of the Central Omniluxian Isles were almost completely destroyed.
 
 ## Magical and Religious Effects
 

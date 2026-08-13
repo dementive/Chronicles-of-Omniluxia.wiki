@@ -55,3 +55,16 @@ Omniluxia is home to many intelligent races, each with its own cultures, subcult
 * [Omniscient](Omniscient) - powerful beings above mortal races.
 * [Primordial](Primordial) - the oldest creator-beings remembered in myth.
 * [Kosmic](Kosmic) - cosmic beings tied to creation-scale events.
+
+## New World Peoples
+
+* [Saurthi](Saurthi) - ancient lizardfolk of the primordial swamps.
+* [Chivix](Chivix) - insectoid peoples organized around queens and hive societies.
+* [Ayrith](Ayrith) - winged Elves of the mountain aeries.
+* [Mycelar](Mycelar) - fungus-folk connected through subterranean living networks.
+* [Tsaalan](Tsaalan) - desert dragon-kin descended from Dragon Emperors.
+* [Vothkin](Vothkin) - New World dwarves of deep holds and stone oaths.
+* [Ulvenar](Ulvenar) - wolf-kin hunters of the twin moons.
+* [Selkanu](Selkanu) - tide-folk and sea-giant peoples of the coasts.
+* [Khedrim](Khedrim) - ember-forged smiths of the volcanic ranges.
+* [Tenmari](Tenmari) - shadow-dwellers and builders of jade empires.

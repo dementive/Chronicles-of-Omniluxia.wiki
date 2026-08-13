@@ -54,27 +54,3 @@ The army profile should be read together with the terrain and economy above: it 
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->
-
-<!-- editorial-country:start -->
-## Realm at a Glance
-
-**Girm** enters the 1000 LC world from **Droishuilco**, with a **Droishu** political core and **The Old Pantheon** as its recorded faith. Those labels connect the state to [Hobgoblin](Hobgoblin) history and to [Old Pantheon](Old-Pantheon); they describe the court and starting state, not a claim that every subject has the same ancestry, language, or belief.
-
-### Rule and Scale
-
-Its **Tribal Kingdom** presents the country as a union of communities or war-bands. That political form matters as much as its borders: cohesion must be maintained across constituent groups.
-
-At the 1000 LC start it controls **31 provinces**, making it a major regional state. From **Droishuilco**, its government must coordinate several local centers while protecting a substantial frontier. Province count measures the opening political footprint, not the number or worth of its people.
-
-### People and Belief
-
-Primary culture and state faith show which traditions possess official standing at the campaign opening. They also provide the safest canon-grounded starting point for understanding daily identity: **Droishu** institutions shape the realm's public face, while **The Old Pantheon** supplies its formal religious vocabulary. Border communities, minorities, and local practice may be more varied than those state labels can show; see [Cultures](Cultures) and [Races](Races) for the distinction between culture and ancestry.
-
-### Ways of War
-
-The levy is built chiefly around **light infantry (45%)**, supported by heavy infantry (20%), light cavalry (20%), archers (15%). This is a statement about the forces available at the campaign opening, not a claim that every inhabitant shares a single martial way of life.
-
-Together, the capital, territorial footprint, political form, and levy make Girm more than a colored patch on the atlas: they define the problems its rulers face and the resources with which its people meet them.
-
-*See also: [Countries](Countries), [Timeline](Timeline), [Hobgoblin](Hobgoblin), and [Old Pantheon](Old-Pantheon).*
-<!-- editorial-country:end -->

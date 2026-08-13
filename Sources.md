@@ -19,7 +19,19 @@ The video is a compact visual reference for the Zani Empire's late history. It i
 
 ## Omniluxia Mod Files
 
-The wiki also cross-checks lore against private development copies of the Imperator: Rome mod files. These files are useful for short canonical notes that may not yet have full prose pages.
+The wiki also cross-checks lore against the Imperator: Rome mod files and named development snapshots. These files are useful for short canonical notes that may not yet have full prose pages.
+
+### Current Development Snapshot
+
+This synchronization pass uses the public [Chronicles of Omniluxia repository](https://github.com/dementive/Chronicles-of-Omniluxia), development branch commit `2bcb170e` from 2026-08-13. The repository's default `main` branch still points to the earlier July wiki-pipeline merge, while the current gameplay, New World, and localization work is on `dev`.
+
+The principal source groups used in this pass are:
+
+* `localization/english/Omniluxia/nw_lorestart_l_english.yml` for the ten New World peoples and their bloodline traditions.
+* `common/cultures/00_new_world_races.txt` and the related Chivix, Angel Elven, Mycelar, and sea-giant culture files for the live culture groups.
+* `common/religions/00_default.txt`, `localization/english/religions_l_english.yml`, and the New World deity localization for regional faiths.
+* `localization/english/nation_formation_l_english.yml` for the New World formation ladder.
+* The library-scroll, disease, disaster, adventure, piracy, item, and magic files for the [Campaign Systems](Campaign-Systems) summary.
 
 ### Zanis and the Early Empire
 

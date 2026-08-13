@@ -6,6 +6,7 @@ The setting is easiest to understand when its lore and game systems are read tog
 
 ## Character and Realm Systems
 
+* [Campaign Systems](Campaign-Systems) — libraries, diseases, disasters, adventures, piracy, and recent equipment automation.
 * [Character Interactions](Character-Interactions) — named actions and relationships between characters.
 * [City Instructions](City-Instructions) — city-level decisions and development choices.
 * [Item Instructions](Item-Instructions) — how equipment enters the market and reaches characters.
@@ -24,4 +25,4 @@ The setting is easiest to understand when its lore and game systems are read tog
 
 Generated entries preserve the values found in the game files. A missing localization line is not evidence that the mechanic does not exist; it means the current data snapshot has no authored public description. When a number is ambiguous, prefer the game's displayed tooltip and report the discrepancy with the mod version.
 
-*See also: [Getting Started](Getting-Started), [Items](Items), [Magic](Magic), [Bloodlines](Bloodlines), [Great Wonders](Great-Wonders), and [Sources](Sources).*
+*See also: [Campaign Systems](Campaign-Systems), [Getting Started](Getting-Started), [Items](Items), [Magic](Magic), [Bloodlines](Bloodlines), [Great Wonders](Great-Wonders), and [Sources](Sources).*

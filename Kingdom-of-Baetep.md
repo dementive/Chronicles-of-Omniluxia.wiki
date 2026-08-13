@@ -37,23 +37,23 @@ The **Sertemic Kingdom of Baetep** is ruled by the silver-tongued **House of Ser
   </dl>
 </section>
 
-### History
+## History
 
 The Sertem used guile and cunning to be appointed governors of the imperial province of **Baetep**. Their founder, Srandenr Sertem, had been rewarded by [Zanis the Great](Zanis) with the governorship after faithful service.
 
 As the crumbling [Razani Empire](Razani-Empire) lost its grip, **Tzondunnan Sertem** seized Baetep to "secure" it against invading [Jarenamid](Jarenam-Empire) hordes, then claimed the province as the core of his own kingdom.
 
-### Situation at 1000 LC
+## Situation at 1000 LC
 
 The Sertemic dynasty rules one of the strongest realms in Luxterra and could surpass or even conquer the ailing Razani. Yet Baetepian memory remains dangerous. The people tasted freedom, and the worship of native gods survives despite Zanic and Sertemic suppression.
 
 The [Kingdom of Dune](Kingdom-of-Dune), ruled by the True Pharon, keeps alive the Djedhid claim and the dream of native restoration. [Ara Sertem](Ara-Sertem) has vowed that this restoration will not occur while she rules.
 
-### Legacy
+## Legacy
 
 Baetep is a contest between administrative survival and native legitimacy. The Sertem can claim order, wealth, and strength, but Dune claims the blood, gods, and throne of old Baetep.
 
-### Main Cities and Military
+## Main Cities and Military
 
 Baetep's major cities are the old river and temple centers that made the province valuable to Zani governors, Jarenamid conquerors, and the Sertem alike. Its levies resemble the native Baetepian pattern: numerous light infantry, a disciplined heavy infantry minority, mobile light cavalry, and camel forces adapted to the southern routes.
 
@@ -90,27 +90,3 @@ The army profile should be read together with the terrain and economy above: it 
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->
-
-<!-- editorial-country:start -->
-## Realm at a Glance
-
-**Kingdom of Baetep** enters the 1000 LC world from **Yewubdar**, with an **Eagelian** political core and **The First Emperor** as its recorded faith. Those labels connect the state to [Geallian](Geallian) history and to [Zanic tradition](Zanisite); they describe the court and starting state, not a claim that every subject has the same ancestry, language, or belief.
-
-### Rule and Scale
-
-Its **Egyptian Dynasty** locates formal power in a crown and dynasty. The title is therefore more than flavor: succession and the standing of the ruling house are central to the realm's continuity.
-
-At the 1000 LC start it controls **74 provinces**, making it a great territorial power. From **Yewubdar**, its government must administer distant communities as well as defend a long frontier. Province count measures the opening political footprint, not the number or worth of its people.
-
-### People and Belief
-
-Primary culture and state faith show which traditions possess official standing at the campaign opening. They also provide the safest canon-grounded starting point for understanding daily identity: **Eagelian** institutions shape the realm's public face, while **The First Emperor** supplies its formal religious vocabulary. Border communities, minorities, and local practice may be more varied than those state labels can show; see [Cultures](Cultures) and [Races](Races) for the distinction between culture and ancestry.
-
-### Ways of War
-
-The levy is built chiefly around **light infantry (55%)**, supported by heavy infantry (30%), light cavalry (15%). This is a statement about the forces available at the campaign opening, not a claim that every inhabitant shares a single martial way of life.
-
-Together, the capital, territorial footprint, political form, and levy make Kingdom of Baetep more than a colored patch on the atlas: they define the problems its rulers face and the resources with which its people meet them.
-
-*See also: [Countries](Countries), [Timeline](Timeline), [Geallian](Geallian), and [Zanic tradition](Zanisite).*
-<!-- editorial-country:end -->

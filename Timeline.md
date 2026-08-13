@@ -3,7 +3,7 @@ Below is the current timeline of the world of Omniluxia, based on the years befo
 
 The late Zanic period is also summarized in the [Visual History of the Zani Empire, 619–1001 LC](https://www.youtube.com/watch?v=IlOfHsAzH1U); see the [source record](Sources) for context.
 
-### Ages
+## Historical Ages
 * Omnic Age
 > 300 million BLC to 70,000 BLC
 * Mythic Age
@@ -21,7 +21,7 @@ The late Zanic period is also summarized in the [Visual History of the Zani Empi
 * Age of Invasions
 > Revant Invasion
 
-### Timeline
+## Detailed Chronology
 -Omnic Age-
 * 300 mil - 100,000 BLC
 > Kosmonic Beings develop and create the world; Age of Reptiles begins; Mega-Erpons reign
@@ -649,7 +649,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 > Victory Goddess allows Zornakyan family to win various battles that leads to the rize of the Yeza Kingdom
 
 * 761 LC
-> Basilakios Nazani "the Bastion" dies, having successfully rebuilt Bharamuntacho Zani after the goblinic devastation.
+> Ok-dzubunn Nazani "the Bastion" dies, having successfully rebuilt Bharamuntacho Zani after the goblinic devastation.
 
 * 771 LC
 > The Saptan Council of Elders is usurped by wealthy merchant families who establish their own council; The Zarakens unite once again and declare the Zakara Kephal under Daros Zakara
@@ -697,7 +697,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 > The Great Northern Army of the Saguine Confederacy is decisively defeated at the Battle of Engwad; the Drow Invasions of the North (Great Ierlandior) come to an end and every battle from this point forward in the Svardenni will have the Drow on the backfoot
 
 * 819 LC
-> Nikephoros Nazani "the Marsh-Binder" dies, having repeatedly pacified the Marshlands.
+> O-anutebu Nazani "the Marsh-Binder" dies, having repeatedly pacified the Marshlands.
 
 * 819 LC
 > Crackdowns on [Helluvianism](Helluvianism) in intermarenica lead to the Great Helluvian Uprising
@@ -791,7 +791,7 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 
 -Middle Age-
 * 957 LC
-> [Jarenam](Jarenam) the Formidable is born to as a slave to a noble Bhaxian family in Zemmairthia, he is educated to be trained as both a general and statesman; by this point the majority of administrative and military positions in Bhaxnmrechtem are held either directly or indirectly by enslaved Yarenamians as Bhaxian and Esquelian nobles become more corrupt and comfortable; the Marshlander coalition falls apart
+> [Jarenam](Jarenam) the Formidable is born as a slave to a noble Bhaxian family in Zemmairthia, he is educated to be trained as both a general and statesman; by this point the majority of administrative and military positions in Bhaxnmrechtem are held either directly or indirectly by enslaved Yarenamians as Bhaxian and Esquelian nobles become more corrupt and comfortable; the Marshlander coalition falls apart
 
 * 971 LC
 > High Elven Kingdoms begin sending out slave ships to recover their manpower and expand their influence
@@ -818,13 +818,13 @@ Asharatar is razed by Old Dragkhan hordes as well as other large dwarven settlem
 > [Jarenam](Jarenam) is decisively defeated by the Razani at the Battle of Gesma, and is forced to put down rebellions for the rest of his reign; The brothers take Dawaon and Owantersnord is on the backfoot and has been pushed to the southern domains; the brothers, believing they were about to be victorious, begin to plot against each other and further split the realm between each other
 
 * 991 LC
-> After embarrassing setbacks during the siege of Telamon and a catastrophic Nazani defeat at the Battle of Telamon, Emperor Aleksios VI empowers [Renos Nazani](Renos-Nazani) to assume total control of the army; Renos takes command of the Gonessionem VII "Weagalia" and leads the legion to victory after victory, reversing many of the losses suffered by the [Nazani Empire](Nazani-Empire) during the previous three decades
+> After embarrassing setbacks during the siege of Telamon and a catastrophic Nazani defeat at the Battle of Telamon, Emperor O-pozon VI empowers [Tsunndomtu Nazani](Tsunndomtu-Nazani) to assume total control of the army; Tsunndomtu takes command of the Gonessionem VII "Weagalia" and leads the legion to victory after victory, reversing many of the losses suffered by the [Nazani Empire](Nazani-Empire) during the previous three decades
 
 * 993 LC
 > [Jarenam](Jarenam) the Formidable dies to illness without naming a successor, and a large succession crisis begins between his generals and nobles over who will be the new Qhagan; many conquered territories break away such as the Phanicians and the Baetepians with the Razani too weak to reconquer them; the Drow invade and decisively defeat the weakened order and hastily formed coalition at the Battle of Dalskiaengd, forcing the Order back and exposing them as weak; various northern tribes invade the order and convert to blood-stained
 
 * 994 LC
-> Emperor Aleksios VI Nazani "the Wise" dies at the age of sixty-five under mysterious circumstances, and [Martios I Nazani](Martios-Nazani) ascends to the Purple Throne; one of his first acts is to sign the Treaty of Telamon, ending the war with the Marshlanders in a settlement many veterans consider a shameful surrender; [Renos Nazani](Renos-Nazani) and the soldiers of the Gonessionem VII "Weagalia" feel betrayed by Martios's political expediency and begin nursing grudges against their imperial cousin
+> Emperor O-pozon VI Nazani "the Wise" dies at the age of sixty-five under mysterious circumstances, and [Dasrunp I Nazani](Dasrunp-Nazani) ascends to the Purple Throne; one of his first acts is to sign the Treaty of Telamon, ending the war with the Marshlanders in a settlement many veterans consider a shameful surrender; [Tsunndomtu Nazani](Tsunndomtu-Nazani) and the soldiers of the Gonessionem VII "Weagalia" feel betrayed by Dasrunp's political expediency and begin nursing grudges against their imperial cousin
 
 * 996 LC
 > Sapta buys surrounding lands from neighboring Borderlanders and establishes the city of Aspata; a coalition of the Herulians and Order defeats the drow but at great cost; Eirdorsnor wins more popularity

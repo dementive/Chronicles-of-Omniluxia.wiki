@@ -17,6 +17,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 START = "<!-- editorial-country:start -->"
 END = "<!-- editorial-country:end -->"
+PROFILE_START = "<!-- campaign-profile:start -->"
+PROFILE_END = "<!-- campaign-profile:end -->"
 
 
 def link(label: str, target: str) -> str:
@@ -191,6 +193,10 @@ Together, the capital, territorial footprint, political form, and levy make {tit
 
 def refine(path: Path) -> bool:
     text = path.read_text(encoding="utf-8-sig")
+    # The evidence-rich campaign profile supersedes this older, shorter
+    # editorial block.  Never append both profiles to the same article.
+    if PROFILE_START in text and PROFILE_END in text:
+        return False
     data = parse_panel(text)
     if not data:
         return False

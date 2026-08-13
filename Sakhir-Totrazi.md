@@ -18,4 +18,4 @@ This instability shaped the world immediately before the Age of Invasions. The J
 
 Sakhir Totrazi represents the first attempt to turn Jarenam's personal empire into a dynastic state. His success was partial: the House of Totrazi gained power, but the empire he inherited was still fractured by rebellion, succession claims, and resentment among the conquered.
 
-*See also: [Jarenam](Jarenam), [Jarenam Empire](Jarenam-Empire), [Jarenam Invasion](Jarenam‐Invasion), [Razani Empire](Razani-Empire), and [Timeline](Timeline).*
+*See also: [Jarenam](Jarenam), [Jarenam Empire](Jarenam-Empire), [Jarenam Invasion](Jarenam-Invasion), [Razani Empire](Razani-Empire), and [Timeline](Timeline).*

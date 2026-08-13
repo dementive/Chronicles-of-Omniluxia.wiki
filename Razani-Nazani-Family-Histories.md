@@ -1,5 +1,7 @@
 # Razani and Nazani Family Histories
 
+> **Canon status — development genealogy:** Named canon figures are identified in the tables. Entries marked **bridge** are proposed connective characters, not established lore, and should not be cited as canon.
+
 A historical genealogy tracing the ancestry of the imperial houses of Razani and Nazani back to **Zanis Zani "the Great"** across the 671 LC imperial split.
 
 Dates are LC. People marked **canon** are named in the wiki timeline, country pages, or current character setup. People marked **bridge** are invented to fill plausible dynastic gaps.
@@ -65,37 +67,40 @@ Suggested Razani consorts to include:
 
 ## Nazani Branch
 
-The Nazani line begins as O-Bunn's western claim in 671, suffers its first disaster in 678, and then becomes durable through Obsrubtu's marriage into the Nazani line in 690. Because the current setup already gives a near-start line of **Leon -> Aleksios -> Martios** and a cousin branch through **Andronikos -> Renos**, this draft preserves those relationships exactly.
+The Nazani line begins as O-Bunn's western claim in 671, suffers its first disaster in 678, and then becomes durable through Obsrubtu's marriage into the Nazani line in 690. In the current setup, **Obontenn** and **Zrann** are the parents of the brothers **O-pozon** and **Erzpunnru**. O-pozon and **Sobun** are the parents of **Tsunndomtu**, while Erzpunnru and **Dapau** are the parents of **Dasrunp**. Dasrunp therefore succeeds his uncle O-pozon while remaining Tsunndomtu's first cousin.
 
 | Generation | Character | Life | Role | Notes |
 |---|---:|---:|---|---|
 | N1 | **O-Bunn Nazani "the Western Claimant"** | 638-678 | Emperor of the Zani in Bharamuntacho Zani | Declared in 671; killed at Rantatotum. |
 | N2 | **Obsrubtu Nazani "the Survivor"** | 659-724 | Emperor of the Zani in the West | O-punnz's subordinate; marries into the Nazani line in 690 and claims the throne. Married O-Bunn's daughter to consolidate dynastic legitimacy for the western line. |
-| N3 | **Basilakios Nazani "the Bastion"** | 692-761 | Emperor | Son of Obsrubtu and O-Bunn's daughter; rebuilds Bharamuntacho Zani after goblinic devastation. |
-| N4 | **Theodosios Nazani "the Lantern"** | 721-789 | Emperor | Patron of cities and farmland. |
-| N5 | **Nikephoros Nazani "the Marsh-Binder"** | 751-819 | Emperor | Repeatedly pacifies Marshlands, never permanently. |
-| N6 | **Anastasios Nazani "the Veiled"** | 781-846 | Emperor | Spymaster-emperor, funds border proxies. |
-| N7 | **Maurikios Nazani "the Patient"** | 812-879 | Emperor | Consolidates after losing Kainaxarthos and repeated Borderlands trouble. |
-| N8 | **Leon Nazani "the Grave"** | 899-959 | Emperor or senior dynast | Senior dynast of the western line. |
-| N9 | **Aleksios Nazani "the Wise"** | 929-994 | Emperor | Son of Leon and Eupraxia; dies mysteriously in 994. |
-| N10 | **Martios I Nazani** | 974- | Emperor at 1000 LC | Son of Aleksios and Theodora;  |
+| N3 | **Ok-dzubunn Nazani "the Bastion"** | 692-761 | Emperor | Son of Obsrubtu and O-Bunn's daughter; rebuilds Bharamuntacho Zani after goblinic devastation. |
+| N4 | **Onbenn Nazani "the Lantern"** | 721-789 | Emperor | Patron of cities and farmland. |
+| N5 | **O-anutebu Nazani "the Marsh-Binder"** | 751-819 | Emperor | Repeatedly pacifies Marshlands, never permanently. |
+| N6 | **Rhezemrun Nazani "the Veiled"** | 781-846 | Emperor | Spymaster-emperor, funds border proxies. |
+| N7 | **O-epum Nazani "the Patient"** | 842-918 | Emperor | Consolidates after losing Kainaxarthos and repeated Borderlands trouble. |
+| N8 | **Obontenn Nazani "the Grave"** | 899-959 | Emperor or senior dynast | Senior dynast of the western line. |
+| N9 | **O-pozon Nazani "the Wise"** | 929-994 | Emperor | Son of Obontenn and Zrann; dies mysteriously in 994. |
+| N10 | **Tsunndomtu Nazani** | 968- | General and claimant favorite | Son of O-pozon and Sobun; cousin of Dasrunp. |
 
 Nazani cousin branch already in setup:
 
 | Generation | Character | Life | Role | Notes |
 |---|---:|---:|---|---|
-| N9b | **Andronikos Nazani** | 936-987 | Prince/general | Son of Leon and Eupraxia, brother of Aleksios. |
-| N10b | **Renos Nazani** | 968- | General and claimant favorite | Son of Andronikos and Helena; cousin of Martios. |
+| N9b | **Erzpunnru Nazani** | 936-987 | Prince/general | Son of Obontenn and Zrann, brother of O-pozon. |
+| N10b | **Dasrunp I Nazani** | 974- | Emperor at 1000 LC | Son of Erzpunnru and Dapau; succeeds his uncle O-pozon in 994 LC. |
 
-Suggested Nazani consorts to include:
+Nazani consorts in the current setup:
 
 | Character | Life | Marriage | Notes |
 |---|---:|---|---|
 | **O-Punnia Nazani "the Last Daughter"** | 662-731 | Obsrubtu | Daughter of O-Bunn; makes Obsrubtu's claim dynastic rather than purely military. |
-| **Eirene Weagelia "the Dove"** | 700-770 | Basilakios | Native Weagelian noble, helps western legitimacy. |
-| **Pulcheria Nazani "the Iron Psalm"** | 728-801 | Theodosios | Pious and severe; anti-magic memory after 701 ban. |
-| **Zenobia Fideli "the Green-Eyed"** | 759-828 | Nikephoros | Border aristocrat. |
-| **Aelia Ularia "the Sea-Lily"** | 789-858 | Anastasios | Ularian connection, useful for WGA multicultural court. |
-| **Eupraxia Nazani** | 904-967 | Leon | Mother of Aleksios and Andronikos. |
-| **Theodora Nazani** | 934-991 | Aleksios | Mother of Martios. |
-| **Helena Nazani** | 940-992 | Andronikos | Mother of Renos. |
+| **Benben Nazani "the Dove"** | 700-770 | Ok-dzubunn | Weagelian consort and mother of Onbenn. |
+| **Tamran Nazani "the Iron Psalm"** | 728-801 | Onbenn | Pious and severe; anti-magic memory after 701 ban. |
+| **Punnrazen Nazani "the Green-Eyed"** | 759-828 | O-anutebu | Fideli consort and mother of Rhezemrun. |
+| **Tersonrbu Nazani "the Sea-Lily"** | 789-858 | Rhezemrun | Ularian consort and mother of O-epum. |
+| **Eudoxia Nazani** | 846-922 | O-epum | Mother of Obontenn. |
+| **Zrann Nazani** | 904-967 | Obontenn | Mother of O-pozon and Erzpunnru. |
+| **Sobun Nazani** | 934-991 | O-pozon | Mother of Tsunndomtu. |
+| **Dapau Nazani** | 940-992 | Erzpunnru | Mother of Dasrunp. |
+| **Kassandra Razani** | 980- | Dasrunp | Eagelian Helluvian consort of the reigning emperor. |
+| **Eudokia Nazani** | 971- | Tsunndomtu | Weagelian consort of the imperial general. |

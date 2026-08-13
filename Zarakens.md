@@ -37,25 +37,25 @@ The **Zarakens** of the **Eastern Foothills** are the remnants of the ancient **
   </dl>
 </section>
 
-### Rise and Conquest
+## Rise and Conquest
 
 After the Zani successor states weakened, the Zarakens became one of the major powers contesting Zinduidian lands. In 697 LC they invaded Zinduidian territory, only to face the rise of [Bachin](Bachin), [Jaoz](Jaoz), and the Zainudian movement soon after.
 
 In 704 LC, the Zinduidians began the Jaxan Conquests against the weakened Zarakens. By 707 LC, the Zinduidians had subjugated the Zarakens and taken Kyaxares. The struggle between Zarakens and Zainudians continued for centuries.
 
-### Zakara Kephal
+## Zakara Kephal
 
 The Zarakens later reunited and declared the **Zakara Kephal** under Daros Zakara in 771 LC. By 782 LC they controlled most of Karksm, treating non-Zaraken minorities as second-class citizens. They crushed a Zinduidian revolt in 789 LC and warred against Gold Dwarven kingdoms in 792 LC.
 
 The Zakara Kephal reached a restored shape by 801 LC after making peace with the Razani, but unrest and forced conversion undermined its stability.
 
-### Fall and Modern Situation
+## Fall and Modern Situation
 
 The Great Zinduidian Revolt began in 934 LC. Coalition forces pushed out Zaraken rule, and in 946 LC Kyaxares fell. Most of the royal Zakara family was slaughtered, and the Tomb of [Jaoz](Jaoz) was carried to Makok. Although the Zarakens retook Kyaxares in 952 LC, they could not restore their former empire.
 
 At 1000 LC, the surviving House of Zakara rules a rump state surrounded by hostile [Zainudians](Zainudian-World), nomadic raiders, and smaller states seeking to preserve independence. Their tolerant attitude toward [Helluvian](Helluvianism) merchants makes them heretical in the eyes of divided Zinduidians, even as some Zarakens dream of restoring the old empire.
 
-### Main Cities and Military
+## Main Cities and Military
 
 Kyaxares is the indispensable city of Zaraken history: imperial seat, rebel prize, massacre site, and restored capital. Zaraken levies are unusually camel-heavy, with light infantry forming the broad base and heavy infantry, heavy cavalry, and chariots giving the old house a still-dangerous shock arm.
 
@@ -92,27 +92,3 @@ The army profile should be read together with the terrain and economy above: it 
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->
-
-<!-- editorial-country:start -->
-## Realm at a Glance
-
-**Zarakens** enters the 1000 LC world from **Kyaxares**, with a **Zaraken** political core and **Zainuddian** as its recorded faith. Those labels connect the state to [Zainudian and Zaraken](Zainudian-World) history and to [Zainudian tradition](Zainudianism); they describe the court and starting state, not a claim that every subject has the same ancestry, language, or belief.
-
-### Rule and Scale
-
-Its **Aristocratic Monarchy** locates formal power in a crown and dynasty. The title is therefore more than flavor: succession and the standing of the ruling house are central to the realm's continuity.
-
-At the 1000 LC start it controls **11 provinces**, making it a compact regional realm. From **Kyaxares**, its government must use a limited but coherent base carefully. Province count measures the opening political footprint, not the number or worth of its people.
-
-### People and Belief
-
-Primary culture and state faith show which traditions possess official standing at the campaign opening. They also provide the safest canon-grounded starting point for understanding daily identity: **Zaraken** institutions shape the realm's public face, while **Zainuddian** supplies its formal religious vocabulary. Border communities, minorities, and local practice may be more varied than those state labels can show; see [Cultures](Cultures) and [Races](Races) for the distinction between culture and ancestry.
-
-### Ways of War
-
-The levy is built chiefly around **light infantry (35%)**, supported by camels (35%), heavy infantry (15%), heavy cavalry (9%), chariots (6%). This is a statement about the forces available at the campaign opening, not a claim that every inhabitant shares a single martial way of life.
-
-Together, the capital, territorial footprint, political form, and levy make Zarakens more than a colored patch on the atlas: they define the problems its rulers face and the resources with which its people meet them.
-
-*See also: [Countries](Countries), [Timeline](Timeline), [Zainudian and Zaraken](Zainudian-World), and [Zainudian tradition](Zainudianism).*
-<!-- editorial-country:end -->

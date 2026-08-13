@@ -8,6 +8,7 @@ This wiki is both an atlas and a chronicle. Follow a country from its flag and b
 
 * **For the grand story:** start with the [Timeline](Timeline), then read the [Great Collapse](Great-Collapse), [Great Northern War](Great-Northern-War), and [Recent Events](Recent-Events).
 * **For the world at campaign start:** open [Countries](Countries), [Continents](Continents), and [Regions](Regions). Country articles connect their maps and game data to the peoples and beliefs behind them.
+* **For the newly populated eastern setting:** begin with the [New World](New-World), its [peoples](Races), and its [faiths](New-World-Faiths).
 * **For people and identity:** compare [Cultures](Cultures) with [Races](Races), then explore [Religions](Religions) and [Important Characters](Important-Characters).
 * **For the strange and wondrous:** enter through [Magic](Magic), [Divine Wells](Divine-Wells), [Great Wonders](Great-Wonders), or [Artifacts and Holy Site Items](Artifacts-and-Holy-Site-Items).
 * **For practical help:** start with [Getting Started](Getting-Started), [Gameplay Systems](Gameplay-Systems), or the [Glossary](Glossary).
@@ -80,6 +81,10 @@ Learn how characters interact with the magic menu, study spells, use academies, 
 ### <a href="Character-Interactions">Character Interactions</a>
 
 Learn how current Omniluxia character interactions work, including Scheme: Mana, Seduce, Imperial Blinding, Go Raiding, Go On A Hushunga, Consume Man'a, Educate Child, and targeted magic actions.
+
+### <a href="Campaign-Systems">Campaign Systems</a>
+
+Learn about libraries and scrolls, disease outbreaks, natural disasters, adventures, privateering, and recent equipment automation.
 
 ### <a href="Item-Instructions">Item Instructions</a>
 

@@ -356,6 +356,15 @@ def main():
         group = groups.get(culture_match.group(1)) if culture_match else None
         new_profile = profile(title_match.group(1).strip(), data, block, rulers.get(tag), group, provinces, loc)
         text = update_panel(text, rulers.get(tag))
+        # Remove the superseded editorial summary even when a campaign profile
+        # already exists.  Older versions only replaced one block and left the
+        # other in place, duplicating government and levy prose on every run.
+        text = re.sub(
+            re.escape(START) + r".*?" + re.escape(END) + r"\s*",
+            "",
+            text,
+            flags=re.S,
+        )
         if PROFILE_START in text and PROFILE_END in text:
             text = re.sub(re.escape(PROFILE_START) + r".*?" + re.escape(PROFILE_END), new_profile, text, flags=re.S)
         elif START in text and END in text:

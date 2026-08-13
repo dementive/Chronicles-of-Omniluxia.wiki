@@ -4,15 +4,15 @@ The **Illorians** call themselves the **Aentora-Torr**, the Children or Descenda
 
 They are divided into three broad peoples: the western **Aollans** of Ar-Marrenica, the central **Ytollans** of Yr-Marrenica, and the eastern **Ullydians** of Ur-Marrenica. These are related societies, not interchangeable labels; each carries a distinct political memory and relationship to religion and war.
 
-### Aollans
+## Aollans
 
 The Aollans most closely match the image outsiders usually mean by “Illorian”: independent urban settlements with strong local identities and traditions of science, philosophy, and war. They are the most culturally traditional of the three groups. Even faithful [Helluvians](Helluvianism) may retain elements of the old religion.
 
-### Ytollans
+## Ytollans
 
 The Ytollans are inseparable from Helluvianism, which arose in their lands. Their country is divided among urban centers and manors and has been repeatedly contested by western Aollans, [Geallians](Geallian), southern [Dwarves](Races) and [Halflings](Halfling), eastern Ullydians, and [Werhenlanders](Werhenlanders). In that setting, a peaceful pan-Illorian religion offered more than private consolation: it promised unity to a divided people while rejecting the Zanic pantheon imposed upon them.
 
-### Ullydians
+## Ullydians
 
 Incoming Werhenlanders destroyed or displaced most Ullydian communities. Remembered as the most warlike Illorians, the survivors claim descent from **Pthellanne the Invincible**. Most are Helluvian, yet some carry small necklaces bearing Pthellanne's shield for protection in battle, and isolated communities continue to worship in the old ways.
 

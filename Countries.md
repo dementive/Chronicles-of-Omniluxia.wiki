@@ -83,6 +83,12 @@ These entries are generated from the current playable start data and include fla
 * [Zewggad Republic](Zewggad-Republic)
 * [Zyhovie](Zyhovie)
 
+## The New World
+
+The [New World](New-World) setup adds dozens of playable Q- and X-series states across the mainland and the island realms of Gurin, Dawostir, the Arame islands, Wiishmshoo, and the Hebreaden Archipelago. Named starts include Zsskarath, Volssk, Kazthan, Chivix, Mantheen, Hkkru, Ayrith, Skrael, Condar, Mycelar, Sporn, Tsaalan, Qadiir, Vothkin, Grimmel, Ulvenar, Garruk, Tenmari, Maru, Tzanar, Mushroot, Correnael, and Roothal.
+
+These states feed into a large formation ladder of regional realms and greater racial empires. Their political histories are still being authored, so the wiki currently indexes them through the [New World](New-World), [Races](Races), [Cultures](Cultures), and [New World Faiths](New-World-Faiths) pages rather than inventing individual country narratives.
+
 ## The Zani Successor States
 
 The two halves of the fractured [Zani Empire](Zani-Empire) remain the dominant civilizations of Luxterra.
@@ -140,4 +146,3 @@ The two halves of the fractured [Zani Empire](Zani-Empire) remain the dominant c
 * [Qoes](Kingdom-of-Edis) - Copper Dwarven descendants of Edis the Grim, holding Bad-Furqorin, the City of Cinnabar, on the Skyreach Steppes.
 * [Kinones](Kinones) - clans and city-states of the Peaceful Valley, bound by faith in Kon.
 * Wood Elves - Waldonian, [Aneic](Aneic), and other dwellers of the World's Lungs and scattered Eldritch woods.
-

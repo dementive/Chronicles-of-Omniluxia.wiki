@@ -1,6 +1,6 @@
 # Sea Serpents
 
-**Sea Serpents** are an ancient serpentine people of Omniluxia’s seas. The surviving wiki places them within the broader family of serpentkind associated with the **World Serpents** and the [Ular-Pria](Ular‐Pria), but does not preserve a complete account of their society.
+**Sea Serpents** are an ancient serpentine people of Omniluxia’s seas. The surviving wiki places them within the broader family of serpentkind associated with the **World Serpents** and the [Ular-Pria](Ular-Pria), but does not preserve a complete account of their society.
 
 ## Serpentine ancestry
 
@@ -18,4 +18,4 @@ The [Austropetolians](Austropetolian), or Naga, occupy another distinct place in
 
 No existing article records Sea Serpent government, lifecycle, language, magical development, or modern political role. Those subjects remain unresolved rather than being inferable from Ular-Pria or Naga society. What can be stated securely is that Sea Serpents are rare, maritime, recognized as a separate race, and linked by tradition to the World Serpents.
 
-*See also: [Timeline](Timeline), [Ular-Pria](Ular‐Pria), [Austropetolians](Austropetolian), and [Races](Races).*
+*See also: [Timeline](Timeline), [Ular-Pria](Ular-Pria), [Austropetolians](Austropetolian), and [Races](Races).*

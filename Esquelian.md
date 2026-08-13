@@ -20,4 +20,4 @@ The Esquelians were deeply affected by [Jarenam](Jarenam)'s revolt. In 977 LC, J
 
 Their history therefore sits between tribal autonomy, Zanic political imitation, and the violence of later imperial collapse.
 
-*See also: [Jarenam Invasion](Jarenam‐Invasion), [Razani Empire](Razani-Empire), [Geallian](Geallian), [Rohenoa and Rohevia](Rohenoa-and-Rohevia), and [Timeline](Timeline).*
+*See also: [Jarenam Invasion](Jarenam-Invasion), [Razani Empire](Razani-Empire), [Geallian](Geallian), [Rohenoa and Rohevia](Rohenoa-and-Rohevia), and [Timeline](Timeline).*

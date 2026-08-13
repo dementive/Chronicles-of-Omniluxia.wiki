@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import collections
 import html
 import re
 from pathlib import Path
@@ -19,10 +20,15 @@ def main() -> int:
     missing: list[str] = []
     anchors: list[str] = []
     assets: list[str] = []
+    duplicate_ids: list[str] = []
 
     for page in pages:
         text = page.read_text(encoding="utf-8")
-        ids = set(re.findall(r'id=["\']([^"\']+)', text))
+        page_ids = re.findall(r'id=["\']([^"\']+)', text)
+        ids = set(page_ids)
+        for ident, count in collections.Counter(page_ids).items():
+            if count > 1:
+                duplicate_ids.append(f"{page.name}: #{ident} ({count} uses)")
         for href in re.findall(r'href=["\']([^"\']+)', text):
             parsed = urlparse(html.unescape(href))
             if parsed.scheme or parsed.netloc or href.startswith("#"):
@@ -55,10 +61,11 @@ def main() -> int:
     print(f"missing pages: {len(missing)}")
     print(f"bad anchors: {len(anchors)}")
     print(f"missing assets: {len(assets)}")
-    for label, values in (("MISSING", missing), ("ANCHOR", anchors), ("ASSET", assets)):
+    print(f"duplicate ids: {len(duplicate_ids)}")
+    for label, values in (("MISSING", missing), ("ANCHOR", anchors), ("ASSET", assets), ("DUPLICATE-ID", duplicate_ids)):
         for value in values[:20]:
             print(f"{label}: {value}")
-    return 1 if missing or anchors or assets else 0
+    return 1 if missing or anchors or assets or duplicate_ids else 0
 
 
 if __name__ == "__main__":

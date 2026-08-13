@@ -1,6 +1,6 @@
 # High Elves
 
-The **High Elves** came from a continent far from the rest of Omniluxia and appear to be distant relatives of the [Forest Elves](Forest-Elf), including the [Aneic](Aneic). For much of recorded history they have been a colonizing and slaving power whose invasions shaped [Arteon](Regions#arteon), [Eptelon](Regions#eptelon), [Horteon](Regions#horteon-and-polaria), and the Melodian continents.
+The **High Elves** came from a continent far from the rest of Omniluxia and appear to be distant relatives of the [Forest Elves](Forest-Elf), including the [Aneic](Aneic). For much of recorded history they have been a colonizing and slaving power whose invasions shaped [Arteon](Arteon), [Eptelon](Eptelon), [Horteon](Horteon), and the Melodian continents.
 
 ## Biology
 
@@ -29,4 +29,4 @@ Related races include:
 * [Half-Elves](Half-Elf) - mixed descendants of Elves and Humans.
 * [Forest Elves](Forest-Elf) - older or parallel Elven branches tied to Mother Earth and the Eldritch forests.
 
-*See also: [Atheus](Atheus), [High Elven Civil War](High-Elven-Civil-War), [Aralans](Aralans), [Arteon](Regions#arteon), and [Recent Events](Recent-Events).*
+*See also: [Atheus](Atheus), [High Elven Civil War](High-Elven-Civil-War), [Aralans](Aralans), [Arteon](Arteon), and [Recent Events](Recent-Events).*

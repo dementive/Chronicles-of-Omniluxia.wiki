@@ -2,13 +2,13 @@
 
 **Aneic** represents the beliefs of the [Wood Elves](Forest-Elf), centered on worship of the forest and [Mother Earth](Mother-Earth), known to them as **Cafea**. The faith teaches the **Oneness of Nature** and encourages ceremonies beneath the canopy rather than inside temples of stone.
 
-### Beliefs and Traditions
+## Beliefs and Traditions
 
 Aneids are traditionally pacifists who fight only defensive wars. However, Wood Elven tribes preserve a wide variety of beliefs, and some cults emphasize particular divine aspects, practices, or local traditions.
 
 Most deities are **Idrasil**, aspects of Mother Cafea that preside over specific areas of everyday life. The great forest at the heart of Mother Earth is both sacred place and living theology.
 
-### Deities
+## Deities
 
 The major divine branches include:
 
@@ -33,7 +33,7 @@ The major divine branches include:
   * **Kurucuru** - god of mana.
   * **Savelora** - god of faith.
 
-### Legacy
+## Legacy
 
 Aneic faith preserves Forest Elven closeness to the World's Lungs Forest, the cycle of life and tree-transformation, and the older worship of Mother Earth under the name Cafea.
 

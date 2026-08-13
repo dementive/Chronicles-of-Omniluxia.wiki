@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh the ID-driven roster in Important-Characters.md from the mod setup."""
+"""Refresh the ID-driven character roster from the mod setup."""
 from __future__ import annotations
 
 import os
@@ -19,7 +19,8 @@ MOD = Path(
         / "Omniluxia",
     )
 )
-PAGE = ROOT / "Important-Characters.md"
+PAGE = ROOT / "Character-Roster.md"
+INDEX_PAGE = ROOT / "Important-Characters.md"
 START = "<!-- BEGIN GENERATED INTERESTING CHARACTERS -->"
 END = "<!-- END GENERATED INTERESTING CHARACTERS -->"
 
@@ -113,32 +114,42 @@ def build_roster() -> str:
         raise RuntimeError(f"Character ID gaps found: {missing}")
 
     lines = [
-        START,
-        f"The current game setup defines **{len(records)} named characters**, using every ID from **{ids[0]} through {ids[-1]}**. The next available ID declared by the mod is **{ids[-1] + 1}**. This roster is generated from `setup/characters`; country names reflect the owning setup block, and linked names have fuller wiki articles.",
+        "# Character Roster",
         "",
-        "| ID | Character | Country/setup tag |",
+        "<!-- primary-category: characters -->",
+        "",
+        "This generated reference lists every fixed character ID in the current game setup. The source setup block is retained for traceability; it is **not necessarily the character's current country, allegiance, or historical affiliation**.",
+        "",
+        START,
+        f"The current game setup defines **{len(records)} named characters**, using every ID from **{ids[0]} through {ids[-1]}**. The next available ID declared by the mod is **{ids[-1] + 1}**. Linked names have fuller wiki articles.",
+        "",
+        "| ID | Character | Source setup block |",
         "|---:|---|---|",
     ]
     for character_id, name, country, _source in records:
         lines.append(f"| {character_id} | {name} | {country} |")
-    lines.extend((END, ""))
+    lines.extend((END, "", "*See also: [Important Characters](Important-Characters), [Countries](Countries), and [Timeline](Timeline).*", ""))
     return "\n".join(lines)
 
 
 def main() -> None:
-    page = read(PAGE)
-    generated = build_roster()
-    if START in page and END in page:
-        page = re.sub(
-            rf"{re.escape(START)}.*?{re.escape(END)}\n?",
-            generated,
-            page,
-            flags=re.S,
-        )
-    else:
-        heading = "\n\n## In-game interesting characters\n\n"
-        page = page.rstrip() + heading + generated
-    PAGE.write_text(page, encoding="utf-8", newline="\n")
+    PAGE.write_text(build_roster(), encoding="utf-8", newline="\n")
+
+    index = read(INDEX_PAGE)
+    index = re.sub(
+        rf"\n## In-game interesting characters.*?{re.escape(END)}\n?",
+        "",
+        index,
+        flags=re.S,
+    ).rstrip()
+    roster_link = (
+        "\n\n## Complete Game Roster\n\n"
+        "For every fixed character ID and its source setup block, see the "
+        "[Character Roster](Character-Roster). The roster is kept separate so this page remains a curated guide to figures who matter to the setting.\n"
+    )
+    if "## Complete Game Roster" not in index:
+        index += roster_link
+    INDEX_PAGE.write_text(index, encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

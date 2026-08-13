@@ -39,6 +39,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 # This script sits in <wiki repo>/site/, so the markdown is one level up.
 WIKI_ROOT = os.path.abspath(os.path.join(HERE, ".."))
 
+# Repository instructions are operational files, not public wiki articles.
+WIKI_SOURCE_EXCLUDES = {"agent.md", "agents.md", "claude.md"}
+
 WIKI_URL_RE = re.compile(
     r"https?://github\.com/[^/]+/Chronicles-of-Omniluxia/wiki/([^)\s\"'#]+)(#[^)\s\"']*)?"
 )
@@ -248,9 +251,8 @@ ALIASES = {"sumun": "sumun-the-great"}
 def normalize_key(name):
     """Fold a page name to a comparison key.
 
-    The wiki contains filenames using the Unicode hyphen U+2010 (Blood-Stained,
-    Ular-Pria, Jarenam-Invasion) while links to them use an ASCII hyphen. Both
-    must resolve to the same page.
+    Legacy revisions and incoming links may contain Unicode hyphen variants.
+    Treat them like ASCII hyphens so old URLs continue to resolve.
     """
     n = unicodedata.normalize("NFKD", name)
     n = n.replace("‐", "-").replace("‑", "-").replace("–", "-")
@@ -272,9 +274,18 @@ def strip_tags(s):
     return re.sub(r"<[^>]+>", "", s)
 
 
+def visible_word_count(text):
+    """Count reader-visible words rather than Markdown/HTML scaffolding."""
+    text = re.sub(r"<!--[\s\S]*?-->", " ", text)
+    text = re.sub(r"!\[([^\]]*)\]\([^)]+\)", r"\1", text)
+    text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
+    text = re.sub(r"<[^>]+>", " ", html.unescape(text))
+    text = re.sub(r"`+([^`]*)`+", r"\1", text)
+    return len(re.findall(r"\b[\w'’-]+\b", text))
+
+
 def reading_time(text):
-    words = len(re.findall(r"\w+", text))
-    return max(1, round(words / 220))
+    return max(1, round(visible_word_count(text) / 220))
 
 
 # ---------------------------------------------------------------------------
@@ -302,7 +313,7 @@ class Page:
         self.html = ""
         self.toc = []
         self.summary = ""
-        self.words = len(re.findall(r"\w+", self.raw))
+        self.words = visible_word_count(self.raw)
         self.mtime = os.path.getmtime(path)
         self.primary_category = None
 
@@ -415,7 +426,9 @@ class Site:
     # -- load ---------------------------------------------------------------
     def load(self):
         files = sorted(f for f in os.listdir(self.wiki)
-                       if f.endswith(".md") and not f.startswith("_"))
+                       if f.endswith(".md")
+                       and not f.startswith("_")
+                       and f.casefold() not in WIKI_SOURCE_EXCLUDES)
         for f in files:
             p = Page(os.path.join(self.wiki, f), self.wiki)
             p.parse_front()
@@ -578,6 +591,16 @@ class Site:
             p.summary = p.epigraph
         return out
 
+    def render_inline_markdown(self, text):
+        """Render the small Markdown subset used in titles and epigraphs."""
+        rendered = markdown.markdown(
+            self.rewrite_links(text),
+            extensions=["extra"],
+        ).strip()
+        if rendered.startswith("<p>") and rendered.endswith("</p>"):
+            rendered = rendered[3:-4]
+        return rendered
+
     @staticmethod
     def clean_generated_markup(out):
         replacements = {
@@ -613,9 +636,6 @@ class Site:
             seen.add(ident)
             opening = opening.replace('class="data-entry"',
                                       f'class="data-entry" id="entry-{ident}" data-entry-key="{html.escape(raw_id, quote=True)}"', 1)
-            if title and ' id="' not in title.group(0):
-                replacement = title.group(0).replace("<h2", f'<h2 id="entry-{ident}"', 1)
-                body = body.replace(title.group(0), replacement, 1)
             return opening + body + "</article>"
 
         return re.sub(r'(<article\s+class="data-entry">)(.*?)</article>',
@@ -772,10 +792,10 @@ class Site:
 
         epi = ""
         if p.epigraph:
-            by = (f'<cite>{html.escape(p.epigraph_by)}</cite>'
+            by = (f'<cite>{self.render_inline_markdown(p.epigraph_by)}</cite>'
                   if p.epigraph_by else "")
             epi = (f'<blockquote class="epigraph">'
-                   f'<p>{html.escape(p.epigraph)}</p>{by}</blockquote>')
+                   f'<p>{self.render_inline_markdown(p.epigraph)}</p>{by}</blockquote>')
 
         # Sidebar contents. Prefer the parser's TOC tokens, with an HTML
         # fallback for raw headings and generated era markers.
@@ -852,6 +872,12 @@ class Site:
   </label>
   <span class="data-count" data-entry-count>{data_count:,} entries</span>
 </div>'''
+        if data_count >= 20:
+            meta = (f'<p class="meta"><span>{data_count:,} entries</span><i>&middot;</i>'
+                    f'<span>{p.words:,} visible words</span></p>')
+        else:
+            meta = (f'<p class="meta"><span>{p.words:,} words</span><i>&middot;</i>'
+                    f'<span>{rt} min read</span></p>')
         body = f"""
 <article class="page">
   <div class="hero{' has-toc-hero' if toc_html else ''}" style="--plate:url('img/hero-{plate:02d}-1280.jpg');--plate-sm:url('img/hero-{plate:02d}-800.jpg')">
@@ -860,7 +886,7 @@ class Site:
       <a class="eyebrow" href="c-{cat}.html">{catlabel}</a>
       <h1>{html.escape(p.title)}</h1>
       {epi}
-      <p class="meta"><span>{p.words:,} words</span><i>&middot;</i><span>{rt} min read</span></p>
+      {meta}
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>

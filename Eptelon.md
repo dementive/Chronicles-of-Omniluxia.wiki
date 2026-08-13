@@ -17,9 +17,7 @@ The result is a continent whose interior preserves native survival while its edg
 
 ## Native Eptelonians
 
-Current wiki sources preserve Eptelonians mostly through regional references rather than a dedicated people page. They appear in the Regions overview as tribes pushed inland by foreign colonists, Arteonian raiders, High Elves, and Ular-Pria slavers, and in the Countries overview as part of the larger Arteon, Eptelon, and Horteon political zone.
-
-That position suggests Eptelonian society is shaped by refuge. Inland communities likely carry memories of lost coasts, broken settlements, slave raids, and the need to organize around defensible terrain.
+Eptelonian mission records describe clan societies divided for generations and repeatedly exploited by colonists and raiders. Their highland interior is difficult ground where jungle, fever, and ambush defeat armies unfamiliar with the island. Native unification centers on a ruler's covenant with the chieftains, resistance to the slaver navies, pilgrimage to Tybin near Lake Sevan, recovery of the **Elder's Mark**, and construction of the **Eptelen** as sanctuary and seat of judgment.
 
 ## High Elven and Arteonian Threats
 
@@ -43,6 +41,17 @@ Eptelon's tragedy is that it lies between larger and more aggressive powers:
 * [Polaria](Polaria) and Gnomish traditions add northern religious and migratory context.
 
 Because of that, Eptelon is a useful crossroad page for stories about colonial violence, maritime insecurity, displaced peoples, and the limits of empire.
+
+## Campaign Paths
+
+The current generic Eptelonian mission tree supports several perspectives on the island:
+
+* **Native unification** binds the clans through a warchief's covenant, drives invaders from the highlands, restores the Elder's Mark, and builds the Eptelen and its tribal council.
+* **Atheusian and Ascendic colonization** secures the Black Pearl of Atheus, purges an unstable colonial court, raises coastal citadels, and expands High Elven settlement and assimilation.
+* **Independent consolidation** develops a thriving capital, Inner Sea trade, prepared levies, and the military strength to submit rival powers.
+* **Island-wide victory** offers a settlers' compact or punitive settlement, rebuilds ruined cities, launches a forty-ship fleet, fortifies the capital, and culminates in one of the three Eptelenic states: **Eptelon**, **Ascendic Eptelon**, or **Heptelon**.
+
+Across these routes, the common early tasks harden troops against the land, establish a Slaver Watch, organize local resources, build maritime ledgers, and turn a vulnerable foothold into a claim on the entire island.
 
 ## Game-Relevant Connections
 

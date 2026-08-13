@@ -72,3 +72,12 @@ Eastern faithful and steppe peoples, including Zinduidians, [Zarakens](Zarakens)
 * [Kinones](Kinones) - clans and city-states of the Peaceful Valley.
 * [Dragkhans](Dragkhan) - eastern, western, and Jarenamid Dragkhanic cultures.
 * [Zorg](Zorg), Dissolved, and other Eldritch peoples - cultures shaped by cosmic or post-Incident transformation.
+
+## New World Culture Groups
+
+* [Saurthi](Saurthi) - Saurthii, Kazthan, Volssk, and Kazharii.
+* [Chivix](Chivix) - Chivixi, Mantheen, Khelani, Chxik, Chimera, Hkkru, and Krich.
+* [Ayrith](Ayrith) and the Angel Elven group - Ayrithi, Skrael, Condar, Eresterian, and the Watcher cultures.
+* [Mycelar](Mycelar) - continental Mycelari, Sporn, and Verdhan alongside the many island Mycelar cultures of Wiishmshoo.
+* [Tsaalan](Tsaalan), [Vothkin](Vothkin), [Ulvenar](Ulvenar), [Khedrim](Khedrim), and [Tenmari](Tenmari) - distinct continental groups with their own regional identities.
+* [Selkanu](Selkanu) and the sea-giant group - Selkanui, Maru, Selknu, Manu, Cirenai, Wananu, Esmita, Ronganui, and Worpon.

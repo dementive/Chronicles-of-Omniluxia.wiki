@@ -10,7 +10,7 @@
   <dl>
     <dt>Game Tag</dt><dd>WGA</dd>
     <dt>Capital</dt><dd>Bharamuntacho Zani</dd>
-    <dt>Ruler</dt><dd>Martios Nazani</dd>
+    <dt>Ruler</dt><dd>Dasrunp Nazani</dd>
     <dt>Government</dt><dd>Imperium</dd>
     <dt>Primary Culture</dt><dd>Weagelian</dd>
     <dt>Faith</dt><dd>The First Emperor</dd>
@@ -42,11 +42,11 @@ In response, the cautious emperor turned inward. The state developed cities and 
 
 With few rivals able to match their strength and only scattered [Helluvian](Helluvianism) communities troubling their religious unity, the Nazani are poised to become one of Omniluxia's Great Powers.
 
-The current emperor, [Martios Nazani](Martios-Nazani), recognizes the existential problems facing his realm but is overwhelmed by responsibility. Frustrated by limited resources and the hand he inherited, he has wasted opportunities a bolder ruler might have seized. His 994 LC Treaty of Telamon ended the war with the Marshlanders, but many soldiers remember it as a surrender signed just as imperial arms were recovering.
+The current emperor, [Dasrunp Nazani](Dasrunp-Nazani), recognizes the existential problems facing his realm but is overwhelmed by responsibility. Frustrated by limited resources and the hand he inherited, he has wasted opportunities a bolder ruler might have seized. His 994 LC Treaty of Telamon ended the war with the Marshlanders, but many soldiers remember it as a surrender signed just as imperial arms were recovering.
 
-His unpopularity at court is mirrored by the army. Many soldiers in the praesental legion would rather see their commander, the charismatic warrior [Renos Nazani](Renos-Nazani), sit on the Purple Throne. Renos's victories with the Gonessionem VII "Weagalia" after the Battle of Telamon made him the living symbol of the war Martios chose to end.
+His unpopularity at court is mirrored by the army. Many soldiers in the praesental legion would rather see their commander, the charismatic warrior [Tsunndomtu Nazani](Tsunndomtu-Nazani), sit on the Purple Throne. Tsunndomtu's victories with the Gonessionem VII "Weagalia" after the Battle of Telamon made him the living symbol of the war Dasrunp chose to end.
 
-*See also: [Martios Nazani](Martios-Nazani), [Renos Nazani](Renos-Nazani), [Zani Empire](Zani-Empire), [Razani Empire](Razani-Empire), [Geallian](Geallian), [Borderlands](Borderlands), [Soventeir Empire](Soventeir-Empire), and [Orc](Orc).*
+*See also: [Dasrunp Nazani](Dasrunp-Nazani), [Tsunndomtu Nazani](Tsunndomtu-Nazani), [Zani Empire](Zani-Empire), [Razani Empire](Razani-Empire), [Geallian](Geallian), [Borderlands](Borderlands), [Soventeir Empire](Soventeir-Empire), and [Orc](Orc).*
 
 <!-- campaign-profile:start -->
 ## Campaign Profile
@@ -55,7 +55,7 @@ His unpopularity at court is mirrored by the army. Many soldiers in the praesent
 
 ### Starting Ruler
 
-**Martios Nazani** is the fixed, authored ruler at campaign start, born in **974 LC**. The setup records **Martial 8**, **Charisma 4**, **Finesse 2**, **Zeal 7**; the authored traits are Tactically Inflexible, Tactician, Tolerant, Cautious, Blood of the Nazani, and Magically Inept. This is a canonical opening character, not a randomly generated officeholder.
+**Dasrunp Nazani** is the fixed, authored ruler at campaign start, born in **974 LC**. The setup records **Martial 8**, **Charisma 4**, **Finesse 2**, **Zeal 7**; the authored traits are Tactically Inflexible, Tactician, Tolerant, Cautious, Blood of the Nazani, and Magically Inept. This is a canonical opening character, not a randomly generated officeholder.
 
 ### Peoples and Cultural World
 
@@ -79,27 +79,3 @@ The army profile should be read together with the terrain and economy above: it 
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->
-
-<!-- editorial-country:start -->
-## Realm at a Glance
-
-**Nazani Empire** enters the 1000 LC world from **Bharamuntacho Zani**, with a **Weagelian** political core and **The First Emperor** as its recorded faith. Those labels connect the state to [Geallian](Geallian) history and to [Zanic tradition](Zanisite); they describe the court and starting state, not a claim that every subject has the same ancestry, language, or belief.
-
-### Rule and Scale
-
-Its **Imperium** locates formal power in a crown and dynasty. The title is therefore more than flavor: succession and the standing of the ruling house are central to the realm's continuity.
-
-At the 1000 LC start it controls **63 provinces**, making it a great territorial power. From **Bharamuntacho Zani**, its government must administer distant communities as well as defend a long frontier. Province count measures the opening political footprint, not the number or worth of its people.
-
-### People and Belief
-
-Primary culture and state faith show which traditions possess official standing at the campaign opening. They also provide the safest canon-grounded starting point for understanding daily identity: **Weagelian** institutions shape the realm's public face, while **The First Emperor** supplies its formal religious vocabulary. Border communities, minorities, and local practice may be more varied than those state labels can show; see [Cultures](Cultures) and [Races](Races) for the distinction between culture and ancestry.
-
-### Ways of War
-
-The levy is built chiefly around **light infantry (55%)**, supported by heavy infantry (30%), light cavalry (15%). This is a statement about the forces available at the campaign opening, not a claim that every inhabitant shares a single martial way of life.
-
-Together, the capital, territorial footprint, political form, and levy make Nazani Empire more than a colored patch on the atlas: they define the problems its rulers face and the resources with which its people meet them.
-
-*See also: [Countries](Countries), [Timeline](Timeline), [Geallian](Geallian), and [Zanic tradition](Zanisite).*
-<!-- editorial-country:end -->

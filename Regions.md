@@ -52,12 +52,16 @@ The Marenica Sea is home to mercantile [Illorian](Illorians) city-states, the He
 
 ## The New World
 
-### [The Jade Island](New-World)
+### [Gurin, Dawostir, and the Arame Islands](New-World)
 
-The Jade Island is the great landmass of the New World. Its regional map is still being charted in the mod, and detailed cultural material is being withheld until the rework is ready.
+Gurin is divided into northern, central, and southern regions. Dawostir, formerly labeled the Jade Island in development material, has distinct northern and southern realms. The Arame island complex includes Ousri Nomas, Yugjigun, and Wuruwijab.
 
-### [The Mushroom Isles](New-World)
+### [Wiishmshoo and the Mushroom Isles](New-World)
 
-The Mushroom Isles, also called the **Hebreaden Archipelago**, include the Great Mushroom Island and the regions of Shomoshir, Kamushir, Aimoshir, and Skamoshir, along with the Inner and Outer Hebreades.
+Wiishmshoo is the Great Mushroom Island and contains Shomoshir, Kamushir, Aimoshir, and Skamoshir. Around it lie the Inner and Outer Hebreades of the **Hebreaden Archipelago**.
+
+### [The New World Mainland](New-World)
+
+The mainland now has eighteen named campaign regions, stretching from Valentis and Aurelian to Grimwold and Ulfmark. Its swamp, desert, mountain, forest, and coastal realms support the [Saurthi](Saurthi), [Chivix](Chivix), [Ayrith](Ayrith), [Tsaalan](Tsaalan), [Vothkin](Vothkin), [Ulvenar](Ulvenar), [Selkanu](Selkanu), [Khedrim](Khedrim), and [Tenmari](Tenmari).
 
 *See also: [Continents](Continents), [New World](New-World), [Luxterra](Luxterra), [Morrigon](Morrigon), and [Countries](Countries).*
