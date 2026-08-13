@@ -1,8 +1,10 @@
 from __future__ import annotations
 
+import argparse
 import html
 import os
 import re
+from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -10,6 +12,26 @@ MOD = Path(os.environ.get(
     "OMNILUXIA_MOD",
     Path.home() / "Documents" / "Paradox Interactive" / "Imperator" / "mod" / "Omniluxia",
 ))
+
+ITEM_SLOTS = [
+    ("Weapon", "Weapons", "Melee and battlefield weapons that primarily improve army offense."),
+    ("Ranged Weapon", "Ranged Weapons", "Bows and other ranged designs that primarily improve ranged offense."),
+    ("Armor", "Armor", "Protective equipment that primarily improves unit defense and character health."),
+    ("Shield", "Shields", "Defensive designs for the shield slot."),
+    ("Emblem", "Emblems", "Realm emblems that improve command or army-wide qualities."),
+    ("Trinket", "Trinkets", "Personal accessories that improve character attributes or development."),
+]
+RARITIES = ["Common", "Uncommon", "Rare"]
+
+
+def catalogue_name(category: str, rarity: str) -> str:
+    plural = next(plural for label, plural, _ in ITEM_SLOTS if label == category)
+    return f"{rarity} {plural}"
+
+
+def catalogue_stem(category: str, rarity: str) -> str:
+    plural = next(plural for label, plural, _ in ITEM_SLOTS if label == category)
+    return f"Items-{plural.replace(' ', '-')}-{rarity}"
 
 
 def read(path: Path) -> str:
@@ -82,7 +104,7 @@ def split_description(desc: str) -> tuple[str, str]:
     return clean_loc(body), clean_loc(bonus)
 
 
-def generate_items() -> None:
+def rows_from_mod() -> list[tuple[str, str, str, str, str, str]]:
     loc = loc_map([
         MOD / "localization" / "english" / "omniluxia_generated_item_modifiers_l_english.yml",
         MOD / "localization" / "english" / "omniluxia_random_items_l_english.yml",
@@ -106,28 +128,96 @@ def generate_items() -> None:
             bonus,
         ))
     rows.sort(key=lambda row: (row[0], row[1], row[2].lower(), row[3]))
+    return rows
 
+
+def generate_items(rows: list[tuple[str, str, str, str, str, str]] | None = None) -> None:
+    rows = rows if rows is not None else rows_from_mod()
+
+    by_catalogue = defaultdict(list)
+    for row in rows:
+        by_catalogue[(row[0], row[1])].append(row)
+
+    totals = Counter(category for category, *_ in rows)
     parts = [
         "# Items",
         "",
-        "These are the purchasable market equipment designs used by the Omniluxia item system. The market generates stock from local culture, market quality, wealth, population, civilization, and infrastructure; entries below list the item name and the bonus shown in game. Icon art is intentionally omitted.",
+        "These catalogues cover the purchasable market equipment designs used by the Omniluxia item system. The market generates stock from local culture, market quality, wealth, population, civilization, and infrastructure. Each design is filed first by its loadout slot and then by its in-game rarity; its catalogue entry records the name, localization key, description, and exact bonus.",
         "",
-        '<div class="data-list item-list">',
+        "The small group of **Local** entries is a generated fallback template used when a culture-specific localization is unavailable. Their internal keys are retained for data traceability, but they are not unique named relics or authored lore objects.",
+        "",
+        "## Browse by loadout slot",
+        "",
+        "| Slot | Common | Uncommon | Rare | Total |",
+        "| --- | ---: | ---: | ---: | ---: |",
     ]
-    for category, rarity, name, item_id, desc, bonus in rows:
-        parts.append(
-            f'<article class="data-entry"><div><h2>{html.escape(name)}</h2>'
-            f'<p class="data-key"><code>{html.escape(item_id)}</code> &middot; {html.escape(category)} &middot; {html.escape(rarity)}</p>'
-            f"<p>{html.escape(desc)}</p>"
-            f'<p class="mechanics">{html.escape(bonus or "No listed bonus.")}</p>'
-            "</div></article>"
-        )
+    for category, plural, description in ITEM_SLOTS:
+        cells = []
+        for rarity in RARITIES:
+            count = len(by_catalogue[(category, rarity)])
+            cells.append(
+                f"[{count:,}]({catalogue_stem(category, rarity)})" if count else "—"
+            )
+        parts.append(f"| **{plural}** | {' | '.join(cells)} | **{totals[category]:,}** |")
     parts += [
-        "</div>",
         "",
-        "*See also: [Item Instructions](Item-Instructions), [Artifacts and Holy Site Items](Artifacts-and-Holy-Site-Items), and [City Instructions](City-Instructions).*",
+        "## What the categories mean",
+        "",
     ]
-    (ROOT / "Items.md").write_text("\n".join(parts) + "\n", encoding="utf-8")
+    for category, plural, description in ITEM_SLOTS:
+        links = []
+        for rarity in RARITIES:
+            count = len(by_catalogue[(category, rarity)])
+            if count:
+                links.append(f"[{rarity} ({count:,})]({catalogue_stem(category, rarity)})")
+        parts += [f"### {plural}", "", f"{description} {' · '.join(links)}", ""]
+    parts += [
+        "## Using the catalogues",
+        "",
+        "Each catalogue can be searched by design name, culture, localization key, unit type, terrain, attribute, or mechanical effect. The effect-focus control narrows a catalogue to designs affecting a particular unit family or to character and general bonuses.",
+        "",
+        "*See also: [Item Instructions](Item-Instructions), [Artifacts and Holy Site Items](Artifacts-and-Holy-Site-Items), [Bloodlines](Bloodlines), and [City Instructions](City-Instructions).*",
+    ]
+    (ROOT / "Items.md").write_text("\n".join(parts).rstrip() + "\n", encoding="utf-8")
+
+    for category, plural, description in ITEM_SLOTS:
+        siblings = [
+            (rarity, catalogue_stem(category, rarity), len(by_catalogue[(category, rarity)]))
+            for rarity in RARITIES
+            if by_catalogue[(category, rarity)]
+        ]
+        for rarity, stem, count in siblings:
+            page_rows = by_catalogue[(category, rarity)]
+            page = [
+                f"# {catalogue_name(category, rarity)}",
+                "",
+                "<!-- primary-category: items -->",
+                "",
+                f"This catalogue contains all **{count:,} {rarity.lower()} {plural.lower()}** currently generated by the market-equipment data. {description} Entries remain ordered by design name and retain their localization keys for traceability.",
+                "",
+                '<div class="data-list item-list">',
+            ]
+            for _, _, name, item_id, desc, bonus in page_rows:
+                page.append(
+            f'<article class="data-entry"><div><h2>{html.escape(name)}</h2>'
+                    f'<p class="data-key"><code>{html.escape(item_id)}</code> &middot; {html.escape(category)} &middot; {html.escape(rarity)}</p>'
+                    f"<p>{html.escape(desc)}</p>"
+                    f'<p class="mechanics">{html.escape(bonus or "No listed bonus.")}</p>'
+                    "</div></article>"
+                )
+            sibling_links = [
+                f"[{other} {plural}]({other_stem})"
+                for other, other_stem, _ in siblings
+                if other != rarity
+            ]
+            page += [
+                "</div>",
+                "",
+                "*Catalogue path: [Items](Items) → " + plural + " → " + rarity + ".*",
+                "",
+                "*See also: " + ", ".join(sibling_links + ["[Item Instructions](Item-Instructions)"]) + ".*",
+            ]
+            (ROOT / f"{stem}.md").write_text("\n".join(page).rstrip() + "\n", encoding="utf-8")
 
 
 def guide_page(title: str, desc: str, see_also: str) -> str:
@@ -178,9 +268,17 @@ def generate_guides() -> None:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--items-only",
+        action="store_true",
+        help="regenerate the item taxonomy without rewriting the instruction guides",
+    )
+    args = parser.parse_args()
     generate_items()
-    generate_guides()
-    print("generated market items and instruction pages")
+    if not args.items_only:
+        generate_guides()
+    print("generated item catalogues" + ("" if args.items_only else " and instruction pages"))
 
 
 if __name__ == "__main__":

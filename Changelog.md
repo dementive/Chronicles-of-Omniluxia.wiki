@@ -17,6 +17,7 @@ This page records public-facing wiki and presentation-layer changes. It is inten
 * Removed duplicated country summaries, repaired heading hierarchy and semantic links, and normalized legacy Unicode-hyphen page names.
 * Split the generated character roster from the curated character guide and added clearer source-versus-canon labeling.
 * Corrected generated-site word metrics, entry anchors, duplicate-ID validation, and inline formatting in hero notices.
+* Reorganized the 1,400-design Items compendium into twelve slot-and-rarity catalogues with effect-focus filters.
 
 ## 2026-07-20 — Launch Pass
 

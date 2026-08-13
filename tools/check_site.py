@@ -45,7 +45,7 @@ def main() -> int:
         for src in re.findall(r'src=["\']([^"\']+)', text):
             if src.startswith(("http:", "https:", "data:", "#")):
                 continue
-            target = (page.parent / unquote(src.split("#", 1)[0])).resolve()
+            target = (page.parent / unquote(urlparse(html.unescape(src)).path)).resolve()
             if not target.exists():
                 assets.append(f"{page.name}: {src}")
 

@@ -116,6 +116,12 @@ The generator adapts to how this wiki is actually written:
     bare [text](Page-Name), and raw <a href="Page"> - are rewritten to local
     pages, with anchors preserved.
 
+  * The market-item generator writes Items.md as a compact loadout-slot hub and
+    divides the underlying designs into slot-and-rarity catalogue pages. The
+    site adds data-backed effect-focus controls to those catalogues. Run
+    tools/generate_market_items_guides.py --items-only for an intentional data
+    refresh from the configured mod folder.
+
   * Unicode hyphens in legacy or incoming links are folded to ASCII hyphens,
     so older links continue to resolve after filename normalization.
 

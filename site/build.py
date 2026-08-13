@@ -21,6 +21,7 @@ needs to live in an ordinary repository -- see site/README.txt.
 import argparse
 import datetime as _dt
 import glob
+import hashlib
 import html
 import os
 import re
@@ -45,6 +46,20 @@ WIKI_SOURCE_EXCLUDES = {"agent.md", "agents.md", "claude.md"}
 WIKI_URL_RE = re.compile(
     r"https?://github\.com/[^/]+/Chronicles-of-Omniluxia/wiki/([^)\s\"'#]+)(#[^)\s\"']*)?"
 )
+
+ITEM_FOCUS = [
+    ("light-infantry", "Light Infantry"),
+    ("heavy-infantry", "Heavy Infantry"),
+    ("archers", "Archers"),
+    ("horse-archers", "Horse Archers"),
+    ("light-cavalry", "Light Cavalry"),
+    ("heavy-cavalry", "Heavy Cavalry"),
+    ("camel-cavalry", "Camel Cavalry"),
+    ("war-elephants", "War Elephants"),
+    ("chariots", "Chariots"),
+    ("tetreres", "Tetreres"),
+    ("character-general", "Character / general"),
+]
 
 # ---------------------------------------------------------------------------
 # Taxonomy
@@ -380,6 +395,11 @@ class Site:
         self.pages = []
         self.by_key = {}
         self.by_category = defaultdict(list)
+        digest = hashlib.sha256()
+        for asset_name in ("style.css", "site.js"):
+            with open(os.path.join(HERE, "assets", asset_name), "rb") as asset:
+                digest.update(asset.read())
+        self.asset_version = digest.hexdigest()[:10]
 
     def canonical_for(self, output_name):
         return f"{self.base}/{output_name}" if self.base else ""
@@ -627,6 +647,18 @@ class Site:
             key = re.search(r"<code>(.*?)</code>", body, re.S)
             raw_id = strip_tags(key.group(1) if key else (title.group(1) if title else "entry"))
             raw_id = html.unescape(raw_id).strip()
+            mechanics = re.search(r'<p\s+class="mechanics">(.*?)</p>', body, re.S)
+            mechanics_text = html.unescape(strip_tags(mechanics.group(1))) if mechanics else ""
+            focuses = []
+            for focus, label in ITEM_FOCUS[:-1]:
+                if label == "Archers":
+                    matched = re.search(r"(?<!Horse )\bArchers\b", mechanics_text)
+                else:
+                    matched = re.search(rf"\b{re.escape(label)}\b", mechanics_text)
+                if matched:
+                    focuses.append(focus)
+            if not focuses:
+                focuses.append("character-general")
             ident = slugify(raw_id) or "entry"
             if ident in seen:
                 n = 2
@@ -634,8 +666,13 @@ class Site:
                     n += 1
                 ident = f"{ident}-{n}"
             seen.add(ident)
-            opening = opening.replace('class="data-entry"',
-                                      f'class="data-entry" id="entry-{ident}" data-entry-key="{html.escape(raw_id, quote=True)}"', 1)
+            opening = opening.replace(
+                'class="data-entry"',
+                f'class="data-entry" id="entry-{ident}" '
+                f'data-entry-key="{html.escape(raw_id, quote=True)}" '
+                f'data-entry-focus="{" ".join(focuses)}"',
+                1,
+            )
             return opening + body + "</article>"
 
         return re.sub(r'(<article\s+class="data-entry">)(.*?)</article>',
@@ -716,8 +753,8 @@ class Site:
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
-<script src="assets/site.js" defer></script>
+<link rel="stylesheet" href="assets/style.css?v={self.asset_version}">
+<script src="assets/site.js?v={self.asset_version}" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -866,10 +903,27 @@ class Site:
         rt = reading_time(p.raw)
         data_tools = ""
         if data_count >= 20:
+            focus_counts = defaultdict(int)
+            for values in re.findall(r'data-entry-focus="([^"]+)"', p.html):
+                for value in values.split():
+                    focus_counts[value] += 1
+            focus_options = ""
+            if p.name.startswith("Items-"):
+                options = ['<option value="">All effect focuses</option>']
+                for value, label in ITEM_FOCUS:
+                    if focus_counts[value]:
+                        options.append(
+                            f'<option value="{value}">{html.escape(label)} '
+                            f'({focus_counts[value]:,})</option>'
+                        )
+                focus_options = f'''<label class="facet-label" for="entry-focus"><span>Effect focus</span>
+    <select id="entry-focus" data-entry-focus>{"".join(options)}</select>
+  </label>'''
             data_tools = f'''<div class="data-tools" role="search">
   <label for="entry-search"><span>Filter this index</span>
     <input id="entry-search" type="search" placeholder="Search names, cultures, effects..." autocomplete="off" data-entry-search>
   </label>
+  {focus_options}
   <span class="data-count" data-entry-count>{data_count:,} entries</span>
 </div>'''
         if data_count >= 20:
