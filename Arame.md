@@ -1,6 +1,6 @@
 # Arame
 
-The **Arame** are an ancient race whose emergence is placed at the beginning of the [Wonder Age](Timeline), around 14,780 BLC. Their first appearance is recorded alongside the crisis caused by [Melodias](Melodias) and the mission of the Party of the Great Heroes.
+The **Arame** are an ancient race whose emergence is placed at the beginning of the [Wonder Age](Wonder-Age), around 14,780 BLC. Their first appearance is recorded alongside the crisis caused by [Melodias](Melodias) and the mission of the Party of the Great Heroes.
 
 ## Emergence
 

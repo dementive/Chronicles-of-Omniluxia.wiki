@@ -1,6 +1,6 @@
 # Mega-Erpons
 
-The **Mega-Erpons** were immense reptiles that dominated the earliest natural history of Omniluxia. They belong to the [Omnic Age](Timeline), when the [Kosmic Beings](Kosmic) developed the world and the later races and civilizations had not yet appeared.
+The **Mega-Erpons** were immense reptiles that dominated the earliest natural history of Omniluxia. They belong to the [Omnic Age](Omnic-Age), when the [Kosmic Beings](Kosmic) developed the world and the later races and civilizations had not yet appeared.
 
 ## Place in Natural History
 

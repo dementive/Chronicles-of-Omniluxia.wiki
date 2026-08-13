@@ -1,6 +1,6 @@
 # Artheous
 
-**Artheous** was the hero who saved Arteonia from the Wyrms and became the central divine figure of Arteonian tradition. His story belongs to the late [Wonder Age](Timeline), when human settlements on Arteonia were close to extinction.
+**Artheous** was the hero who saved Arteonia from the Wyrms and became the central divine figure of Arteonian tradition. His story belongs to the late [Wonder Age](Wonder-Age), when human settlements on Arteonia were close to extinction.
 
 ## Slayer of the Wyrms
 

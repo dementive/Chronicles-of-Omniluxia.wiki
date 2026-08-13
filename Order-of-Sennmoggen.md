@@ -14,15 +14,15 @@ Sennmoggen knights are chosen from among the strongest and most intelligent youn
 
 This martial culture reflects the harsher northern Green Valley. The Silver Mountains surrounding Srrøvikkabi are described as the valley’s most severe region, a landscape that fostered strong warriors and placed the order close to both its holy charge and the routes by which outsiders might approach it.
 
-## Campaign Profile
+## The Order in 1000 LC
 
-The Order is a current playable country under tag **SV1**, controlling five provinces from **Srrøvikkabi**. It is governed as a **monastic order**, making its sacred military identity part of the state itself rather than merely an order operating inside another kingdom.
+The Order controls five territories from **Srrøvikkabi**. Its government is itself a **monastic order**, making its sacred military identity part of the state rather than merely an institution operating inside another kingdom.
 
-**Grand Master Gerrheltt** is a fixed starting ruler, born in **980 LC**. His authored attributes—**Martial 13**, **Zeal 10**, **Charisma 4**, and **Finesse 1**—make him an extraordinary warrior and religious leader but a poor administrator. He is prominent, trustworthy, skeptical, and righteous. The apparent tension between skepticism and immense zeal suits a commander devoted to an institution and its charge without being credulous in temperament.
+**Grand Master Gerrheltt**, born in **980 LC**, is remembered as an extraordinary warrior and religious leader but a poor administrator. The accounts call him prominent, trustworthy, skeptical, and righteous. The tension between skepticism and immense zeal suits a commander devoted to an institution and its charge without being credulous in temperament.
 
 The Order's population is recorded as entirely **Anvindr**, one of the three cultures in the [Silver Dwarven](Silver-Dwarf) group alongside the **Dolin** and **Galmar**. Its provinces follow [Srrøhebrikk](Srrohebrikk). Mountain and hill communities predominate, with a smaller farmland center around the capital; precious metals, grain, cinnabar, iron, and base metals sustain the country. This combination explains both the Order's fortified highland character and the material value of the sacred approaches it protects.
 
-Its levy consists of **45% light infantry, 40% heavy infantry, and 15% light cavalry**. The near balance between lighter and armored foot troops gives mechanical weight to the order's reputation for disciplined warriors, while cavalry remains a supporting arm in terrain dominated by mountains and hills.
+Its levy consists of **45% light infantry, 40% heavy infantry, and 15% light cavalry**. The near balance between lighter and armored foot troops supports the order's reputation for disciplined warriors, while cavalry remains a secondary arm in terrain dominated by mountains and hills.
 
 ## The order in the present age
 

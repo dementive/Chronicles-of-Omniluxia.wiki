@@ -1,6 +1,6 @@
 # Religions
 
-Omniluxia is home to diverse faiths ranging from regional pantheons to cross-continental movements. This page indexes the major religions, cults, and cosmic orders currently represented in the wiki.
+Omniluxia is home to diverse faiths ranging from regional pantheons to cross-continental movements. This page indexes the major religions, cults, and cosmic orders described in the archive.
 
 ## Great Organized Faiths
 

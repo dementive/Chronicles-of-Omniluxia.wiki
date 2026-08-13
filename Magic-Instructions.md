@@ -18,10 +18,8 @@ Omniluxia uses Omnic, Aldic, Amten, Melodian, and Folk magic. Spell options only
 
 Casting spends mana. The spell menu displays mana requirements through tooltips, and spells have cooldowns by tier: beginner spells are quicker, while higher-tier and special magic take longer before they can be used again.
 
-Mana-focused character schemes and spellcasting actions are covered in [Character Interactions](Character-Interactions), including Scheme: Mana, Cast Offensive Spells, Cast Plant Growth, and Summon Dryads. If a mana scheme or spell option is missing, check the character's magic training, available mana, cooldowns, and target conditions.
-
 ## Cities and spellbooks
 
 Magic Academies unlock study and lower-tier spell purchases. Mage Towers require stronger magical infrastructure and offer advanced or master spellbooks for schools the character already knows.
 
-*See also: [Spell](Spell), [Magic](Magic), [Character Interactions](Character-Interactions), [City Instructions](City-Instructions), and [Items](Items).*
+*See also: [Spell](Spell), [Magic](Magic), [City Instructions](City-Instructions), and [Items](Items).*

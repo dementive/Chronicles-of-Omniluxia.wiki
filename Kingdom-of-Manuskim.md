@@ -1,56 +1,55 @@
 # Kingdom of Manuskim
 
 <!-- country-data:start -->
-<section class="nation-panel">
+<section class="nation-panel" data-country-tag="SG5">
   <figure>
     <img src="assets/flags/kingdom-of-manuskim.png" alt="Flag of Kingdom of Manuskim">
     <figcaption>Kingdom of Manuskim flag</figcaption>
   </figure>
   <dl>
-    <dt>Game Tag</dt><dd>SG5</dd>
     <dt>Capital</dt><dd>Kulshem</dd>
     <dt>Government</dt><dd>Feudal Monarchy</dd>
     <dt>Primary Culture</dt><dd>Maru</dd>
     <dt>Faith</dt><dd>Tide Mothers</dd>
-    <dt>Territory</dt><dd>9 controlled provinces at start.</dd>
-    <dt>Levy Composition</dt><dd>Light Infantry 60%, Heavy Infantry 25%, Light Cavalry 15%</dd>
+    <dt>Realm in 1000 LC</dt><dd>9 recorded territories</dd>
+    <dt>Recorded Levy</dt><dd>Light Infantry 60%, Heavy Infantry 25%, Light Cavalry 15%</dd>
   </dl>
 </section>
 
 <figure class="country-map">
   <img src="assets/maps/countries/kingdom-of-manuskim.png" alt="Map silhouette of Kingdom of Manuskim">
-  <figcaption>Starting realm atlas with province borders, capital, cities, holy sites, neighbors, locator inset, and mileage scale.</figcaption>
+  <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
 
 <!-- campaign-profile:start -->
-## Campaign Profile
+## The Realm in 1000 LC
 
-**Kingdom of Manuskim** begins in **Kulshem** as a **Feudal Monarchy** state led by a **Maru** political core and professing **Tide Mothers**. Its opening position is best understood through the people, ruler, land, and institutions recorded in the game files.
+**Kingdom of Manuskim** is recorded from **Kulshem** as a **Feudal Monarchy** state led by a **Maru** political core and professing **Tide Mothers**. The survey below gathers what is known of its ruler, people, land, and institutions in 1000 LC.
 
-### Starting Ruler
+### Recorded Ruler
 
-No `set_as_ruler` character is present for this tag in the authored setup files. Accordingly, no ruler is named here: the campaign supplies the officeholder through game setup rather than fixed lore.
+No ruler is named in the surviving national record for 1000 LC. The office is documented, but its holder remains uncertain.
 
 ### Peoples and Cultural World
 
-**Maru** belongs to the **Sea Ettin culture group**, alongside Selkanu, Selknu, Cirenai, Wananu, Esmita, Ronganui, and Worpon. The culture definition uses the Eptelon ethnicity set for character appearance. Across the realm's starting provinces, population-weighted provincial culture is recorded as **Maru** (100%). Provincial culture is a broad administrative label rather than a census of every household, but it provides firmer evidence than assuming the entire country matches its court.
+**Maru** belongs to the **Sea Ettin culture group**, alongside Selkanu, Selknu, Manu, Cirenai, Wananu, Esmita, Ronganui, and Worpon. Across the realm's recorded territories, the distribution of provincial culture is **Manu** (100%). Provincial culture is a broad administrative label rather than a census of every household, but it is firmer evidence than assuming the entire country matches its court.
 
 ### Religion in the Realm
 
-The state faith is **Tide Mothers**. Starting provinces are recorded as **The Tide Mothers** (100%). Game localization describes it this way: “Coastal and aquatic peoples honor the Tide Mothers who birthed the first wave; the sea gives and takes, and every harbor pays her tithe.”
+The state faith is **Tide Mothers**. The territorial record attributes the provinces to **Maenuskartli** (100%). A surviving religious account describes it this way: “Centuries ago, the Manu were slaves serving the a great empire ruled by a tyrannical god. Thus, when the empire began to crack once their God-Emperor was killed, the Manu rose up in revolt and killed their oppressors, claiming their destiny for themselves. Their religion centers around this story, and the destruction of tyrannical deities that restrict us from being truly free.”
 
 ### Land, Settlements, and Livelihood
 
-At the 1000 LC start it controls **9 provinces**, making it a compact regional realm. From **Kulshem**, its government must use a limited but coherent base carefully. Province count measures the opening political footprint, not the number or worth of its people. The starting provinces contain **0 cities or metropolises**. Their population-weighted terrain is hills (50%), farmland (25%), plains (15%), and forest (10%); their leading trade goods are olives (25%), livestock (20%), leather (12%), wood (10%), cheese (10%), and stone (8%). These records give the country's culture a material setting without inventing unsupported customs.
+In 1000 LC it controls **9 recorded territories**, making it a compact regional realm. From **Kulshem**, its government must use a limited but coherent base carefully. Territorial extent describes political reach, not the number or worth of its people. The recorded territories contain **1 city or metropolis**. Their population-weighted terrain is hills (50%), farmland (25%), plains (15%), and forest (10%); their leading trade goods are olives (25%), livestock (20%), leather (12%), wood (10%), cheese (10%), and stone (8%). These records give the country's culture a material setting without inventing unsupported customs.
 
 ### Government and Army
 
 Its **Feudal Monarchy** locates formal power in a crown and dynasty. The title is therefore more than flavor: succession and the standing of the ruling house are central to the realm's continuity.
 
-The levy is built chiefly around **light infantry (60%)**, supported by heavy infantry (25%), light cavalry (15%). This is a statement about the forces available at the campaign opening, not a claim that every inhabitant shares a single martial way of life.
+The levy is built chiefly around **light infantry (60%)**, supported by heavy infantry (25%), light cavalry (15%). This describes the forces attributed to the state in 1000 LC, not a single martial tradition shared by every inhabitant.
 
-The army profile should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the province records show the communities and resources supporting that force.
+The levy should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the territorial record shows the communities and resources supporting that force.
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->

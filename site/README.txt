@@ -122,6 +122,16 @@ The generator adapts to how this wiki is actually written:
     tools/generate_market_items_guides.py --items-only for an intentional data
     refresh from the configured mod folder.
 
+  * The artifact generator applies the same hub-and-catalogue pattern to the
+    distinct character-artifact and holy-site-treasure datasets. Bloodlines and
+    Great Wonders remain single catalogues at their smaller scale, with facets
+    for localization status and construction type respectively.
+
+  * The fixed-character generator writes Character-Roster.md as an alphabetical
+    hub and divides its 332 IDs into four balanced catalogues. Those pages can
+    be cross-filtered by dedicated-wiki-article coverage and literal source
+    setup block; the latter is traceability metadata, not inferred allegiance.
+
   * Unicode hyphens in legacy or incoming links are folded to ASCII hyphens,
     so older links continue to resolve after filename normalization.
 

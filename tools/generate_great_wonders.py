@@ -232,28 +232,28 @@ def write_page() -> None:
     lines = [
         "# Great Wonders",
         "",
-        "Great Wonders are the completed ancient monuments present at the start of an Omniluxia campaign. Each entry below lists the wonder's province, its starting controller where available, its construction category, and the active Great Wonder effect selected in the game files.",
+        "Great Wonders are the completed ancient monuments known to stand in 1000 LC. Each entry records the wonder's province, the realm holding it where known, its architectural form, and the qualities attributed to it. Search by monument, location, realm, or quality, or compare buildings with pyramids.",
         "",
         '<div class="data-list wonder-list">',
     ]
     for work in works:
         province_id = locations.get(work["id"])
         province = province_names.get(province_id, f"Province {province_id}") if province_id else "Unknown province"
-        owner = country_names.get(province_id, "Unowned at campaign start") if province_id else "Unowned at campaign start"
+        owner = country_names.get(province_id, "No realm recorded in 1000 LC") if province_id else "No realm recorded in 1000 LC"
         category = localized(loc, work["category"]).rstrip("s")
         name = localized(loc, work["name_key"])
-        module_names = ", ".join(localized(loc, module) for module in work["modules"]) or "No module recorded"
+        module_names = ", ".join(localized(loc, module) for module in work["modules"]) or "No architectural form recorded"
         selected = [
             effect_summary(effects.get((effect_key, tier_key)))
             for effect_key, tier_key in work["effects"]
         ]
-        effect_text = "<br><br>".join(selected) if selected else "No active effect selection recorded."
+        effect_text = "<br><br>".join(selected) if selected else "No attributed quality is recorded."
 
         lines.extend([
             '<article class="data-entry">',
             f"<h2>{html.escape(name)}</h2>",
             f'<p class="data-key">{html.escape(category)} · {html.escape(province)} · {html.escape(owner)}</p>',
-            f"<p>A completed ancient Great Wonder in {html.escape(province)}. Its listed construction piece is {html.escape(module_names)}.</p>",
+            f"<p>An ancient Great Wonder standing in {html.escape(province)}. Its recorded architectural form is {html.escape(module_names)}.</p>",
             f'<p class="mechanics">{effect_text}</p>',
             "</article>",
         ])

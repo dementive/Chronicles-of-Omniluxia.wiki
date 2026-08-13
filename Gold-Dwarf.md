@@ -30,7 +30,7 @@ In reclaiming the **Karksm** regions and their Mekian tribes, the Azari also fig
 
 ## Notable Realms
 
-* Akkan and the Azari kingdoms.
+* [Azar](Azar), the restored Tiuban heartland, and the other Azari kingdoms.
 * The Gezari cities.
 * The Yamhadi, City of the Hammer.
 

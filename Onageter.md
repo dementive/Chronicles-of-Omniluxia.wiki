@@ -1,6 +1,6 @@
 # Onageter
 
-**Onageter** was king of the **Great Nurhagorkan** during the [Wonder Age](Timeline). His death during the Igeoris challenge became one of the central foundation stories of orcish religious history.
+**Onageter** was king of the **Great Nurhagorkan** during the [Wonder Age](Wonder-Age). His death during the Igeoris challenge became one of the central foundation stories of orcish religious history.
 
 ## King of the Great Nurhagorkan
 

@@ -768,14 +768,16 @@ a.eyebrow:hover { background: rgba(232,185,106,.16); border-color: var(--gold); 
 }
 .data-tools input,
 .data-tools select,
-.index-tools input {
+.index-tools input,
+.index-tools select {
   width: 100%; border: 1px solid var(--line); border-radius: 2px;
   padding: .65rem .8rem; background: var(--ink); color: var(--text);
   font: inherit; font-size: .92rem;
 }
 .data-tools input:focus,
 .data-tools select:focus,
-.index-tools input:focus { border-color: var(--gold-deep); outline: 2px solid rgba(232,185,106,.2); }
+.index-tools input:focus,
+.index-tools select:focus { border-color: var(--gold-deep); outline: 2px solid rgba(232,185,106,.2); }
 .data-count { color: var(--text-dim); font-size: .78rem; white-space: nowrap; }
 .mechanics {
   border-top: 1px solid var(--line);
@@ -1048,6 +1050,27 @@ a.eyebrow:hover { background: rgba(232,185,106,.16); border-color: var(--gold); 
   padding: .34rem 0;
   border-bottom: 1px solid rgba(42,35,53,.5);
 }
+.index-tools .facet-label { flex: 0 1 14rem; }
+.search-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 23rem), 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 4rem;
+}
+.search-result {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(165deg, rgba(22,18,28,.78), rgba(8,7,11,.96));
+}
+.search-result a { display: block; height: 100%; padding: 1.15rem 1.25rem; }
+.search-result h2 { margin: 0 0 .3rem; font-size: 1.05rem; color: var(--gold-hi); }
+.search-result-category {
+  display: block; margin-bottom: .65rem;
+  color: var(--gold-deep); font-family: var(--f-display);
+  font-size: .62rem; letter-spacing: .16em; text-transform: uppercase;
+}
+.search-result p { margin: 0; color: var(--text-dim); font-size: .88rem; line-height: 1.55; }
+.search-empty { grid-column: 1 / -1; color: var(--text-dim); text-align: center; padding: 2rem; }
 .idx-list a { color: var(--text-soft); transition: color .2s, padding-left .25s var(--ease); flex: 1; }
 .idx-list li:hover a { color: var(--gold-hi); padding-left: .35rem; }
 .idx-list span { font-size: .7rem; color: var(--text-dim); font-variant-numeric: tabular-nums; }
@@ -1182,6 +1205,8 @@ a.eyebrow:hover { background: rgba(232,185,106,.16); border-color: var(--gold); 
   .prose > p:first-of-type::first-letter { font-size: 3.2em; }
   .pn.next { text-align: left; grid-column: auto; }
   .data-tools, .index-tools { align-items: stretch; flex-direction: column; }
+  .data-tools .facet-label { flex: 0 0 auto; }
+  .index-tools .facet-label { flex: 0 0 auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {

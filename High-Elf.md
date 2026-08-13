@@ -29,4 +29,4 @@ Related races include:
 * [Half-Elves](Half-Elf) - mixed descendants of Elves and Humans.
 * [Forest Elves](Forest-Elf) - older or parallel Elven branches tied to Mother Earth and the Eldritch forests.
 
-*See also: [Atheus](Atheus), [High Elven Civil War](High-Elven-Civil-War), [Aralans](Aralans), [Arteon](Arteon), and [Recent Events](Recent-Events).*
+*See also: [Atheus](Atheus), [Atheus Dominion](Atheus-Dominion), [Cymeva Atheus](Cymeva-Atheus), [High Elven Civil War](High-Elven-Civil-War), [Aralans](Aralans), and [Arteon](Arteon).*

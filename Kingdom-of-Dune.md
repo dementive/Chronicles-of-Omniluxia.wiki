@@ -2,31 +2,30 @@
 
 
 <!-- country-data:start -->
-<section class="nation-panel">
+<section class="nation-panel" data-country-tag="DUN">
   <figure>
     <img src="assets/flags/kingdom-of-dune.png" alt="Flag of Kingdom of Dune">
     <figcaption>Kingdom of Dune flag</figcaption>
   </figure>
   <dl>
-    <dt>Game Tag</dt><dd>DUN</dd>
     <dt>Capital</dt><dd>Djeba</dd>
     <dt>Ruler</dt><dd>Eudocia Djedhid</dd>
     <dt>Government</dt><dd>Plutocratic Monarchy</dd>
     <dt>Primary Culture</dt><dd>Nasatan</dd>
     <dt>Faith</dt><dd>Beatepian Pantheon</dd>
-    <dt>Territory</dt><dd>18 controlled provinces at start.</dd>
-    <dt>Levy Composition</dt><dd>Light Infantry 50%, Light Cavalry 20%, Camels 10%, Heavy Infantry 20%</dd>
+    <dt>Realm in 1000 LC</dt><dd>18 recorded territories</dd>
+    <dt>Recorded Levy</dt><dd>Light Infantry 50%, Light Cavalry 20%, Camels 10%, Heavy Infantry 20%</dd>
   </dl>
 </section>
 
 <figure class="country-map">
   <img src="assets/maps/countries/kingdom-of-dune.png" alt="Map silhouette of Kingdom of Dune">
-  <figcaption>Starting realm atlas with province borders, capital, cities, holy sites, neighbors, locator inset, and mileage scale.</figcaption>
+  <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
 The **Kingdom of Dune** is the realm of the **True Pharon**, the surviving native line of the [Baetepian](Baetepian) people and keepers of the worship of the gods of Djehid. It is the great southern claimant against Zanic and Sertemic rule over Baetep.
 
-<section class="nation-panel">
+<section class="nation-panel" data-country-tag="DUN">
   <img src="assets/flags/kingdom-of-dune.png" alt="Flag of the Kingdom of Dune">
   <dl>
     <dt>Tag</dt><dd>DUN</dd>
@@ -60,33 +59,33 @@ Dune's power rests in Upper Baetep, where royalist strongholds preserve the Djed
 *See also: [Baetepian](Baetepian), [Kingdom of Baetep](Kingdom-of-Baetep), [Ara Sertem](Ara-Sertem), [Zanis the Great](Zanis), [Jarenam Invasion](Jarenam-Invasion), and [Countries](Countries).*
 
 <!-- campaign-profile:start -->
-## Campaign Profile
+## The Realm in 1000 LC
 
-**Kingdom of Dune** begins in **Djeba** as a **Plutocratic Monarchy** state led by a **Nasatan** political core and professing [Beatepian Pantheon](Baetepian). Its opening position is best understood through the people, ruler, land, and institutions recorded in the game files.
+**Kingdom of Dune** is recorded from **Djeba** as a **Plutocratic Monarchy** state led by a **Nasatan** political core and professing [Beatepian Pantheon](Baetepian). The survey below gathers what is known of its ruler, people, land, and institutions in 1000 LC.
 
-### Starting Ruler
+### Recorded Ruler
 
-**Eudocia Djedhid** is the fixed, authored ruler at campaign start, born in **982 LC**. The setup records **Martial 6**, **Charisma 5**, **Finesse 13**, **Zeal 7**; the authored traits are Poet, Lustful, Founder, Scholar, Magically Attuned, and Blood of the True Pharons. This is a canonical opening character, not a randomly generated officeholder.
+The national record names **Eudocia Djedhid** as ruler in 1000 LC, born in **982 LC**. The surviving character account associates the ruler with Poet, Lustful, Founder, Scholar, Magically Attuned, and Blood of the True Pharons.
 
 ### Peoples and Cultural World
 
-**Nasatan** belongs to the **Upper Tetepic culture group**, alongside Tosepian. The culture definition uses the Baetep Upper ethnicity set for character appearance. Across the realm's starting provinces, population-weighted provincial culture is recorded as **Nasatan** (100%). Provincial culture is a broad administrative label rather than a census of every household, but it provides firmer evidence than assuming the entire country matches its court.
+**Nasatan** belongs to the **Upper Tetepic culture group**, alongside Tosepian. Across the realm's recorded territories, the distribution of provincial culture is **Nasatan** (100%). Provincial culture is a broad administrative label rather than a census of every household, but it is firmer evidence than assuming the entire country matches its court.
 
 ### Religion in the Realm
 
-The state faith is [Beatepian Pantheon](Baetepian). Starting provinces are recorded as **Baetepian** (89%), **Da Ash-Hêbriq** (11%). Game localization describes it this way: “The history of the indigenous Baetep religion stretches back many thousands of years and is defined by the rituals that the priestly caste faithfully uphold. Manifesting as a polytheistic faith, the worship of Sutet, Atepr, Sunet and others displays a deep reverence for the fundamental aspects of the natural world.”
+The state faith is [Beatepian Pantheon](Baetepian). The territorial record attributes the provinces to **Baetepian** (89%), **Da Ash-Hêbriq** (11%). A surviving religious account describes it this way: “The history of the indigenous Baetep religion stretches back many thousands of years and is defined by the rituals that the priestly caste faithfully uphold. Manifesting as a polytheistic faith, the worship of Sutet, Atepr, Sunet and others displays a deep reverence for the fundamental aspects of the natural world.”
 
 ### Land, Settlements, and Livelihood
 
-At the 1000 LC start it controls **18 provinces**, making it a substantial middle power. From **Djeba**, its government must turn a meaningful territorial base into durable regional influence. Province count measures the opening political footprint, not the number or worth of its people. The starting provinces contain **4 cities or metropolises**. Their population-weighted terrain is farmland (43%), plains (22%), desert (19%), and floodplain (13%); their leading trade goods are earthenware (18%), glass (13%), tobacco (13%), cloth (12%), dates (10%), and grain (6%). These records give the country's culture a material setting without inventing unsupported customs.
+In 1000 LC it controls **18 recorded territories**, making it a substantial middle power. From **Djeba**, its government must turn a meaningful territorial base into durable regional influence. Territorial extent describes political reach, not the number or worth of its people. The recorded territories contain **4 cities or metropolises**. Their population-weighted terrain is farmland (43%), plains (22%), desert (19%), and floodplain (13%); their leading trade goods are earthenware (18%), glass (13%), tobacco (13%), cloth (12%), dates (10%), and grain (6%). These records give the country's culture a material setting without inventing unsupported customs.
 
 ### Government and Army
 
 Its **Plutocratic Monarchy** locates formal power in a crown and dynasty. The title is therefore more than flavor: succession and the standing of the ruling house are central to the realm's continuity.
 
-The levy is built chiefly around **light infantry (50%)**, supported by light cavalry (20%), heavy infantry (20%), camels (10%). This is a statement about the forces available at the campaign opening, not a claim that every inhabitant shares a single martial way of life.
+The levy is built chiefly around **light infantry (50%)**, supported by light cavalry (20%), heavy infantry (20%), camels (10%). This describes the forces attributed to the state in 1000 LC, not a single martial tradition shared by every inhabitant.
 
-The army profile should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the province records show the communities and resources supporting that force.
+The levy should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the territorial record shows the communities and resources supporting that force.
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->

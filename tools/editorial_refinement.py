@@ -123,8 +123,8 @@ def scale_sentence(count: int, capital: str) -> str:
         scale = "a small and exposed polity"
         pressure = "survive through concentration, timing, and selective expansion"
     return (
-        f"At the 1000 LC start it controls **{count} provinces**, making it {scale}. From **{capital}**, its government "
-        f"must {pressure}. Province count measures the opening political footprint, not the number or worth of its people."
+        f"In 1000 LC it controls **{count} recorded territories**, making it {scale}. From **{capital}**, its government "
+        f"must {pressure}. Territorial extent describes political reach, not the number or worth of its people."
     )
 
 
@@ -133,14 +133,14 @@ def military_sentence(levy: str) -> str:
     for unit, pct in re.findall(r"([A-Za-z ]+?)\s+(\d+)%", levy):
         units.append((unit.strip(), int(pct)))
     if not units:
-        return f"The starting levy is not localized in the current data snapshot. The mechanical profile should be checked against the in-game tooltip before treating it as a settled description."
+        return "No reliable account of the realm's levy composition survives in the present record."
     units.sort(key=lambda item: item[1], reverse=True)
     lead, lead_pct = units[0]
     support = ", ".join(f"{name.lower()} ({pct}%)" for name, pct in units[1:])
     text = f"The levy is built chiefly around **{lead.lower()} ({lead_pct}%)**"
     if support:
         text += f", supported by {support}"
-    text += ". This is a statement about the forces available at the campaign opening, not a claim that every inhabitant shares a single martial way of life."
+    text += ". This describes the forces attributed to the state in 1000 LC, not a single martial tradition shared by every inhabitant."
     return text
 
 

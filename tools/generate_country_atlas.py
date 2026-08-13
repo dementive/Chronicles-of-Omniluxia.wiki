@@ -686,25 +686,24 @@ def parse_countries(loc: dict[str, str], province_names: dict[int, str], culture
 
 def panel(country: dict) -> str:
     slug = country["slug"].lower()
-    return f"""<section class="nation-panel">
+    return f"""<section class="nation-panel" data-country-tag="{country['tag']}">
   <figure>
     <img src="assets/flags/{slug}.png" alt="Flag of {country['name']}">
     <figcaption>{country['name']} flag</figcaption>
   </figure>
   <dl>
-    <dt>Game Tag</dt><dd>{country['tag']}</dd>
     <dt>Capital</dt><dd>{country['capital']}</dd>
     <dt>Government</dt><dd>{pretty_key(country['government'])}</dd>
     <dt>Primary Culture</dt><dd>{pretty_key(country['culture'])}</dd>
     <dt>Faith</dt><dd>{pretty_key(country['religion'])}</dd>
-    <dt>Territory</dt><dd>{len(country['provinces'])} controlled provinces at start.</dd>
-    <dt>Levy Composition</dt><dd>{country['levy_summary']}</dd>
+    <dt>Realm in 1000 LC</dt><dd>{len(country['provinces'])} recorded territories</dd>
+    <dt>Recorded Levy</dt><dd>{country['levy_summary']}</dd>
   </dl>
 </section>
 
 <figure class="country-map">
   <img src="assets/maps/countries/{slug}.png" alt="Map silhouette of {country['name']}">
-  <figcaption>Starting realm atlas with province borders, capital, cities, holy sites, neighbors, locator inset, and mileage scale.</figcaption>
+  <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>"""
 
 

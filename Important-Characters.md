@@ -1,6 +1,6 @@
 # Important Characters
 
-This section collects the named figures who shape the history, religions, and legends of Omniluxia. It is intentionally broader than a list of playable rulers: gods, prophets, conquerors, rebels, and culture heroes are included when they are important to the setting or are named in the mod's lore and localization.
+This section collects the named figures who shape the history, religions, and legends of Omniluxia. It is intentionally broader than a list of rulers: gods, prophets, conquerors, rebels, and culture heroes are included when they are important to the surviving chronicles.
 
 ## Mythic and divine figures
 
@@ -21,9 +21,20 @@ This section collects the named figures who shape the history, religions, and le
 * [Hefdarr](Hefdarr) — Anvindr king who united the Silver Dwarves and founded the Second Kingdom of Srrørum.
 * [Uttarasmake the Great](Uttarasmake) — founder of the Soventeir Empire and a major force in the Zanicization of the Sovenerians.
 * [Jarenam the Formidable](Jarenam) — enslaved Yarenamian general who led a revolt and conquered much of Western Luxterra.
+* [Srandenr Sertem](Srandenr-Sertem) — Zanic admiral whose governorship of Baetep founded the long-lived House of Sertem.
+
+## Successor claimants and modern rulers
+
+* [O-Dzunn Razani](O-Dzunn-Razani) — council-backed eastern emperor raised after the Incident, whose death is preserved in conflicting accounts.
+* [O-Bunn Nazani](O-Bunn-Nazani) — western claimant whose coronation opened the Razani-Nazani division.
+* [Rozunse Razani](Rozunse-Razani) — the Avenger, declared first Emperor of the Razani after purging the Imperial Council.
+* [Rhuzemes Razani](Rhuzemes-Razani) — aging Razani emperor facing a disputed succession after the Jarenamid wars.
 * [Sakhir Totrazi](Sakhir-Totrazi) — Qhagan who seized control after Jarenam's death.
 * [Dasrunp Nazani](Dasrunp-Nazani) - Nazani emperor whose Treaty of Telamon ended the Marshlander war and split the court from the army.
 * [Tsunndomtu Nazani](Tsunndomtu-Nazani) - commander of the Gonessionem VII "Weagalia" and charismatic rival of Dasrunp.
+* [Aonghullean Soveneria](Aonghullean-Soveneria) — young Soventeir ruler whose reform program is opposed by his brother's court faction.
+* [Balkar Zalthu](Balkar-Zalthu) — Droishu warlord who united the Hobgoblins and founded the realm of Girm.
+* [Krstoff Aspatta](Krstoff-Aspatta) — final claimant of the War of the Empty Throne.
 
 ## Prophets and saints
 
@@ -37,8 +48,8 @@ This section collects the named figures who shape the history, religions, and le
 * [Zorgolis of Gevanni](Zorgolis) — Razani lawyer, senator, and condemned historian.
 * [Edis the Grim](Edis-the-Grim) — founder remembered by the defenders of Bad-Furqorin.
 
-This is a living index. Some figures are known through competing religious traditions, later chronicles, or short localization references; those uncertainties are noted on the relevant pages.
+This is a living index. Some figures are known through competing religious traditions, later chronicles, or only brief archival references; those uncertainties are noted on the relevant pages.
 
-## Complete Game Roster
+## Complete Register
 
-For every fixed character ID and its source setup block, see the [Character Roster](Character-Roster). The roster is kept separate so this page remains a curated guide to figures who matter to the setting.
+For the full register of named figures, see the [Character Roster](Character-Roster). The alphabetical register is kept separate so this page remains a curated guide to people who shaped the world.

@@ -174,10 +174,20 @@ def panel_data(text: str):
     match = re.search(r"<!-- country-data:start -->(.*?)<!-- country-data:end -->", text, re.S)
     if not match:
         return None
-    return {
+    data = {
         html.unescape(re.sub(r"<[^>]+>", "", key)).strip(): html.unescape(re.sub(r"<[^>]+>", "", value)).strip()
         for key, value in re.findall(r"<dt>(.*?)</dt><dd>(.*?)</dd>", match.group(1), re.S)
     }
+    tag = re.search(r'data-country-tag="([A-Z][A-Z0-9]{2})"', match.group(1))
+    if tag:
+        data["Country Tag"] = tag.group(1)
+    elif "Game Tag" in data:
+        data["Country Tag"] = data["Game Tag"]
+    if "Realm in 1000 LC" in data:
+        data["Territory"] = data["Realm in 1000 LC"]
+    if "Recorded Levy" in data:
+        data["Levy Composition"] = data["Recorded Levy"]
+    return data
 
 
 def owned_ids(block: str):
@@ -221,7 +231,7 @@ def religion_target(name: str, key: str = ""):
 
 
 def profile(title, data, block, ruler, group, provinces, loc):
-    tag = data["Game Tag"]
+    tag = data["Country Tag"]
     ids = owned_ids(block)
     culture_key = re.search(r"primary_culture\s*=\s*([A-Za-z0-9_]+)", block)
     religion_key = re.search(r"religion\s*=\s*([A-Za-z0-9_]+)", block)
@@ -236,18 +246,16 @@ def profile(title, data, block, ruler, group, provinces, loc):
     if ruler:
         full_name = ruler["first"] + (f" {ruler['family']}" if ruler["family"] else "")
         birth = ruler["birth"].split(".")[0] if ruler["birth"] else "an unrecorded year"
-        stats = ", ".join(f"**{pretty(k)} {v}**" for k, v in ruler["stats"].items()) or "no fixed attributes"
         traits = list_words(ruler["traits"])
         ruler_text = (
-            f"**{full_name}** is the fixed, authored ruler at campaign start, born in **{birth} LC**. "
-            f"The setup records {stats}; the authored traits are {traits}. "
-            f"This is a canonical opening character, not a randomly generated officeholder."
+            f"The national record names **{full_name}** as ruler in 1000 LC, born in **{birth} LC**. "
+            f"The surviving character account associates the ruler with {traits}."
         )
     else:
         full_name = "No fixed ruler"
         ruler_text = (
-            "No `set_as_ruler` character is present for this tag in the authored setup files. "
-            "Accordingly, no ruler is named here: the campaign supplies the officeholder through game setup rather than fixed lore."
+            "No ruler is named in the surviving national record for 1000 LC. "
+            "The office is documented, but its holder remains uncertain."
         )
 
     if group:
@@ -256,10 +264,8 @@ def profile(title, data, block, ruler, group, provinces, loc):
             f"**{data['Primary Culture']}** belongs to the **{group['group_name']} culture group**"
             + (f", alongside {list_words(companions)}" if companions else "") + "."
         )
-        if group["ethnicities"]:
-            group_text += f" The culture definition uses the {list_words(group['ethnicities'])} ethnicity set for character appearance."
     else:
-        group_text = f"The files identify **{data['Primary Culture']}** as the primary culture, but no broader group was resolved by the profile builder."
+        group_text = f"The national record identifies **{data['Primary Culture']}** as the primary culture, although its broader cultural grouping remains uncertain."
 
     culture_lines = ", ".join(f"**{name}** ({pct}%)" for name, _, pct in culture_dist) or "no province cultures recorded"
     faith_lines = ", ".join(f"**{name}** ({pct}%)" for name, _, pct in religion_dist) or "no province faiths recorded"
@@ -271,7 +277,7 @@ def profile(title, data, block, ruler, group, provinces, loc):
             rank = re.search(r"type\s*=\s*([A-Za-z0-9_]+)", entry)
             if c and rank:
                 rights.append(f"{loc.get(c.group(1).casefold(), pretty(c.group(1)))} ({pretty(rank.group(1))})")
-    rights_text = f" The setup additionally grants explicit status to {list_words(rights)}." if rights else ""
+    rights_text = f" The territorial register additionally recognizes {list_words(rights)}." if rights else ""
 
     faith_name = data["Faith"]
     description = loc.get(f"desc_{religion_key}".casefold(), "")
@@ -279,7 +285,7 @@ def profile(title, data, block, ruler, group, provinces, loc):
         description = description[:description.rfind(" ", 0, 560)].rstrip(" ,;:") + "…"
     target = religion_target(faith_name, religion_key)
     faith_link = link(faith_name, target) if target else f"**{faith_name}**"
-    doctrine = f" Game localization describes it this way: “{description}”" if description else " No dedicated religion description was found, so the profile does not invent a doctrine."
+    doctrine = f" A surviving religious account describes it this way: “{description}”" if description else " No fuller doctrinal account survives here."
 
     terrain_text = list_words(f"{name.lower()} ({pct}%)" for name, _, pct in terrain_dist)
     trade_text = list_words(f"{name.lower()} ({pct}%)" for name, _, pct in trade_dist)
@@ -287,25 +293,25 @@ def profile(title, data, block, ruler, group, provinces, loc):
     city_label = "city or metropolis" if cities == 1 else "cities or metropolises"
 
     return f"""{PROFILE_START}
-## Campaign Profile
+## The Realm in 1000 LC
 
-**{title}** begins in **{data['Capital']}** as a **{data['Government']}** state led by a **{data['Primary Culture']}** political core and professing {faith_link}. Its opening position is best understood through the people, ruler, land, and institutions recorded in the game files.
+**{title}** is recorded from **{data['Capital']}** as a **{data['Government']}** state led by a **{data['Primary Culture']}** political core and professing {faith_link}. The survey below gathers what is known of its ruler, people, land, and institutions in 1000 LC.
 
-### Starting Ruler
+### Recorded Ruler
 
 {ruler_text}
 
 ### Peoples and Cultural World
 
-{group_text} Across the realm's starting provinces, population-weighted provincial culture is recorded as {culture_lines}.{rights_text} Provincial culture is a broad administrative label rather than a census of every household, but it provides firmer evidence than assuming the entire country matches its court.
+{group_text} Across the realm's recorded territories, the distribution of provincial culture is {culture_lines}.{rights_text} Provincial culture is a broad administrative label rather than a census of every household, but it is firmer evidence than assuming the entire country matches its court.
 
 ### Religion in the Realm
 
-The state faith is {faith_link}. Starting provinces are recorded as {faith_lines}.{doctrine}
+The state faith is {faith_link}. The territorial record attributes the provinces to {faith_lines}.{doctrine}
 
 ### Land, Settlements, and Livelihood
 
-{scale_sentence(count, data['Capital'])} The starting provinces contain **{cities} {city_label}**. Their population-weighted terrain is {terrain_text}; their leading trade goods are {trade_text}. These records give the country's culture a material setting without inventing unsupported customs.
+{scale_sentence(count, data['Capital'])} The recorded territories contain **{cities} {city_label}**. Their population-weighted terrain is {terrain_text}; their leading trade goods are {trade_text}. These records give the country's culture a material setting without inventing unsupported customs.
 
 ### Government and Army
 
@@ -313,7 +319,7 @@ The state faith is {faith_link}. Starting provinces are recorded as {faith_lines
 
 {military_sentence(data['Levy Composition'])}
 
-The army profile should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the province records show the communities and resources supporting that force.
+The levy should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the territorial record shows the communities and resources supporting that force.
 
 *See also: {link('Countries', 'Countries')}, {link('Cultures', 'Cultures')}, {link('Races', 'Races')}, {link('Religions', 'Religions')}, and {link('Timeline', 'Timeline')}.*
 {PROFILE_END}"""
@@ -340,12 +346,12 @@ def main():
     for path in sorted(ROOT.glob("*.md")):
         text = read(path)
         data = panel_data(text)
-        if not data or "Game Tag" not in data:
+        if not data or "Country Tag" not in data:
             continue
         if "<!-- country-profile:start -->" in text:  # hand-authored Virfigoriaa standard
             skipped.append(path.name)
             continue
-        tag = data["Game Tag"]
+        tag = data["Country Tag"]
         block = countries.get(tag)
         if not block:
             continue

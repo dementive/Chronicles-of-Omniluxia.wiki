@@ -1,6 +1,6 @@
 # Primordials
 
-The **Primordials**, also called the **Old Gods**, are divine beings who emerged after the decline of the [Kosmic](Kosmic) beings. After the creation of the world, they shaped Omniluxia during the [Omnic Age](Timeline), preparing it for the later age of the [Omniscients](Omniscient).
+The **Primordials**, also called the **Old Gods**, are divine beings who emerged after the decline of the [Kosmic](Kosmic) beings. After the creation of the world, they shaped Omniluxia during the [Omnic Age](Omnic-Age), preparing it for the later age of the [Omniscients](Omniscient).
 
 Most Primordials have faded into myth or entered eons-long slumber. The best-known are [Stone Father](Stone-Father) and [Mother Earth](Mother-Earth), who formed lands and created races such as the [Dwarves](The-Emergence) and [Elves](Forest-Elf).
 

@@ -37,9 +37,9 @@ This gives Horteon a layered Gnomish role: it is not only a colonial battlefield
 
 Horteon includes Horteonians and Eptelonians alongside Gnomes and High Elves. The Eptelonian link suggests migration or displacement from [Eptelon](Eptelon), where tribes were pushed inland by foreign colonists, Arteonian raiders, High Elves, and Ular-Pria slavers.
 
-In game terms, Horteon can therefore host conflicts between indigenous survival, refugee communities, High Elven colonial administration, and Gnomish religious memory.
+Horteon's history therefore brings indigenous survival, refugee communities, High Elven colonial administration, and Gnomish religious memory into the same contested landscape.
 
-## Game-Relevant Connections
+## Related Histories
 
 Horteon connects most strongly to:
 

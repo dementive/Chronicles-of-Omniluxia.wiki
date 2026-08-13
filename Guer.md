@@ -1,6 +1,6 @@
 # Guer
 
-**Guer** was the human hero of the Party of the Great Heroes who became the legendary founder of the orcish **Gotzon** tradition. His victory over [Onageter](Onageter) redirected orcish history during the [Wonder Age](Timeline).
+**Guer** was the human hero of the Party of the Great Heroes who became the legendary founder of the orcish **Gotzon** tradition. His victory over [Onageter](Onageter) redirected orcish history during the [Wonder Age](Wonder-Age).
 
 ## The Great Heroes
 

@@ -8,7 +8,7 @@ The Silver Caves are a major source of both silver and platinum. Their reserves 
 
 ## Religious and Cultural Importance
 
-In the [Srrohebrikk](Srrohebrikk) religion, the Silver Caves are sacred because of their role in the [Emergence](The-Emergence) myth. [Htgarth](Htgarth) and [Ferja](Ferja) are said to have emerged from these caves during the [Mythic Age](Timeline), and after death became the **Silver Stones** when laid to rest within them.
+In the [Srrohebrikk](Srrohebrikk) religion, the Silver Caves are sacred because of their role in the [Emergence](The-Emergence) myth. [Htgarth](Htgarth) and [Ferja](Ferja) are said to have emerged from these caves during the [Mythic Age](Mythic-Age), and after death became the **Silver Stones** when laid to rest within them.
 
 For this reason, Silver Dwarven heroes are also laid to rest in the caves. Burial there places them symbolically beside the divine founders of the Silver Dwarven people.
 

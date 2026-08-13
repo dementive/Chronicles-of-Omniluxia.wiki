@@ -2,7 +2,7 @@
 
 Omniluxia's Old World is a broken inheritance. Before the [Great Collapse](Great-Collapse), the great lands of [Luxterra](Luxterra) and [Morrigon](Morrigon) belonged to a single supercontinent; after the Incident of 670 LC, oceans, storms, famine, and magical disaster remade the map. Around them lie island-continents and archipelagic worlds whose histories are no less important: [Arteon](Arteon), [Eptelon](Eptelon), [Horteon](Horteon), [Polaria](Polaria), and [Austropetolia](Austropetolia).
 
-This page covers the continents and continent-scale lands central to the game. For smaller regions, seas, forests, valleys, and frontiers, see [Regions](Regions). For political powers, see [Countries](Countries). The populated [New World](New-World) setup is gathered on its own overview page because it combines a mainland with several large island realms.
+This page covers the continents and continent-scale lands of the known world. For smaller regions, seas, forests, valleys, and frontiers, see [Regions](Regions). For political powers, see [Countries](Countries). The populated [New World](New-World) is gathered on its own overview page because it combines a mainland with several large island realms.
 
 ## The Old World Continents
 
@@ -52,11 +52,11 @@ Its geography makes it a continent of water, caves, trade, sugarcane, diamonds, 
 
 ### [The New World](New-World)
 
-The eastern campaign world contains a great mainland and the island realms of Gurin, Dawostir, the Arame island complex, Wiishmshoo, and the Hebreaden Archipelago. Its peoples include the [Saurthi](Saurthi), [Chivix](Chivix), [Ayrith](Ayrith), [Mycelar](Mycelar), [Tsaalan](Tsaalan), [Vothkin](Vothkin), [Ulvenar](Ulvenar), [Selkanu](Selkanu), [Khedrim](Khedrim), and [Tenmari](Tenmari).
+The New World contains a great mainland and the island realms of Gurin, Dawostir, the Arame island complex, Wiishmshoo, and the Hebreaden Archipelago. Its peoples include the [Saurthi](Saurthi), [Chivix](Chivix), [Ayrith](Ayrith), [Mycelar](Mycelar), [Tsaalan](Tsaalan), [Vothkin](Vothkin), [Ulvenar](Ulvenar), [Selkanu](Selkanu), [Khedrim](Khedrim), and [Tenmari](Tenmari).
 
 ## Continental Themes
 
-The continents are not only geography. They organize the game's major historical tensions:
+The continents are not only geography. They organize the world's major historical tensions:
 
 * **Collapse and division** - [Luxterra](Luxterra) and [Morrigon](Morrigon) preserve the memory of a single continent torn apart in 670 LC.
 * **Empire and aftermath** - the [Zani Empire](Zani-Empire), [Razani Empire](Razani-Empire), [Nazani Empire](Nazani-Empire), [Atheus Dominion](Atheus-Dominion), [Ular-Pria](Ular-Pria), and [Jarenam Empire](Jarenam-Empire) all leave continental scars.

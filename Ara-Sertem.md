@@ -4,7 +4,7 @@
 
 ## House of Sertem
 
-The Sertem bloodline began with **Srandenr Sertem**, an admiral who proved his worth to [Zanis the Great](Zanis). After years of faithful service at sea, he was granted the governorship of the rich Baetep province in his elder years. Once appointed to the position, Srandenr worked with a passion that belied his advanced years and did everything he could to entrench his dynasty's personal authority.
+The Sertem bloodline began with **[Srandenr Sertem](Srandenr-Sertem)**, an admiral who proved his worth to [Zanis the Great](Zanis). After years of faithful service at sea, he was granted the governorship of the rich Baetep province in his elder years. Once appointed to the position, Srandenr worked with a passion that belied his advanced years and did everything he could to entrench his dynasty's personal authority.
 
 As the [Zani Empire](Zani-Empire) and later [Razani](Razani-Empire) power weakened, the scheming Sertem betrayed their masters at a crucial juncture and declared independence. The loss of the Baetep provinces, with its extravagant wealth, battle-tested levies and incomparable cultural prestige, severely damaged the standing of the Razani Empire. Sertem rule continued the Zanic pattern of foreign domination over Baetep, even as they presented themselves as the practical rulers capable of holding the province together, and while many of their subjects adore them, there are small pockets that despise Srandenr and his descendants as usurpers.
 

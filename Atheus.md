@@ -26,4 +26,4 @@ Atheus died in 197 LC at the siege of Saousvad'E. Even after his death, the High
 
 Atheus became the military ancestor of later Atheusian power. His name remained attached to realms and heirs long after his death, including later figures such as Atheus the Younger and Cymeva Atheus. His conquests also fed the social tensions that later erupted in colonial wars, slave fears, and conflicts with Arteonian peoples.
 
-*See also: [High Elf](High-Elf), [Timeline](Timeline), [Artheous](Artheous), [Viktreic](Viktreic), and [High Elven Civil War](High-Elven-Civil-War).*
+*See also: [High Elf](High-Elf), [Atheus Dominion](Atheus-Dominion), [Cymeva Atheus](Cymeva-Atheus), [High Elven Civil War](High-Elven-Civil-War), [Timeline](Timeline), and [Artheous](Artheous).*

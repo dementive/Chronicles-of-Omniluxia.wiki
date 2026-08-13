@@ -2,28 +2,26 @@
 
 ## What items are
 
-Items are equipment designs that give a character a personal bonus and can also outfit the realm's armies. A character can carry individual gear, while the country's current loadout supplies army-wide bonuses. Open the Items button on the character window to inspect, equip, unequip, discard, or replace gear.
+Items are equipment designs that grant personal character bonuses and can also outfit the realm's armies. A character carries individual gear, while the country's current loadout supplies army-wide bonuses. Open the Items button on your Ruler's character window to inspect, equip, unequip, discard, or replace gear.
 
-## Personal and army equipment
+## Inventory Access & The Sovereign
 
-Personal items affect the character who carries or equips them. Army items are assigned to the country's loadout and improve eligible cohorts across the realm. Weapon and ranged-weapon designs generally improve offense; armor and shields generally improve defense. The exact unit type and modifiers are shown in each item's tooltip.
+Inventory management is centered on your Ruler. While you can inspect the gear of court members, legates, and governors in their character window, manual equipping and inventory interaction are reserved for your Sovereign. This prevents tedious micromanagement across dozens of office-holders while ensuring optimal performance.
 
-## Loadout slots
+## Personal and Army Equipment
 
-The national loadout has six slots: Weapon, Ranged Weapon, Armor, Shield, Emblem, and Trinket. Buying or commissioning another item for a filled slot replaces the previous design and removes its old army bonus. The character window shows the currently equipped designs.
+Personal items affect the character who carries or equips them. When equipped by your Ruler, combat-category items (weapons, armor, helmets, shields) also act as national standards—granting a country-wide army modifier to all military forces across the realm. Weapon and ranged designs improve offensive stats, while armor and shields improve defense.
 
-## Buying items
+## NPC & AI Autonomous Gear
 
-Use a city's Market from the city visit menu. The market's stock is generated from the city and its surroundings, so larger, wealthier, more developed cities and cities with stronger market infrastructure are more likely to offer better goods. A visiting character pays with personal wealth; a ruler shopping directly uses the national treasury. The price and requirements are shown before purchase.
+Non-ruler characters and AI nobles do not remain gearless. Every year, characters with sufficient personal wealth check local city markets across the realm to purchase upgraded gear. Disloyal characters (loyalty <= 33%) will also actively spend their gold to buy combat gear for self-defense, and characters dispatched on adventures can gain loot directly. Any item acquired by an AI character is automatically equipped to their personal slots.
 
-## Travel and access
+## Loadout Slots & Purchasing
 
-Open the city button on a ruler, eligible character, or army commander standing in a city. Friendly cities can offer their market when access rules allow it. Hostile or occupied cities may instead expose a black market or food options, but ordinary city services are unavailable. Characters with insufficient loyalty cannot visit.
+The national loadout has six slots: Weapon, Ranged Weapon, Armor, Shield, Emblem, and Trinket. Buying or commissioning another item for a filled slot replaces the previous design and updates the army bonus. Items can be bought at city Markets via the city visit menu. Visiting characters use personal wealth, while a Ruler shopping directly uses the national treasury.
 
-Other character menu actions do not require a market or city service. For political, dynastic, magical, and ruler-only actions, see [Character Interactions](Character-Interactions).
+## Succession and Artifacts
 
-## Succession and special items
+National army loadouts belong to the state and persist across rulers, while personal inventory items belong to individual characters. Named artifacts and relics have unique equip requirements and can be managed alongside standard gear.
 
-Army loadout belongs to the current ruler's realm, while carried personal items belong to their character. Replacing a loadout item is deliberate: compare the new tooltip with the old design first. Named artifacts and relics are separate special items and may have their own equip rules.
-
-*See also: [Items](Items), [City Instructions](City-Instructions), [Character Interactions](Character-Interactions), and [Artifacts and Holy Site Items](Artifacts-and-Holy-Site-Items).*
+*See also: [Items](Items), [City Instructions](City-Instructions), and [Artifacts and Holy Site Items](Artifacts-and-Holy-Site-Items).*

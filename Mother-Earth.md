@@ -4,7 +4,7 @@
 
 ## Primordial Partner
 
-Mother Earth and the Stone Father fully developed together around 67,000 BLC, during the [Mythic Age](Timeline). Their partnership became the heart of the **Terran Coalition**, the alliance of earthbound powers that opposed the Lord of the Winds and the Old Dragons during the Great Primordial War.
+Mother Earth and the Stone Father fully developed together around 67,000 BLC, during the [Mythic Age](Mythic-Age). Their partnership became the heart of the **Terran Coalition**, the alliance of earthbound powers that opposed the Lord of the Winds and the Old Dragons during the Great Primordial War.
 
 The two are often remembered together because their creations were complementary: Mother Earth shaped living lands, forests, and peoples, while the Stone Father brought forth the dwarven line and the mountain civilizations.
 

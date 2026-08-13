@@ -1,6 +1,6 @@
 # Kosmic Beings
 
-The **Kosmic Beings** were the oldest known creators of Omniluxia. They belong to the deep [Omnic Age](Timeline), before the rise of the [Primordials](Primordial), the [Four Great Gods](Four-Great-Gods), or the mortal races.
+The **Kosmic Beings** were the oldest known creators of Omniluxia. They belong to the deep [Omnic Age](Omnic-Age), before the rise of the [Primordials](Primordial), the [Four Great Gods](Four-Great-Gods), or the mortal races.
 
 ## World-Makers
 

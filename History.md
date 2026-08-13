@@ -4,13 +4,17 @@ The **History** hub gathers the major chronological pages of Omniluxia, from the
 
 ## Main Chronology
 
-* [Timeline](Timeline) - the master year-by-year outline, including the Omnic, Mythic, Wonder, Human, Zanic, Post-Zanic, Middle, and Age of Invasions periods.
+* [Timeline](Timeline) - the gateway to the complete chronology and its eight historical ages.
+* [Omnic Age](Omnic-Age), [Mythic Age](Mythic-Age), and [Wonder Age](Wonder-Age) - creation, divine history, the first peoples, and the age of ancient heroes.
+* [Human Age](Human-Age) and [Zanic Age](Zanic-Age) - the expansion of human kingdoms and the rise of the Zani imperial order.
+* [Post-Zanic Age](Post-Zanic-Age), [Middle Age](Middle-Age), and [Age of Invasions](Age-of-Invasions) - the successor empires, later upheavals, and the crises of the modern world.
 * [Luxterran Calendar](Luxterran-Calendar) - the calendar system adopted by [Sumun the Great](Sumun-the-Great), later expanded by [Zanis the Great](Zanis), and used to date most later history.
 
 ## Major Historical Events
 
 * [Historical Events](Historical-Events) - a curated index of important conflicts, collapses, migrations, and transformations.
 * [Great Collapse](Great-Collapse) - the Incident at Petramonis, the release of [Melodias](Melodias), and the catastrophe that split Omniluxia.
+* [Razani–Nazani Split](Razani-Nazani-Split) - the rival coronations and dynastic break that divided the Zani inheritance after the Collapse.
 * [Great Northern War](Great-Northern-War) - the final war between the [Zani Empire](Zani-Empire) and the [Northern Empire](Northern-Empire).
 * [High Elven Civil War](High-Elven-Civil-War) - the destructive conflict among the High Elven kingdoms.
 * [Jarenam Invasion](Jarenam-Invasion) - the slave revolt and conquests of [Jarenam the Formidable](Jarenam).
@@ -18,6 +22,6 @@ The **History** hub gathers the major chronological pages of Omniluxia, from the
 ## Recent and Source Material
 
 * [Recent Events](Recent-Events) - the political and religious situation near the current start date.
-* [Sources](Sources) - notes on external and development sources used to cross-check wiki lore.
+* [Sources](Sources) - a record of the source traditions used to cross-check the chronicle.
 
 *See also: [Zani Empire](Zani-Empire), [Religions](Religions), [Races](Races), and [Countries](Countries).*

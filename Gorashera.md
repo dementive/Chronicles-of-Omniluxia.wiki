@@ -1,56 +1,55 @@
 # Gorashera
 
 <!-- country-data:start -->
-<section class="nation-panel">
+<section class="nation-panel" data-country-tag="MH2">
   <figure>
     <img src="assets/flags/gorashera.png" alt="Flag of Gorashera">
     <figcaption>Gorashera flag</figcaption>
   </figure>
   <dl>
-    <dt>Game Tag</dt><dd>MH2</dd>
     <dt>Capital</dt><dd>Seshatmashv</dd>
     <dt>Government</dt><dd>Tribal Kingdom</dd>
     <dt>Primary Culture</dt><dd>Gyulekhy</dd>
     <dt>Faith</dt><dd>Artheous Pantheon</dd>
-    <dt>Territory</dt><dd>12 controlled provinces at start.</dd>
-    <dt>Levy Composition</dt><dd>Light Infantry 50%, Archers 30%, Heavy Infantry 20%</dd>
+    <dt>Realm in 1000 LC</dt><dd>12 recorded territories</dd>
+    <dt>Recorded Levy</dt><dd>Light Infantry 50%, Archers 30%, Heavy Infantry 20%</dd>
   </dl>
 </section>
 
 <figure class="country-map">
   <img src="assets/maps/countries/gorashera.png" alt="Map silhouette of Gorashera">
-  <figcaption>Starting realm atlas with province borders, capital, cities, holy sites, neighbors, locator inset, and mileage scale.</figcaption>
+  <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
 
 <!-- campaign-profile:start -->
-## Campaign Profile
+## The Realm in 1000 LC
 
-**Gorashera** begins in **Seshatmashv** as a **Tribal Kingdom** state led by a **Gyulekhy** political core and professing **Artheous Pantheon**. Its opening position is best understood through the people, ruler, land, and institutions recorded in the game files.
+**Gorashera** is recorded from **Seshatmashv** as a **Tribal Kingdom** state led by a **Gyulekhy** political core and professing **Artheous Pantheon**. The survey below gathers what is known of its ruler, people, land, and institutions in 1000 LC.
 
-### Starting Ruler
+### Recorded Ruler
 
-No `set_as_ruler` character is present for this tag in the authored setup files. Accordingly, no ruler is named here: the campaign supplies the officeholder through game setup rather than fixed lore.
+No ruler is named in the surviving national record for 1000 LC. The office is documented, but its holder remains uncertain.
 
 ### Peoples and Cultural World
 
-**Gyulekhy** belongs to the **Arungdirong culture group**, alongside Gorovani, Sarian, Nyugedian, and Rongonan. The culture definition uses the North Arteon ethnicity set for character appearance. Across the realm's starting provinces, population-weighted provincial culture is recorded as **Gyulekhy** (100%). Provincial culture is a broad administrative label rather than a census of every household, but it provides firmer evidence than assuming the entire country matches its court.
+**Gyulekhy** belongs to the **Arungdirong culture group**, alongside Gorovani, Sarian, Nyugedian, and Rongonan. Across the realm's recorded territories, the distribution of provincial culture is **Gyulekhy** (100%). Provincial culture is a broad administrative label rather than a census of every household, but it is firmer evidence than assuming the entire country matches its court.
 
 ### Religion in the Realm
 
-The state faith is **Artheous Pantheon**. Starting provinces are recorded as **Artheousan** (100%). Game localization describes it this way: “When the world was young and the gods of Omniluxia struggled to contain the threat of the Dragons from destroying everything, there was a giant wyrm, a timeless beast of darkness named Arteon, who was slain by the legendary human hero Artheousan. As the dragon lay dying, its breath and blood coalesced into the form of a beautiful woman; a bride for the mighty Artheousan, and the mother of the first Arteonians. The Artheousan Faith honors the tradition of this first hero and founder of nations.”
+The state faith is **Artheous Pantheon**. The territorial record attributes the provinces to **Artheousan** (100%). A surviving religious account describes it this way: “When the world was young and the gods of Omniluxia struggled to contain the threat of the Dragons from destroying everything, there was a giant wyrm, a timeless beast of darkness named Arteon, who was slain by the legendary human hero Artheousan. As the dragon lay dying, its breath and blood coalesced into the form of a beautiful woman; a bride for the mighty Artheousan, and the mother of the first Arteonians. The Artheousan Faith honors the tradition of this first hero and founder of nations.”
 
 ### Land, Settlements, and Livelihood
 
-At the 1000 LC start it controls **12 provinces**, making it a compact regional realm. From **Seshatmashv**, its government must use a limited but coherent base carefully. Province count measures the opening political footprint, not the number or worth of its people. The starting provinces contain **1 city or metropolis**. Their population-weighted terrain is hills (45%), plains (23%), desert (19%), and mountain (13%); their leading trade goods are incense (23%), wood (18%), iron (12%), salt (9%), livestock (8%), and spices (8%). These records give the country's culture a material setting without inventing unsupported customs.
+In 1000 LC it controls **12 recorded territories**, making it a compact regional realm. From **Seshatmashv**, its government must use a limited but coherent base carefully. Territorial extent describes political reach, not the number or worth of its people. The recorded territories contain **1 city or metropolis**. Their population-weighted terrain is hills (45%), plains (23%), desert (19%), and mountain (13%); their leading trade goods are incense (23%), wood (18%), iron (12%), salt (9%), livestock (8%), and spices (8%). These records give the country's culture a material setting without inventing unsupported customs.
 
 ### Government and Army
 
 Its **Tribal Kingdom** presents the country as a union of communities or war-bands. That political form matters as much as its borders: cohesion must be maintained across constituent groups.
 
-The levy is built chiefly around **light infantry (50%)**, supported by archers (30%), heavy infantry (20%). This is a statement about the forces available at the campaign opening, not a claim that every inhabitant shares a single martial way of life.
+The levy is built chiefly around **light infantry (50%)**, supported by archers (30%), heavy infantry (20%). This describes the forces attributed to the state in 1000 LC, not a single martial tradition shared by every inhabitant.
 
-The army profile should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the province records show the communities and resources supporting that force.
+The levy should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the territorial record shows the communities and resources supporting that force.
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->

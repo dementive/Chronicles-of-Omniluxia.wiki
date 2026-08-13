@@ -75,6 +75,6 @@ The empire's legacy is claimed by several rival powers: the [Nazani Empire](Naza
 
 The [Visual History of the Zani Empire, 619-1001 LC](https://www.youtube.com/watch?v=IlOfHsAzH1U) provides a map-based overview of the empire's final centuries and successor states. It begins with the end of the Pax Zanica: the Zani campaigns in [Srrorum](Kingdom-of-Srrorum), the sack of Saptabi, and the defeat at Hlivikkabi in 619-621 LC.
 
-The video then follows the Great Northern War, the Incident, the Razani-Nazani split, and the unstable successor world of the late tenth and early eleventh centuries. Because the video is unlisted and has no captions, map labels and dates should be cross-referenced against the written [Timeline](Timeline) and [Sources](Sources).
+The video then follows the Great Northern War, the Incident, the [Razani–Nazani Split](Razani-Nazani-Split), and the unstable successor world of the late tenth and early eleventh centuries. Because the video is unlisted and has no captions, map labels and dates should be cross-referenced against the written [Timeline](Timeline) and [Sources](Sources).
 
 *See also: [Zanis](Zanis), [Eagelian Kingdom](Eagelian-Kingdom), [Nazani Empire](Nazani-Empire), [Razani Empire](Razani-Empire), [Great Collapse](Great-Collapse), and [Timeline](Timeline).*

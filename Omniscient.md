@@ -1,6 +1,6 @@
 # Omniscients
 
-The **Omniscients**, also called the **New Gods**, are divine beings who emerged after the decline of the [Primordials](Primordial). They began to appear or take form near the beginning of the [Mythic Age](Timeline), and in the current age most avoid direct worldly affairs, preferring the eternal paradise of their home dimension.
+The **Omniscients**, also called the **New Gods**, are divine beings who emerged after the decline of the [Primordials](Primordial). They began to appear or take form near the beginning of the [Mythic Age](Mythic-Age), and in the current age most avoid direct worldly affairs, preferring the eternal paradise of their home dimension.
 
 Among them are the [Four Great Gods](Four-Great-Gods): [Wishtheon](Wishtheon), [Wielkopan](Wielkopan), [Melodias](Melodias), and [Naathran](Naathran). Their retreat, the sealing of the [Divine Wells](Divine-Wells), and the rise of [Humanity](Human) define much of later mythic history.
 

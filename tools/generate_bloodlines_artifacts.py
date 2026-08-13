@@ -126,12 +126,15 @@ def generate_bloodlines() -> None:
             continue
         name = clean_loc(loc.get(key, pretty_key(key)))
         desc = clean_loc(loc.get(f"{key}_desc", "No description found in localization."))
+        if key == "blood_of_girm":
+            # Girm is the Hobgoblin realm; Balkar Zalthu is its unifier.
+            desc = desc.replace("Girm Zalthu", "Balkar Zalthu").replace("Lord Girm", "Lord Balkar")
         rows.append((name, key, desc, parse_effects(block)))
     rows.sort(key=lambda r: r[0].lower())
     parts = [
         "# Bloodlines",
         "",
-        "Bloodlines are inherited status traits carried by legendary dynasties, founders, prophets, conquerors, and sacred lineages. This index uses the game data for each trait's description and mechanical effects.",
+        "Bloodlines are inherited legacies carried by legendary dynasties, founders, prophets, conquerors, and sacred lineages. Search by founder, lineage, or attributed power; the register distinguishes lineages with surviving histories from those known only through their recorded qualities.",
         "",
         '<div class="data-list bloodline-list">',
     ]
@@ -139,7 +142,6 @@ def generate_bloodlines() -> None:
         parts.append(
             f'<article class="data-entry">{icon_for(key)}<div>'
             f"<h2>{html.escape(name)}</h2>"
-            f'<p class="data-key"><code>{html.escape(key)}</code></p>'
             f"<p>{html.escape(desc)}</p>"
             f'<p class="mechanics">{effect_text(effects)}</p>'
             "</div></article>"
@@ -202,41 +204,80 @@ def generate_artifacts() -> None:
         and k not in skip_exact
     )
     treasure_rows = parse_treasures()
-    parts = [
-        "# Artifacts and Holy Site Items",
-        "",
-        "This index covers character artifacts and holy-site treasures. Artifact artwork is intentionally omitted; entries list the in-game description and powers in text form.",
-        "",
-        "## Character Artifacts",
-        "",
-        '<div class="data-list artifact-list">',
-    ]
+    artifact_rows = []
     for key in item_keys:
         name = clean_loc(loc[key])
         desc = clean_loc(loc.get(f"{key}_desc", "No description found in localization."))
         if key.endswith("_modifier") or not desc:
             continue
-        parts.append(
-            f'<article class="data-entry"><div><h2>{html.escape(name)}</h2>'
-            f'<p class="data-key"><code>{html.escape(key)}</code></p>'
-            f"<p>{html.escape(desc)}</p></div></article>"
-        )
-    parts += ["</div>", "", "## Holy Site Treasures", "", '<div class="data-list artifact-list">']
-    for num, comment, key, effects in treasure_rows:
-        name = clean_loc(loc.get(key, comment))
-        desc = clean_loc(loc.get(f"{key}_desc", "Holy-site treasure. No long description found in localization."))
-        parts.append(
-            f'<article class="data-entry"><div><h2>{html.escape(name)}</h2>'
-            f'<p class="data-key"><code>{html.escape(key)}</code> · Treasure #{num}</p>'
-            f"<p>{html.escape(desc)}</p>"
-            f'<p class="mechanics">{effect_text(effects)}</p></div></article>'
-        )
-    parts += [
-        "</div>",
+        artifact_rows.append((name, key, desc))
+
+    hub = [
+        "# Artifacts and Holy Site Items",
+        "",
+        "This reference separates two distinct collections: artifacts carried by notable figures and treasures held at holy sites. Personal possessions and provincial sacred holdings can therefore be browsed without being presented as one undifferentiated list.",
+        "",
+        "## Browse the catalogues",
+        "",
+        "| Collection | Entries | What it records |",
+        "| --- | ---: | --- |",
+        f"| [Character Artifacts](Character-Artifacts) | {len(artifact_rows):,} | Named carried items, descriptions, and personal bonuses. |",
+        f"| [Holy-Site Treasures](Holy-Site-Treasures) | {len(treasure_rows):,} | Sacred treasures and the qualities attributed to their provinces. |",
+        "",
+        "Each catalogue preserves the available descriptions and powers in text form.",
         "",
         "*See also: [Items](Items), [Item Instructions](Item-Instructions), [Bloodlines](Bloodlines), [Religions](Religions), and [Magic](Magic).*",
     ]
-    (ROOT / "Artifacts-and-Holy-Site-Items.md").write_text("\n".join(parts) + "\n", encoding="utf-8")
+    (ROOT / "Artifacts-and-Holy-Site-Items.md").write_text("\n".join(hub) + "\n", encoding="utf-8")
+
+    artifacts = [
+        "# Character Artifacts",
+        "",
+        "<!-- primary-category: items -->",
+        "",
+        f"This catalogue gathers **{len(artifact_rows):,} recorded character artifacts**. These are carried items rather than ordinary market designs or holy-site holdings.",
+        "",
+        '<div class="data-list artifact-list">',
+    ]
+    for name, key, desc in artifact_rows:
+        artifacts.append(
+            f'<article class="data-entry"><div><h2>{html.escape(name)}</h2>'
+            f"<p>{html.escape(desc)}</p></div></article>"
+        )
+    artifacts += [
+        "</div>",
+        "",
+        "*Catalogue path: [Artifacts and Holy Site Items](Artifacts-and-Holy-Site-Items) → Character Artifacts.*",
+        "",
+        "*See also: [Holy-Site Treasures](Holy-Site-Treasures), [Items](Items), and [Item Instructions](Item-Instructions).*",
+    ]
+    (ROOT / "Character-Artifacts.md").write_text("\n".join(artifacts) + "\n", encoding="utf-8")
+
+    treasures = [
+        "# Holy-Site Treasures",
+        "",
+        "<!-- primary-category: items -->",
+        "",
+        f"This catalogue gathers **{len(treasure_rows):,} recorded holy-site treasures** and the qualities attributed to their associated provinces or states.",
+        "",
+        '<div class="data-list artifact-list">',
+    ]
+    for num, comment, key, effects in treasure_rows:
+        name = clean_loc(loc.get(key, comment))
+        desc = clean_loc(loc.get(f"{key}_desc", "Holy-site treasure. No long description found in localization."))
+        treasures.append(
+            f'<article class="data-entry"><div><h2>{html.escape(name)}</h2>'
+            f"<p>{html.escape(desc)}</p>"
+            f'<p class="mechanics">{effect_text(effects)}</p></div></article>'
+        )
+    treasures += [
+        "</div>",
+        "",
+        "*Catalogue path: [Artifacts and Holy Site Items](Artifacts-and-Holy-Site-Items) → Holy-Site Treasures.*",
+        "",
+        "*See also: [Character Artifacts](Character-Artifacts), [Religions](Religions), and [Magic](Magic).*",
+    ]
+    (ROOT / "Holy-Site-Treasures.md").write_text("\n".join(treasures) + "\n", encoding="utf-8")
 
 
 def main() -> None:

@@ -2,31 +2,30 @@
 
 
 <!-- country-data:start -->
-<section class="nation-panel">
+<section class="nation-panel" data-country-tag="ZAK">
   <figure>
     <img src="assets/flags/zarakens.png" alt="Flag of Zarakens">
     <figcaption>Zarakens flag</figcaption>
   </figure>
   <dl>
-    <dt>Game Tag</dt><dd>ZAK</dd>
     <dt>Capital</dt><dd>Kyaxares</dd>
     <dt>Ruler</dt><dd>Ctesiphon Zakara</dd>
     <dt>Government</dt><dd>Aristocratic Monarchy</dd>
     <dt>Primary Culture</dt><dd>Zaraken</dd>
     <dt>Faith</dt><dd>Zainuddian</dd>
-    <dt>Territory</dt><dd>11 controlled provinces at start.</dd>
-    <dt>Levy Composition</dt><dd>Light Infantry 35%, Heavy Cavalry 9%, Heavy Infantry 15%, Chariots 6%, Camels 35%</dd>
+    <dt>Realm in 1000 LC</dt><dd>11 recorded territories</dd>
+    <dt>Recorded Levy</dt><dd>Light Infantry 35%, Heavy Cavalry 9%, Heavy Infantry 15%, Chariots 6%, Camels 35%</dd>
   </dl>
 </section>
 
 <figure class="country-map">
   <img src="assets/maps/countries/zarakens.png" alt="Map silhouette of Zarakens">
-  <figcaption>Starting realm atlas with province borders, capital, cities, holy sites, neighbors, locator inset, and mileage scale.</figcaption>
+  <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
 The **Zarakens** of the **Eastern Foothills** are the remnants of the ancient **House of Zakara**, once rulers of mighty empires and now reduced to a shadow of their former glory.
 
-<section class="nation-panel">
+<section class="nation-panel" data-country-tag="ZAK">
   <img src="assets/flags/zarakens.png" alt="Flag of the Zarakens">
   <dl>
     <dt>Tag</dt><dd>ZAK</dd>
@@ -62,33 +61,33 @@ Kyaxares is the indispensable city of Zaraken history: imperial seat, rebel priz
 *See also: [Zainudian World](Zainudian-World), [Zainudianism](Zainudianism), [Bachin](Bachin), [Jaoz](Jaoz), [Gold Dwarf](Gold-Dwarf), [Razani Empire](Razani-Empire), and [Timeline](Timeline).*
 
 <!-- campaign-profile:start -->
-## Campaign Profile
+## The Realm in 1000 LC
 
-**Zarakens** begins in **Kyaxares** as an **Aristocratic Monarchy** state led by a **Zaraken** political core and professing **Zainuddian**. Its opening position is best understood through the people, ruler, land, and institutions recorded in the game files.
+**Zarakens** is recorded from **Kyaxares** as a **Aristocratic Monarchy** state led by a **Zaraken** political core and professing **Zainuddian**. The survey below gathers what is known of its ruler, people, land, and institutions in 1000 LC.
 
-### Starting Ruler
+### Recorded Ruler
 
-**Ctesiphon Zakara** is the fixed, authored ruler at campaign start, born in **977 LC**. The setup records **Martial 9**, **Charisma 3**, **Finesse 5**, **Zeal 8**; the authored traits are Confident, Tolerant, Assertive, Blood of the Zakara, and Magically Inept. This is a canonical opening character, not a randomly generated officeholder.
+The national record names **Ctesiphon Zakara** as ruler in 1000 LC, born in **977 LC**. The surviving character account associates the ruler with Confident, Tolerant, Assertive, Blood of the Zakara, and Magically Inept.
 
 ### Peoples and Cultural World
 
-**Zaraken** belongs to the **Zarakens culture group**, alongside Zakaren, Zagartian, Parsa, Uuxian, Katssaspion, and Kossian. The culture definition uses the Zaraken ethnicity set for character appearance. Across the realm's starting provinces, population-weighted provincial culture is recorded as **Zakaren** (61%), **Parsa** (23%), **Kossian** (16%). Provincial culture is a broad administrative label rather than a census of every household, but it provides firmer evidence than assuming the entire country matches its court.
+**Zaraken** belongs to the **Zarakens culture group**, alongside Zakaren, Zagartian, Parsa, Uuxian, Katssaspion, and Kossian. Across the realm's recorded territories, the distribution of provincial culture is **Zakaren** (61%), **Parsa** (23%), **Kossian** (16%). Provincial culture is a broad administrative label rather than a census of every household, but it is firmer evidence than assuming the entire country matches its court.
 
 ### Religion in the Realm
 
-The state faith is **Zainuddian**. Starting provinces are recorded as **Zainudian** (100%). Game localization describes it this way: “Originally viewed as a heresy of the Helluvian faith, the Zainudians claim that the true god Zain'ud revealed himself to two prophets, Jaoz the Bold and Bachin, Lord of Dui-Pattar, who abandoned their former lives of opulence and wealth in the northern cities to preach his word to the Helluvians. Prosecuted by those they sought to save, the prophets were told to go south and find the Zinduidian tribes, who would help expand the faith's influence across Southwestern Luxterra like wildfire, with many Jaxan, or Holy Defensive, Wars declared against those…”
+The state faith is **Zainuddian**. The territorial record attributes the provinces to **Zainudian** (100%). A surviving religious account describes it this way: “Originally viewed as a heresy of the Helluvian faith, the Zainudians claim that the true god Zain'ud revealed himself to two prophets, Jaoz the Bold and Bachin, Lord of Dui-Pattar, who abandoned their former lives of opulence and wealth in the northern cities to preach his word to the Helluvians. Prosecuted by those they sought to save, the prophets were told to go south and find the Zinduidian tribes, who would help expand the faith's influence across Southwestern Luxterra like wildfire, with many Jaxan, or Holy Defensive, Wars declared against those…”
 
 ### Land, Settlements, and Livelihood
 
-At the 1000 LC start it controls **11 provinces**, making it a compact regional realm. From **Kyaxares**, its government must use a limited but coherent base carefully. Province count measures the opening political footprint, not the number or worth of its people. The starting provinces contain **6 cities or metropolises**. Their population-weighted terrain is farmland (58%), plains (37%), and steppes (5%); their leading trade goods are iron (27%), wine (16%), silk (16%), spices (14%), precious metals (10%), and fish (8%). These records give the country's culture a material setting without inventing unsupported customs.
+In 1000 LC it controls **11 recorded territories**, making it a compact regional realm. From **Kyaxares**, its government must use a limited but coherent base carefully. Territorial extent describes political reach, not the number or worth of its people. The recorded territories contain **6 cities or metropolises**. Their population-weighted terrain is farmland (58%), plains (37%), and steppes (5%); their leading trade goods are iron (27%), wine (16%), silk (16%), spices (14%), precious metals (10%), and fish (8%). These records give the country's culture a material setting without inventing unsupported customs.
 
 ### Government and Army
 
 Its **Aristocratic Monarchy** locates formal power in a crown and dynasty. The title is therefore more than flavor: succession and the standing of the ruling house are central to the realm's continuity.
 
-The levy is built chiefly around **light infantry (35%)**, supported by camels (35%), heavy infantry (15%), heavy cavalry (9%), chariots (6%). This is a statement about the forces available at the campaign opening, not a claim that every inhabitant shares a single martial way of life.
+The levy is built chiefly around **light infantry (35%)**, supported by camels (35%), heavy infantry (15%), heavy cavalry (9%), chariots (6%). This describes the forces attributed to the state in 1000 LC, not a single martial tradition shared by every inhabitant.
 
-The army profile should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the province records show the communities and resources supporting that force.
+The levy should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the territorial record shows the communities and resources supporting that force.
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->

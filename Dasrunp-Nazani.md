@@ -6,7 +6,7 @@
 
 Dasrunp belongs to the imperial **House of Nazani**, the western branch of the old Zanic inheritance. His family rules from Bharamuntacho Zani and presents itself as the legitimate line of the Emperors of the West, heirs to [Zanis the Great](Zanis) through three centuries of Weagelian rule.
 
-The Nazani line has survived repeated shocks: the [Great Collapse](Great-Collapse), the Razani-Nazani split, Marshlander revolts, Borderlander independence, and the loss of Kainaxarthos to the [Soventeir Empire](Soventeir-Empire). Dasrunp inherited this burden rather than creating it, but his reign has become the moment when many imperial soldiers decided that inheritance was no longer enough.
+The Nazani line has survived repeated shocks: the [Great Collapse](Great-Collapse), the [Razani–Nazani Split](Razani-Nazani-Split), Marshlander revolts, Borderlander independence, and the loss of Kainaxarthos to the [Soventeir Empire](Soventeir-Empire). Dasrunp inherited this burden rather than creating it, but his reign has become the moment when many imperial soldiers decided that inheritance was no longer enough.
 
 ## Accession and the Treaty of Telamon
 

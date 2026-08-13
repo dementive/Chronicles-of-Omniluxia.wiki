@@ -16,7 +16,7 @@ Their warbands are dangerous, but they have historically lacked the organization
 
 ## Current Situation (1000 LC)
 
-The **Great Hobgoblin Horde** was forged through the conquests of the Droishu warlord **Girm Zalthu**. By 998 LC, he controlled all the Hobgoblins of the Dragon's Pass. Unusually, he rewarded followers by merit rather than clan affiliation.
+The **Great Hobgoblin Horde** was forged through the conquests of the Droishu warlord **[Balkar Zalthu](Balkar-Zalthu)**. By 998 LC, he controlled all the Hobgoblins of the Dragon's Pass. Unusually, he rewarded followers by merit rather than clan affiliation. The nation formed by this unification is [Girm](Girm).
 
 Upon his death in 999 LC, he left his realm to his eldest son and the city of Shoptolan to his younger son. The new great chief must unite the **Five Great Tribes** and the **Two Great Cities** before leading his people against hostile neighbors.
 

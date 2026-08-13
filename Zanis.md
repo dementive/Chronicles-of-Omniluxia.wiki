@@ -1,7 +1,7 @@
 # Zanis the Great
 **Zanis Zani "the Great"** was an [Eagelian](Geallian) statesman, general, philosopher, and conqueror who founded the [Zani Empire](Zani-Empire). Born around 20 LC, he returned from semi-mythic travels in 41 LC, overthrew the last king of the [Eagelian Kingdom](Eagelian-Kingdom) in 44 LC, and transformed a divided Geallian world into the first imperial Zanic state.
 
-Zanis ruled during the opening century of the [Zanic Age](Timeline). Later Zanisite tradition remembers him as the **First Emperor**, a demigod whose body was never found after his death in 97 LC. His enemies instead remembered him as the **False God**, the conqueror whose ambition broke old kingdoms, suppressed native faiths, and imposed Zanic rule across much of Luxterra and Morrigon.
+Zanis ruled during the opening century of the [Zanic Age](Zanic-Age). Later Zanisite tradition remembers him as the **First Emperor**, a demigod whose body was never found after his death in 97 LC. His enemies instead remembered him as the **False God**, the conqueror whose ambition broke old kingdoms, suppressed native faiths, and imposed Zanic rule across much of Luxterra and Morrigon.
 
 ## Life
 

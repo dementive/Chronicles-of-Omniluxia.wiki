@@ -4,7 +4,7 @@
 
 ## Eastern Great God
 
-The timeline identifies Naathran as the first of the Four Greats to develop, emerging in the East during the early [Mythic Age](Timeline). His rise belongs to the same moment when continents became recognizable, the last World Serpent died, and the first serpents appeared.
+The timeline identifies Naathran as the first of the Four Greats to develop, emerging in the East during the early [Mythic Age](Mythic-Age). His rise belongs to the same moment when continents became recognizable, the last World Serpent died, and the first serpents appeared.
 
 After most older Primordial powers faded or entered slumber, Naathran remained one of the strongest divine beings in Omniluxia. The location of his Well in the far east makes him important to eastern religious geography even where his worship takes different cultural forms.
 

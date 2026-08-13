@@ -2,31 +2,30 @@
 
 
 <!-- country-data:start -->
-<section class="nation-panel">
+<section class="nation-panel" data-country-tag="SOV">
   <figure>
     <img src="assets/flags/soventeir-empire.png" alt="Flag of Soventeir Empire">
     <figcaption>Soventeir Empire flag</figcaption>
   </figure>
   <dl>
-    <dt>Game Tag</dt><dd>SOV</dd>
     <dt>Capital</dt><dd>Soveneria</dd>
-    <dt>Ruler</dt><dd>Aonghullean Soveneria</dd>
+    <dt>Ruler</dt><dd><a href="Aonghullean-Soveneria">Aonghullean Soveneria</a></dd>
     <dt>Government</dt><dd>Imperium</dd>
     <dt>Primary Culture</dt><dd>Sovenerian</dd>
     <dt>Faith</dt><dd>Helluvian</dd>
-    <dt>Territory</dt><dd>43 controlled provinces at start.</dd>
-    <dt>Levy Composition</dt><dd>Light Infantry 36%, Archers 27%, Horse Archers 18%, Light Cavalry 18%</dd>
+    <dt>Realm in 1000 LC</dt><dd>43 recorded territories</dd>
+    <dt>Recorded Levy</dt><dd>Light Infantry 36%, Archers 27%, Horse Archers 18%, Light Cavalry 18%</dd>
   </dl>
 </section>
 
 <figure class="country-map">
   <img src="assets/maps/countries/soventeir-empire.png" alt="Map silhouette of Soventeir Empire">
-  <figcaption>Starting realm atlas with province borders, capital, cities, holy sites, neighbors, locator inset, and mileage scale.</figcaption>
+  <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
 The **Soventeir Empire** is the empire of the Zanic [Dragkhans](Dragkhan), formed from Dragkhanic clans living under the shadow of the **Celica Mountains** in southern [Morrigon](Morrigon). It is one of the clearest examples of a non-Zani power claiming Zanic imperial inheritance.
 
-<section class="nation-panel">
+<section class="nation-panel" data-country-tag="SOV">
   <img src="assets/flags/soventeir-empire.png" alt="Flag of the Soventeir Empire">
   <dl>
     <dt>Tag</dt><dd>SOV</dd>
@@ -66,33 +65,33 @@ Kainaxarthos is the empire's key conquest and the richest symbol of its Zanic in
 *See also: [Uttarasmake](Uttarasmake), [Dragkhan](Dragkhan), [Nazani Empire](Nazani-Empire), [Helluvianism](Helluvianism), and [Zani Empire](Zani-Empire).*
 
 <!-- campaign-profile:start -->
-## Campaign Profile
+## The Realm in 1000 LC
 
-**Soventeir Empire** begins in **Soveneria** as an **Imperium** state led by a **Sovenerian** political core and professing [Helluvian](Helluvianism). Its opening position is best understood through the people, ruler, land, and institutions recorded in the game files.
+**Soventeir Empire** is recorded from **Soveneria** as a **Imperium** state led by a **Sovenerian** political core and professing [Helluvian](Helluvianism). The survey below gathers what is known of its ruler, people, land, and institutions in 1000 LC.
 
-### Starting Ruler
+### Recorded Ruler
 
-**Aonghullean Soveneria** is the fixed, authored ruler at campaign start, born in **976 LC**. The setup records **Martial 9**, **Charisma 3**, **Finesse 5**, **Zeal 7**; the authored traits are Tactician, Tolerant, Founder, Lustful, Brave, Blood of Uttarasmake the Great, and Magically Inept. This is a canonical opening character, not a randomly generated officeholder.
+The national record names **Aonghullean Soveneria** as ruler in 1000 LC, born in **976 LC**. The surviving character account associates the ruler with Tactician, Tolerant, Founder, Lustful, Brave, Blood of Uttarasmake the Great, and Magically Inept.
 
 ### Peoples and Cultural World
 
-**Sovenerian** belongs to the **Sovenerian Dunydurceg culture group**, alongside Yexisi, Tuwantuwar, Xagasisi, Dunduyar, and Turayesho. The culture definition uses the Dunydurceg ethnicity set for character appearance. Across the realm's starting provinces, population-weighted provincial culture is recorded as **Peinxa** (43%), **Sovenerian** (23%), **Kaixa** (17%), **Yuxiresh** (6%), **Tuwantuwar** (3%). The setup additionally grants explicit status to Kaixa (Citizen), and Peinxa (Citizen). Provincial culture is a broad administrative label rather than a census of every household, but it provides firmer evidence than assuming the entire country matches its court.
+**Sovenerian** belongs to the **Sovenerian Dunydurceg culture group**, alongside Yexisi, Tuwantuwar, Xagasisi, Dunduyar, and Turayesho. Across the realm's recorded territories, the distribution of provincial culture is **Peinxa** (43%), **Sovenerian** (23%), **Kaixa** (17%), **Yuxiresh** (6%), **Tuwantuwar** (3%). The territorial register additionally recognizes Kaixa (Citizen), and Peinxa (Citizen). Provincial culture is a broad administrative label rather than a census of every household, but it is firmer evidence than assuming the entire country matches its court.
 
 ### Religion in the Realm
 
-The state faith is [Helluvian](Helluvianism). Starting provinces are recorded as **Helluvian** (90%), **Dragkhanic** (10%). Game localization describes it this way: “The Helluvian Church claims to serve the one true god, the 'Creator of All Things That Can Never Be Known', commonly referred to as 'Hellas'. As well as Hellas, the Helluvians honor Helluvius, the demi-god son of Hellas who preached his word until he ultimately sacrificed his own life to save the souls of all intelligent beings. While the Church has expanded under the guidance of the Shannahs, the spiritual leaders of the faith who reside in the Holy City of Ddu-Nuinop, their authority and faith have been challenged by both heretics and heathens, most…”
+The state faith is [Helluvian](Helluvianism). The territorial record attributes the provinces to **Helluvian** (90%), **Dragkhanic** (10%). A surviving religious account describes it this way: “The Helluvian Church claims to serve the one true god, the 'Creator of All Things That Can Never Be Known', commonly referred to as 'Hellas'. As well as Hellas, the Helluvians honor Helluvius, the demi-god son of Hellas who preached his word until he ultimately sacrificed his own life to save the souls of all intelligent beings. While the Church has expanded under the guidance of the Shannahs, the spiritual leaders of the faith who reside in the Holy City of Ddu-Nuinop, their authority and faith have been challenged by both heretics and heathens, most…”
 
 ### Land, Settlements, and Livelihood
 
-At the 1000 LC start it controls **43 provinces**, making it a major regional state. From **Soveneria**, its government must coordinate several local centers while protecting a substantial frontier. Province count measures the opening political footprint, not the number or worth of its people. The starting provinces contain **6 cities or metropolises**. Their population-weighted terrain is farmland (52%), plains (34%), forest (8%), and hills (5%); their leading trade goods are cloth (11%), iron (11%), base metals (10%), silk (9%), grain (8%), and wood (7%). These records give the country's culture a material setting without inventing unsupported customs.
+In 1000 LC it controls **43 recorded territories**, making it a major regional state. From **Soveneria**, its government must coordinate several local centers while protecting a substantial frontier. Territorial extent describes political reach, not the number or worth of its people. The recorded territories contain **6 cities or metropolises**. Their population-weighted terrain is farmland (52%), plains (34%), forest (8%), and hills (5%); their leading trade goods are cloth (11%), iron (11%), base metals (10%), silk (9%), grain (8%), and wood (7%). These records give the country's culture a material setting without inventing unsupported customs.
 
 ### Government and Army
 
 Its **Imperium** locates formal power in a crown and dynasty. The title is therefore more than flavor: succession and the standing of the ruling house are central to the realm's continuity.
 
-The levy is built chiefly around **light infantry (36%)**, supported by archers (27%), horse archers (18%), light cavalry (18%). This is a statement about the forces available at the campaign opening, not a claim that every inhabitant shares a single martial way of life.
+The levy is built chiefly around **light infantry (36%)**, supported by archers (27%), horse archers (18%), light cavalry (18%). This describes the forces attributed to the state in 1000 LC, not a single martial tradition shared by every inhabitant.
 
-The army profile should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the province records show the communities and resources supporting that force.
+The levy should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the territorial record shows the communities and resources supporting that force.
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->

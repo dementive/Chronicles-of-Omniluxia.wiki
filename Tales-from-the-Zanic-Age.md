@@ -36,6 +36,6 @@ The account gives several snapshots of the fractured age:
 
 ## Historical value
 
-The final pages make clear that Zorgolis's account is incomplete. He names Lord Girm and the Hobgoblin Wars of the Dragon Pass, the Orcs of Rendun and Remun, the Saasamen Gnomes, the Zaraken cities around the Bay of Kyaxares, the rise of the Aralans, and the Elven invasions of Horteon as stories still waiting to be told.
+The final pages make clear that Zorgolis's account is incomplete. He names [Balkar Zalthu](Balkar-Zalthu), the realm of [Girm](Girm), and the Hobgoblin Wars of the Dragon Pass; the Orcs of Rendun and Remun; the Saasamen Gnomes; the Zaraken cities around the Bay of Kyaxares; the rise of the Aralans; and the Elven invasions of Horteon as stories still waiting to be told.
 
 *See also: [Zorgolis of Gevanni](Zorgolis), [Zani Empire](Zani-Empire), [Great Collapse](Great-Collapse), and [Important Characters](Important-Characters).*

@@ -2,29 +2,28 @@
 
 
 <!-- country-data:start -->
-<section class="nation-panel">
+<section class="nation-panel" data-country-tag="WGA">
   <figure>
     <img src="assets/flags/nazani-empire.png" alt="Flag of Nazani Empire">
     <figcaption>Nazani Empire flag</figcaption>
   </figure>
   <dl>
-    <dt>Game Tag</dt><dd>WGA</dd>
     <dt>Capital</dt><dd>Bharamuntacho Zani</dd>
     <dt>Ruler</dt><dd>Dasrunp Nazani</dd>
     <dt>Government</dt><dd>Imperium</dd>
     <dt>Primary Culture</dt><dd>Weagelian</dd>
     <dt>Faith</dt><dd>The First Emperor</dd>
-    <dt>Territory</dt><dd>63 controlled provinces at start.</dd>
-    <dt>Levy Composition</dt><dd>Light Infantry 55%, Heavy Infantry 30%, Light Cavalry 15%</dd>
+    <dt>Realm in 1000 LC</dt><dd>63 recorded territories</dd>
+    <dt>Recorded Levy</dt><dd>Light Infantry 55%, Heavy Infantry 30%, Light Cavalry 15%</dd>
   </dl>
 </section>
 
 <figure class="country-map">
   <img src="assets/maps/countries/nazani-empire.png" alt="Map silhouette of Nazani Empire">
-  <figcaption>Starting realm atlas with province borders, capital, cities, holy sites, neighbors, locator inset, and mileage scale.</figcaption>
+  <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
-The **Nazani Empire**, the *Western Empire of the Zani*, is one of the two states that emerged from the Great Split of 690 LC after the [Great Collapse](Great-Collapse). It is led by the **Weagelians**, descendants of [Geallian](Geallian) invaders and native peoples of Weagelia, and ruled by the **House of Nazani**.
+The **Nazani Empire**, the *Western Empire of the Zani*, is one of the two states that emerged from the [Razani–Nazani Split](Razani-Nazani-Split) of 690 LC after the [Great Collapse](Great-Collapse). It is led by the **Weagelians**, descendants of [Geallian](Geallian) invaders and native peoples of Weagelia, and ruled by the **House of Nazani**.
 
 ## Identity
 
@@ -49,33 +48,33 @@ His unpopularity at court is mirrored by the army. Many soldiers in the praesent
 *See also: [Dasrunp Nazani](Dasrunp-Nazani), [Tsunndomtu Nazani](Tsunndomtu-Nazani), [Zani Empire](Zani-Empire), [Razani Empire](Razani-Empire), [Geallian](Geallian), [Borderlands](Borderlands), [Soventeir Empire](Soventeir-Empire), and [Orc](Orc).*
 
 <!-- campaign-profile:start -->
-## Campaign Profile
+## The Realm in 1000 LC
 
-**Nazani Empire** begins in **Bharamuntacho Zani** as an **Imperium** state led by a **Weagelian** political core and professing [The First Emperor](Zanisite). Its opening position is best understood through the people, ruler, land, and institutions recorded in the game files.
+**Nazani Empire** is recorded from **Bharamuntacho Zani** as a **Imperium** state led by a **Weagelian** political core and professing [The First Emperor](Zanisite). The survey below gathers what is known of its ruler, people, land, and institutions in 1000 LC.
 
-### Starting Ruler
+### Recorded Ruler
 
-**Dasrunp Nazani** is the fixed, authored ruler at campaign start, born in **974 LC**. The setup records **Martial 8**, **Charisma 4**, **Finesse 2**, **Zeal 7**; the authored traits are Tactically Inflexible, Tactician, Tolerant, Cautious, Blood of the Nazani, and Magically Inept. This is a canonical opening character, not a randomly generated officeholder.
+The national record names **Dasrunp Nazani** as ruler in 1000 LC, born in **974 LC**. The surviving character account associates the ruler with Tactically Inflexible, Tactician, Tolerant, Cautious, Blood of the Nazani, and Magically Inept.
 
 ### Peoples and Cultural World
 
-**Weagelian** belongs to the **Geallian culture group**, alongside Eageli, Ytali, Enentan, Gunstris, Shwi, Shewesnep, Weageli, Ularian, Fideli, Yizerritha, and Shanuza. The culture definition uses the Gellaian ethnicity set for character appearance. Across the realm's starting provinces, population-weighted provincial culture is recorded as **Weageli** (48%), **Ularian** (26%), **Fideli** (23%), **Mezhini** (2%), **Acobelani** (2%). The setup additionally grants explicit status to Ularian (Citizen), and Fideli (Citizen). Provincial culture is a broad administrative label rather than a census of every household, but it provides firmer evidence than assuming the entire country matches its court.
+**Weagelian** belongs to the **Geallian culture group**, alongside Eageli, Ytali, Enentan, Gunstris, Shwi, Shewesnep, Weageli, Ularian, Fideli, Yizerritha, and Shanuza. Across the realm's recorded territories, the distribution of provincial culture is **Weageli** (48%), **Ularian** (26%), **Fideli** (23%), **Mezhini** (2%), **Acobelani** (2%). The territorial register additionally recognizes Ularian (Citizen), and Fideli (Citizen). Provincial culture is a broad administrative label rather than a census of every household, but it is firmer evidence than assuming the entire country matches its court.
 
 ### Religion in the Realm
 
-The state faith is [The First Emperor](Zanisite). Starting provinces are recorded as **Zanisite** (75%), **Lupinite** (21%), **Helluvian** (4%). Game localization describes it this way: “The Imperial Pantheon of Zanis, the first Emperor of the Zani, persists in the Zani peoples who descend from him. Zanis continues to protect his people as a half-god, and the Zanisite Faith focuses upon honoring the memory and achievements of the greatest Zani Emperor with a series of rituals that ensures his divine presence remains within the land.”
+The state faith is [The First Emperor](Zanisite). The territorial record attributes the provinces to **Zanisite** (75%), **Lupinite** (21%), **Helluvian** (4%). A surviving religious account describes it this way: “The Imperial Pantheon of Zanis, the first Emperor of the Zani, persists in the Zani peoples who descend from him. Zanis continues to protect his people as a half-god, and the Zanisite Faith focuses upon honoring the memory and achievements of the greatest Zani Emperor with a series of rituals that ensures his divine presence remains within the land.”
 
 ### Land, Settlements, and Livelihood
 
-At the 1000 LC start it controls **63 provinces**, making it a great territorial power. From **Bharamuntacho Zani**, its government must administer distant communities as well as defend a long frontier. Province count measures the opening political footprint, not the number or worth of its people. The starting provinces contain **10 cities or metropolises**. Their population-weighted terrain is plains (35%), farmland (28%), forest (27%), and hills (5%); their leading trade goods are cloth (19%), grain (12%), stone (10%), wood (9%), fish (8%), and wine (5%). These records give the country's culture a material setting without inventing unsupported customs.
+In 1000 LC it controls **63 recorded territories**, making it a great territorial power. From **Bharamuntacho Zani**, its government must administer distant communities as well as defend a long frontier. Territorial extent describes political reach, not the number or worth of its people. The recorded territories contain **10 cities or metropolises**. Their population-weighted terrain is plains (35%), farmland (28%), forest (27%), and hills (5%); their leading trade goods are cloth (19%), grain (12%), stone (10%), wood (9%), fish (8%), and wine (5%). These records give the country's culture a material setting without inventing unsupported customs.
 
 ### Government and Army
 
 Its **Imperium** locates formal power in a crown and dynasty. The title is therefore more than flavor: succession and the standing of the ruling house are central to the realm's continuity.
 
-The levy is built chiefly around **light infantry (55%)**, supported by heavy infantry (30%), light cavalry (15%). This is a statement about the forces available at the campaign opening, not a claim that every inhabitant shares a single martial way of life.
+The levy is built chiefly around **light infantry (55%)**, supported by heavy infantry (30%), light cavalry (15%). This describes the forces attributed to the state in 1000 LC, not a single martial tradition shared by every inhabitant.
 
-The army profile should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the province records show the communities and resources supporting that force.
+The levy should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the territorial record shows the communities and resources supporting that force.
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->

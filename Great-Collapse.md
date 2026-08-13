@@ -6,7 +6,7 @@ The **Great Collapse** was the global crisis that followed [The Incident](Theolo
 
 As the [Great Northern War](Great-Northern-War) neared its end, a [Zanic](Zani-Empire) victory over the [Northern Empire](Northern-Empire) seemed inevitable. Two northern capitals had already fallen, and Zani armies surrounded Petramonis, the final capital.
 
-The last remaining archmage of the Northern Empire, [Theolosius the Mad](Theolosius), retreated to secret chambers beneath the castle with his attendants and subordinates. There he presented a desperate solution. In ancient tomes dating back before the [Age of Wonder](Timeline), he had found references to the [Four Great Gods](Four-Great-Gods) and the Divine Wells that sealed three of them away.
+The last remaining archmage of the Northern Empire, [Theolosius the Mad](Theolosius), retreated to secret chambers beneath the castle with his attendants and subordinates. There he presented a desperate solution. In ancient tomes dating back before the [Age of Wonder](Wonder-Age), he had found references to the [Four Great Gods](Four-Great-Gods) and the Divine Wells that sealed three of them away.
 
 Influenced by Melodias's whispers, Theolosius and his attendants sacrificed themselves to open the Well beneath the capital. The release of Melodias destroyed the Northern Island and vaporized living things on the nearby Southern Island.
 

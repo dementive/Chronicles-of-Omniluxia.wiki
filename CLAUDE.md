@@ -1,0 +1,1 @@
+if working on the omniluxia mod, read "C:\Users\Joshua\Documents\Paradox Interactive\Imperator\mod\Omniluxia\agent.md" before doing anything else. if working on the omniluxia wiki, read "C:\Users\Joshua\Documents\Chronicles-of-Omniluxia.wiki\agent.md" before doing anything else.

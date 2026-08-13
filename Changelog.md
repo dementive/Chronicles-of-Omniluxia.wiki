@@ -18,6 +18,8 @@ This page records public-facing wiki and presentation-layer changes. It is inten
 * Split the generated character roster from the curated character guide and added clearer source-versus-canon labeling.
 * Corrected generated-site word metrics, entry anchors, duplicate-ID validation, and inline formatting in hero notices.
 * Reorganized the 1,400-design Items compendium into twelve slot-and-rarity catalogues with effect-focus filters.
+* Split the mixed artifact index into dedicated character-artifact and holy-site-treasure catalogues, and added data-backed filters to Bloodlines and Great Wonders.
+* Replaced the 332-row character roster with four balanced alphabetical catalogues, including wiki-coverage and source-block filters.
 
 ## 2026-07-20 — Launch Pass
 

@@ -2,35 +2,34 @@
 
 
 <!-- country-data:start -->
-<section class="nation-panel">
+<section class="nation-panel" data-country-tag="EGA">
   <figure>
     <img src="assets/flags/razani-empire.png" alt="Flag of Razani Empire">
     <figcaption>Razani Empire flag</figcaption>
   </figure>
   <dl>
-    <dt>Game Tag</dt><dd>EGA</dd>
     <dt>Capital</dt><dd>Durobaeraste</dd>
-    <dt>Ruler</dt><dd>Rhuzemes Razani</dd>
+    <dt>Ruler</dt><dd><a href="Rhuzemes-Razani">Rhuzemes Razani</a></dd>
     <dt>Government</dt><dd>Imperium</dd>
     <dt>Primary Culture</dt><dd>Eagelian</dd>
     <dt>Faith</dt><dd>The First Emperor</dd>
-    <dt>Territory</dt><dd>149 controlled provinces at start.</dd>
-    <dt>Levy Composition</dt><dd>Light Infantry 55%, Heavy Infantry 30%, Light Cavalry 15%</dd>
+    <dt>Realm in 1000 LC</dt><dd>149 recorded territories</dd>
+    <dt>Recorded Levy</dt><dd>Light Infantry 55%, Heavy Infantry 30%, Light Cavalry 15%</dd>
   </dl>
 </section>
 
 <figure class="country-map">
   <img src="assets/maps/countries/razani-empire.png" alt="Map silhouette of Razani Empire">
-  <figcaption>Starting realm atlas with province borders, capital, cities, holy sites, neighbors, locator inset, and mileage scale.</figcaption>
+  <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
 The **Razani Empire** is a [Geallian](Geallian) empire and one of the two principal successors of the [Zani Empire](Zani-Empire). Its rulers claim to be the true heirs of [Zanis](Zanis), preserving Imperial Zanic at court even as the rival [Nazani Empire](Nazani-Empire) increasingly used the local Nazani language.
 
 ## Formation
 
-The Razani-Nazani split began after [The Incident](Theolosius) in 670 LC shattered the old imperial order. Emperor Zzunnon and his heir died in the destruction of Petramonis, and the Imperial Council declared O-Dzunn of the Razani branch emperor in Durobaeste.
+The [Razani–Nazani Split](Razani-Nazani-Split) began after [The Incident](Theolosius) in 670 LC shattered the old imperial order. Emperor Zzunnon and his heir died in the destruction of Petramonis, and the Imperial Council declared [O-Dzunn](O-Dzunn-Razani) of the Razani branch emperor in Durobaeste.
 
-In 671 LC, O-Bunn of the Nazani branch declared himself emperor in Bharamuntacho Zani. The formal division hardened in 690 LC, when Rozunse Razani purged the Imperial Council and was declared Emperor of the Razani while Obsrubtu married into the Nazani line and claimed the Zani throne. From that point, the old empire existed as competing eastern and western inheritances.
+In 671 LC, [O-Bunn](O-Bunn-Nazani) of the Nazani branch declared himself emperor in Bharamuntacho Zani. The formal division hardened in 690 LC, when [Rozunse Razani](Rozunse-Razani) purged the Imperial Council and was declared Emperor of the Razani while Obsrubtu married into the Nazani line and claimed the Zani throne. From that point, the old empire existed as competing eastern and western inheritances.
 
 ## Society and Government
 
@@ -53,33 +52,33 @@ The empire faces a looming succession crisis. The emperor has no clear heir, and
 *See also: [Zani Empire](Zani-Empire), [Nazani Empire](Nazani-Empire), [Geallian](Geallian), [Helluvianism](Helluvianism), [Jarenam](Jarenam), and [Baetepian](Baetepian).*
 
 <!-- campaign-profile:start -->
-## Campaign Profile
+## The Realm in 1000 LC
 
-**Razani Empire** begins in **Durobaeraste** as an **Imperium** state led by a **Eagelian** political core and professing [The First Emperor](Zanisite). Its opening position is best understood through the people, ruler, land, and institutions recorded in the game files.
+**Razani Empire** is recorded from **Durobaeraste** as a **Imperium** state led by a **Eagelian** political core and professing [The First Emperor](Zanisite). The survey below gathers what is known of its ruler, people, land, and institutions in 1000 LC.
 
-### Starting Ruler
+### Recorded Ruler
 
-**Rhuzemes Razani** is the fixed, authored ruler at campaign start, born in **918 LC**. The setup records **Martial 2**, **Charisma 1**, **Finesse 5**, **Zeal 1**; the authored traits are Blood of Zanis, Tactician, Depressed, In Mourning, Maniac, and Victorious. This is a canonical opening character, not a randomly generated officeholder.
+The national record names **Rhuzemes Razani** as ruler in 1000 LC, born in **918 LC**. The surviving character account associates the ruler with Blood of Zanis, Tactician, Depressed, In Mourning, Maniac, and Victorious.
 
 ### Peoples and Cultural World
 
-**Eagelian** belongs to the **Geallian culture group**, alongside Eageli, Ytali, Enentan, Gunstris, Shwi, Shewesnep, Weageli, Ularian, Fideli, Yizerritha, and Shanuza. The culture definition uses the Gellaian ethnicity set for character appearance. Across the realm's starting provinces, population-weighted provincial culture is recorded as **Eageli** (48%), **Ytali** (18%), **Enentan** (15%), **Shwi** (14%), **Gunstris** (5%). The setup additionally grants explicit status to Ytali (Citizen), Gunstris (Citizen), and Enentan (Citizen). Provincial culture is a broad administrative label rather than a census of every household, but it provides firmer evidence than assuming the entire country matches its court.
+**Eagelian** belongs to the **Geallian culture group**, alongside Eageli, Ytali, Enentan, Gunstris, Shwi, Shewesnep, Weageli, Ularian, Fideli, Yizerritha, and Shanuza. Across the realm's recorded territories, the distribution of provincial culture is **Eageli** (48%), **Ytali** (18%), **Enentan** (15%), **Shwi** (14%), **Gunstris** (5%). The territorial register additionally recognizes Ytali (Citizen), Gunstris (Citizen), and Enentan (Citizen). Provincial culture is a broad administrative label rather than a census of every household, but it is firmer evidence than assuming the entire country matches its court.
 
 ### Religion in the Realm
 
-The state faith is [The First Emperor](Zanisite). Starting provinces are recorded as **Zanisite** (78%), **Helluvian** (22%), **Kka-Shatothui** (0%). Game localization describes it this way: “The Imperial Pantheon of Zanis, the first Emperor of the Zani, persists in the Zani peoples who descend from him. Zanis continues to protect his people as a half-god, and the Zanisite Faith focuses upon honoring the memory and achievements of the greatest Zani Emperor with a series of rituals that ensures his divine presence remains within the land.”
+The state faith is [The First Emperor](Zanisite). The territorial record attributes the provinces to **Zanisite** (78%), **Helluvian** (22%), **Kka-Shatothui** (0%). A surviving religious account describes it this way: “The Imperial Pantheon of Zanis, the first Emperor of the Zani, persists in the Zani peoples who descend from him. Zanis continues to protect his people as a half-god, and the Zanisite Faith focuses upon honoring the memory and achievements of the greatest Zani Emperor with a series of rituals that ensures his divine presence remains within the land.”
 
 ### Land, Settlements, and Livelihood
 
-At the 1000 LC start it controls **149 provinces**, making it a great territorial power. From **Durobaeraste**, its government must administer distant communities as well as defend a long frontier. Province count measures the opening political footprint, not the number or worth of its people. The starting provinces contain **15 cities or metropolises**. Their population-weighted terrain is plains (26%), farmland (23%), hills (21%), and mountain (16%); their leading trade goods are wood (8%), stone (7%), cloth (6%), glass (6%), livestock (6%), and grain (5%). These records give the country's culture a material setting without inventing unsupported customs.
+In 1000 LC it controls **149 recorded territories**, making it a great territorial power. From **Durobaeraste**, its government must administer distant communities as well as defend a long frontier. Territorial extent describes political reach, not the number or worth of its people. The recorded territories contain **15 cities or metropolises**. Their population-weighted terrain is plains (26%), farmland (23%), hills (21%), and mountain (16%); their leading trade goods are wood (8%), stone (7%), cloth (6%), glass (6%), livestock (6%), and grain (5%). These records give the country's culture a material setting without inventing unsupported customs.
 
 ### Government and Army
 
 Its **Imperium** locates formal power in a crown and dynasty. The title is therefore more than flavor: succession and the standing of the ruling house are central to the realm's continuity.
 
-The levy is built chiefly around **light infantry (55%)**, supported by heavy infantry (30%), light cavalry (15%). This is a statement about the forces available at the campaign opening, not a claim that every inhabitant shares a single martial way of life.
+The levy is built chiefly around **light infantry (55%)**, supported by heavy infantry (30%), light cavalry (15%). This describes the forces attributed to the state in 1000 LC, not a single martial tradition shared by every inhabitant.
 
-The army profile should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the province records show the communities and resources supporting that force.
+The levy should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the territorial record shows the communities and resources supporting that force.
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->

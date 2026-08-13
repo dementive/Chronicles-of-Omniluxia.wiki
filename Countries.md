@@ -1,93 +1,18 @@
 # Countries
 
-There are countless countries throughout Omniluxia, each with its own history, culture, and ambitions. The world's map begins in **1000 LC**, three centuries after the [Great Collapse](Great-Collapse) and the Great Split of 690 LC shattered the old order. This page gives an overview of prominent powers and playable starts, grouped by region.
+There are countless countries throughout Omniluxia, each with its own history, culture, and ambitions. This atlas records the political world of **1000 LC**, three centuries after the [Great Collapse](Great-Collapse) and the [Razani–Nazani Split](Razani-Nazani-Split) shattered the old order. It combines a complete register of mapped realms with guided routes through the world's major regions and rivalries.
 
-## Generated Start Atlas
+For direct comparison across the atlas, use the searchable [Realm Register](Realm-Register), which can be filtered by government and territorial scale.
 
-These entries are generated from the current playable start data and include flags, starting territory panels, and country atlas maps.
+## Atlas of Realms
 
-* [Akhekh](Akhekh)
-* [Aksãklakr](Aks-klakr)
-* [Alu-saria](Alu-saria)
-* [Atheus Dominion](Atheus-Dominion)
-* [Avit](Avit)
-* [Ayrakheta](Ayrakheta)
-* [Azar](Azar)
-* [Bel-bani](Bel-bani)
-* [Bokrospuszta](Bokrospuszta)
-* [Boraspos](Boraspos)
-* [Butjupi Confederation](Butjupi-Confederation)
-* [Cymeva Atheus](Cymeva-Atheus)
-* [Du Kerkind](Du-Kerkind)
-* [Eternal Yadja](Eternal-Yadja)
-* [Gadas](Gadas)
-* [Gezara](Gezara)
-* [Girm](Girm)
-* [Gokruç](Gokru)
-* [Gorashera](Gorashera)
-* [Gosztola](Gosztola)
-* [Hazarlars](Hazarlars)
-* [Jarenam Empire](Jarenam-Empire)
-* [Kadashman](Kadashman)
-* [Kaffira Kingdom](Kaffira)
-* [Kingdom of Agaetep](Kingdom-of-Agaetep)
-* [Kingdom of Baetep](Kingdom-of-Baetep)
-* [Kingdom of Dune](Kingdom-of-Dune)
-* [Kingdom of Edis (Qoes)](Kingdom-of-Edis)
-* [Kingdom of Manuskim](Kingdom-of-Manuskim)
-* [Kingdom of Ytalia](Kingdom-of-Ytalia)
-* [Lesmaria](Lesmaria)
-* [Lindum](Lindum)
-* [Majarians](Majarians)
-* [Majnnorron](Majnnorron)
-* [Malozechowie](Malozechowie)
-* [Malvanie League](Malvanie-League)
-* [Mazos Isle Confederacy](Mazos-Isle-Confederacy)
-* [Mihuldor](Mihuldor)
-* [Morahovie](Morahovie)
-* [Mtsshatam](Mtsshatam)
-* [Murronpera](Murronpera)
-* [Myahudya Kingdom](Myahudya-Kingdom)
-* [Nallolle](Nallolle)
-* [Nashatfi](Nashatfi)
-* [Nazani Empire](Nazani-Empire)
-* [Nebo](Nebo)
-* [Okonchi](Okonchi)
-* [Order of Yvius Balthazar](Order-of-Yvius-Balthazar)
-* [Oroszorszag](Oroszorszag)
-* [Phanicia Kingdom](Phanicia-Kingdom)
-* [Pileser](Pileser)
-* [Ptahemkhia](Ptahemkhia)
-* [Razani Empire](Razani-Empire)
-* [Rilsidhiar](Rilsidhiar)
-* [The Kingdoms of Rohenoa and Rohevia](Rohenoa-and-Rohevia)
-* [Såasamenn](S-asamenn)
-* [Savinaarsuk](Savinaarsuk)
-* [Shatrumnamen](Shatrumnamen)
-* [Southwatch Order](Southwatch-Order)
-* [Soventeir Empire](Soventeir-Empire)
-* [Sufham](Sufham)
-* [Teldranin](Teldranin)
-* [Trhnadunya](Trhnadunya)
-* [Uchiktudun Tukin](Uchiktudun-Tukin)
-* [Vapaakirkko](Vapaakirkko)
-* [Veneskoski](Veneskoski)
-* [Virfigoriaa](Virfigoriaa)
-* [Vizdngoklakr](Vizdngoklakr)
-* [Wenelru](Wenelru)
-* [Wielkolechowie](Wielkolechowie)
-* [Xev](Xev)
-* [Yamhad](Yamhad)
-* [Ytelpotta](Ytelpotta)
-* [Zarakens](Zarakens)
-* [Zewggad Republic](Zewggad-Republic)
-* [Zyhovie](Zyhovie)
+The [Realm Register](Realm-Register) is the complete alphabetical atlas of the 76 realms recorded in 1000 LC. It can be searched by country, capital, people, faith, or government and narrowed by political form or territorial scale. The regional sections below offer a second route through the same world, grouping states by shared geography and history rather than by name.
 
 ## The New World
 
-The [New World](New-World) setup adds dozens of playable Q- and X-series states across the mainland and the island realms of Gurin, Dawostir, the Arame islands, Wiishmshoo, and the Hebreaden Archipelago. Named starts include Zsskarath, Volssk, Kazthan, Chivix, Mantheen, Hkkru, Ayrith, Skrael, Condar, Mycelar, Sporn, Tsaalan, Qadiir, Vothkin, Grimmel, Ulvenar, Garruk, Tenmari, Maru, Tzanar, Mushroot, Correnael, and Roothal.
+The [New World](New-World) contains dozens of states across the mainland and the island realms of Gurin, Dawostir, the Arame islands, Wiishmshoo, and the Hebreaden Archipelago. Recorded polities include Zsskarath, Volssk, Kazthan, Chivix, Mantheen, Hkkru, Ayrith, Skrael, Condar, Mycelar, Sporn, Tsaalan, Qadiir, Vothkin, Grimmel, Ulvenar, Garruk, Tenmari, Maru, Tzanar, Mushroot, Correnael, and Roothal.
 
-These states feed into a large formation ladder of regional realms and greater racial empires. Their political histories are still being authored, so the wiki currently indexes them through the [New World](New-World), [Races](Races), [Cultures](Cultures), and [New World Faiths](New-World-Faiths) pages rather than inventing individual country narratives.
+Many of their individual political histories remain fragmentary. The archive therefore gathers them through the [New World](New-World), [Races](Races), [Cultures](Cultures), and [New World Faiths](New-World-Faiths) pages rather than inventing narratives where the record is silent.
 
 ## The Zani Successor States
 

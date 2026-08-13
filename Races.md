@@ -1,6 +1,6 @@
 # Races
 
-Omniluxia is home to many intelligent races, each with its own cultures, subcultures, religions, and historical wounds. This page is a navigation index for the major peoples currently documented in the public wiki.
+Omniluxia is home to many intelligent races, each with its own cultures, subcultures, religions, and historical wounds. This page is a navigation index for the major peoples documented in the archive.
 
 ## Near Human
 

@@ -23,6 +23,7 @@ import datetime as _dt
 import glob
 import hashlib
 import html
+import json
 import os
 import re
 import shutil
@@ -657,9 +658,26 @@ class Site:
                     matched = re.search(rf"\b{re.escape(label)}\b", mechanics_text)
                 if matched:
                     focuses.append(focus)
+            metadata = re.search(r'<p\s+class="data-key">(.*?)</p>', body, re.S)
+            metadata_text = html.unescape(strip_tags(metadata.group(1))).strip() if metadata else ""
+            wonder_kind = metadata_text.split("·", 1)[0].strip().casefold()
+            if wonder_kind in {"building", "pyramid"}:
+                focuses = [f"type-{wonder_kind}"]
+            elif all(label in body for label in (
+                "<strong>Character:</strong>",
+                "<strong>Country:</strong>",
+                "<strong>Province:</strong>",
+                "<strong>Unit:</strong>",
+            )):
+                focuses = [
+                    "status-mechanics-only"
+                    if "No narrative description is currently localized" in body
+                    else "status-narrated"
+                ]
             if not focuses:
                 focuses.append("character-general")
-            ident = slugify(raw_id) or "entry"
+            folded_id = unicodedata.normalize("NFKD", raw_id).encode("ascii", "ignore").decode("ascii")
+            ident = re.sub(r"[^a-z0-9]+", "-", folded_id.casefold()).strip("-") or "entry"
             if ident in seen:
                 n = 2
                 while f"{ident}-{n}" in seen:
@@ -675,7 +693,7 @@ class Site:
             )
             return opening + body + "</article>"
 
-        return re.sub(r'(<article\s+class="data-entry">)(.*?)</article>',
+        return re.sub(r'(<article\s+class="data-entry"[^>]*>)(.*?)</article>',
                       entry_repl, out, flags=re.S)
 
     def link_data_references(self, out, page):
@@ -784,26 +802,25 @@ class Site:
         {"".join(f'<a href="c-{c}.html">{l}</a>' for c, _h, l, _b in CATEGORIES)}
       </div>
       <div>
-        <h4>The Wiki</h4>
+        <h4>The Chronicle</h4>
         <a href="index.html">Home</a>
         <a href="all.html">All Pages</a>
-        <a href="credits.html">Credits &amp; Licences</a>
-        <a href="sources.html">Sources</a>
+        <a href="historical-sites.html">Historical Sites</a>
+        <a href="important-characters.html">Important Characters</a>
       </div>
       <div>
-        <h4>The Mod</h4>
-        <a href="https://github.com/dementive/Chronicles-of-Omniluxia" target="_blank" rel="noopener">Repository</a>
-        <a href="https://github.com/dementive/Chronicles-of-Omniluxia/wiki" target="_blank" rel="noopener">Edit the wiki</a>
-        <a href="https://www.youtube.com/watch?v=IlOfHsAzH1U" target="_blank" rel="noopener">Visual History</a>
+        <h4>The Archive</h4>
+        <a href="history.html">Historical Ages</a>
+        <a href="timeline.html">Complete Timeline</a>
+        <a href="glossary.html">Glossary</a>
       </div>
     </div>
     <div class="footer-rule"></div>
     <p class="footer-note">
-      <strong>Chronicles of Omniluxia</strong> is a total-conversion fantasy mod for
-      <em>Imperator: Rome</em>. This wiki is community-maintained &mdash; corrections and
-      additions are welcome.<br>
-      Site generated from the project wiki &middot; {year}. Artwork from the mod's own
-      assets; see <a href="credits.html">credits</a>.
+      <strong>Chronicles of Omniluxia</strong> is a living historical archive of the
+      peoples, places, faiths, and ages of Omniluxia. Begin with the
+      <a href="history.html">historical guide</a> or consult the
+      <a href="realm-register.html">register of realms</a>.
     </p>
   </div>
 </footer>
@@ -903,27 +920,100 @@ class Site:
         rt = reading_time(p.raw)
         data_tools = ""
         if data_count >= 20:
-            focus_counts = defaultdict(int)
-            for values in re.findall(r'data-entry-focus="([^"]+)"', p.html):
-                for value in values.split():
-                    focus_counts[value] += 1
-            focus_options = ""
             if p.name.startswith("Items-"):
-                options = ['<option value="">All effect focuses</option>']
-                for value, label in ITEM_FOCUS:
-                    if focus_counts[value]:
+                search_placeholder = "Search names, cultures, effects..."
+            elif p.name.startswith("Character-Roster-"):
+                search_placeholder = "Search names, identifying numbers, source groups..."
+            else:
+                search_placeholder = {
+                    "Character-Artifacts": "Search names, keys, bonuses...",
+                    "Holy-Site-Treasures": "Search names, keys, province effects...",
+                    "Bloodlines": "Search founders, keys, effects...",
+                    "Great-Wonders": "Search names, places, controllers, effects...",
+                    "Realm-Register": "Search realms, capitals, peoples, faiths...",
+                }.get(p.name, "Search names, keys, effects...")
+            facet_controls = []
+
+            def add_facet(key, label, option_rows):
+                counts = defaultdict(int)
+                for values in re.findall(rf'data-entry-{re.escape(key)}="([^"]+)"', p.html):
+                    for value in values.split():
+                        counts[value] += 1
+                options = [f'<option value="">All {label.lower()} options</option>']
+                for value, option_label in option_rows:
+                    if counts[value]:
                         options.append(
-                            f'<option value="{value}">{html.escape(label)} '
-                            f'({focus_counts[value]:,})</option>'
+                            f'<option value="{html.escape(value, quote=True)}">'
+                            f'{html.escape(option_label)} ({counts[value]:,})</option>'
                         )
-                focus_options = f'''<label class="facet-label" for="entry-focus"><span>Effect focus</span>
-    <select id="entry-focus" data-entry-focus>{"".join(options)}</select>
-  </label>'''
+                if len(options) > 1:
+                    control_id = f"entry-{key}"
+                    facet_controls.append(
+                        f'<label class="facet-label" for="{control_id}"><span>{html.escape(label)}</span>'
+                        f'<select id="{control_id}" data-entry-facet="{html.escape(key, quote=True)}">'
+                        f'{"".join(options)}</select></label>'
+                    )
+
+            facet_label = ""
+            option_rows = []
+            if p.name.startswith("Items-"):
+                facet_label = "Effect focus"
+                option_rows = ITEM_FOCUS
+            elif p.name == "Great-Wonders":
+                facet_label = "Wonder type"
+                option_rows = [("type-building", "Buildings"), ("type-pyramid", "Pyramids")]
+            elif p.name == "Bloodlines":
+                facet_label = "Entry status"
+                option_rows = [
+                    ("status-narrated", "Narrative and mechanics"),
+                    ("status-mechanics-only", "Mechanics only"),
+                ]
+            if option_rows:
+                add_facet("focus", facet_label, option_rows)
+            if p.name.startswith("Character-Roster-"):
+                add_facet(
+                    "article",
+                    "Wiki coverage",
+                    [("article", "Dedicated article"), ("roster", "Roster only")],
+                )
+                source_labels = {}
+                for value, label in re.findall(
+                    r'data-entry-source="([^"]+)"\s+data-entry-source-label="([^"]+)"',
+                    p.html,
+                ):
+                    source_labels[value] = html.unescape(label)
+                add_facet(
+                    "source",
+                    "Source group",
+                    sorted(source_labels.items(), key=lambda item: item[1].casefold()),
+                )
+            if p.name == "Realm-Register":
+                government_labels = {}
+                for value, label in re.findall(
+                    r'data-entry-government="([^"]+)"\s+data-entry-government-label="([^"]+)"',
+                    p.html,
+                ):
+                    government_labels[value] = html.unescape(label)
+                add_facet(
+                    "government",
+                    "Government",
+                    sorted(government_labels.items(), key=lambda item: item[1].casefold()),
+                )
+                add_facet(
+                    "scale",
+                    "Territorial scale",
+                    [
+                        ("small", "Small realm (under 10)"),
+                        ("regional", "Regional realm (10–29)"),
+                        ("major", "Major power (30–74)"),
+                        ("great", "Great power (75 or more)"),
+                    ],
+                )
             data_tools = f'''<div class="data-tools" role="search">
   <label for="entry-search"><span>Filter this index</span>
-    <input id="entry-search" type="search" placeholder="Search names, cultures, effects..." autocomplete="off" data-entry-search>
+    <input id="entry-search" type="search" placeholder="{html.escape(search_placeholder, quote=True)}" autocomplete="off" data-entry-search>
   </label>
-  {focus_options}
+  {"".join(facet_controls)}
   <span class="data-count" data-entry-count>{data_count:,} entries</span>
 </div>'''
         if data_count >= 20:
@@ -1049,7 +1139,7 @@ class Site:
         </a>""")
 
         guide_cards = []
-        for name in ("Getting-Started", "Gameplay-Systems", "Glossary", "Changelog"):
+        for name in ("Timeline", "Realm-Register", "Glossary", "Historical-Sites"):
             p = self.by_key.get(normalize_key(name))
             if not p:
                 continue
@@ -1064,7 +1154,7 @@ class Site:
   <div class="splash">
     <div class="splash-art" aria-hidden="true"></div>
     <div class="splash-in">
-      <span class="splash-kicker">A total conversion for Imperator: Rome</span>
+      <span class="splash-kicker">A historical atlas of the known world</span>
       <h1>Chronicles of <em>Omniluxia</em></h1>
       <p class="splash-sub">A world of high elves and gold dwarves, of mana and
       empire &mdash; three centuries after the Great Collapse shattered the old order.</p>
@@ -1074,9 +1164,9 @@ class Site:
       </div>
       <div class="splash-stats">
         <div><strong>{total}</strong><span>articles</span></div>
-        <div><strong>{words // 1000}k</strong><span>words indexed</span></div>
+        <div><strong>76</strong><span>mapped realms</span></div>
         <div><strong>670 LC</strong><span>year of the great collapse</span></div>
-        <div><strong>1000 LC</strong><span>game start date</span></div>
+        <div><strong>1000 LC</strong><span>atlas year</span></div>
       </div>
     </div>
     <div class="splash-scroll" aria-hidden="true"><span></span></div>
@@ -1105,29 +1195,27 @@ class Site:
     {self.RULE}
     <header class="sec-head">
       <h2>Orientation</h2>
-      <p>Practical guides for finding your footing.</p>
+      <p>Registers and guides for navigating the archive.</p>
     </header>
     <div class="quick-links">{"".join(guide_cards)}</div>
   </section>
 
   <section class="wrap closing">
     {self.RULE}
-    <p class="closing-txt">Chronicles of Omniluxia is a total-conversion fantasy mod for
-    <em>Imperator: Rome</em>. Everything here is drawn from the project's own wiki, which
-    remains open to contributions.</p>
+    <p class="closing-txt">The Chronicles gather the surviving histories of Omniluxia:
+    its peoples and empires, its sacred traditions, its wars, wonders, and disputed ages.</p>
     <div class="splash-cta">
-      <a class="btn primary" href="https://steamcommunity.com/workshop/filedetails/?id=3154169256" target="_blank" rel="noopener">Subscribe on Steam</a>
-      <a class="btn" href="https://github.com/dementive/Chronicles-of-Omniluxia" target="_blank" rel="noopener">Source &amp; development</a>
-      <a class="btn" href="https://github.com/dementive/Chronicles-of-Omniluxia/wiki" target="_blank" rel="noopener">Edit the wiki</a>
+      <a class="btn primary" href="timeline.html">Follow the Timeline</a>
+      <a class="btn" href="realm-register.html">Open the Realm Register</a>
+      <a class="btn" href="important-characters.html">Meet the Great Figures</a>
     </div>
   </section>
 </div>
 """
         return self.shell(
             title="Home",
-            desc="The wiki for Chronicles of Omniluxia, a total-conversion fantasy "
-                 "mod for Imperator: Rome. Races, religions, empires, magic and "
-                 "a thousand years of history.",
+            desc="A historical atlas and chronicle of Omniluxia: its peoples, "
+                 "religions, empires, magic, and recorded ages.",
             body=body, page_class="homepage",
             canonical=self.canonical_for("index.html"), og_type="website")
 
@@ -1148,6 +1236,25 @@ class Site:
         <ul class="idx-list">{links}</ul>
       </section>""")
 
+        search_rows = []
+        for p in self.public_pages():
+            body_text = html.unescape(strip_tags(p.html or ""))
+            body_text = re.sub(r"\s+", " ", body_text).replace("¶", "").strip()
+            search_rows.append({
+                "title": p.title,
+                "url": p.out,
+                "category": CATEGORY_LABEL.get(p.category or FALLBACK_CATEGORY, "Lore"),
+                "text": body_text,
+            })
+        search_json = json.dumps(search_rows, ensure_ascii=False, separators=(",", ":"))
+        search_json = search_json.replace("</", "<\\/")
+        category_options = "".join(
+            f'<option value="{html.escape(label, quote=True)}">{html.escape(label)}</option>'
+            for label in [CATEGORY_LABEL[key] for key, *_ in CATEGORIES]
+            + [CATEGORY_LABEL[FALLBACK_CATEGORY]]
+            if any(row["category"] == label for row in search_rows)
+        )
+
         body = f"""
 <div class="page">
   <div class="hero hero-cat hero-slim" style="--plate:url('img/hero-05-1280.jpg');--plate-sm:url('img/hero-05-800.jpg')">
@@ -1155,17 +1262,25 @@ class Site:
     <div class="hero-in">
       <span class="eyebrow static">Index</span>
       <h1>All Pages</h1>
-      <p class="lede">Every article in the wiki, {len(self.pages)} in total, grouped by subject.</p>
+      <p class="lede">Every article in the archive, {len(self.public_pages())} in total, grouped by subject.</p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
-  <div class="wrap wide" id="main">{"".join(groups)}
+  <div class="wrap wide" id="main">
     <div class="index-tools" role="search">
-      <label for="index-search"><span>Search the index</span>
-        <input id="index-search" type="search" placeholder="Search pages..." autocomplete="off" data-index-search>
+      <label for="index-search"><span>Search the archive</span>
+        <input id="index-search" type="search" placeholder="Search the whole chronicle..." autocomplete="off" data-index-search>
+      </label>
+      <label class="facet-label" for="index-category"><span>Subject</span>
+        <select id="index-category" data-index-category>
+          <option value="">All subjects</option>{category_options}
+        </select>
       </label>
       <span class="data-count" data-index-count>{len(self.public_pages()):,} pages</span>
     </div>
+    <div class="search-results" data-search-results hidden></div>
+    <div data-static-index>{"".join(groups)}</div>
+    <script type="application/json" id="full-search-data">{search_json}</script>
   </div>
 </div>
 """

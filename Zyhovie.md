@@ -1,56 +1,55 @@
 # Zyhovie
 
 <!-- country-data:start -->
-<section class="nation-panel">
+<section class="nation-panel" data-country-tag="ZHV">
   <figure>
     <img src="assets/flags/zyhovie.png" alt="Flag of Zyhovie">
     <figcaption>Zyhovie flag</figcaption>
   </figure>
   <dl>
-    <dt>Game Tag</dt><dd>ZHV</dd>
     <dt>Capital</dt><dd>Grusbach</dd>
     <dt>Government</dt><dd>Tribal Kingdom</dd>
     <dt>Primary Culture</dt><dd>Zechii</dd>
     <dt>Faith</dt><dd>Zerywan Pantheon</dd>
-    <dt>Territory</dt><dd>9 controlled provinces at start.</dd>
-    <dt>Levy Composition</dt><dd>Light Infantry 55%, Heavy Cavalry 10%, Heavy Infantry 35%</dd>
+    <dt>Realm in 1000 LC</dt><dd>9 recorded territories</dd>
+    <dt>Recorded Levy</dt><dd>Light Infantry 55%, Heavy Cavalry 10%, Heavy Infantry 35%</dd>
   </dl>
 </section>
 
 <figure class="country-map">
   <img src="assets/maps/countries/zyhovie.png" alt="Map silhouette of Zyhovie">
-  <figcaption>Starting realm atlas with province borders, capital, cities, holy sites, neighbors, locator inset, and mileage scale.</figcaption>
+  <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
 
 <!-- campaign-profile:start -->
-## Campaign Profile
+## The Realm in 1000 LC
 
-**Zyhovie** begins in **Grusbach** as a **Tribal Kingdom** state led by a **Zechii** political core and professing **Zerywan Pantheon**. Its opening position is best understood through the people, ruler, land, and institutions recorded in the game files.
+**Zyhovie** is recorded from **Grusbach** as a **Tribal Kingdom** state led by a **Zechii** political core and professing **Zerywan Pantheon**. The survey below gathers what is known of its ruler, people, land, and institutions in 1000 LC.
 
-### Starting Ruler
+### Recorded Ruler
 
-No `set_as_ruler` character is present for this tag in the authored setup files. Accordingly, no ruler is named here: the campaign supplies the officeholder through game setup rather than fixed lore.
+No ruler is named in the surviving national record for 1000 LC. The office is documented, but its holder remains uncertain.
 
 ### Peoples and Cultural World
 
-**Zechii** belongs to the **Western Zerywani culture group**, alongside Lechii, Pomeran, and Podolnozerywani. The culture definition uses the Navshodia ethnicity set for character appearance. Across the realm's starting provinces, population-weighted provincial culture is recorded as **Zechii** (100%). Provincial culture is a broad administrative label rather than a census of every household, but it provides firmer evidence than assuming the entire country matches its court.
+**Zechii** belongs to the **Western Zerywani culture group**, alongside Lechii, Pomeran, and Podolnozerywani. Across the realm's recorded territories, the distribution of provincial culture is **Zechii** (100%). Provincial culture is a broad administrative label rather than a census of every household, but it is firmer evidence than assuming the entire country matches its court.
 
 ### Religion in the Realm
 
-The state faith is **Zerywan Pantheon**. Starting provinces are recorded as **Zerywanic** (100%). Game localization describes it this way: “The Zerywanic Faith comprises the traditional belief system of the ancient tribes that once conquered all across Luxterra before settling in the southern plains, and as such, contains many precepts and notions that were taken from the subjugated peoples that lived under the yoke of the Zerywani Horde.”
+The state faith is **Zerywan Pantheon**. The territorial record attributes the provinces to **Zerywanic** (100%). A surviving religious account describes it this way: “The Zerywanic Faith comprises the traditional belief system of the ancient tribes that once conquered all across Luxterra before settling in the southern plains, and as such, contains many precepts and notions that were taken from the subjugated peoples that lived under the yoke of the Zerywani Horde.”
 
 ### Land, Settlements, and Livelihood
 
-At the 1000 LC start it controls **9 provinces**, making it a compact regional realm. From **Grusbach**, its government must use a limited but coherent base carefully. Province count measures the opening political footprint, not the number or worth of its people. The starting provinces contain **0 cities or metropolises**. Their population-weighted terrain is plains (76%), and forest (24%); their leading trade goods are grain (26%), wild game (24%), vegetables (24%), leather (12%), livestock (10%), and wood (5%). These records give the country's culture a material setting without inventing unsupported customs.
+In 1000 LC it controls **9 recorded territories**, making it a compact regional realm. From **Grusbach**, its government must use a limited but coherent base carefully. Territorial extent describes political reach, not the number or worth of its people. The recorded territories contain **0 cities or metropolises**. Their population-weighted terrain is forest (79%), and plains (21%); their leading trade goods are grain (26%), wild game (24%), vegetables (24%), leather (12%), livestock (10%), and wood (5%). These records give the country's culture a material setting without inventing unsupported customs.
 
 ### Government and Army
 
 Its **Tribal Kingdom** presents the country as a union of communities or war-bands. That political form matters as much as its borders: cohesion must be maintained across constituent groups.
 
-The levy is built chiefly around **light infantry (55%)**, supported by heavy infantry (35%), heavy cavalry (10%). This is a statement about the forces available at the campaign opening, not a claim that every inhabitant shares a single martial way of life.
+The levy is built chiefly around **light infantry (55%)**, supported by heavy infantry (35%), heavy cavalry (10%). This describes the forces attributed to the state in 1000 LC, not a single martial tradition shared by every inhabitant.
 
-The army profile should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the province records show the communities and resources supporting that force.
+The levy should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the territorial record shows the communities and resources supporting that force.
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->

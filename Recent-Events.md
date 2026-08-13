@@ -1,6 +1,6 @@
 # Recent Events
 
-This page summarizes major events in the last few generations before the campaign start of **1000 LC**. For the full chronology, see the [Timeline](Timeline).
+This page summarizes major events in the last few generations before **1000 LC**. For the full chronology, see the [Timeline](Timeline).
 
 ## World-Spanning Events
 
@@ -16,9 +16,9 @@ This page summarizes major events in the last few generations before the campaig
 ## Morrigon
 
 * **Nazani-Sovenerian War and the [Soventeir Empire](Soventeir-Empire)** - the Nazani retreat from southern Morrigon in 795 LC, opening the way for Sovenerian Dragkhanic domination.
-* **Hobgoblin Unification** - Balkar Zalthu unites the [Hobgoblins](Hobgoblin) under Droyoiyan in 997 LC.
+* **Hobgoblin Unification** - [Balkar Zalthu](Balkar-Zalthu) unites the [Hobgoblins](Hobgoblin) under Droyoiyan in 997 LC, creating the realm of [Girm](Girm).
 * **Rise of the [Aralans](Aralans)** - Aralan power grows as Morrigon's fractured kingdoms adapt to new military and cultural realities.
-* **Rise of Lindum** - a regional development recorded in current sources but awaiting a fuller article.
+* **[Rise of Lindum](Lindum)** - the western kingdom is recorded as a growing regional power, although the ruler and events behind its ascent remain uncertain.
 * **Birth of [Seekism](Seekism)** - a tolerant philosophical movement emerges in the changing religious landscape.
 
 ## Arteon
@@ -29,7 +29,7 @@ This page summarizes major events in the last few generations before the campaig
 
 ## Eptelon
 
-* **Cymevan Colonies** - colonial settlements establish new footholds and tensions in Eptelon.
+* **[Cymevan Colonies](Cymeva-Atheus)** - the High Elven successor kingdom establishes new footholds and tensions in [Eptelon](Eptelon).
 
 ## Horteon and Polaria
 

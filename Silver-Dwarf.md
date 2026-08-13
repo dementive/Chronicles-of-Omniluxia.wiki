@@ -71,6 +71,6 @@ The Anvindr and Dolin have very limited magical development, with only a few sor
 
 Silver Dwarven cultures include **Anvindr**, **Galmar**, and **Dolin**.
 
-Notable figures include [Htgarth](Htgarth), [Ferja](Ferja), [Hefdarr Duggmoggen](Hefdarr), Hartbaltt Talmoggen, Inarr Aspatta, Krstoff Aspatta, and Ivarr Hrunn.
+Notable figures include [Htgarth](Htgarth), [Ferja](Ferja), [Hefdarr Duggmoggen](Hefdarr), Hartbaltt Talmoggen, Inarr Aspatta, [Krstoff Aspatta](Krstoff-Aspatta), and Ivarr Hrunn.
 
 *See also: [Green Valley](Green-Valley), [Kingdom of Srrorum](Kingdom-of-Srrorum), [Silver Caves](Silver-Caves), [Srrohebrikk](Srrohebrikk), [Duggmannrum](Duggmannrum), and [The Emergence](The-Emergence).*

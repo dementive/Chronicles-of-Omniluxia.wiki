@@ -1,56 +1,55 @@
 # Boraspos
 
 <!-- country-data:start -->
-<section class="nation-panel">
+<section class="nation-panel" data-country-tag="DN6">
   <figure>
     <img src="assets/flags/boraspos.png" alt="Flag of Boraspos">
     <figcaption>Boraspos flag</figcaption>
   </figure>
   <dl>
-    <dt>Game Tag</dt><dd>DN6</dd>
     <dt>Capital</dt><dd>Lakhnghasgh</dd>
     <dt>Government</dt><dd>Ulus Monarchy</dd>
     <dt>Primary Culture</dt><dd>Derbican</dd>
     <dt>Faith</dt><dd>Dragkhan Pantheon</dd>
-    <dt>Territory</dt><dd>10 controlled provinces at start.</dd>
-    <dt>Levy Composition</dt><dd>Light Infantry 36%, Archers 27%, Horse Archers 18%, Light Cavalry 18%</dd>
+    <dt>Realm in 1000 LC</dt><dd>10 recorded territories</dd>
+    <dt>Recorded Levy</dt><dd>Light Infantry 36%, Archers 27%, Horse Archers 18%, Light Cavalry 18%</dd>
   </dl>
 </section>
 
 <figure class="country-map">
   <img src="assets/maps/countries/boraspos.png" alt="Map silhouette of Boraspos">
-  <figcaption>Starting realm atlas with province borders, capital, cities, holy sites, neighbors, locator inset, and mileage scale.</figcaption>
+  <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
 
 <!-- campaign-profile:start -->
-## Campaign Profile
+## The Realm in 1000 LC
 
-**Boraspos** begins in **Lakhnghasgh** as an **Ulus Monarchy** state led by a **Derbican** political core and professing **Dragkhan Pantheon**. Its opening position is best understood through the people, ruler, land, and institutions recorded in the game files.
+**Boraspos** is recorded from **Lakhnghasgh** as a **Ulus Monarchy** state led by a **Derbican** political core and professing **Dragkhan Pantheon**. The survey below gathers what is known of its ruler, people, land, and institutions in 1000 LC.
 
-### Starting Ruler
+### Recorded Ruler
 
-No `set_as_ruler` character is present for this tag in the authored setup files. Accordingly, no ruler is named here: the campaign supplies the officeholder through game setup rather than fixed lore.
+No ruler is named in the surviving national record for 1000 LC. The office is documented, but its holder remains uncertain.
 
 ### Peoples and Cultural World
 
-**Derbican** belongs to the **Western Dunydurceg culture group**, alongside Sinti, Margian, Kayarah, Darmerush, and Yuxiresh. The culture definition uses the Dunydurceg ethnicity set for character appearance. Across the realm's starting provinces, population-weighted provincial culture is recorded as **Derbican** (89%), **Darmerush** (11%). Provincial culture is a broad administrative label rather than a census of every household, but it provides firmer evidence than assuming the entire country matches its court.
+**Derbican** belongs to the **Western Dunydurceg culture group**, alongside Sinti, Margian, Kayarah, Darmerush, and Yuxiresh. Across the realm's recorded territories, the distribution of provincial culture is **Derbican** (89%), **Darmerush** (11%). Provincial culture is a broad administrative label rather than a census of every household, but it is firmer evidence than assuming the entire country matches its court.
 
 ### Religion in the Realm
 
-The state faith is **Dragkhan Pantheon**. Starting provinces are recorded as **Dragkhanic** (100%). Game localization describes it this way: “The Dragkhanic religion is the worship of the self, where one's own desires and wants are the only thing in the universe that matters. Rewards are given only to those who will take them and nothing is assured in this life except for one's own death; a dark philosophy that has many nihilistic connotations for the Dragkhanic faithful. Dragkhanic gods are creatures of cruelty and despair, leading armies of misery against the armies of good.”
+The state faith is **Dragkhan Pantheon**. The territorial record attributes the provinces to **Dragkhanic** (100%). A surviving religious account describes it this way: “The Dragkhanic religion is the worship of the self, where one's own desires and wants are the only thing in the universe that matters. Rewards are given only to those who will take them and nothing is assured in this life except for one's own death; a dark philosophy that has many nihilistic connotations for the Dragkhanic faithful. Dragkhanic gods are creatures of cruelty and despair, leading armies of misery against the armies of good.”
 
 ### Land, Settlements, and Livelihood
 
-At the 1000 LC start it controls **10 provinces**, making it a compact regional realm. From **Lakhnghasgh**, its government must use a limited but coherent base carefully. Province count measures the opening political footprint, not the number or worth of its people. The starting provinces contain **0 cities or metropolises**. Their population-weighted terrain is plains (61%), and forest (39%); their leading trade goods are grain (24%), furs (20%), wood (18%), cedar (12%), livestock (11%), and hemp (11%). These records give the country's culture a material setting without inventing unsupported customs.
+In 1000 LC it controls **10 recorded territories**, making it a compact regional realm. From **Lakhnghasgh**, its government must use a limited but coherent base carefully. Territorial extent describes political reach, not the number or worth of its people. The recorded territories contain **0 cities or metropolises**. Their population-weighted terrain is plains (61%), and forest (39%); their leading trade goods are grain (24%), furs (20%), wood (18%), cedar (12%), livestock (11%), and hemp (11%). These records give the country's culture a material setting without inventing unsupported customs.
 
 ### Government and Army
 
 Its **Ulus Monarchy** locates formal power in a crown and dynasty. The title is therefore more than flavor: succession and the standing of the ruling house are central to the realm's continuity.
 
-The levy is built chiefly around **light infantry (36%)**, supported by archers (27%), horse archers (18%), light cavalry (18%). This is a statement about the forces available at the campaign opening, not a claim that every inhabitant shares a single martial way of life.
+The levy is built chiefly around **light infantry (36%)**, supported by archers (27%), horse archers (18%), light cavalry (18%). This describes the forces attributed to the state in 1000 LC, not a single martial tradition shared by every inhabitant.
 
-The army profile should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the province records show the communities and resources supporting that force.
+The levy should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the territorial record shows the communities and resources supporting that force.
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->

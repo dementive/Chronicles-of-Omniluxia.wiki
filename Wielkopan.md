@@ -6,7 +6,7 @@
 
 ## Southern Great God
 
-Wielkopan's emergence belongs to the early [Mythic Age](Timeline), when the last great Primordial structures of the world were still taking shape. Around the same era, the Forest Elves created **Weylls**, tapestries whose weaves recorded histories, linking his age to memory and knowledge.
+Wielkopan's emergence belongs to the early [Mythic Age](Mythic-Age), when the last great Primordial structures of the world were still taking shape. Around the same era, the Forest Elves created **Weylls**, tapestries whose weaves recorded histories, linking his age to memory and knowledge.
 
 ## The Peaceful Valley
 
