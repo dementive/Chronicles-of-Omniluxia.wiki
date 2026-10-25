@@ -40,10 +40,10 @@ The [Great Collapse](Great-Collapse) has made a unified imperial response far ha
 <div class="reader-map" data-reader-map="history-1000"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/reader/history-1000.svg" alt="1000 LC schematic: rival empires, fragmented Jarenamid inheritance, independent ports and contested island worlds."></div>
 </details>
 
-[The world in 1000 LC](World-in-1000-LC) is a landscape of rival successions and unfinished settlements. Jarenam is dead, the Razani court is divided, Nazani veterans resent a recent peace, and the Soventeir ruler faces resistance to reform. The diagram leaves later invasions and restoration campaigns in the future. Use the [World Atlas](World-Atlas) for the island worlds and New World beyond this imperial comparison.
+[The world in 1000 LC](World-in-1000-LC) is a landscape of rival successions and unfinished settlements. Jarenam is dead, the Razani court is divided, Nazani veterans resent a recent peace, and the Soventeir ruler faces resistance to reform. The diagram leaves later invasions and restoration campaigns in the future. Use [Regions](Regions) for the island worlds and New World beyond this imperial comparison.
 
 ## How to Compare the Maps
 
 The connected continental inheritance becomes a divided imperial claim; later religious alliances cross that division without recreating the old state. By 1000 LC, the most useful question is often which institution actually governs a place, rather than which distant ruler claims it. The [Realm Register](Realm-Register) provides the separate campaign territorial record.
 
-*See also: [Timeline](Timeline), [World Atlas](World-Atlas), [Reading the Chronicles](Reading-the-Chronicles), and [Great Collapse](Great-Collapse).*
+*See also: [Timeline](Timeline), [Regions](Regions), [Reading the Chronicles](Reading-the-Chronicles), and [Great Collapse](Great-Collapse).*

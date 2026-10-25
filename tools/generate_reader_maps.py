@@ -75,8 +75,8 @@ SNAPSHOTS = {
          ["Nazani reconquest ambitions and court rivalry.", "Soventeir unrest; a united Hobgoblin threat."], "map-land"),
         ("Luxterra", "Luxterra", 550, 125, 390,
          ["Razani succession; Jarenamid fragmentation.", "Baetep, Dune, and the divided Zainudian world."], "map-east"),
-        ("Sea and island worlds", "World-Atlas", 290, 315, 420,
-         ["Illorian ports, High Elven colonies, Snake Isles.", "Follow the atlas for peoples and beliefs."], "map-island")],
+        ("Sea and island worlds", "Regions", 290, 315, 420,
+         ["Illorian ports, High Elven colonies, Snake Isles.", "Follow region articles for peoples and beliefs."], "map-island")],
         "This is the campaign threshold. Later invasions are not depicted as completed events."),
 }
 
@@ -98,11 +98,9 @@ def historical(year):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    # The geographic world atlas is built separately from actual mod sources.
-    # Never replace it with the historical relationship diagrams here.
     for year in SNAPSHOTS:
         (OUT / f"history-{year}.svg").write_text(historical(year), encoding="utf-8")
-    print("Wrote four historical relationship diagrams; geographic atlas preserved.")
+    print("Wrote four historical relationship diagrams; static geography articles retained.")
 
 
 if __name__ == "__main__":

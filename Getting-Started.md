@@ -26,6 +26,6 @@ For a bug, include the mod version, game version, whether the problem reproduces
 
 ## Explore the Setting
 
-Begin with [The World in 1000 LC](World-in-1000-LC), use the [World Atlas](World-Atlas) to choose a region, and compare the [Historical Maps](Historical-Maps) for context. For life outside royal courts, read [Everyday Life](Everyday-Life) and [Pilgrimage and Festivals](Pilgrimage-and-Festivals). [Reading the Chronicles](Reading-the-Chronicles) explains the archive's reading labels.
+Begin with [The World in 1000 LC](World-in-1000-LC), use [Regions](Regions) to choose a region, and compare the [Historical Maps](Historical-Maps) for context. For life outside royal courts, read [Everyday Life](Everyday-Life) and [Pilgrimage and Festivals](Pilgrimage-and-Festivals). [Reading the Chronicles](Reading-the-Chronicles) explains the archive's reading labels.
 
 *See also: [Gameplay Systems](Gameplay-Systems), [Sources](Sources), [Countries](Countries), and [Timeline](Timeline).*

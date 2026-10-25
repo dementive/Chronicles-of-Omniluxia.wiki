@@ -116,4 +116,4 @@ Across Omniluxia, history is not confined to dusty chronicles or the names of fa
 
 ## Visiting and Remembering
 
-[Pilgrimage and Festivals](Pilgrimage-and-Festivals) traces journeys between these places and explains their associations. Use the [World Atlas](World-Atlas) for regional context and [Reading the Chronicles](Reading-the-Chronicles) for the distinction between sacred tradition and physical evidence.
+[Pilgrimage and Festivals](Pilgrimage-and-Festivals) traces journeys between these places and explains their associations. Use [Regions](Regions) for regional context and [Reading the Chronicles](Reading-the-Chronicles) for the distinction between sacred tradition and physical evidence.

@@ -4,6 +4,11 @@
 
 This page records public-facing wiki and presentation-layer changes. It is intentionally separate from the mod's full development changelog.
 
+## 2026-10-25 — Live Atlas Removed
+
+* Removed the live world atlas, its controls, dedicated assets, navigation links, and generator at the author’s request.
+* Kept the lore articles, search implementation, static continent maps, and historical relationship diagrams.
+
 ## 2026-10-25 — Geographic Atlas Rebuild
 
 * Replaced the misplaced box diagram with the mod’s actual world geometry, height relief, and river network.

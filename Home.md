@@ -87,7 +87,7 @@ Search the mapped states of 1000 LC by realm, capital, people, faith, government
 ## New Routes Through the Chronicles
 
 * **Get your bearings:** [The World in 1000 LC](World-in-1000-LC) explains the powers, crises, and unfinished settlements at the campaign threshold.
-* **Explore by place:** the [World Atlas](World-Atlas) connects regional maps to countries, peoples, faiths, and events.
+* **Explore by place:** [Regions](Regions), [Continents](Continents), and [Countries](Countries) connect the setting’s lands and peoples.
 * **Watch the world change:** [Historical Maps](Historical-Maps) compares 669, 690, 902, and 1000 LC with schematic diagrams and chronological explanations.
 * **Meet the people between the wars:** [Everyday Life](Everyday-Life) and [Pilgrimage and Festivals](Pilgrimage-and-Festivals) follow households, work, marriage, mourning, sacred journeys, and communal observances.
 * **Compare what people remember:** [Voices of the Chronicles](Voices-of-the-Chronicles) offers contrasting in-world perspectives; [Reading the Chronicles](Reading-the-Chronicles) explains history, belief, uncertainty, and campaign possibilities.

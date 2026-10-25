@@ -40,7 +40,7 @@ The [New World](New-World) has its own dynasties, ancestral claims, hive societi
 
 ## Choose a Route Through the Archive
 
-* **Place:** use the [World Atlas](World-Atlas), then follow a region into countries, peoples, and faiths.
+* **Place:** use [Regions](Regions), then follow a region into countries, peoples, and faiths.
 * **Time:** compare the [Historical Maps](Historical-Maps), then read the [Timeline](Timeline).
 * **Ordinary lives:** visit [Everyday Life](Everyday-Life) and [Pilgrimage and Festivals](Pilgrimage-and-Festivals).
 * **Perspective:** compare [Voices of the Chronicles](Voices-of-the-Chronicles) with [Reading the Chronicles](Reading-the-Chronicles).

@@ -209,10 +209,9 @@ on Home; it does not execute this site's JavaScript.
 READER GUIDES AND SCHEMATIC MAPS
 ------------------------------
 
-World-Atlas.md keeps a labeled geographic JPG fallback; Historical-Maps.md keeps
-static SVG relationship diagrams. Both retain linked text for the GitHub wiki. The static-site generator embeds the five trusted
-local SVGs so their region links work with keyboard and pointer input. No
-JavaScript is needed for map links or the native expandable historical panels.
+Historical-Maps.md keeps four static SVG relationship diagrams and linked text
+for the GitHub wiki. No JavaScript is needed for map links or the native
+expandable historical panels. The live world atlas has been removed.
 
 Regenerate historical diagrams after editing tools/generate_reader_maps.py:
 
@@ -225,26 +224,3 @@ Maps explicitly distinguish schematic relationships from surveyed borders.
 Reading-the-Chronicles.md defines the shared lore-note labels. The visible
 notes are ordinary HTML text, so their meaning survives without CSS. Original
 social lore and newly composed voices are recorded separately in Sources.md.
-
-
-GEOGRAPHIC WORLD ATLAS
-----------------------
-
-The world atlas now uses actual province geometry and height relief. Build it
-with tools/generate_world_atlas.py --mod PATH. This generator requires numpy
-and Pillow (both are available in the bundled workspace Python). It reads the
-mod only; it does not modify game data. Run site/build.py afterwards.
-
-Outputs include the terrain WebP, starting-ownership border overlay, traced
-region SVG, labeled JPG fallback, and a JSON source manifest. Source positions
-and aspect ratio are preserved. Two old Eptelon references (598, 897) paint
-isolated impassable New World cells; they remain visible land but are excluded
-from Eptelon’s hit region. The manifest documents this adjustment.
-
-Zoom, pan, keyboard navigation, region selection, and the boundary toggle are
-implemented locally in site.js. No online map service is required, and the
-preview works from file://. Without JavaScript, region links still navigate
-to articles and the text guide remains available.
-
-The historical-diagram generator writes only its four historical SVGs; it
-never replaces the geographic world atlas.

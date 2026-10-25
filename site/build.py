@@ -597,7 +597,7 @@ class Site:
         # links are focusable and clickable without JavaScript or a network call.
         def reader_map(match):
             key = match.group(1)
-            allowed = {"world-atlas", "history-669", "history-690",
+            allowed = {"history-669", "history-690",
                        "history-902", "history-1000"}
             if key not in allowed:
                 return match.group(0)
@@ -606,40 +606,6 @@ class Site:
                 raise SystemExit(f"Reader map missing: {asset}; run tools/generate_reader_maps.py")
             with open(asset, encoding="utf-8") as source:
                 svg = self.rewrite_links(source.read())
-            if key == "world-atlas":
-                data_path = os.path.join(HERE, "assets", "maps", "reader", "world-atlas-data.json")
-                with open(data_path, encoding="utf-8") as source:
-                    atlas = json.load(source)
-                for region in atlas["regions"]:
-                    region["url"] = self.by_key[normalize_key(region["page"])].out
-                    region["links"] = [{"title": title, "url": self.by_key[normalize_key(page)].out}
-                                       for title, page in region["links"]]
-                payload = json.dumps(atlas, ensure_ascii=False).replace("</", "<\\/")
-                options = "".join(f'<option value="{r["key"]}">{html.escape(r["name"])}</option>'
-                                  for r in atlas["regions"])
-                return f'''<section class="geo-atlas" data-atlas-viewer aria-label="Interactive geographic atlas">
-<header class="atlas-bar"><div><span class="atlas-kicker">The known world</span><h2>Omniluxia <span>1000 LC</span></h2></div>
-<div class="atlas-js-controls" data-atlas-controls hidden>
-<label><span class="sr-only">Choose a region</span><select data-atlas-select><option value="">Find a region…</option>{options}</select></label>
-<label class="atlas-layer-toggle"><input type="checkbox" data-atlas-realms> Realm boundaries</label></div></header>
-<div class="atlas-workspace"><div class="atlas-canvas">
-<div class="reader-map">{svg}</div>
-<div class="atlas-compass" aria-hidden="true"><span>N</span><i></i></div>
-<div class="atlas-zoom atlas-js-controls" data-atlas-controls hidden>
-<button type="button" data-atlas-zoom="in" aria-label="Zoom in">+</button>
-<button type="button" data-atlas-zoom="out" aria-label="Zoom out">−</button>
-<button type="button" data-atlas-reset aria-label="Reset to the whole world">⌂</button></div>
-<p class="atlas-map-hint">Source geography · north up <span data-atlas-zoom-status></span></p></div>
-<aside class="atlas-detail" aria-label="Selected region"><span class="atlas-kicker" data-atlas-subtitle>Field guide</span>
-<h3 data-atlas-title>Follow the coastline.</h3>
-<p data-atlas-description>Sixteen regions, seas, and island groups in their actual positions. Select a place on the map to discover the peoples and histories behind it.</p>
-<nav data-atlas-links aria-label="Region reading"><a href="world-in-1000-lc.html">The world in 1000 LC →</a><a href="countries.html">Countries and realms →</a></nav>
-<div class="atlas-region-actions" data-atlas-region-actions hidden><button type="button" data-atlas-focus>Focus on this region</button><a data-atlas-article href="world-in-1000-lc.html">Read the region →</a></div>
-<p class="atlas-interaction-note">Drag to pan · use + / − to zoom<br>Ctrl + scroll to zoom at the pointer<br>Map keyboard: arrows, +, −, 0</p>
-<span class="atlas-selection-status sr-only" role="status" aria-live="polite" data-atlas-selection-status></span></aside></div>
-<footer class="atlas-source-line">Coastlines, relief, and rivers from the original 8192 × 4096 game map. Region shapes follow source area definitions; realm boundaries use starting ownership.</footer>
-<noscript><p>Map links open regional articles. Interactive zoom and the reading panel require JavaScript; the full regional guide follows below.</p></noscript>
-<script type="application/json" data-atlas-data>{payload}</script></section>'''
             return f'<div class="reader-map">{svg}</div>'
 
         out = re.sub(r'<div class="reader-map" data-reader-map="([a-z0-9-]+)">\s*'
@@ -849,7 +815,6 @@ class Site:
       <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
       <nav class="nav" id="site-nav" aria-label="Primary">
           {self.nav(active)}
-          <a href="world-atlas.html">Atlas</a>
           <a href="all.html">All Pages</a>
       </nav>
     </details>
@@ -1110,9 +1075,8 @@ class Site:
   <nav class="pagenav">{prevn}{nextn}</nav>
 </article>
 """
-        page_class = "article atlas-page" if p.key == normalize_key("World-Atlas") else "article"
         return self.shell(title=p.title, desc=p.summary or p.epigraph or "",
-                          body=body, active=cat, page_class=page_class,
+                          body=body, active=cat, page_class="article",
                           canonical=self.canonical_for(p.out))
 
     def render_category(self, ckey):
@@ -1204,7 +1168,7 @@ class Site:
         </a>""")
 
         guide_cards = []
-        for name in ("World-in-1000-LC", "World-Atlas", "Historical-Maps", "Timeline",
+        for name in ("World-in-1000-LC", "Historical-Maps", "Timeline",
                      "Everyday-Life", "Pilgrimage-and-Festivals",
                      "Voices-of-the-Chronicles", "Reading-the-Chronicles",
                      "Realm-Register", "Glossary", "Historical-Sites"):
@@ -1415,9 +1379,7 @@ class Site:
       imagery to the wiki, keep it to the project's own work or to material that is
       public domain or CC0, and record it here.</p>
 
-      <p><strong>Reader maps.</strong> The geographic atlas is generated from the mod’s province grid,
-      height field, rivers, and starting ownership by <code>tools/generate_world_atlas.py</code>.
-      The four historical relationship diagrams, generated separately by
+      <p><strong>Reader maps.</strong> The four historical relationship diagrams, generated by
       <code>tools/generate_reader_maps.py</code>, are schematic chronology aids.
       Continent plates reuse the existing campaign atlas generated from the mod map.</p>
 

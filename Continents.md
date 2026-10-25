@@ -64,8 +64,8 @@ The continents are not only geography. They organize the world's major historica
 * **Sacred geography** - [Wielkopan](Wielkopan), [Zanis](Zanis), [Zain'ud](Zainudianism), [Helluvianism](Helluvianism), and the [Old Pantheon](Old-Pantheon) all mark lands with religious memory.
 * **Frontier violence** - the [Borderlands](Borderlands), [Marenica Sea](Marenica-Sea), Arteonian interior, Eptelonian marshes, Horteonian colonies, and Snake Isles turn geography into war.
 
-## Explore the Atlas
+## Explore the Regions
 
-The [World Atlas](World-Atlas) adds regional annotations and links to countries, peoples, faiths, and historical events. The [Historical Maps](Historical-Maps) compare the imperial world at four dates without inventing surveyed borders.
+[Regions](Regions) links the lands to countries, peoples, faiths, and historical events. The [Historical Maps](Historical-Maps) compare the imperial world at four dates without inventing surveyed borders.
 
 *See also: [Regions](Regions), [Countries](Countries), [Races](Races), [Timeline](Timeline), and [Great Collapse](Great-Collapse).*

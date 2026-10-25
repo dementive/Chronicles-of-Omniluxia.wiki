@@ -44,6 +44,6 @@ This page summarizes major events in the last few generations before **1000 LC**
 
 ## At the Campaign Threshold
 
-[The World in 1000 LC](World-in-1000-LC) draws these crises into one overview. The [World Atlas](World-Atlas) links them to regions, and the [Historical Maps](Historical-Maps) show the earlier settlements behind them.
+[The World in 1000 LC](World-in-1000-LC) draws these crises into one overview. [Regions](Regions) provides geographic context, and the [Historical Maps](Historical-Maps) show the earlier settlements behind them.
 
 *See also: [Timeline](Timeline), [Great Collapse](Great-Collapse), [Countries](Countries), [Luxterra](Luxterra), and [Morrigon](Morrigon).*

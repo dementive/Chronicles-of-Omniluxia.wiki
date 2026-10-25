@@ -23,7 +23,7 @@ The **Omostthanat of the Veiled Lamps (746–748 LC)** and **Omostthanat of the 
 
 ## Reader Guides and Original Social Lore
 
-The October 25, 2026 reader expansion adds [World in 1000 LC](World-in-1000-LC), [World Atlas](World-Atlas), [Historical Maps](Historical-Maps), and [Reading the Chronicles](Reading-the-Chronicles) as syntheses and navigation aids grounded in existing wiki articles. The four historical diagrams are editorial schematics, not exports of historical province data. The World Atlas now uses the actual game province grid, height field, river map, and area definitions, with an optional starting-ownership boundary overlay. Its source hashes are recorded in `site/assets/maps/reader/world-atlas-data.json`.
+The October 25, 2026 reader expansion adds [World in 1000 LC](World-in-1000-LC), [Historical Maps](Historical-Maps), and [Reading the Chronicles](Reading-the-Chronicles) as syntheses and navigation aids grounded in existing wiki articles. The four historical diagrams are editorial schematics, not exports of historical province data. The live atlas was removed at the author’s request; existing region articles and static continent maps remain.
 
 [Everyday Life](Everyday-Life) adds original regional customs for households, meals, work, marriage, mourning, and local magical instruction. [Pilgrimage and Festivals](Pilgrimage-and-Festivals) uses the sacred places already recorded in Historical Sites and the calendar associations recorded in Luxterran Calendar; the traveler’s bowl, Keeping of the Veiled Lamps, Harbor Bells, and their local practices are new wiki lore. They have no claimed mod-localization provenance or universal observance date.
 

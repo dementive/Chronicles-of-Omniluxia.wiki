@@ -27,7 +27,7 @@ A province's in-game faith, a ruler's personal religion, and the beliefs of ever
 
 The [Luxterran Calendar](Luxterran-Calendar) provides LC and BLC dates. A range describes a process or campaign; a single year may mark its beginning, end, or a remembered turning point. The [Timeline](Timeline) links to fuller age chronologies. Future notices in the [Age of Invasions](Age-of-Invasions) should not be read as events already completed in 1000 LC.
 
-The [historical maps](Historical-Maps) are diagrams of relationships and change, without surveyed borders. The [World Atlas](World-Atlas) separately preserves the game’s actual coastlines and positions, with terrain relief and an optional starting-ownership overlay. A historical schematic’s size and position do not establish a country’s acreage or a sailing distance.
+The [historical maps](Historical-Maps) are diagrams of relationships and change, without surveyed borders. A historical schematic’s size and position do not establish a country’s acreage or a sailing distance.
 
 ## Narrators and New Writing
 
