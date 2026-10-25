@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 590" role="group" aria-labelledby="atlas-1000-title atlas-1000-desc">
+<title id="atlas-1000-title">1000 LC · a world of rival inheritances</title>
+<desc id="atlas-1000-desc">This is the campaign threshold. Later invasions are not depicted as completed events. Schematic relationship map; no surveyed historical borders.</desc>
+<style>
+ .map-bg {fill:#11191d} .map-grid {stroke:#243039;stroke-width:1}
+ .map-land {fill:#263930;stroke:#87a78c;stroke-width:2}
+ .map-east {fill:#3c3324;stroke:#d2b57d;stroke-width:2}
+ .map-island {fill:#27353f;stroke:#8aadb8;stroke-width:2}
+ .map-caption {font:16px Georgia,serif;fill:#d5cbbb}
+ .map-title {font:bold 25px Georgia,serif;fill:#f0d49d}
+ .map-label {font:bold 20px Georgia,serif;fill:#f0dfbb}
+ .map-small {font:15px Georgia,serif;fill:#d5cbbb}
+ .map-link:hover rect,.map-link:focus rect {stroke:#fff4d5;stroke-width:4;fill:#435044}
+ .map-route {fill:none;stroke:#97b6c0;stroke-width:2;stroke-dasharray:7 7}
+ a:focus {outline:3px solid #fff4d5}
+</style>
+<rect class="map-bg" width="1000" height="590" rx="16"/>
+<path class="map-grid" d="M0 160H1000M0 320H1000M0 480H1000M200 0V590M400 0V590M600 0V590M800 0V590"/>
+<text x="35" y="45" class="map-title">1000 LC · a world of rival inheritances</text>
+<text x="35" y="80" class="map-caption">Political relationships at a selected date • click a panel to read its history</text><a href="Morrigon" class="map-link" aria-label="Explore Morrigon">
+<title>Explore Morrigon</title><rect x="60" y="125" width="390" height="106" rx="22" class="map-land"/>
+<text x="78" y="156" class="map-label">Morrigon</text><text x="78" y="187" class="map-small">Nazani reconquest ambitions and court rivalry.</text><text x="78" y="211" class="map-small">Soventeir unrest; a united Hobgoblin threat.</text></a><a href="Luxterra" class="map-link" aria-label="Explore Luxterra">
+<title>Explore Luxterra</title><rect x="550" y="125" width="390" height="106" rx="22" class="map-east"/>
+<text x="568" y="156" class="map-label">Luxterra</text><text x="568" y="187" class="map-small">Razani succession; Jarenamid fragmentation.</text><text x="568" y="211" class="map-small">Baetep, Dune, and the divided Zainudian world.</text></a><a href="World-Atlas" class="map-link" aria-label="Explore Sea and island worlds">
+<title>Explore Sea and island worlds</title><rect x="290" y="315" width="420" height="106" rx="22" class="map-island"/>
+<text x="308" y="346" class="map-label">Sea and island worlds</text><text x="308" y="377" class="map-small">Illorian ports, High Elven colonies, Snake Isles.</text><text x="308" y="401" class="map-small">Follow the atlas for peoples and beliefs.</text></a><text x="35" y="500" class="map-caption">This is the campaign threshold. Later invasions are not depicted as completed events.</text>
+<text x="35" y="565" class="map-small">Schematic • no scale • positions and areas do not establish borders or distances</text>
+</svg>

@@ -4,6 +4,8 @@
 
 The **Post-Zanic Age** spans **670 LC to 957 LC**. The divided successor world, religious transformation, migrations, and wars after the Great Collapse.
 
+<aside class="lore-note" data-lore-status="mixed"><p><strong>History and interpretation.</strong> The dated chronology includes the wiki-authored Veiled Lamps and Open Harbors expeditions. Their editorial origin is recorded in Sources. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
+
 ## Chronology
 
 * 670 LC
@@ -135,8 +137,14 @@ The **Post-Zanic Age** spans **670 LC to 957 LC**. The divided successor world, 
 * 745 LC
 > [O-Peliaz](O-Peliaz) is captured and crucified, but unrest from Holy Militias disrupt Nazani control in the region until the Soventeir invasions
 
+* 746 LC
+> **The Omostthanat of the Veiled Lamps begins.** News of [O-Peliaz](O-Peliaz)'s crucifixion reaches the [Shannah](Helluvianism), who calls an [Omostthanat](Omostthanat) to relieve the persecuted communities of Kainaxarthos and secure Bubdonno as a refuge beyond Nazani interference. Illorian shipowners provide transports and grain, while volunteers carry lamps wrapped in mourning cloth for the blinded prisoners of Bubdonno. The expedition's preachers promise that the faithful will no longer have to choose between exile and the emperor's prisons. Its commanders, however, have no common plan beyond reaching the coast, and the local Holy Militias cannot gather openly to meet them.
+
 * 747 LC
 > Kharib Zi'had dies with no heir, so his sons, nephew, and uncle fight over the throne while regional warlords divide the Kephal; the Gold Dwarves stop paying tribute
+
+* 748 LC
+> **The Omostthanat of the Veiled Lamps ends in defeat.** After two seasons of scattered landings, the expedition fails to open a lasting supply route to Bubdonno. Nazani garrisons hold the roads inland, and disputes over provisions split the captains just as disease spreads through their crowded shore camps. The surviving host withdraws under cover of darkness, taking refugee families aboard in place of the horses and siege timber it abandons. No territory is retained, and the Holy Militias must continue their struggle without a foreign army. The rescued families keep their mourning lamps burning on the voyage home; later Helluvians remember the expedition as a failure of princes and captains, but a deliverance for those carried out of bondage. The humiliation makes the Shannah's next appeals for ships and soldiers harder to answer and establishes an enduring argument over whether saving the faithful can redeem a defeated holy war.
 
 * 749 LC
 > Marshlanders rise up again and declare independence
@@ -255,8 +263,13 @@ The **Post-Zanic Age** spans **670 LC to 957 LC**. The divided successor world, 
 * 896 LC
 > The Selakusian hordes invade Zakaren territory; the Second Great Helluvian Revolt coincides with a southern invasion by nomads
 
+* 898 LC
+> **The Omostthanat of the Open Harbors begins.** Two years into the Second Great Helluvian Revolt, the Shannah calls upon the faithful to break the Razani blockade of rebellious Central Intermarenican ports. Illorian mariners join volunteers and grain convoys from the now-Helluvian [Soventeir Empire](Soventeir-Empire). Conscious of the disaster of the Veiled Lamps, the coalition appoints a common harbor command and gathers provisions before attempting a landing. Its captains swear to keep a passage open for food and refugees even if the inland campaign fails. Bells taken from shuttered Helluvian chapels are carried aboard the leading ships, to be rung again wherever the expedition can restore public worship.
+
 * 902 LC
 > [Uttarasmake](Uttarasmake) the Great dies; Central Intermarenica is lost to the Helluvians as the Razani defeat the nomads
+>
+> **The Omostthanat of the Open Harbors concludes in a limited Helluvian victory.** The expedition's fleets keep the central ports supplied while local rebels isolate the remaining Razani garrisons. With the imperial army committed against the nomads, the garrisons are withdrawn or compelled to surrender, and the chapel bells are rung openly along the liberated quays. The coalition helps secure Central Intermarenica's freedom, but neither conquers the Razani heartland nor liberates Western Intermarenica, which remains under imperial rule until 912 LC. The victorious port councils refuse to exchange the emperor's tax collectors for the Shannah's governors: they recognize his spiritual authority and guarantee passage to pilgrims and relief ships, while keeping their own civic governments. The Omostthanat strengthens the Shannah's religious prestige without delivering the united temporal realm some of his supporters had expected.
 
 * 904 LC
 > The Selakusian hordes are pushed back but at a great cost, unrest grows in the Zakara Kephal

@@ -81,3 +81,7 @@ Eastern faithful and steppe peoples, including Zinduidians, [Zarakens](Zarakens)
 * [Mycelar](Mycelar) - continental Mycelari, Sporn, and Verdhan alongside the many island Mycelar cultures of Wiishmshoo.
 * [Tsaalan](Tsaalan), [Vothkin](Vothkin), [Ulvenar](Ulvenar), [Khedrim](Khedrim), and [Tenmari](Tenmari) - distinct continental groups with their own regional identities.
 * [Selkanu](Selkanu) and the sea-giant group - Selkanui, Maru, Selknu, Manu, Cirenai, Wananu, Esmita, Ronganui, and Worpon.
+
+## Life Within the Cultures
+
+[Everyday Life](Everyday-Life) follows food, households, work, marriage, mourning, and ordinary magical practice. Its original regional customs are grounded in the existing setting and identified separately from the development sources. [Pilgrimage and Festivals](Pilgrimage-and-Festivals) connects communities through sacred places and annual observances.

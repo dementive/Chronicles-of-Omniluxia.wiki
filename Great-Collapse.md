@@ -2,6 +2,8 @@
 
 The **Great Collapse** was the global crisis that followed [The Incident](Theolosius) in northern [Luxterra](Luxterra). It began in 670 LC, when the opening of [Melodias](Melodias)'s [Divine Well](Divine-Wells) destroyed Petramonis and shattered the old geopolitical order.
 
+<aside class="lore-note" data-lore-status="mixed"><p><strong>History and interpretation.</strong> The catastrophe is dated to 670 LC. Theological explanations and remembered divine motives should be read alongside the physical and political consequences. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
+
 ## The End of the Great Northern War
 
 As the [Great Northern War](Great-Northern-War) neared its end, a [Zanic](Zani-Empire) victory over the [Northern Empire](Northern-Empire) seemed inevitable. Two northern capitals had already fallen, and Zani armies surrounded Petramonis, the final capital.

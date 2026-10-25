@@ -76,5 +76,9 @@ The levy is built chiefly around **light infantry (55%)**, supported by heavy in
 
 The levy should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the territorial record shows the communities and resources supporting that force.
 
+## The Ularian Refugees
+
+The [Ularian explorer](Ularian-Explorer) event account follows a Helluvian nobleman and families fleeing religious persecution in the western empire. Foreign rulers may offer them passage, service, or land; the voyage has several possible outcomes during play.
+
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->

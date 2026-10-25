@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=7ba55fcd83">
-<script src="assets/site.js?v=7ba55fcd83" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=69f3c23357">
+<script src="assets/site.js?v=69f3c23357" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -31,6 +31,11 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
+    <form class="archive-search" action="all.html" role="search" aria-label="Search the wiki">
+      <label class="sr-only" for="archive-query">Search the wiki</label>
+      <input id="archive-query" name="q" type="search" placeholder="Search lore…" required>
+      <button type="submit">Search</button>
+    </form>
     <details class="nav-menu" open>
       <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
       <nav class="nav" id="site-nav" aria-label="Primary">
@@ -45,6 +50,7 @@
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
+          <a href="world-atlas.html">Atlas</a>
           <a href="all.html">All Pages</a>
       </nav>
     </details>
@@ -59,16 +65,18 @@
       <a class="eyebrow" href="c-religions.html">Religions</a>
       <h1>The Old Pantheon</h1>
 
-      <p class="meta"><span>227 words</span><i>&middot;</i><span>1 min read</span></p>
+      <p class="meta"><span>326 words</span><i>&middot;</i><span>1 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#the-gods">The Gods</a></li><li><a href="#memory-of-the-primordial-world">Memory of the Primordial World</a></li><li><a href="#legacy">Legacy</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#the-gods">The Gods</a></li><li><a href="#memory-of-the-primordial-world">Memory of the Primordial World</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#the-elemenic-faith-and-mana">The Elemenic Faith and Man'a</a></li></ol></nav>
     <div class="prose">
 
       <p>The <strong>Old Pantheon</strong> preserves faded memories of the <a href="primordial.html">Primordial</a> creators, kept alive chiefly among the <a href="goblin.html">Goblins</a> and worshippers of the <strong>Old Dragons</strong>. It is a religion of resentment, ancient memory, and names older than most modern faiths.</p>
+<aside class="lore-note" data-lore-status="tradition"><p><strong>Religious tradition.</strong> The account describes the beliefs and remembered gods of adherents, including the claimed power of man’a. <a href="reading-the-chronicles.html">How to read the archive</a>.</p></aside>
+
 <h2 id="the-gods">The Gods<a class="headerlink" href="#the-gods" title="Permanent link">¶</a></h2>
 <ul>
 <li><strong>Haarus</strong> - known to most as <a href="wishtheon.html">Wishtheon</a>, the original creator of the Goblin race. His attempt to create a humanoid people was altered by <a href="mother-earth.html">Mother Earth</a>, producing the first goblins.</li>
@@ -79,6 +87,9 @@
 <p>The Old Pantheon remembers the divine world before the current order of organized empires and missionary faiths. For goblins, it explains why they were cast into the caves and why the surface world is hostile. For Old Dragon worshippers, it preserves loyalty to the Sky Empire and the Lord of the Winds.</p>
 <h2 id="legacy">Legacy<a class="headerlink" href="#legacy" title="Permanent link">¶</a></h2>
 <p>The faith is not merely old; it is oppositional. It gives sacred meaning to peoples who remember themselves as wronged by <a href="mother-earth.html">Mother Earth</a>, the Terran Coalition, or later mortal civilizations.</p>
+<h2 id="the-elemenic-faith-and-mana">The Elemenic Faith and Man'a<a class="headerlink" href="#the-elemenic-faith-and-mana" title="Permanent link">¶</a></h2>
+<p>Current religious localization also calls this tradition the <strong>Elemenic Faith</strong>, followed by Goblin and Hobgoblin cultures. It remembers the primordial gods and teaches that <strong>man'a</strong>, or spiritual power, determines a person's place in the religious and social hierarchy. As inheritors of <a href="melodias.html">Melodias</a>' gift, its adherents believe that consuming the hearts of defeated enemies can increase that power.</p>
+<p>This terminology is recorded in <code>localization/english/religions_l_english.yml</code> at the <a href="sources.html">October development snapshot</a>.</p>
 <p><em>See also: <a href="wishtheon.html">Wishtheon</a>, <a href="mother-earth.html">Mother Earth</a>, <a href="old-dragon.html">Old Dragon</a>, <a href="goblin.html">Goblin</a>, <a href="primordial.html">Primordials</a>, and <a href="religions.html">Religions</a>.</em></p>
     </div>
   </div>
@@ -87,7 +98,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="goblin.html"><span class="chip-c">Races</span>Goblins</a><a class="chip" href="mother-earth.html"><span class="chip-c">Characters</span>Mother Earth</a><a class="chip" href="old-dragon.html"><span class="chip-c">Races</span>Old Dragons</a><a class="chip" href="primordial.html"><span class="chip-c">Races</span>Primordials</a><a class="chip" href="religions.html"><span class="chip-c">Religions</span>Religions</a><a class="chip" href="wishtheon.html"><span class="chip-c">Characters</span>Wishtheon</a><a class="chip" href="girm.html"><span class="chip-c">Countries</span>Girm</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="goblin.html"><span class="chip-c">Races</span>Goblins</a><a class="chip" href="melodias.html"><span class="chip-c">Characters</span>Melodias</a><a class="chip" href="mother-earth.html"><span class="chip-c">Characters</span>Mother Earth</a><a class="chip" href="old-dragon.html"><span class="chip-c">Races</span>Old Dragons</a><a class="chip" href="primordial.html"><span class="chip-c">Races</span>Primordials</a><a class="chip" href="reading-the-chronicles.html"><span class="chip-c">History</span>Reading the Chronicles</a><a class="chip" href="religions.html"><span class="chip-c">Religions</span>Religions</a><a class="chip" href="sources.html"><span class="chip-c">Lore</span>Sources</a><a class="chip" href="wishtheon.html"><span class="chip-c">Characters</span>Wishtheon</a><a class="chip" href="girm.html"><span class="chip-c">Countries</span>Girm</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="old-father.html"><span>Previous</span><strong>The Old Father Faiths</strong></a><a class="pn next" href="sun-religion.html"><span>Next</span><strong>The Sun Religion</strong></a></nav>
 </article>
 

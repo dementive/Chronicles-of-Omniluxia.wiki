@@ -68,3 +68,7 @@ Omniluxia is home to many intelligent races, each with its own cultures, subcult
 * [Selkanu](Selkanu) - tide-folk and sea-giant peoples of the coasts.
 * [Khedrim](Khedrim) - ember-forged smiths of the volcanic ranges.
 * [Tenmari](Tenmari) - shadow-dwellers and builders of jade empires.
+
+## Constructed Life
+
+* [Golem](Golem) — a mage-created living shell sustained by an imbued soul, mana, or replacement souls.

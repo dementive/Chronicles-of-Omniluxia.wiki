@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=7ba55fcd83">
-<script src="assets/site.js?v=7ba55fcd83" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=69f3c23357">
+<script src="assets/site.js?v=69f3c23357" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -31,6 +31,11 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
+    <form class="archive-search" action="all.html" role="search" aria-label="Search the wiki">
+      <label class="sr-only" for="archive-query">Search the wiki</label>
+      <input id="archive-query" name="q" type="search" placeholder="Search lore…" required>
+      <button type="submit">Search</button>
+    </form>
     <details class="nav-menu" open>
       <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
       <nav class="nav" id="site-nav" aria-label="Primary">
@@ -45,6 +50,7 @@
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
+          <a href="world-atlas.html">Atlas</a>
           <a href="all.html">All Pages</a>
       </nav>
     </details>
@@ -59,13 +65,13 @@
       <a class="eyebrow" href="c-lore.html">Lore</a>
       <h1>Sources</h1>
 
-      <p class="meta"><span>545 words</span><i>&middot;</i><span>2 min read</span></p>
+      <p class="meta"><span>1,045 words</span><i>&middot;</i><span>5 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#visual-history-of-the-zani-empire-619-1001-lc">Visual History of the Zani Empire, 619-1001 LC</a></li><li><a href="#lore-covered-by-the-video">Lore Covered by the Video</a></li><li><a href="#omniluxia-mod-files">Omniluxia Mod Files</a></li><li><a href="#current-development-snapshot">Current Development Snapshot</a></li><li><a href="#zanis-and-the-early-empire">Zanis and the Early Empire</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#visual-history-of-the-zani-empire-619-1001-lc">Visual History of the Zani Empire, 619-1001 LC</a></li><li><a href="#lore-covered-by-the-video">Lore Covered by the Video</a></li><li><a href="#original-wiki-history-additions">Original Wiki History Additions</a></li><li><a href="#reader-guides-and-original-social-lore">Reader Guides and Original Social Lore</a></li><li><a href="#omniluxia-mod-files">Omniluxia Mod Files</a></li><li><a href="#current-development-snapshot">Current Development Snapshot</a></li><li><a href="#zanis-and-the-early-empire">Zanis and the Early Empire</a></li></ol></nav>
     <div class="prose">
 
       <p>This page records external and development material used to develop and cross-check the lore of the Chronicles of Omniluxia Wiki. External sources and mod files are evidence for the setting, but the wiki's pages remain the clearest statement of current canon when details have changed during development.</p>
@@ -83,18 +89,30 @@
 <li><strong>671-690 LC:</strong> the oceanic separation of the empire, competing emperors, regional revolts and invasions, the restoration campaigns of O-Punnzen, and the final division into the Razani and Nazani empires.</li>
 <li><strong>697-1001 LC:</strong> the changing borders of the successor states, the rise of Zainudianism and Helluvianism, the growth of the Soventeir and Zakara powers, and the crises that precede the modern setting.</li>
 </ul>
+<h2 id="original-wiki-history-additions">Original Wiki History Additions<a class="headerlink" href="#original-wiki-history-additions" title="Permanent link">¶</a></h2>
+<p>The <strong>Omostthanat of the Veiled Lamps (746–748 LC)</strong> and <strong>Omostthanat of the Open Harbors (898–902 LC)</strong> were written as original historical lore on October 25, 2026. They connect the existing accounts of O-Peliaz's martyrdom, Kainaxari persecution, the Second Great Helluvian Revolt, and Central Intermarenica's liberation. Their names, expedition narratives, and settlements are wiki additions, not claims extracted from the mod snapshot below. See the <a href="timeline.html#historical-omostthanats">Timeline</a> and <a href="post-zanic-age.html">Post-Zanic Age</a>.</p>
+<h2 id="reader-guides-and-original-social-lore">Reader Guides and Original Social Lore<a class="headerlink" href="#reader-guides-and-original-social-lore" title="Permanent link">¶</a></h2>
+<p>The October 25, 2026 reader expansion adds <a href="world-in-1000-lc.html">World in 1000 LC</a>, <a href="world-atlas.html">World Atlas</a>, <a href="historical-maps.html">Historical Maps</a>, and <a href="reading-the-chronicles.html">Reading the Chronicles</a> as syntheses and navigation aids grounded in existing wiki articles. The four historical diagrams are editorial schematics, not exports of historical province data. The World Atlas now uses the actual game province grid, height field, river map, and area definitions, with an optional starting-ownership boundary overlay. Its source hashes are recorded in <code>site/assets/maps/reader/world-atlas-data.json</code>.</p>
+<p><a href="everyday-life.html">Everyday Life</a> adds original regional customs for households, meals, work, marriage, mourning, and local magical instruction. <a href="pilgrimage-and-festivals.html">Pilgrimage and Festivals</a> uses the sacred places already recorded in Historical Sites and the calendar associations recorded in Luxterran Calendar; the traveler’s bowl, Keeping of the Veiled Lamps, Harbor Bells, and their local practices are new wiki lore. They have no claimed mod-localization provenance or universal observance date.</p>
+<p><a href="voices-of-the-chronicles.html">Voices of the Chronicles</a> consists of newly composed in-world vignettes voiced by unnamed composite narrators. These are neither recovered source quotations nor words assigned to existing named characters. Their judgments are distinguished from the chronological anchors accompanying them.</p>
+<p>Reading labels now appear on the new guides and selected existing articles where faith, narrator bias, disputed chronology, or campaign outcomes could otherwise be mistaken for a single authoritative account. The labels describe the kind of claim, not a hierarchy of cultures or religions.</p>
 <h2 id="omniluxia-mod-files">Omniluxia Mod Files<a class="headerlink" href="#omniluxia-mod-files" title="Permanent link">¶</a></h2>
 <p>The wiki also cross-checks lore against the Imperator: Rome mod files and named development snapshots. These files are useful for short canonical notes that may not yet have full prose pages.</p>
 <h3 id="current-development-snapshot">Current Development Snapshot<a class="headerlink" href="#current-development-snapshot" title="Permanent link">¶</a></h3>
-<p>This synchronization pass uses the public <a href="https://github.com/dementive/Chronicles-of-Omniluxia" target="_blank" rel="noopener" class="ext">Chronicles of Omniluxia repository</a>, development branch commit <code>2bcb170e</code> from 2026-08-13. The repository's default <code>main</code> branch still points to the earlier July wiki-pipeline merge, while the current gameplay, New World, and localization work is on <code>dev</code>.</p>
-<p>The principal source groups used in this pass are:</p>
+<p>The October 25, 2026 review compares the previous August 13 snapshot (<code>2bcb170e</code>) with the public <a href="https://github.com/dementive/Chronicles-of-Omniluxia/tree/3a042afacdefefa4d51d0c4121ae88b1adb96d59" target="_blank" rel="noopener" class="ext">development branch</a>, commit <code>3a042afacdefefa4d51d0c4121ae88b1adb96d59</code>, dated October 24, 2026. At the time of review, <code>main</code> points to <code>b7b47fecbac7a025a39557493ea52e55f9013ecc</code>; the source for this pass is <code>dev</code>.</p>
+<p>The <a href="https://github.com/dementive/Chronicles-of-Omniluxia/compare/2bcb170e...3a042afacdefefa4d51d0c4121ae88b1adb96d59" target="_blank" rel="noopener" class="ext">commit comparison</a> contains 40 development commits. This pass incorporates the new Helluvian expedition and refugee accounts, local folk instruction and Kinweaving, the revised Razani succession premise, the Three Crowns formation name, Elemenic terminology, Razani institutions, the Velkopic prophet Nenataulong, golems, and the possible Sea Elven colony at Ashkarun. Formatting changes, file moves, balance tweaks, and implementation fixes are not treated as new historical events. Existing generated equipment, territorial statistics, and character rosters have not been bulk-regenerated from this snapshot.</p>
+<p>Principal October sources under <code>localization/english/</code>:</p>
 <ul>
-<li><code>localization/english/Omniluxia/nw_lorestart_l_english.yml</code> for the ten New World peoples and their bloodline traditions.</li>
-<li><code>common/cultures/00_new_world_races.txt</code> and the related Chivix, Angel Elven, Mycelar, and sea-giant culture files for the live culture groups.</li>
-<li><code>common/religions/00_default.txt</code>, <code>localization/english/religions_l_english.yml</code>, and the New World deity localization for regional faiths.</li>
-<li><code>localization/english/nation_formation_l_english.yml</code> for the New World formation ladder.</li>
-<li>The library-scroll, disease, disaster, adventure, piracy, item, and magic files for the <a href="campaign-systems.html">Campaign Systems</a> summary.</li>
+<li><code>Omniluxia/omni_shannah_crusade_l_english.yml</code> for <a href="omostthanat.html">Omostthanat</a>, the Shannah's office, and religious expedition accounts.</li>
+<li><code>event_chains/choo_ularianexplorer_l_english.yml</code> for the <a href="ularian-explorer.html">Ularian explorer</a>, refugee settlements, Etenazun, and the explorer's Ullas.</li>
+<li><code>mechanics/omni_folk_discovery_l_english.yml</code>, <code>mechanics/omni_folk_practitioner_l_english.yml</code>, and <code>mechanics/omni_kinweaving_l_english.yml</code> for the expanded <a href="folk-magic.html">Folk Magic</a> traditions.</li>
+<li><code>Omniluxia/choo_lorestart_l_english.yml</code>, event <code>lorestart.1.desc</code>, for the revised <a href="razani-empire.html">Razani</a> succession account. The old adopted, non-Zani claimant premise is superseded by the emperor's son and the council's objection to his lack of military experience.</li>
+<li><code>nation_formation_l_english.yml</code>, <code>form_atheusian_empire_desc</code> and <code>ATU</code>, for the <a href="high-elf.html">High Elven</a> Rhoi-Kuonsvrie Imperium.</li>
+<li><code>religions_l_english.yml</code>, <code>desc_the_old_pantheon</code>, for the <a href="old-pantheon.html">Elemenic Faith</a> and man'a.</li>
 </ul>
+<p>Additional October sources are <code>eventsrazanicivil_l_english.yml</code> for the Council, Theon System, and Amsinenne; <code>deities/deities_shamanist_beliefs_l_english.yml</code> for Nenataulong and Velkopic interpretation; <code>traits_royalblood_l_english.yml</code> for <a href="golem.html">Golems</a>; and <code>Omniluxia/omniluxia_zorgo_l_english.yml</code>, event <code>me_zorgoomni.109_desc</code>, for the possible <a href="sea-elf.html">Sea Elven</a> Ashkarun settlement.</p>
+<p>Branching campaign stories describe possible outcomes rather than additions to the fixed chronology. Mechanical costs and durations are labeled as current campaign rules.</p>
+<p>The August pass remains the source for the ten New World peoples, culture groups, regional faiths, and formation ladder, drawing on <code>Omniluxia/nw_lorestart_l_english.yml</code>, <code>common/cultures/00_new_world_races.txt</code>, related culture definitions, <code>common/religions/00_default.txt</code>, deity localization, and <code>nation_formation_l_english.yml</code>.</p>
 <h3 id="zanis-and-the-early-empire">Zanis and the Early Empire<a class="headerlink" href="#zanis-and-the-early-empire" title="Permanent link">¶</a></h3>
 <ul>
 <li><strong>Timeline:</strong> <code>Timeline.md</code>, especially 41-97 LC, records Zanis's return, coup, conquests, calendar reform, retirement, death, and religious ascent tradition.</li>
@@ -109,7 +127,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="campaign-systems.html"><span class="chip-c">Lore</span>Campaign Systems</a><a class="chip" href="great-collapse.html"><span class="chip-c">History</span>The Great Collapse</a><a class="chip" href="great-northern-war.html"><span class="chip-c">History</span>Great Northern War</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a><a class="chip" href="zani-empire.html"><span class="chip-c">Countries</span>Zani Empire</a><a class="chip" href="changelog.html"><span class="chip-c">History</span>Wiki Changelog</a><a class="chip" href="gameplay-systems.html"><span class="chip-c">Lore</span>Gameplay Systems</a><a class="chip" href="getting-started.html"><span class="chip-c">Lore</span>Getting Started</a><a class="chip" href="historical-events.html"><span class="chip-c">History</span>Important Historical Events</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="everyday-life.html"><span class="chip-c">Cultures</span>Everyday Life</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="golem.html"><span class="chip-c">Races</span>Golem</a><a class="chip" href="great-collapse.html"><span class="chip-c">History</span>The Great Collapse</a><a class="chip" href="great-northern-war.html"><span class="chip-c">History</span>Great Northern War</a><a class="chip" href="high-elf.html"><span class="chip-c">Races</span>High Elves</a><a class="chip" href="historical-maps.html"><span class="chip-c">History</span>Historical Maps</a><a class="chip" href="old-pantheon.html"><span class="chip-c">Religions</span>The Old Pantheon</a><a class="chip" href="omostthanat.html"><span class="chip-c">Religions</span>Omostthanat</a><a class="chip" href="pilgrimage-and-festivals.html"><span class="chip-c">Religions</span>Pilgrimage and Festivals</a><a class="chip" href="post-zanic-age.html"><span class="chip-c">History</span>Post-Zanic Age</a><a class="chip" href="razani-empire.html"><span class="chip-c">Countries</span>Razani Empire</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="sertem-family-histories.html"><span>Previous</span><strong>Sertem Family History</strong></a></nav>
 </article>
 

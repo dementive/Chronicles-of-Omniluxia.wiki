@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 590" role="group" aria-labelledby="atlas-669-title atlas-669-desc">
+<title id="atlas-669-title">669 LC · the eve of the Collapse</title>
+<desc id="atlas-669-desc">The connected block indicates the pre-Collapse landmass, not the extent of Zani rule. Schematic relationship map; no surveyed historical borders.</desc>
+<style>
+ .map-bg {fill:#11191d} .map-grid {stroke:#243039;stroke-width:1}
+ .map-land {fill:#263930;stroke:#87a78c;stroke-width:2}
+ .map-east {fill:#3c3324;stroke:#d2b57d;stroke-width:2}
+ .map-island {fill:#27353f;stroke:#8aadb8;stroke-width:2}
+ .map-caption {font:16px Georgia,serif;fill:#d5cbbb}
+ .map-title {font:bold 25px Georgia,serif;fill:#f0d49d}
+ .map-label {font:bold 20px Georgia,serif;fill:#f0dfbb}
+ .map-small {font:15px Georgia,serif;fill:#d5cbbb}
+ .map-link:hover rect,.map-link:focus rect {stroke:#fff4d5;stroke-width:4;fill:#435044}
+ .map-route {fill:none;stroke:#97b6c0;stroke-width:2;stroke-dasharray:7 7}
+ a:focus {outline:3px solid #fff4d5}
+</style>
+<rect class="map-bg" width="1000" height="590" rx="16"/>
+<path class="map-grid" d="M0 160H1000M0 320H1000M0 480H1000M200 0V590M400 0V590M600 0V590M800 0V590"/>
+<text x="35" y="45" class="map-title">669 LC · the eve of the Collapse</text>
+<text x="35" y="80" class="map-caption">Political relationships at a selected date • click a panel to read its history</text><a href="Zani-Empire" class="map-link" aria-label="Explore The Zani world">
+<title>Explore The Zani world</title><rect x="60" y="125" width="880" height="106" rx="22" class="map-east"/>
+<text x="78" y="156" class="map-label">The Zani world</text><text x="78" y="187" class="map-small">Western imperial lands and eastern core remain parts of one continental inheritance.</text><text x="78" y="211" class="map-small">The Great Northern War reaches Petramonis; the Incident has not yet occurred.</text></a><a href="Great-Northern-War" class="map-link" aria-label="Explore Petramonis">
+<title>Explore Petramonis</title><rect x="60" y="310" width="390" height="106" rx="22" class="map-island"/>
+<text x="78" y="341" class="map-label">Petramonis</text><text x="78" y="372" class="map-small">Final northern capital under siege.</text><text x="78" y="396" class="map-small">Military victory appears near.</text></a><a href="High-Elven-Civil-War" class="map-link" aria-label="Explore The wider world">
+<title>Explore The wider world</title><rect x="490" y="310" width="450" height="106" rx="22" class="map-island"/>
+<text x="508" y="341" class="map-label">The wider world</text><text x="508" y="372" class="map-small">High Elven rivalry and overseas colonies.</text><text x="508" y="396" class="map-small">Ular-Pria before the devastation.</text></a><text x="35" y="500" class="map-caption">The connected block indicates the pre-Collapse landmass, not the extent of Zani rule.</text>
+<text x="35" y="565" class="map-small">Schematic • no scale • positions and areas do not establish borders or distances</text>
+</svg>

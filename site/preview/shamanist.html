@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=7ba55fcd83">
-<script src="assets/site.js?v=7ba55fcd83" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=69f3c23357">
+<script src="assets/site.js?v=69f3c23357" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -31,6 +31,11 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
+    <form class="archive-search" action="all.html" role="search" aria-label="Search the wiki">
+      <label class="sr-only" for="archive-query">Search the wiki</label>
+      <input id="archive-query" name="q" type="search" placeholder="Search lore…" required>
+      <button type="submit">Search</button>
+    </form>
     <details class="nav-menu" open>
       <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
       <nav class="nav" id="site-nav" aria-label="Primary">
@@ -45,6 +50,7 @@
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
+          <a href="world-atlas.html">Atlas</a>
           <a href="all.html">All Pages</a>
       </nav>
     </details>
@@ -59,16 +65,18 @@
       <a class="eyebrow" href="c-religions.html">Religions</a>
       <h1>Shamanist Beliefs</h1>
 
-      <p class="meta"><span>216 words</span><i>&middot;</i><span>1 min read</span></p>
+      <p class="meta"><span>362 words</span><i>&middot;</i><span>2 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#the-world-serpent">The World-Serpent</a></li><li><a href="#the-gods">The Gods</a></li><li><a href="#legacy">Legacy</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#the-world-serpent">The World-Serpent</a></li><li><a href="#the-gods">The Gods</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#the-velkopic-reinterpretation">The Velkopic Reinterpretation</a></li></ol></nav>
     <div class="prose">
 
       <p>The <strong>Shamanist</strong> faith is the ancient animistic religion of the Snakefolk, especially the <a href="ular-pria.html">Ular-Pria</a> of the Austropetolian Archipelago. It is rooted in the myth of the World-Serpents and in the belief that land, ancestry, and divine bodies are inseparable.</p>
+<aside class="lore-note" data-lore-status="tradition"><p><strong>Religious tradition.</strong> World-Serpent origins, divine bodies, and prophetic status describe Snakefolk sacred interpretations, including disagreements between older worship and Velkopic reform. <a href="reading-the-chronicles.html">How to read the archive</a>.</p></aside>
+
 <h2 id="the-world-serpent">The World-Serpent<a class="headerlink" href="#the-world-serpent" title="Permanent link">¶</a></h2>
 <p>Long ago, <strong>World-Serpents</strong> roamed the land. They were neither immortal nor able to reproduce, and over time they dwindled until only one remained: <strong>Sserstryss</strong>. From this last World-Serpent's corpse, the <strong>Austropetolian Archipelago</strong> itself is said to have formed.</p>
 <p>This makes the Snake Isles the literal body of a god. Shamanist geography is therefore sacred geography: islands, coasts, and waters are not merely places, but remains of divine life.</p>
@@ -80,6 +88,10 @@
 </ul>
 <h2 id="legacy">Legacy<a class="headerlink" href="#legacy" title="Permanent link">¶</a></h2>
 <p>Shamanist belief preserves the oldest serpentine memory: a world shaped by World-Serpents before later empires, slaves, Naga, and post-Collapse states. It remains a key contrast to later, more organized serpentine and Austropetolian traditions.</p>
+<h2 id="the-velkopic-reinterpretation">The Velkopic Reinterpretation<a class="headerlink" href="#the-velkopic-reinterpretation" title="Permanent link">¶</a></h2>
+<p>Current deity accounts describe <strong>Zyalassr</strong> as the First Prophet who taught that Sserstryss alone was the ancestral World-Serpent, while later figures with divine powers were prophets rather than independent gods. The resulting <strong>Velkopic</strong> reforms reinterpreted older worship without erasing its remembered teachers and heroes.</p>
+<p>A newly recorded prophet, <strong>Nenataulong</strong>, was the lakan of the imperium's first dynasty. His followers included orphans and wanderers displaced by incessant wars. Victories in his effort to unite serpentkind were interpreted as divine approval; he entered the older pantheon and was later remembered as a prophet following the reforms.</p>
+<p>Source: <code>localization/english/deities/deities_shamanist_beliefs_l_english.yml</code> at the <a href="sources.html">October development snapshot</a>. The account preserves the distinction between older deification and later prophetic interpretation.</p>
 <p><em>See also: <a href="ular-pria.html">Ular-Pria</a>, <a href="austropetolian.html">Austropetolians</a>, <a href="sea-serpent.html">Sea Serpent</a>, <a href="religions.html">Religions</a>, and <a href="timeline.html">Timeline</a>.</em></p>
     </div>
   </div>
@@ -88,7 +100,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="austropetolian.html"><span class="chip-c">Races</span>Austropetolians (Naga)</a><a class="chip" href="religions.html"><span class="chip-c">Religions</span>Religions</a><a class="chip" href="sea-serpent.html"><span class="chip-c">Races</span>Sea Serpents</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a><a class="chip" href="ular-pria.html"><span class="chip-c">Races</span>Ular-Pria</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="austropetolian.html"><span class="chip-c">Races</span>Austropetolians (Naga)</a><a class="chip" href="reading-the-chronicles.html"><span class="chip-c">History</span>Reading the Chronicles</a><a class="chip" href="religions.html"><span class="chip-c">Religions</span>Religions</a><a class="chip" href="sea-serpent.html"><span class="chip-c">Races</span>Sea Serpents</a><a class="chip" href="sources.html"><span class="chip-c">Lore</span>Sources</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a><a class="chip" href="ular-pria.html"><span class="chip-c">Races</span>Ular-Pria</a><a class="chip" href="world-atlas.html"><span class="chip-c">Regions</span>World Atlas</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="seekism.html"><span>Previous</span><strong>Seekism</strong></a><a class="pn next" href="srrohebrikk.html"><span>Next</span><strong>Srrøhebrikk</strong></a></nav>
 </article>
 

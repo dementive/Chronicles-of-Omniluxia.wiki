@@ -2,6 +2,8 @@
 
 **Helluvianism** is one of the great organized, multiethnic faiths of Omniluxia. It is a monotheistic religion centered on **Hellas**, a merciful creator god, and it began among the Kainaxari of northern [Luxterra](Luxterra). Its spread across continents has profoundly destabilized the old Zani religious order.
 
+<aside class="lore-note" data-lore-status="mixed"><p><strong>History and interpretation.</strong> The article combines the faith’s own claims, historical spread, and campaign rules. The sacred history is attributed to its followers. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
+
 ## Beliefs
 
 The sole god of the faith is **Hellas**, the "Creator of All Things That Can Never Be Known," often called the **Great Father**. He is revered as a merciful deity who created all creatures in his image, making the faith appealing to humans and many non-human peoples alike.
@@ -27,5 +29,15 @@ Among his most devoted followers was **Pouirruipa the Follower**, a former templ
 Helluvianism spread rapidly after the Great Collapse. By 710 LC, it had been adopted by all Intermarenicans, and early Kainaxari converts appeared. In 874 LC, Uttarasmake converted and promoted the faith across the Soventeir Empire, and the religion also spread to [Ytalia](Kingdom-of-Ytalia).
 
 The faith has come to dominate parts of the [Razani Empire](Razani-Empire), Ytalia, and the [Marenica Sea](Marenica-Sea), where the Shannah leads the faithful. Zani authorities denounce it as the **Helluvian Heresy**, but persecution often strengthened its appeal among commoners, subject peoples, and communities alienated by imperial religion.
+
+## The Historical Omostthanats
+
+The **Omostthanat of the Veiled Lamps (746–748 LC)** followed O-Peliaz's martyrdom. Its attempt to relieve Kainaxarthos failed, but its retreating ships rescued persecuted families. The **Omostthanat of the Open Harbors (898–902 LC)** later helped the Second Great Helluvian Revolt secure Central Intermarenica. Its liberated port councils accepted the Shannah's spiritual authority while refusing his governors. Together, the expeditions left the faith with competing measures of a holy war's success: territory won, lives preserved, and the independence of the communities that answered the summons. See the [timeline](Timeline#historical-omostthanats) and [Omostthanat](Omostthanat) for the accounts.
+
+## The Shannah's Summons and the Refugee Voyage
+
+The [Omostthanat](Omostthanat) is the Shannah's call to a sacred expedition, answered by independent Helluvian rulers with armies, offerings, or refusal. Current campaign accounts also connect the office to control of Ddu-Nuinop, where a new claimant may establish sole authority.
+
+The [Ularian explorer](Ularian-Explorer) carries another face of the faith: a company of persecuted families asking foreign rulers for somewhere to live and worship. Depending on their reception, their voyage may end in refuge at court, a protected subject settlement, or the founding of Etenazun.
 
 *See also: [O-Peliaz](O-Peliaz), [Uttarasmake](Uttarasmake), [Great Collapse](Great-Collapse), [Razani Empire](Razani-Empire), [Kingdom of Ytalia](Kingdom-of-Ytalia), and [Marenica Sea](Marenica-Sea).*

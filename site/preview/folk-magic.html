@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=7ba55fcd83">
-<script src="assets/site.js?v=7ba55fcd83" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=69f3c23357">
+<script src="assets/site.js?v=69f3c23357" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -31,6 +31,11 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
+    <form class="archive-search" action="all.html" role="search" aria-label="Search the wiki">
+      <label class="sr-only" for="archive-query">Search the wiki</label>
+      <input id="archive-query" name="q" type="search" placeholder="Search lore…" required>
+      <button type="submit">Search</button>
+    </form>
     <details class="nav-menu" open>
       <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
       <nav class="nav" id="site-nav" aria-label="Primary">
@@ -45,6 +50,7 @@
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
+          <a href="world-atlas.html">Atlas</a>
           <a href="all.html">All Pages</a>
       </nav>
     </details>
@@ -59,13 +65,13 @@
       <a class="eyebrow" href="c-magic.html">Magic</a>
       <h1>Folk Magic</h1>
 
-      <p class="meta"><span>529 words</span><i>&middot;</i><span>2 min read</span></p>
+      <p class="meta"><span>790 words</span><i>&middot;</i><span>4 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#human-traditions">Human Traditions</a></li><li><a href="#half-elven-and-halfling-traditions">Half-Elven and Halfling Traditions</a></li><li><a href="#water-valley-and-gnomish-traditions">Water, Valley, and Gnomish Traditions</a></li><li><a href="#dwarven-traditions">Dwarven Traditions</a></li><li><a href="#elven-traditions">Elven Traditions</a></li><li><a href="#orc-goblin-and-dragkhan-traditions">Orc, Goblin, and Dragkhan Traditions</a></li><li><a href="#serpentine-vampire-and-wraith-traditions">Serpentine, Vampire, and Wraith Traditions</a></li><li><a href="#religious-folk-magic">Religious Folk Magic</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#human-traditions">Human Traditions</a></li><li><a href="#half-elven-and-halfling-traditions">Half-Elven and Halfling Traditions</a></li><li><a href="#water-valley-and-gnomish-traditions">Water, Valley, and Gnomish Traditions</a></li><li><a href="#dwarven-traditions">Dwarven Traditions</a></li><li><a href="#elven-traditions">Elven Traditions</a></li><li><a href="#orc-goblin-and-dragkhan-traditions">Orc, Goblin, and Dragkhan Traditions</a></li><li><a href="#serpentine-vampire-and-wraith-traditions">Serpentine, Vampire, and Wraith Traditions</a></li><li><a href="#religious-folk-magic">Religious Folk Magic</a></li><li><a href="#teachers-towers-and-wizard-huts">Teachers, Towers, and Wizard Huts</a></li><li><a href="#kinweaving">Kinweaving</a></li><li><a href="#teachers-in-daily-life">Teachers in Daily Life</a></li></ol></nav>
     <div class="prose">
 
       <p><strong>Folk Magic</strong> is the broad family of practical magical traditions associated with peoples, cultures, and religions rather than formal schools alone. Unlike high magical theory, folk magic is remembered through local rites, inherited techniques, battlefield customs, and priestly or clan traditions.</p>
@@ -129,6 +135,14 @@
 <li><strong>Ancestor's Stars</strong> - a <a href="stellaric.html">Stellaric</a> rite adding charisma, finesse, or zeal.</li>
 <li><strong>Enlightenment</strong> - an Ascendic rite associated with army tradition, innovation, or zeal.</li>
 </ul>
+<h2 id="teachers-towers-and-wizard-huts">Teachers, Towers, and Wizard Huts<a class="headerlink" href="#teachers-towers-and-wizard-huts" title="Permanent link">¶</a></h2>
+<p>The current campaign accounts describe folk knowledge passing from master to apprentice through war, migration, and changes of faith. <strong>Mage Towers</strong> teach the traditions of the surrounding people, while <strong>wizard huts</strong> preserve particular entrusted spells even when local culture or religion changes. A pupil's ancestry or foreign tongue need not prevent instruction, and academy schooling is not required.</p>
+<p>An eligible adult can visit a teacher through the character's City interaction menu and permanently learn an offered spell. Each lesson costs <strong>50 personal gold</strong>. An ordinary first-time pupil becomes a <strong>Folk Practitioner</strong>, receiving 25 starting mana, a reserve of at least 200, and base regeneration of at least 2 mana per month before fatigue. Later lessons grant knowledge without refilling mana or granting academy disciplines. These numbers describe the October development rules.</p>
+<h3 id="kinweaving">Kinweaving<a class="headerlink" href="#kinweaving" title="Permanent link">¶</a></h3>
+<p><strong>Kinweaving</strong> transforms one local inhabitant into the ruling people's form and primary culture, bypassing normal racial assimilation penalties while preserving religion and social class. In campaign terms, it affects one pop in an owned, controlled territory at the caster's location or that of a commanded army. Its base cost is 100 mana, modified by terrain and caster rank; the same territory cannot receive another ritual for 365 days.</p>
+<p>These additions are recorded in <code>mechanics/omni_folk_discovery_l_english.yml</code>, <code>mechanics/omni_folk_practitioner_l_english.yml</code>, and <code>mechanics/omni_kinweaving_l_english.yml</code> under the English localization directory at the <a href="sources.html">October source snapshot</a>.</p>
+<h2 id="teachers-in-daily-life">Teachers in Daily Life<a class="headerlink" href="#teachers-in-daily-life" title="Permanent link">¶</a></h2>
+<p><a href="everyday-life.html">Everyday Life</a> describes the social relationships around local practitioners, their teachers, and the households that seek their help. These original regional customs supplement the campaign rules above.</p>
 <p><em>See also: <a href="magic.html">Magic</a>, <a href="magic-styles.html">Magic Styles</a>, <a href="spell.html">Spell</a>, <a href="kino.html">Kino</a>, <a href="zainudianism.html">Zainudianism</a>, and <a href="stellaric.html">Stellaric</a>.</em></p>
     </div>
   </div>
@@ -137,7 +151,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="austropetolian.html"><span class="chip-c">Races</span>Austropetolians (Naga)</a><a class="chip" href="ava.html"><span class="chip-c">Characters</span>Ava</a><a class="chip" href="copper-dwarf.html"><span class="chip-c">Races</span>Copper Dwarves</a><a class="chip" href="dragkhan.html"><span class="chip-c">Races</span>Dragkhans</a><a class="chip" href="drow.html"><span class="chip-c">Races</span>Drow</a><a class="chip" href="dwadais.html"><span class="chip-c">Characters</span>Dwadais</a><a class="chip" href="ferja.html"><span class="chip-c">Characters</span>Ferja</a><a class="chip" href="forest-elf.html"><span class="chip-c">Races</span>Forest Elves</a><a class="chip" href="frei.html"><span class="chip-c">Characters</span>Frei</a><a class="chip" href="geallian.html"><span class="chip-c">Cultures</span>Geallians</a><a class="chip" href="gnome.html"><span class="chip-c">Races</span>Gnome</a><a class="chip" href="goblin.html"><span class="chip-c">Races</span>Goblins</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="austropetolian.html"><span class="chip-c">Races</span>Austropetolians (Naga)</a><a class="chip" href="ava.html"><span class="chip-c">Characters</span>Ava</a><a class="chip" href="copper-dwarf.html"><span class="chip-c">Races</span>Copper Dwarves</a><a class="chip" href="dragkhan.html"><span class="chip-c">Races</span>Dragkhans</a><a class="chip" href="drow.html"><span class="chip-c">Races</span>Drow</a><a class="chip" href="dwadais.html"><span class="chip-c">Characters</span>Dwadais</a><a class="chip" href="everyday-life.html"><span class="chip-c">Cultures</span>Everyday Life</a><a class="chip" href="ferja.html"><span class="chip-c">Characters</span>Ferja</a><a class="chip" href="forest-elf.html"><span class="chip-c">Races</span>Forest Elves</a><a class="chip" href="frei.html"><span class="chip-c">Characters</span>Frei</a><a class="chip" href="geallian.html"><span class="chip-c">Cultures</span>Geallians</a><a class="chip" href="gnome.html"><span class="chip-c">Races</span>Gnome</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="divine-wells.html"><span>Previous</span><strong>Divine Wells</strong></a><a class="pn next" href="magic-instructions.html"><span>Next</span><strong>Magic Instructions</strong></a></nav>
 </article>
 

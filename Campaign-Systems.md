@@ -2,6 +2,8 @@
 
 This page summarizes major campaign systems added or substantially expanded after the wiki's July 2026 launch pass. Exact costs and probabilities continue to be balanced in the mod; the descriptions here focus on stable player-facing behavior.
 
+<aside class="lore-note" data-lore-status="campaign"><p><strong>Campaign possibility.</strong> These descriptions explain game systems and possible outcomes, not a list of events that have already happened. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
+
 ## Libraries and Scrolls
 
 Libraries now hold regional pools of scrolls arranged by subject and rarity. A country purchases an unread scroll once; known scrolls may then be read again without paying the purchase price. Common, uncommon, and rare works grant small research rewards in martial, civic, oratory, commerce, or religious technology.
@@ -31,5 +33,13 @@ Fleets may **Engage in Piracy** against vulnerable foreign coasts. Productive ta
 ## Equipment and Magic Automation
 
 The equipment system now distinguishes fixed gear layers more carefully, supports additional equippable artifacts, dispatches generated-item modifiers consistently, and lets AI characters and armies buy or equip useful gear. Magic study and army loadout logic have also been expanded so AI realms can use the mod's spell and equipment systems more reliably.
+
+## Religious Expeditions and Refugee Settlements
+
+The [Omostthanat](Omostthanat) system lets the Shannah prepare a Helluvian expedition, solicit military pledges or offerings, and launch, postpone, or cancel the undertaking. The [Ularian explorer](Ularian-Explorer) chain now supports refuge at foreign courts, small feudatory settlements, and alternative paths to Etenazun, alongside failure and death reports. These are branching campaign possibilities.
+
+## Learning Local Folk Magic
+
+Adult characters can study with local teachers at Mage Towers and fixed wizard huts without academy training. Lessons permanently unlock offered spells; ordinary pupils become Folk Practitioners. [Folk Magic](Folk-Magic) explains the teachers and the new **Kinweaving** ritual.
 
 *See also: [Gameplay Systems](Gameplay-Systems), [Items](Items), [Artifacts and Holy Site Items](Artifacts-and-Holy-Site-Items), [Magic Instructions](Magic-Instructions), and [Character Interactions](Character-Interactions).*

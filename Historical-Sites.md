@@ -113,3 +113,7 @@ Across Omniluxia, history is not confined to dusty chronicles or the names of fa
 ### Dragonscale School of Defensive Magic — [Soventeir Empire](Soventeir-Empire)
 
 **Province:** the Dragonscale Academy. Founded in 707 LC by fleeing Zani mages and local Zanicized Dragkhan mages, the Dragonscale School of Defensive Magic specializes in the Zare Jad Style. Its facilities rank among the finest in Morrigon, and its libraries preserve centuries of magical records. Here, wards are studied with the same seriousness other cities reserve for armies, and knowledge is treated as the first line of defense.
+
+## Visiting and Remembering
+
+[Pilgrimage and Festivals](Pilgrimage-and-Festivals) traces journeys between these places and explains their associations. Use the [World Atlas](World-Atlas) for regional context and [Reading the Chronicles](Reading-the-Chronicles) for the distinction between sacred tradition and physical evidence.

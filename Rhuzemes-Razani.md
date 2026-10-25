@@ -10,7 +10,7 @@ The epithet *Victorious* survives beside a much less secure political situation.
 
 ## Succession Crisis
 
-Rhuzemes has no uncontested heir. The Imperial Council is divided between his adopted non-Zani son and a young Uzani war hero elevated to Gonessemshom. Their rivalry threatens to turn the emperor's succession into civil war at the same moment that external powers are pressing against the realm.
+Rhuzemes has no uncontested heir. Many at the palace support his son, but most of the Imperial Council objects to the son’s lack of military experience and backs a young Uzani war hero elevated to Gonessemshom instead. Their rivalry threatens to turn the emperor's succession into civil war at the same moment that external powers are pressing against the realm.
 
 Accounts of Rhuzemes describe a tactically minded but mourning and deeply troubled ruler. The contrast suits his historical position: he bears an imperial title inherited from the founder of the Zani world, but governs a state forced to decide what part of that inheritance it can still preserve.
 

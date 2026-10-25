@@ -4,6 +4,8 @@
 
 The comic is framed as a manuscript passed to Zorgolis's faithful servant **Arbogasto**. It should be read as a historical retelling rather than a neutral chronicle: Zorgolis writes from within the Zani and Razani worlds, praises the memory of Zanis and Cyrogelos, and admits that much of the story remains untold.
 
+<aside class="lore-note" data-lore-status="disputed"><p><strong>Disputed account.</strong> Zorgolis’s attributed historical retelling has a viewpoint and gaps. Its assertions are not automatically the archive’s independent conclusions. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
+
 ## The Zani legacy
 
 The account repeats the traditional story of **Zanis Zani** rising through the Eagelian military after years of wandering. When King Dbunnpun the Fat died, Zanis organized a coup and became king at twenty-four. With **Cyrogelos the Loyal** beside him, he conquered the civilized world over the following decades and created the Zani Empire.

@@ -2,6 +2,8 @@
 
 The **New World** is the broad eastern setting formed by the great mainland, the island realms of **Gurin**, **Dawostir**, **Ousri Nomas**, **Yugjigun**, and **Wuruwijab**, and the fungal island chain of **Wiishmshoo** and the **Hebreaden Archipelago**. Its campaign setup is now populated with nations, cultures, religions, bloodlines, and regional formables.
 
+<aside class="lore-note" data-lore-status="mixed"><p><strong>History and interpretation.</strong> The peoples and faiths are described from the current setup; larger formations and unification goals remain possible campaign developments. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
+
 ## Lands and Island Realms
 
 * **Gurin**, once labeled Ant Island in development files, is divided into northern, central, and southern regions and is home to Chivix and coastal civilizations.

@@ -3,6 +3,8 @@
 
 Zanis ruled during the opening century of the [Zanic Age](Zanic-Age). Later Zanisite tradition remembers him as the **First Emperor**, a demigod whose body was never found after his death in 97 LC. His enemies instead remembered him as the **False God**, the conqueror whose ambition broke old kingdoms, suppressed native faiths, and imposed Zanic rule across much of Luxterra and Morrigon.
 
+<aside class="lore-note" data-lore-status="mixed"><p><strong>History and interpretation.</strong> The emperor’s political history and later traditions of divinity are different kinds of claims; neither should silently substitute for the other. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
+
 ## Life
 
 ### Return to Eagelia

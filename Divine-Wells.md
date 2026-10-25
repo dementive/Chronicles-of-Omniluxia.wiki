@@ -2,6 +2,8 @@
 
 The **Divine Wells** are the sealed sources to which the power of three of the [Four Great Gods](Four-Great-Gods) became attached. They belong to **Wishtheon**, **Melodias**, and **Na’athran**, beings described as foreign to the universe of Omniluxia.
 
+<aside class="lore-note" data-lore-status="tradition"><p><strong>Religious tradition.</strong> This article presents the setting’s cosmological and sacred accounts of divine power, rather than a neutral geographical survey. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
+
 ## The three Wells
 
 - **Melodias’s Well** lies beneath the great hole on the Dissolved Island.

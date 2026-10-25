@@ -191,3 +191,60 @@ worse than no credits page.
 build_art.py only emits sizes the site loads: 1280 for desktop hero plates, 800
 for narrow viewports and the social preview. If you add a new size, wire it up
 in style.css, or don't generate it.
+
+
+ARCHIVE SEARCH
+--------------
+
+Every generated page has a Search lore field leading to all.html?q=WORDS.
+The All Pages archive searches article titles and full text, ranks title hits,
+shows matching excerpts, and filters by subject. Query and subject selections
+are kept in the URL so searches can be bookmarked and shared. The embedded
+index works with both local file previews and hosted copies; no search service
+is needed. JavaScript is required for full-text results. Without it, All Pages
+still lists every article. GitHub's own wiki uses its native wiki search link
+on Home; it does not execute this site's JavaScript.
+
+
+READER GUIDES AND SCHEMATIC MAPS
+------------------------------
+
+World-Atlas.md keeps a labeled geographic JPG fallback; Historical-Maps.md keeps
+static SVG relationship diagrams. Both retain linked text for the GitHub wiki. The static-site generator embeds the five trusted
+local SVGs so their region links work with keyboard and pointer input. No
+JavaScript is needed for map links or the native expandable historical panels.
+
+Regenerate historical diagrams after editing tools/generate_reader_maps.py:
+
+  python tools/generate_reader_maps.py
+  python site/build.py
+  python tools/test_reader_maps.py
+  python tools/check_site.py
+
+Maps explicitly distinguish schematic relationships from surveyed borders.
+Reading-the-Chronicles.md defines the shared lore-note labels. The visible
+notes are ordinary HTML text, so their meaning survives without CSS. Original
+social lore and newly composed voices are recorded separately in Sources.md.
+
+
+GEOGRAPHIC WORLD ATLAS
+----------------------
+
+The world atlas now uses actual province geometry and height relief. Build it
+with tools/generate_world_atlas.py --mod PATH. This generator requires numpy
+and Pillow (both are available in the bundled workspace Python). It reads the
+mod only; it does not modify game data. Run site/build.py afterwards.
+
+Outputs include the terrain WebP, starting-ownership border overlay, traced
+region SVG, labeled JPG fallback, and a JSON source manifest. Source positions
+and aspect ratio are preserved. Two old Eptelon references (598, 897) paint
+isolated impassable New World cells; they remain visible land but are excluded
+from Eptelon’s hit region. The manifest documents this adjustment.
+
+Zoom, pan, keyboard navigation, region selection, and the boundary toggle are
+implemented locally in site.js. No online map service is required, and the
+preview works from file://. Without JavaScript, region links still navigate
+to articles and the text guide remains available.
+
+The historical-diagram generator writes only its four historical SVGs; it
+never replaces the geographic world atlas.

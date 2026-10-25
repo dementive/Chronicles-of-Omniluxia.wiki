@@ -2,6 +2,8 @@
 
 **Zainudianism** is a major organized faith of the east, centered on the god **Zain'ud**, the holy city of **Makok**, and the revelations granted to [Bachin](Bachin) and [Jaoz](Jaoz). Its faithful, the [Zainudians](Zainudian-World), are fiercely devoted and hostile to those they believe would corrupt the faith.
 
+<aside class="lore-note" data-lore-status="mixed"><p><strong>History and interpretation.</strong> Revelations describe the faith’s sacred account; dated conquests and later political divisions belong to the chronological narrative. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
+
 ## The Two Prophets
 
 Zainudian tradition begins with two founders:

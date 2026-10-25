@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=7ba55fcd83">
-<script src="assets/site.js?v=7ba55fcd83" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=69f3c23357">
+<script src="assets/site.js?v=69f3c23357" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -31,6 +31,11 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
+    <form class="archive-search" action="all.html" role="search" aria-label="Search the wiki">
+      <label class="sr-only" for="archive-query">Search the wiki</label>
+      <input id="archive-query" name="q" type="search" placeholder="Search lore…" required>
+      <button type="submit">Search</button>
+    </form>
     <details class="nav-menu" open>
       <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
       <nav class="nav" id="site-nav" aria-label="Primary">
@@ -45,6 +50,7 @@
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
+          <a href="world-atlas.html">Atlas</a>
           <a href="all.html">All Pages</a>
       </nav>
     </details>
@@ -59,13 +65,13 @@
       <a class="eyebrow" href="c-races.html">Races</a>
       <h1>High Elves</h1>
 
-      <p class="meta"><span>326 words</span><i>&middot;</i><span>1 min read</span></p>
+      <p class="meta"><span>418 words</span><i>&middot;</i><span>2 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#biology">Biology</a></li><li><a href="#society">Society</a></li><li><a href="#the-high-elven-peace">The High Elven Peace</a></li><li><a href="#mixed-peoples-and-related-races">Mixed Peoples and Related Races</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#biology">Biology</a></li><li><a href="#society">Society</a></li><li><a href="#the-high-elven-peace">The High Elven Peace</a></li><li><a href="#mixed-peoples-and-related-races">Mixed Peoples and Related Races</a></li><li><a href="#the-imperium-of-the-three-crowns">The Imperium of the Three Crowns</a></li></ol></nav>
     <div class="prose">
 
       <p>The <strong>High Elves</strong> came from a continent far from the rest of Omniluxia and appear to be distant relatives of the <a href="forest-elf.html">Forest Elves</a>, including the <a href="aneic.html">Aneic</a>. For much of recorded history they have been a colonizing and slaving power whose invasions shaped <a href="arteon.html">Arteon</a>, <a href="eptelon.html">Eptelon</a>, <a href="horteon.html">Horteon</a>, and the Melodian continents.</p>
@@ -86,6 +92,9 @@
 <li><a href="half-elf.html">Half-Elves</a> - mixed descendants of Elves and Humans.</li>
 <li><a href="forest-elf.html">Forest Elves</a> - older or parallel Elven branches tied to Mother Earth and the Eldritch forests.</li>
 </ul>
+<h2 id="the-imperium-of-the-three-crowns">The Imperium of the Three Crowns<a class="headerlink" href="#the-imperium-of-the-three-crowns" title="Permanent link">¶</a></h2>
+<p>The current formation tradition names the proposed union <strong>Rhoi-Kuonsvrie Imperium</strong>, the <strong>Imperium of the Three Crowns</strong>. It recalls <a href="atheus.html">Atheus the Conqueror</a>'s ambition to unite the vast northwestern continents into a permanent homeland for his people, an ambition frustrated by division among his descendants. A High Elven lord who brings the three continents under one banner may pursue that union. It is a possible restoration, not an existing empire in 1000 LC.</p>
+<p>The name and account come from <code>localization/english/nation_formation_l_english.yml</code> at the <a href="sources.html">October development snapshot</a>.</p>
 <p><em>See also: <a href="atheus.html">Atheus</a>, <a href="atheus-dominion.html">Atheus Dominion</a>, <a href="cymeva-atheus.html">Cymeva Atheus</a>, <a href="high-elven-civil-war.html">High Elven Civil War</a>, <a href="aralans.html">Aralans</a>, and <a href="arteon.html">Arteon</a>.</em></p>
     </div>
   </div>

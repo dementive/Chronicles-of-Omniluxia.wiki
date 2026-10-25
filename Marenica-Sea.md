@@ -25,4 +25,8 @@ Incoming Werhenlander kingdoms seek expansion by force. Having driven the northe
 
 This pressure makes the Marenica Sea more than a trade zone. It is a frontier where Illorian revival, Helluvian authority, Werhenlander conquest, and older local traditions all collide.
 
+## Households, Pilgrims, and Port Memory
+
+Follow [Everyday Life](Everyday-Life) for harbor households and work, [Pilgrimage and Festivals](Pilgrimage-and-Festivals) for the Veiled Lamps and Harbor Bells observances, and [Voices of the Chronicles](Voices-of-the-Chronicles) for rival readings of the Open Harbors settlement. These customs and voices are original additions to the existing maritime history.
+
 *See also: [Illorians](Illorians), [Helluvianism](Helluvianism), [Werhenlanders](Werhenlanders), [Razani Empire](Razani-Empire), and [Geallian](Geallian).*

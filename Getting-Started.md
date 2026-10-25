@@ -24,4 +24,8 @@ The wiki describes the campaign world at **1000 LC**. Read the [Countries](Count
 
 For a bug, include the mod version, game version, whether the problem reproduces in a new campaign, and a short reproduction path. Keep the wiki's [Sources](Sources) distinctions intact when adding material; the generated site's Credits & Licences page records the presentation-layer artwork and typography. Mark uncertain or deliberately withheld canon rather than presenting it as settled fact.
 
+## Explore the Setting
+
+Begin with [The World in 1000 LC](World-in-1000-LC), use the [World Atlas](World-Atlas) to choose a region, and compare the [Historical Maps](Historical-Maps) for context. For life outside royal courts, read [Everyday Life](Everyday-Life) and [Pilgrimage and Festivals](Pilgrimage-and-Festivals). [Reading the Chronicles](Reading-the-Chronicles) explains the archive's reading labels.
+
 *See also: [Gameplay Systems](Gameplay-Systems), [Sources](Sources), [Countries](Countries), and [Timeline](Timeline).*

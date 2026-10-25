@@ -47,7 +47,7 @@ The empire later reconquered western and central Intermarenica, but Werhenlander
 
 At the campaign start, the *Eastern Empire of the Zani* is led by the aging Razani wing of the Zani family from the **Unconquered City**. It is still reeling from near-destruction by [Jarenam the Formidable Dragon](Jarenam), who led the Yarenamian slave revolt in 977 LC and devastated Razani territory before being defeated at Gesma in 989 LC.
 
-The empire faces a looming succession crisis. The emperor has no clear heir, and the Imperial Council is split between his adopted non-Zani son and a young Uzani war hero raised to Gonessemshom. With wealthy [Baetep](Baetepian) lost to the House of Sertem, non-Geallian subjects slipping away, and Helluvian faith eroding religious unity, the Razani must brace for civil war and invasion at once.
+The empire faces a looming succession crisis. The emperor has no clear heir, and many at the palace support his son, while most of the Imperial Council objects to the son’s lack of military experience and instead backs a young Uzani war hero raised to Gonessemshom. With wealthy [Baetep](Baetepian) lost to the House of Sertem, non-Geallian subjects slipping away, and Helluvian faith eroding religious unity, the Razani must brace for civil war and invasion at once.
 
 *See also: [Zani Empire](Zani-Empire), [Nazani Empire](Nazani-Empire), [Geallian](Geallian), [Helluvianism](Helluvianism), [Jarenam](Jarenam), and [Baetepian](Baetepian).*
 
@@ -79,6 +79,16 @@ Its **Imperium** locates formal power in a crown and dynasty. The title is there
 The levy is built chiefly around **light infantry (55%)**, supported by heavy infantry (30%), light cavalry (15%). This describes the forces attributed to the state in 1000 LC, not a single martial tradition shared by every inhabitant.
 
 The levy should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the territorial record shows the communities and resources supporting that force.
+
+## Council, Theons, and Slave Estates
+
+The October development accounts expand the institutions behind the succession crisis. The **Imperial Council**, established under **Osezu the Reformer**, originally checked imperial power and gave the minor Zani houses a voice. Its later kingmaking helped bring about the **Imperial Purge of 690 LC**, instigated by [Rozunse Razani](Rozunse-Razani) after the murder of O-punnz the Great Restorer.
+
+The **Theon System** developed around the reign of **Brenzun Razani** in the 800s LC. Inspired by the early empire's Gashanuzte System, it delegated civil and military authority to governors. Powerful **Vadatheons** and **Lisintheons** could defend and administer the battered realm cheaply, but their entrenched power came to challenge the central government.
+
+The **Amsinenne** are large slave estates accumulated by noble families over generations. Together with the Theon System, they concentrate wealth and political influence in a few houses. In possible reform campaigns, abolishing the council or estates may provoke noble rebellions; council support for a claimant can also be granted and withdrawn. These outcomes are possibilities, rather than completed reforms in 1000 LC.
+
+Source: `localization/english/eventsrazanicivil_l_english.yml` at the [October development snapshot](Sources).
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->

@@ -4,6 +4,8 @@
 
 The **Age of Invasions** is the uncertain final division of the surviving chronology. Its dated notices begin in **1002 LC**, although an older age marker tentatively places the Revant Invasion in **1050 LC**. The mismatch means that the exact boundary between this period and the [Middle Age](Middle-Age) remains unsettled.
 
+<aside class="lore-note" data-lore-status="disputed"><p><strong>Disputed account.</strong> The age boundary and some later notices remain unsettled. These events lie beyond the 1000 LC campaign threshold. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
+
 ## Chronology
 
 * 1002 LC

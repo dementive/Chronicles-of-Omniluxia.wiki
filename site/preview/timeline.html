@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=7ba55fcd83">
-<script src="assets/site.js?v=7ba55fcd83" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=69f3c23357">
+<script src="assets/site.js?v=69f3c23357" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -31,6 +31,11 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
+    <form class="archive-search" action="all.html" role="search" aria-label="Search the wiki">
+      <label class="sr-only" for="archive-query">Search the wiki</label>
+      <input id="archive-query" name="q" type="search" placeholder="Search lore…" required>
+      <button type="submit">Search</button>
+    </form>
     <details class="nav-menu" open>
       <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
       <nav class="nav" id="site-nav" aria-label="Primary">
@@ -45,6 +50,7 @@
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
+          <a href="world-atlas.html">Atlas</a>
           <a href="all.html">All Pages</a>
       </nav>
     </details>
@@ -53,23 +59,25 @@
 
 
 <article class="page">
-  <div class="hero" style="--plate:url('img/hero-03-1280.jpg');--plate-sm:url('img/hero-03-800.jpg')">
+  <div class="hero has-toc-hero" style="--plate:url('img/hero-03-1280.jpg');--plate-sm:url('img/hero-03-800.jpg')">
     <div class="hero-art" aria-hidden="true"></div>
     <div class="hero-in">
       <a class="eyebrow" href="c-history.html">History</a>
       <h1>Timeline</h1>
 
-      <p class="meta"><span>302 words</span><i>&middot;</i><span>1 min read</span></p>
+      <p class="meta"><span>507 words</span><i>&middot;</i><span>2 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
-  <div class="wrap" id="main">
-
+  <div class="wrap has-toc" id="main">
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#historical-ages">Historical Ages</a></li><li><a href="#historical-omostthanats">Historical Omostthanats</a></li><li><a href="#reading-the-chronology">Reading the chronology</a></li><li><a href="#compare-maps-and-memories">Compare Maps and Memories</a></li></ol></nav>
     <div class="prose">
 
       <p>The history of Omniluxia stretches from the first shaping of the world to the invasions confronting its modern realms. This page is the chronological gateway; each historical age contains its complete surviving sequence. Dates before and after the adoption of the <a href="luxterran-calendar.html">Luxterran Calendar</a> are marked <strong>BLC</strong> and <strong>LC</strong>.</p>
 <p>The late Zanic period is also summarized in the <a href="https://www.youtube.com/watch?v=IlOfHsAzH1U" target="_blank" rel="noopener" class="ext">Visual History of the Zani Empire, 619–1001 LC</a>; see the <a href="sources.html">source record</a> for context.</p>
+<aside class="lore-note" data-lore-status="mixed"><p><strong>History and interpretation.</strong> This is the working chronology. Religious explanations remain attributed, the two historical Omostthanats are original wiki additions, and later campaign possibilities are identified separately. <a href="reading-the-chronicles.html">How to read the archive</a>.</p></aside>
+
 <h2 id="historical-ages">Historical Ages<a class="headerlink" href="#historical-ages" title="Permanent link">¶</a></h2>
 <table>
 <thead>
@@ -122,8 +130,16 @@
 </tr>
 </tbody>
 </table>
+<h2 id="historical-omostthanats">Historical Omostthanats<a class="headerlink" href="#historical-omostthanats" title="Permanent link">¶</a></h2>
+<p>Two <a href="omostthanat.html">Omostthanats</a>, or Helluvian crusades, illustrate the growing reach and limits of the Shannah's authority after the <a href="great-collapse.html">Great Collapse</a>. Their full entries appear in the <a href="post-zanic-age.html">Post-Zanic Age chronology</a>.</p>
+<ul>
+<li><strong>746–748 LC — Omostthanat of the Veiled Lamps:</strong> called after <a href="o-peliaz.html">O-Peliaz</a>'s martyrdom to relieve Kainaxarthos and secure Bubdonno. Divided leadership, blocked supply routes, and disease force a withdrawal. The host retains no territory, but evacuates persecuted families; its mourning lamps become a symbol of mercy amid military failure.</li>
+<li><strong>898–902 LC — Omostthanat of the Open Harbors:</strong> a coordinated naval and relief expedition supporting the Second Great Helluvian Revolt. It helps free Central Intermarenica by supplying the rebel ports and isolating imperial garrisons. The liberated cities acknowledge the Shannah's spiritual authority but retain their own governments, turning a military success into a lasting limit on his temporal ambitions.</li>
+</ul>
 <h2 id="reading-the-chronology">Reading the chronology<a class="headerlink" href="#reading-the-chronology" title="Permanent link">¶</a></h2>
 <p>For a shorter thematic route through the same history, use <a href="historical-events.html">Historical Events</a>. Readers following the imperial story can move from the <a href="zanic-age.html">Zanic Age</a> through the <a href="great-northern-war.html">Great Northern War</a>, <a href="great-collapse.html">Great Collapse</a>, <a href="razani-nazani-split.html">Razani–Nazani Split</a>, and <a href="post-zanic-age.html">Post-Zanic Age</a> into <a href="recent-events.html">Recent Events</a>.</p>
+<h2 id="compare-maps-and-memories">Compare Maps and Memories<a class="headerlink" href="#compare-maps-and-memories" title="Permanent link">¶</a></h2>
+<p>Follow <a href="historical-maps.html">Historical Maps</a> through 669, 690, 902, and 1000 LC, or compare the original in-world perspectives in <a href="voices-of-the-chronicles.html">Voices of the Chronicles</a>. <a href="reading-the-chronicles.html">Reading the Chronicles</a> explains dates, narrator bias, and possible campaign outcomes.</p>
 <p><em>See also: <a href="history.html">History</a>, <a href="historical-events.html">Historical Events</a>, <a href="luxterran-calendar.html">Luxterran Calendar</a>, and <a href="recent-events.html">Recent Events</a>.</em></p>
     </div>
   </div>
@@ -132,8 +148,8 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="age-of-invasions.html"><span class="chip-c">History</span>Age of Invasions</a><a class="chip" href="great-collapse.html"><span class="chip-c">History</span>The Great Collapse</a><a class="chip" href="great-northern-war.html"><span class="chip-c">History</span>Great Northern War</a><a class="chip" href="historical-events.html"><span class="chip-c">History</span>Important Historical Events</a><a class="chip" href="history.html"><span class="chip-c">History</span>History</a><a class="chip" href="human-age.html"><span class="chip-c">History</span>Human Age</a><a class="chip" href="luxterran-calendar.html"><span class="chip-c">History</span>Luxterran Calendar</a><a class="chip" href="middle-age.html"><span class="chip-c">History</span>Middle Age</a><a class="chip" href="mythic-age.html"><span class="chip-c">History</span>Mythic Age</a><a class="chip" href="omnic-age.html"><span class="chip-c">History</span>Omnic Age</a><a class="chip" href="post-zanic-age.html"><span class="chip-c">History</span>Post-Zanic Age</a><a class="chip" href="razani-nazani-split.html"><span class="chip-c">History</span>Razani–Nazani Split</a></div></section>
-  <nav class="pagenav"><a class="pn prev" href="great-collapse.html"><span>Previous</span><strong>The Great Collapse</strong></a><a class="pn next" href="changelog.html"><span>Next</span><strong>Wiki Changelog</strong></a></nav>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="age-of-invasions.html"><span class="chip-c">History</span>Age of Invasions</a><a class="chip" href="great-collapse.html"><span class="chip-c">History</span>The Great Collapse</a><a class="chip" href="great-northern-war.html"><span class="chip-c">History</span>Great Northern War</a><a class="chip" href="historical-events.html"><span class="chip-c">History</span>Important Historical Events</a><a class="chip" href="historical-maps.html"><span class="chip-c">History</span>Historical Maps</a><a class="chip" href="history.html"><span class="chip-c">History</span>History</a><a class="chip" href="human-age.html"><span class="chip-c">History</span>Human Age</a><a class="chip" href="luxterran-calendar.html"><span class="chip-c">History</span>Luxterran Calendar</a><a class="chip" href="middle-age.html"><span class="chip-c">History</span>Middle Age</a><a class="chip" href="mythic-age.html"><span class="chip-c">History</span>Mythic Age</a><a class="chip" href="o-peliaz.html"><span class="chip-c">Characters</span>O-Peliaz</a><a class="chip" href="omnic-age.html"><span class="chip-c">History</span>Omnic Age</a></div></section>
+  <nav class="pagenav"><a class="pn prev" href="world-in-1000-lc.html"><span>Previous</span><strong>The World in 1000 LC</strong></a><a class="pn next" href="voices-of-the-chronicles.html"><span>Next</span><strong>Voices of the Chronicles</strong></a></nav>
 </article>
 
 

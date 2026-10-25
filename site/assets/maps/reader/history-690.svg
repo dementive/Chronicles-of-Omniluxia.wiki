@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 590" role="group" aria-labelledby="atlas-690-title atlas-690-desc">
+<title id="atlas-690-title">690 LC · the divided inheritance</title>
+<desc id="atlas-690-desc">Competing claims to one empire; neither block implies complete control of its continent. Schematic relationship map; no surveyed historical borders.</desc>
+<style>
+ .map-bg {fill:#11191d} .map-grid {stroke:#243039;stroke-width:1}
+ .map-land {fill:#263930;stroke:#87a78c;stroke-width:2}
+ .map-east {fill:#3c3324;stroke:#d2b57d;stroke-width:2}
+ .map-island {fill:#27353f;stroke:#8aadb8;stroke-width:2}
+ .map-caption {font:16px Georgia,serif;fill:#d5cbbb}
+ .map-title {font:bold 25px Georgia,serif;fill:#f0d49d}
+ .map-label {font:bold 20px Georgia,serif;fill:#f0dfbb}
+ .map-small {font:15px Georgia,serif;fill:#d5cbbb}
+ .map-link:hover rect,.map-link:focus rect {stroke:#fff4d5;stroke-width:4;fill:#435044}
+ .map-route {fill:none;stroke:#97b6c0;stroke-width:2;stroke-dasharray:7 7}
+ a:focus {outline:3px solid #fff4d5}
+</style>
+<rect class="map-bg" width="1000" height="590" rx="16"/>
+<path class="map-grid" d="M0 160H1000M0 320H1000M0 480H1000M200 0V590M400 0V590M600 0V590M800 0V590"/>
+<text x="35" y="45" class="map-title">690 LC · the divided inheritance</text>
+<text x="35" y="80" class="map-caption">Political relationships at a selected date • click a panel to read its history</text><a href="Nazani-Empire" class="map-link" aria-label="Explore Nazani west">
+<title>Explore Nazani west</title><rect x="60" y="125" width="390" height="106" rx="22" class="map-land"/>
+<text x="78" y="156" class="map-label">Nazani west</text><text x="78" y="187" class="map-small">Obsrubtu declares the western succession.</text><text x="78" y="211" class="map-small">Imperial recovery follows goblin devastation.</text></a><a href="Razani-Empire" class="map-link" aria-label="Explore Razani east">
+<title>Explore Razani east</title><rect x="550" y="125" width="390" height="106" rx="22" class="map-east"/>
+<text x="568" y="156" class="map-label">Razani east</text><text x="568" y="187" class="map-small">Rozunse purges the Imperial Council.</text><text x="568" y="211" class="map-small">Eastern dynastic rule is established.</text></a><a href="Great-Collapse" class="map-link" aria-label="Explore An ocean between">
+<title>Explore An ocean between</title><rect x="290" y="315" width="420" height="106" rx="22" class="map-island"/>
+<text x="308" y="346" class="map-label">An ocean between</text><text x="308" y="377" class="map-small">The rupture prevents the old imperial response.</text><text x="308" y="401" class="map-small">Climate and coastlines are still recovering.</text></a><text x="35" y="500" class="map-caption">Competing claims to one empire; neither block implies complete control of its continent.</text>
+<text x="35" y="565" class="map-small">Schematic • no scale • positions and areas do not establish borders or distances</text>
+</svg>

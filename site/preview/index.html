@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=7ba55fcd83">
-<script src="assets/site.js?v=7ba55fcd83" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=69f3c23357">
+<script src="assets/site.js?v=69f3c23357" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -31,6 +31,11 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
+    <form class="archive-search" action="all.html" role="search" aria-label="Search the wiki">
+      <label class="sr-only" for="archive-query">Search the wiki</label>
+      <input id="archive-query" name="q" type="search" placeholder="Search lore…" required>
+      <button type="submit">Search</button>
+    </form>
     <details class="nav-menu" open>
       <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
       <nav class="nav" id="site-nav" aria-label="Primary">
@@ -45,6 +50,7 @@
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
+          <a href="world-atlas.html">Atlas</a>
           <a href="all.html">All Pages</a>
       </nav>
     </details>
@@ -62,10 +68,10 @@
       empire &mdash; three centuries after the Great Collapse shattered the old order.</p>
       <div class="splash-cta">
         <a class="btn primary" href="c-history.html">Enter the Chronicle</a>
-        <a class="btn" href="all.html">Browse all 296 pages</a>
+        <a class="btn" href="all.html">Browse all 306 pages</a>
       </div>
       <div class="splash-stats">
-        <div><strong>296</strong><span>articles</span></div>
+        <div><strong>306</strong><span>articles</span></div>
         <div><strong>76</strong><span>mapped realms</span></div>
         <div><strong>670 LC</strong><span>year of the great collapse</span></div>
         <div><strong>1000 LC</strong><span>atlas year</span></div>
@@ -85,7 +91,7 @@
           <div class="ccard-in">
             <h3>History</h3>
             <p>The chronicle of Omniluxia, from the first ages to the fracture of empires.</p>
-            <span class="ccard-n">21 entries</span>
+            <span class="ccard-n">26 entries</span>
           </div>
         </a>
         <a class="ccard" href="c-magic.html" style="--tex:url('img/tex-08.jpg')">
@@ -117,7 +123,7 @@
           <div class="ccard-in">
             <h3>Races</h3>
             <p>The peoples of the world, from the near-human to the utterly alien.</p>
-            <span class="ccard-n">46 entries</span>
+            <span class="ccard-n">47 entries</span>
           </div>
         </a>
         <a class="ccard" href="c-religions.html" style="--tex:url('img/tex-08.jpg')">
@@ -125,7 +131,7 @@
           <div class="ccard-in">
             <h3>Religions</h3>
             <p>Gods, prophets, pantheons, and the faiths that move nations.</p>
-            <span class="ccard-n">25 entries</span>
+            <span class="ccard-n">27 entries</span>
           </div>
         </a>
         <a class="ccard" href="c-cultures.html" style="--tex:url('img/tex-06.jpg')">
@@ -133,7 +139,7 @@
           <div class="ccard-in">
             <h3>Cultures</h3>
             <p>Tongues, traditions, and the culture groups that carry them.</p>
-            <span class="ccard-n">9 entries</span>
+            <span class="ccard-n">10 entries</span>
           </div>
         </a>
         <a class="ccard" href="c-continents.html" style="--tex:url('img/tex-00.jpg')">
@@ -149,7 +155,7 @@
           <div class="ccard-in">
             <h3>Regions</h3>
             <p>Continents, seas, forests, and the storied places between them.</p>
-            <span class="ccard-n">9 entries</span>
+            <span class="ccard-n">10 entries</span>
           </div>
         </a>
         <a class="ccard" href="c-countries.html" style="--tex:url('img/tex-10.jpg')">
@@ -261,7 +267,7 @@
       <h2>Orientation</h2>
       <p>Registers and guides for navigating the archive.</p>
     </header>
-    <div class="quick-links"><a class="quick-link" href="timeline.html"><strong>Timeline</strong><span>The history of Omniluxia stretches from the first shaping of the world to the invasions confronting its modern realms. This page is the chronological </span></a><a class="quick-link" href="realm-register.html"><strong>Realm Register</strong><span>This register gathers 76 mapped realms recorded in 1000 LC. Search by realm, capital, people, faith, or government; the filters distinguish political </span></a><a class="quick-link" href="glossary.html"><strong>Glossary</strong><span>This compact reference defines the calendar, identity, geography, and system terms that recur throughout the wiki. Use it when a page assumes context </span></a><a class="quick-link" href="historical-sites.html"><strong>Historical Sites</strong><span>Across Omniluxia, history is not confined to dusty chronicles or the names of fallen kings. It clings to the stones beneath a city, glimmers in a sacr</span></a></div>
+    <div class="quick-links"><a class="quick-link" href="world-in-1000-lc.html"><strong>The World in 1000 LC</strong><span>Three hundred and thirty years after the Great Collapse, Omniluxia is still living among the consequences of a world torn apart. Rival emperors claim </span></a><a class="quick-link" href="world-atlas.html"><strong>World Atlas</strong><span>Explore Omniluxia on the game’s actual coastlines and terrain. Select a land or sea to open its reading guide, zoom into a region, or compare the star</span></a><a class="quick-link" href="historical-maps.html"><strong>Historical Maps</strong><span>Compare four turning points in the imperial world&#x27;s history. These schematic maps explain relationships and changes in control; they do not reconstruc</span></a><a class="quick-link" href="timeline.html"><strong>Timeline</strong><span>The history of Omniluxia stretches from the first shaping of the world to the invasions confronting its modern realms. This page is the chronological </span></a><a class="quick-link" href="everyday-life.html"><strong>Everyday Life</strong><span>Most people encounter the world through a household, a workplace, a road, and the people who depend on them. An emperor&#x27;s succession matters when it c</span></a><a class="quick-link" href="pilgrimage-and-festivals.html"><strong>Pilgrimage and Festivals</strong><span>Sacred journeys connect places that politics divides. A road can lead to a prophet&#x27;s birthplace, an ancestral cave, a ruined palace, or a hill where a</span></a><a class="quick-link" href="voices-of-the-chronicles.html"><strong>Voices of the Chronicles</strong><span>The same event can be a deliverance, a rebellion, a failure of duty, or an opportunity to claim authority. These short perspectives let different peop</span></a><a class="quick-link" href="reading-the-chronicles.html"><strong>Reading the Chronicles</strong><span>Omniluxia&#x27;s archive contains history, sacred memory, partisan storytelling, and possibilities that only unfold during a campaign. A statement can be i</span></a><a class="quick-link" href="realm-register.html"><strong>Realm Register</strong><span>This register gathers 76 mapped realms recorded in 1000 LC. Search by realm, capital, people, faith, or government; the filters distinguish political </span></a><a class="quick-link" href="glossary.html"><strong>Glossary</strong><span>This compact reference defines the calendar, identity, geography, and system terms that recur throughout the wiki. Use it when a page assumes context </span></a><a class="quick-link" href="historical-sites.html"><strong>Historical Sites</strong><span>Across Omniluxia, history is not confined to dusty chronicles or the names of fallen kings. It clings to the stones beneath a city, glimmers in a sacr</span></a></div>
   </section>
 
   <section class="wrap closing">

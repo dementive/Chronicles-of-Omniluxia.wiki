@@ -64,4 +64,8 @@ Wiishmshoo is the Great Mushroom Island and contains Shomoshir, Kamushir, Aimosh
 
 The mainland now has eighteen named campaign regions, stretching from Valentis and Aurelian to Grimwold and Ulfmark. Its swamp, desert, mountain, forest, and coastal realms support the [Saurthi](Saurthi), [Chivix](Chivix), [Ayrith](Ayrith), [Tsaalan](Tsaalan), [Vothkin](Vothkin), [Ulvenar](Ulvenar), [Selkanu](Selkanu), [Khedrim](Khedrim), and [Tenmari](Tenmari).
 
+## A Map-Based Route
+
+Use the [World Atlas](World-Atlas) for a clickable regional diagram, existing continent plates, and thematic links; start with [The World in 1000 LC](World-in-1000-LC) for an overview of the current setting.
+
 *See also: [Continents](Continents), [New World](New-World), [Luxterra](Luxterra), [Morrigon](Morrigon), and [Countries](Countries).*

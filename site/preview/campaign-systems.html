@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=7ba55fcd83">
-<script src="assets/site.js?v=7ba55fcd83" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=69f3c23357">
+<script src="assets/site.js?v=69f3c23357" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -31,6 +31,11 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
+    <form class="archive-search" action="all.html" role="search" aria-label="Search the wiki">
+      <label class="sr-only" for="archive-query">Search the wiki</label>
+      <input id="archive-query" name="q" type="search" placeholder="Search lore…" required>
+      <button type="submit">Search</button>
+    </form>
     <details class="nav-menu" open>
       <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
       <nav class="nav" id="site-nav" aria-label="Primary">
@@ -45,6 +50,7 @@
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
+          <a href="world-atlas.html">Atlas</a>
           <a href="all.html">All Pages</a>
       </nav>
     </details>
@@ -59,16 +65,18 @@
       <a class="eyebrow" href="c-lore.html">Lore</a>
       <h1>Campaign Systems</h1>
 
-      <p class="meta"><span>466 words</span><i>&middot;</i><span>2 min read</span></p>
+      <p class="meta"><span>586 words</span><i>&middot;</i><span>3 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#libraries-and-scrolls">Libraries and Scrolls</a></li><li><a href="#disease-outbreaks">Disease Outbreaks</a></li><li><a href="#natural-disasters">Natural Disasters</a></li><li><a href="#adventures">Adventures</a></li><li><a href="#piracy-and-privateering">Piracy and Privateering</a></li><li><a href="#equipment-and-magic-automation">Equipment and Magic Automation</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#libraries-and-scrolls">Libraries and Scrolls</a></li><li><a href="#disease-outbreaks">Disease Outbreaks</a></li><li><a href="#natural-disasters">Natural Disasters</a></li><li><a href="#adventures">Adventures</a></li><li><a href="#piracy-and-privateering">Piracy and Privateering</a></li><li><a href="#equipment-and-magic-automation">Equipment and Magic Automation</a></li><li><a href="#religious-expeditions-and-refugee-settlements">Religious Expeditions and Refugee Settlements</a></li><li><a href="#learning-local-folk-magic">Learning Local Folk Magic</a></li></ol></nav>
     <div class="prose">
 
       <p>This page summarizes major campaign systems added or substantially expanded after the wiki's July 2026 launch pass. Exact costs and probabilities continue to be balanced in the mod; the descriptions here focus on stable player-facing behavior.</p>
+<aside class="lore-note" data-lore-status="campaign"><p><strong>Campaign possibility.</strong> These descriptions explain game systems and possible outcomes, not a list of events that have already happened. <a href="reading-the-chronicles.html">How to read the archive</a>.</p></aside>
+
 <h2 id="libraries-and-scrolls">Libraries and Scrolls<a class="headerlink" href="#libraries-and-scrolls" title="Permanent link">¶</a></h2>
 <p>Libraries now hold regional pools of scrolls arranged by subject and rarity. A country purchases an unread scroll once; known scrolls may then be read again without paying the purchase price. Common, uncommon, and rare works grant small research rewards in martial, civic, oratory, commerce, or religious technology.</p>
 <p>The scroll collection also functions as an in-game archive. Its works preserve competing accounts of Telamon, the Razani and Nazani succession, Jarenam's revolt, the Great Collapse, the Dragonscale School, Arteonian wars, Eptelonian colonization, and other histories. Because narrators often disagree, the scrolls are evidence from within the setting rather than a single omniscient chronicle.</p>
@@ -84,6 +92,10 @@
 <p>Fleets may <strong>Engage in Piracy</strong> against vulnerable foreign coasts. Productive targets include populous ports, marketplaces, cities, and metropolises; larger fleets can extract more value. Privateering increases national commerce income but harms raided ports, creates diplomatic resentment, and can end in rich plunder, costly fighting, or outright repulse.</p>
 <h2 id="equipment-and-magic-automation">Equipment and Magic Automation<a class="headerlink" href="#equipment-and-magic-automation" title="Permanent link">¶</a></h2>
 <p>The equipment system now distinguishes fixed gear layers more carefully, supports additional equippable artifacts, dispatches generated-item modifiers consistently, and lets AI characters and armies buy or equip useful gear. Magic study and army loadout logic have also been expanded so AI realms can use the mod's spell and equipment systems more reliably.</p>
+<h2 id="religious-expeditions-and-refugee-settlements">Religious Expeditions and Refugee Settlements<a class="headerlink" href="#religious-expeditions-and-refugee-settlements" title="Permanent link">¶</a></h2>
+<p>The <a href="omostthanat.html">Omostthanat</a> system lets the Shannah prepare a Helluvian expedition, solicit military pledges or offerings, and launch, postpone, or cancel the undertaking. The <a href="ularian-explorer.html">Ularian explorer</a> chain now supports refuge at foreign courts, small feudatory settlements, and alternative paths to Etenazun, alongside failure and death reports. These are branching campaign possibilities.</p>
+<h2 id="learning-local-folk-magic">Learning Local Folk Magic<a class="headerlink" href="#learning-local-folk-magic" title="Permanent link">¶</a></h2>
+<p>Adult characters can study with local teachers at Mage Towers and fixed wizard huts without academy training. Lessons permanently unlock offered spells; ordinary pupils become Folk Practitioners. <a href="folk-magic.html">Folk Magic</a> explains the teachers and the new <strong>Kinweaving</strong> ritual.</p>
 <p><em>See also: <a href="gameplay-systems.html">Gameplay Systems</a>, <a href="items.html">Items</a>, <a href="artifacts-and-holy-site-items.html">Artifacts and Holy Site Items</a>, <a href="magic-instructions.html">Magic Instructions</a>, and <a href="character-interactions.html">Character Interactions</a>.</em></p>
     </div>
   </div>
@@ -92,7 +104,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="artifacts-and-holy-site-items.html"><span class="chip-c">Items</span>Artifacts and Holy Site Items</a><a class="chip" href="character-interactions.html"><span class="chip-c">Lore</span>Character Interactions</a><a class="chip" href="gameplay-systems.html"><span class="chip-c">Lore</span>Gameplay Systems</a><a class="chip" href="items.html"><span class="chip-c">Items</span>Items</a><a class="chip" href="magic-instructions.html"><span class="chip-c">Magic</span>Magic Instructions</a><a class="chip" href="sources.html"><span class="chip-c">Lore</span>Sources</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="artifacts-and-holy-site-items.html"><span class="chip-c">Items</span>Artifacts and Holy Site Items</a><a class="chip" href="character-interactions.html"><span class="chip-c">Lore</span>Character Interactions</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="gameplay-systems.html"><span class="chip-c">Lore</span>Gameplay Systems</a><a class="chip" href="items.html"><span class="chip-c">Items</span>Items</a><a class="chip" href="magic-instructions.html"><span class="chip-c">Magic</span>Magic Instructions</a><a class="chip" href="omostthanat.html"><span class="chip-c">Religions</span>Omostthanat</a><a class="chip" href="reading-the-chronicles.html"><span class="chip-c">History</span>Reading the Chronicles</a><a class="chip" href="ularian-explorer.html"><span class="chip-c">History</span>The Ularian Explorer</a></div></section>
   <nav class="pagenav"><a class="pn next" href="character-interactions.html"><span>Next</span><strong>Character Interactions</strong></a></nav>
 </article>
 

@@ -11,7 +11,7 @@ This wiki is both an atlas and a chronicle. Follow a country from its flag and b
 * **For the newly populated eastern setting:** begin with the [New World](New-World), its [peoples](Races), and its [faiths](New-World-Faiths).
 * **For people and identity:** compare [Cultures](Cultures) with [Races](Races), then explore [Religions](Religions) and [Important Characters](Important-Characters).
 * **For the strange and wondrous:** enter through [Magic](Magic), [Divine Wells](Divine-Wells), [Great Wonders](Great-Wonders), or [Artifacts and Holy Site Items](Artifacts-and-Holy-Site-Items).
-* **For help navigating the archive:** use the [Glossary](Glossary), [Realm Register](Realm-Register), or [Historical Sites](Historical-Sites).
+* **For help navigating the archive:** use the [GitHub wiki search](https://github.com/dementive/Chronicles-of-Omniluxia/search?type=wikis), [Glossary](Glossary), [Realm Register](Realm-Register), or [Historical Sites](Historical-Sites).
 * **For a story inside the story:** read [Tales from the Zanic Age](Tales-from-the-Zanic-Age), Zorgolis's partisan and incomplete account of the world that followed the Collapse.
 
 ## Explore Omniluxia 🌍
@@ -83,3 +83,11 @@ Search the mapped states of 1000 LC by realm, capital, people, faith, government
 ---
 
 *The Chronicles are a living historical archive of Omniluxia's peoples, places, faiths, and ages. Where surviving accounts disagree or fall silent, the uncertainty is preserved.*
+
+## New Routes Through the Chronicles
+
+* **Get your bearings:** [The World in 1000 LC](World-in-1000-LC) explains the powers, crises, and unfinished settlements at the campaign threshold.
+* **Explore by place:** the [World Atlas](World-Atlas) connects regional maps to countries, peoples, faiths, and events.
+* **Watch the world change:** [Historical Maps](Historical-Maps) compares 669, 690, 902, and 1000 LC with schematic diagrams and chronological explanations.
+* **Meet the people between the wars:** [Everyday Life](Everyday-Life) and [Pilgrimage and Festivals](Pilgrimage-and-Festivals) follow households, work, marriage, mourning, sacred journeys, and communal observances.
+* **Compare what people remember:** [Voices of the Chronicles](Voices-of-the-Chronicles) offers contrasting in-world perspectives; [Reading the Chronicles](Reading-the-Chronicles) explains history, belief, uncertainty, and campaign possibilities.

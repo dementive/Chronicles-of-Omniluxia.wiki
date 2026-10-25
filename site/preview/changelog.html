@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=7ba55fcd83">
-<script src="assets/site.js?v=7ba55fcd83" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=69f3c23357">
+<script src="assets/site.js?v=69f3c23357" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -31,6 +31,11 @@
     <a class="brand" href="index.html" aria-label="Chronicles of Omniluxia — home">
       <img src="assets/img/logo.png" alt="Chronicles of Omniluxia" width="128" height="57">
     </a>
+    <form class="archive-search" action="all.html" role="search" aria-label="Search the wiki">
+      <label class="sr-only" for="archive-query">Search the wiki</label>
+      <input id="archive-query" name="q" type="search" placeholder="Search lore…" required>
+      <button type="submit">Search</button>
+    </form>
     <details class="nav-menu" open>
       <summary class="navburger"><span></span><span class="sr-only">Open navigation</span></summary>
       <nav class="nav" id="site-nav" aria-label="Primary">
@@ -45,6 +50,7 @@
         <a href="c-regions.html">Regions</a>
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
+          <a href="world-atlas.html">Atlas</a>
           <a href="all.html">All Pages</a>
       </nav>
     </details>
@@ -59,18 +65,54 @@
       <a class="eyebrow" href="c-history.html">History</a>
       <h1>Wiki Changelog</h1>
 
-      <p class="meta"><span>358 words</span><i>&middot;</i><span>2 min read</span></p>
+      <p class="meta"><span>796 words</span><i>&middot;</i><span>4 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#2026-08-13-development-sync">2026-08-13 — Development Sync</a></li><li><a href="#2026-07-20-launch-pass">2026-07-20 — Launch Pass</a></li><li><a href="#ongoing-canon-work">Ongoing Canon Work</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#2026-10-25-geographic-atlas-rebuild">2026-10-25 — Geographic Atlas Rebuild</a></li><li><a href="#2026-10-25-atlas-and-reader-expansion">2026-10-25 — Atlas and Reader Expansion</a></li><li><a href="#2026-10-25-historical-omostthanats">2026-10-25 — Historical Omostthanats</a></li><li><a href="#2026-10-25-october-lore-review-and-archive-search">2026-10-25 — October Lore Review and Archive Search</a></li><li><a href="#2026-08-13-development-sync">2026-08-13 — Development Sync</a></li><li><a href="#2026-07-20-launch-pass">2026-07-20 — Launch Pass</a></li><li><a href="#ongoing-canon-work">Ongoing Canon Work</a></li></ol></nav>
     <div class="prose">
 
       <!-- primary-category: history -->
 
 <p>This page records public-facing wiki and presentation-layer changes. It is intentionally separate from the mod's full development changelog.</p>
+<h2 id="2026-10-25-geographic-atlas-rebuild">2026-10-25 — Geographic Atlas Rebuild<a class="headerlink" href="#2026-10-25-geographic-atlas-rebuild" title="Permanent link">¶</a></h2>
+<ul>
+<li>Replaced the misplaced box diagram with the mod’s actual world geometry, height relief, and river network.</li>
+<li>Added geographically traced region highlights, zoom, drag-to-pan, keyboard controls, region selection, reading panels, and an optional starting-realm boundary overlay.</li>
+<li>Expanded the atlas into a wide cartographic workspace with responsive controls and a full-map static fallback for the GitHub wiki.</li>
+<li>Recorded source hashes and the exclusion of two stale Eptelon area references from its highlight; no mod files were changed.</li>
+<li>Kept the historical relationship diagrams explicitly separate from the geographic world atlas and prevented their generator from overwriting it.</li>
+</ul>
+<h2 id="2026-10-25-atlas-and-reader-expansion">2026-10-25 — Atlas and Reader Expansion<a class="headerlink" href="#2026-10-25-atlas-and-reader-expansion" title="Permanent link">¶</a></h2>
+<ul>
+<li>Added a regional World Atlas with clickable diagrams, existing continent maps, and links to countries, peoples, faiths, and events.</li>
+<li>Added a World in 1000 LC overview and historical comparison maps for 669, 690, 902, and 1000 LC; all new diagrams identify their schematic limits.</li>
+<li>Added Everyday Life and Pilgrimage and Festivals, including regional household customs, sacred journeys, the Keeping of the Veiled Lamps, and Harbor Bells.</li>
+<li>Added competing in-world voices with chronological anchors and explicit identification as newly composed perspectives.</li>
+<li>Added Reading the Chronicles, consistent reading labels on selected existing articles, and source notes separating original lore from development material.</li>
+<li>Connected the guides through Home, Getting Started, subject hubs, the timeline, and related articles.</li>
+</ul>
+<h2 id="2026-10-25-historical-omostthanats">2026-10-25 — Historical Omostthanats<a class="headerlink" href="#2026-10-25-historical-omostthanats" title="Permanent link">¶</a></h2>
+<ul>
+<li>Added the Veiled Lamps expedition (746–748 LC), a failed relief crusade remembered for its refugee evacuation.</li>
+<li>Added the Open Harbors expedition (898–902 LC), a successful intervention in the Second Great Helluvian Revolt whose liberated cities retained their civic governments.</li>
+<li>Integrated both into the Post-Zanic chronology, linked them from the main Timeline, and expanded Omostthanat and Helluvianism with their historical legacy.</li>
+<li>Recorded these as original wiki lore separately from the GitHub development sources.</li>
+</ul>
+<h2 id="2026-10-25-october-lore-review-and-archive-search">2026-10-25 — October Lore Review and Archive Search<a class="headerlink" href="#2026-10-25-october-lore-review-and-archive-search" title="Permanent link">¶</a></h2>
+<ul>
+<li>Reviewed the public development branch through October 24 commit <code>3a042af</code> against the August source snapshot.</li>
+<li>Added Omostthanat and Ularian Explorer articles, distinguishing campaign possibilities from established history.</li>
+<li>Expanded Helluvianism and campaign guides with sacred expeditions, refugee settlements, and Etenazun.</li>
+<li>Expanded Folk Magic with local teachers, fixed wizard huts, Folk Practitioners, and Kinweaving.</li>
+<li>Updated the Razani succession premise in the empire and Rhuzemes articles.</li>
+<li>Expanded Razani institutions, Snakefolk prophetic traditions, golem origins, and the possible Sea Elven colony at Ashkarun.</li>
+<li>Added the Rhoi-Kuonsvrie Imperium formation tradition and Elemenic faith terminology.</li>
+<li>Added a search form to every generated-site page, using the existing full-text archive with ranked results, excerpts, and subject filters. Queries and subject filters can now be linked and restored from the URL.</li>
+<li>Linked GitHub's wiki-search interface from Home; custom JavaScript search runs in the generated static site.</li>
+</ul>
 <h2 id="2026-08-13-development-sync">2026-08-13 — Development Sync<a class="headerlink" href="#2026-08-13-development-sync" title="Permanent link">¶</a></h2>
 <ul>
 <li>Synchronized the wiki against the public repository's <code>dev</code> branch at commit <code>2bcb170e</code>.</li>
@@ -108,7 +150,7 @@
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
 </svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="getting-started.html"><span class="chip-c">Lore</span>Getting Started</a><a class="chip" href="new-world.html"><span class="chip-c">Regions</span>The New World</a><a class="chip" href="recent-events.html"><span class="chip-c">History</span>Recent Events</a><a class="chip" href="religions.html"><span class="chip-c">Religions</span>Religions</a><a class="chip" href="sources.html"><span class="chip-c">Lore</span>Sources</a><a class="chip" href="zani-empire.html"><span class="chip-c">Countries</span>Zani Empire</a></div></section>
-  <nav class="pagenav"><a class="pn prev" href="timeline.html"><span>Previous</span><strong>Timeline</strong></a><a class="pn next" href="wonder-age.html"><span>Next</span><strong>Wonder Age</strong></a></nav>
+  <nav class="pagenav"><a class="pn prev" href="voices-of-the-chronicles.html"><span>Previous</span><strong>Voices of the Chronicles</strong></a><a class="pn next" href="wonder-age.html"><span>Next</span><strong>Wonder Age</strong></a></nav>
 </article>
 
 

@@ -46,3 +46,12 @@ The [New World Faiths](New-World-Faiths) include the communal **Hive Concord**, 
 Above the mortal faiths stand the [Four Great Gods](Four-Great-Gods): [Wishtheon](Wishtheon), [Wielkopan](Wielkopan), [Naathran](Naathran), and [Melodias](Melodias). They are the strongest [Omniscients](Omniscient) remaining after the age of the [Primordials](Primordial).
 
 The [Divine Wells](Divine-Wells) explain why Wishtheon, Naathran, and Melodias were sealed away while Wielkopan remained an exception native to Omniluxia itself.
+
+## Further Reading from the October Archive
+
+* [Omostthanat](Omostthanat) — the Shannah’s sacred expeditions and the responses of Helluvian rulers.
+* [The Ularian Explorer](Ularian-Explorer) — persecuted families, foreign courts, and possible homes for a refugee community.
+
+## Lived Religion and Sacred Memory
+
+[Pilgrimage and Festivals](Pilgrimage-and-Festivals) connects established sacred sites and calendar associations with new regional customs. [Voices of the Chronicles](Voices-of-the-Chronicles) contrasts clergy, councils, and ordinary households; [Reading the Chronicles](Reading-the-Chronicles) explains when a claim describes belief rather than agreed history.

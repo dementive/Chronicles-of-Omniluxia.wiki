@@ -71,3 +71,7 @@ The two halves of the fractured [Zani Empire](Zani-Empire) remain the dominant c
 * [Qoes](Kingdom-of-Edis) - Copper Dwarven descendants of Edis the Grim, holding Bad-Furqorin, the City of Cinnabar, on the Skyreach Steppes.
 * [Kinones](Kinones) - clans and city-states of the Peaceful Valley, bound by faith in Kon.
 * Wood Elves - Waldonian, [Aneic](Aneic), and other dwellers of the World's Lungs and scattered Eldritch woods.
+
+## The Political Landscape
+
+[The World in 1000 LC](World-in-1000-LC) connects these realms to current crises. Use the [World Atlas](World-Atlas) to choose a region or [Historical Maps](Historical-Maps) to compare earlier imperial settlements.
