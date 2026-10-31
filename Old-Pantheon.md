@@ -20,8 +20,4 @@ The faith is not merely old; it is oppositional. It gives sacred meaning to peop
 
 ## The Elemenic Faith and Man'a
 
-Current religious localization also calls this tradition the **Elemenic Faith**, followed by Goblin and Hobgoblin cultures. It remembers the primordial gods and teaches that **man'a**, or spiritual power, determines a person's place in the religious and social hierarchy. As inheritors of [Melodias](Melodias)' gift, its adherents believe that consuming the hearts of defeated enemies can increase that power.
-
-This terminology is recorded in `localization/english/religions_l_english.yml` at the [October development snapshot](Sources).
-
 *See also: [Wishtheon](Wishtheon), [Mother Earth](Mother-Earth), [Old Dragon](Old-Dragon), [Goblin](Goblin), [Primordials](Primordial), and [Religions](Religions).*

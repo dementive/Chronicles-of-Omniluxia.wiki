@@ -21,8 +21,15 @@ The setting is easiest to understand when its lore and game systems are read tog
 * [Magic Instructions](Magic-Instructions) — the practical rules for using magic.
 * [Divine Wells](Divine-Wells) — the cosmological source of divine power and sealing.
 
-## Reading Mechanical Data
+## Recent Campaign Guides
 
-Generated entries preserve the values found in the game files. A missing localization line is not evidence that the mechanic does not exist; it means the current data snapshot has no authored public description. When a number is ambiguous, prefer the game's displayed tooltip and report the discrepancy with the mod version.
+* [Shannah](Shannah) — recognition, Authority, decrees, and Wars of Penance.
+* [The Shannah's Court](Shannahs-Court) — cultivation and Favor-funded petitions.
+* [Pastoral Council](Pastoral-Council) — attendance, voting, and agendas.
+* [Gathering of the Ashes](Gathering-of-the-Ashes) — the two-year sacred peace.
+* [Campaign Systems](Campaign-Systems) — Zerywani gatherings, trade ventures, vampire dominion, and other systems.
+* [Eptelon](Eptelon#revised-colonial-independence-route) — revised colonial independence terms.
+
+## Reading Mechanical Data
 
 *See also: [Campaign Systems](Campaign-Systems), [Getting Started](Getting-Started), [Items](Items), [Magic](Magic), [Bloodlines](Bloodlines), [Great Wonders](Great-Wonders), and [Sources](Sources).*

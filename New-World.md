@@ -31,14 +31,12 @@ The current setup introduces ten major New World peoples:
 
 The region supports several faiths unique to its political and racial history. The [New World Faiths](New-World-Faiths) include the Chivix **Hive Concord**, the **Wardenite Pact** of Na'athran's old outposts, the Mycelar **Hundred Schools of Kagayamashko** and imperial **Kyoshii Kagayamashko**, the Arame dream-faith of **Ijminga**, the sea-giant Mothers cults, the Jade Dwarven **Destwa Hebred**, and the anti-tyrannical **Maenuskartli** tradition.
 
-## Nations and Formables
+The New World contains dozens of realms, including Zsskarath, Volssk, Kazthan, Chivix, Mantheen, Hkkru, Ayrith, Skrael, Condar, Mycelar, Sporn, Tsaalan, Qadiir, Vothkin, Grimmel, Ulvenar, Garruk, Tenmari, Maru, Mycvera, Chivarra, Ayrneth, Temraja, Tzanar, Mushroot, Correnael, Roothal, Aerosros, Tidewaenai, and other regional states.
 
-The start now includes dozens of Q- and X-series New World countries, including Zsskarath, Volssk, Kazthan, Chivix, Mantheen, Hkkru, Ayrith, Skrael, Condar, Mycelar, Sporn, Tsaalan, Qadiir, Vothkin, Grimmel, Ulvenar, Garruk, Tenmari, Maru, Mycvera, Chivarra, Ayrneth, Temraja, Tzanar, Mushroot, Correnael, Roothal, Aerosros, Tidewaenai, and other regional states.
+## Nations and Formables
 
 The formation system gives these peoples local kingdoms and larger unification goals. Examples include the **Mosshide Dominion** and **Great Serpent Kingdom**, **Amberhive** and **Greathive Dominion**, **Cloudwatch** and the **Wind Empire**, **Sporewood** and the **Fungal Empire**, **Dunescar** and the **Dust Empire**, **Deepstone** and the **Mountain Realm**, **Frosthowl** and the **Howling Kingdom**, **Saltmere** and the **Tide Empire**, **Emberpeak** and the **Magma Kingdom**, and the **Jade Kingdom**, **Obsidian Throne**, and **Jade Empire**.
 
 ## Development Status
-
-The playable setup and its core localization are present, but this remains one of the most actively developed parts of the mod. Some inland map labels and individual country histories are still works in progress, so the wiki treats the current setup as a campaign reference rather than inventing histories that the source does not yet provide.
 
 *See also: [Races](Races), [Cultures](Cultures), [Religions](Religions), [Countries](Countries), [Regions](Regions), and [Recent Events](Recent-Events).*

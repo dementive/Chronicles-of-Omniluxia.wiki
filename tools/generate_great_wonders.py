@@ -11,15 +11,8 @@ MOD = Path(os.environ.get(
     "OMNILUXIA_MOD",
     Path.home() / "Documents" / "Paradox Interactive" / "Imperator" / "mod" / "Omniluxia",
 ))
-EXCLUDED_WONDER_KEYS = {
-    # Temporarily withheld while the New World rework is in progress.
-    "emberforge_bastion",
-    "tideward_sanctum",
-    "heartspore_colossus",
-    "skyloom_spire",
-    "deepstone_vault",
-    "shadowmoon_ziggurat",
-}
+# The six New World monuments are present in the October 31 starting setup.
+EXCLUDED_WONDER_KEYS: set[str] = set()
 
 
 def read_text(path: Path) -> str:

@@ -6,7 +6,7 @@ The **Northern Empire**, also called the **United Northern Empire** in the timel
 
 The Northern Kingdoms of the Nortii formed the United Northern Empire in 363 LC. By 370 LC, the new empire was strong enough to seize minor lands from the Zani Empire, establishing the rivalry that would eventually become the Great Northern War.
 
-For centuries the Northern Empire endured as the great counterweight to Zani power in the north. Its exact institutions are only lightly preserved in current wiki sources, but the timeline remembers multiple capitals and a powerful magical establishment.
+For centuries the Northern Empire endured as the great counterweight to Zani power in the north. Its exact institutions are only lightly preserved in surviving accounts, but the timeline remembers multiple capitals and a powerful magical establishment.
 
 ## Fall in the Great Northern War
 

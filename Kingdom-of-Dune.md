@@ -1,6 +1,5 @@
 # Kingdom of Dune
 
-
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="DUN">
   <figure>
@@ -86,6 +85,10 @@ Its **Plutocratic Monarchy** locates formal power in a crown and dynasty. The ti
 The levy is built chiefly around **light infantry (50%)**, supported by light cavalry (20%), heavy infantry (20%), camels (10%). This describes the forces attributed to the state in 1000 LC, not a single martial tradition shared by every inhabitant.
 
 The levy should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the territorial record shows the communities and resources supporting that force.
+
+## The Djedhid Reunification Campaign
+
+The revised campaign joins Dune's and Agaetep's branches of the **House of Djedhid**, descendants of the 31st Dynasty, through royal marriage. Agaetep becomes a feudatory, and a common heir, **Anesr**, can inherit its throne. Reclaiming **Adem** and **Meda** brings the **Freed Tosepian Archers**, six archer cohorts and a supply train, to the capital. This possible restoration of the True Pharons and their claim to the Pomegranate Throne belongs to the mission story, rather than a completed event in the fixed chronology.
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->

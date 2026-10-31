@@ -14,7 +14,7 @@ Most spells fall into one of five practical uses:
 * **Siege spells** affect the besieged settlement or the besieging army.
 * **Folk and divine spells** depend on culture, religion, or a special unlock rather than only a formal school.
 
-Spell cost is paid from the caster's mana pool. The mod scales that cost by local terrain and caster rank, so the listed cost is the base cost before those adjustments.
+Spell cost is paid from the caster's mana pool. That cost varies with local terrain and caster rank, so the listed cost is the base cost before those adjustments.
 
 ## Omnic Spells
 
@@ -128,6 +128,7 @@ Spell cost is paid from the caster's mana pool. The mod scales that cost by loca
 Divine blessings are realm-wide spells that last one year.
 
 | Blessing | Effect |
+
 |---|---|
 | Sword of Zanis | Light and heavy infantry offense increase by 10%. |
 | Light of True Faith | Pop conversion speed increases by 25%. |
@@ -183,7 +184,3 @@ Siege spells target the besieged settlement or strengthen the besieging army.
 | Plague Miasma | Siege version reduces garrison size and food. |
 | Glacial Tomb | Siege version weakens defenses and garrison size. |
 | Cataclysmic Eruption | Siege version heavily damages defenses and garrison size. |
-
-## Source Notes
-
-This page is based on the implemented spell options and modifiers in the Omniluxia mod files, especially `events/zorgo_magic_events.txt`, `common/modifiers/SPELLS_mods.txt`, `common/scripted_effects/OMNI_magic_spell_effects.txt`, and the spell localization files. Some older spell names remain as learning or unlock entries even where the current playable effect is represented through a newer battle, siege, or modifier implementation.

@@ -33,6 +33,4 @@ Related races include:
 
 The current formation tradition names the proposed union **Rhoi-Kuonsvrie Imperium**, the **Imperium of the Three Crowns**. It recalls [Atheus the Conqueror](Atheus)'s ambition to unite the vast northwestern continents into a permanent homeland for his people, an ambition frustrated by division among his descendants. A High Elven lord who brings the three continents under one banner may pursue that union. It is a possible restoration, not an existing empire in 1000 LC.
 
-The name and account come from `localization/english/nation_formation_l_english.yml` at the [October development snapshot](Sources).
-
 *See also: [Atheus](Atheus), [Atheus Dominion](Atheus-Dominion), [Cymeva Atheus](Cymeva-Atheus), [High Elven Civil War](High-Elven-Civil-War), [Aralans](Aralans), and [Arteon](Arteon).*

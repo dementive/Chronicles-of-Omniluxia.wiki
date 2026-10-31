@@ -22,9 +22,9 @@ Zanis used military strength, spies, and diplomacy to conquer or vassalize most 
 
 Zanis understood that foreign rule would be difficult for conquered peoples to accept. He began settling loyal Eagelian colonies in newly conquered territory, a policy that continued as the empire expanded beyond Eagelia.
 
-## Imperial Phases
+The chronicles preserve several major but unevenly documented imperial phases:
 
-The wiki's current source material preserves several major but unevenly documented imperial phases:
+## Imperial Phases
 
 * **War of the Three Emperors** - an imperial conflict awaiting fuller article treatment.
 * **Pax Zanica** - the long imperial order in which Zanic law, roads, legions, and culture spread across Luxterra and Morrigon. [Magonis the Wise](Magonis-the-Wise) founded the first magic guild during this period.

@@ -36,7 +36,7 @@ The [Timeline](Timeline) and Gnomish tradition preserve a long sacred history:
 
 Gnomes are inherently magical, curious, and inventive. Their discoveries were only recently systematized with the founding of the Taanka School of Projection Magic, but they already maintain a large magical community relative to their population.
 
-Current development notes rate Gnomish magical development at **Level 3** in [Development Rankings](Development-Rankings), with a 12.5 total and a 4/2/3/3 profile.
+Chroniclers rate Gnomish magical development at **Level 3** in [Development Rankings](Development-Rankings), with a 12.5 total and a 4/2/3/3 profile.
 
 ## Cultures and Figures
 

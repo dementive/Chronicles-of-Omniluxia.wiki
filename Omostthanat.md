@@ -4,7 +4,7 @@
 
 An **Omostthanat** is a sacred expedition called by the **Shannah** in the name of **Hellas**. Its summons asks independent [Helluvian](Helluvianism) rulers to support a common war with soldiers or offerings of gold. The new campaign accounts preserve both the clergy's promise of sacred duty and the anxieties of rulers and families whose people must bear the cost.
 
-<aside class="lore-note" data-lore-status="mixed"><p><strong>History and interpretation.</strong> The two dated historical expeditions are original wiki lore. Rules for calling future expeditions describe campaign possibilities. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
+<aside class="lore-note"><p>Religious explanations reflect the beliefs of their adherents. Future campaigns may take different courses.</p></aside>
 
 ## The Shannah and Ddu-Nuinop
 
@@ -23,7 +23,6 @@ The expedition seeks the target's capital province. Victory in battle does not i
 The Shannah may postpone departure or abandon the undertaking. Preparations can also fail if the Shahanat loses its independence, faith, or religious leadership, or if the target ceases to qualify. The accounts of cancellation describe offerings being returned and the faithful dispersing; they leave the moral judgment of the expedition to Hellas.
 
 ## Historical Expeditions
-
 ### Omostthanat of the Veiled Lamps, 746–748 LC
 
 Called after [O-Peliaz](O-Peliaz)'s martyrdom, the expedition sought to relieve Kainaxarthos and secure Bubdonno for the persecuted faithful. Its mourning lamps recalled the prisoners blinded by Nazani soldiers. Rival captains, failing supply routes, and disease defeated the undertaking; the surviving ships returned with refugees rather than conquered land. Its memory divided those who demanded victory from those who judged the rescued lives a worthy achievement.
@@ -34,12 +33,14 @@ This later expedition supported the Second Great Helluvian Revolt with a common 
 
 Both expeditions are part of the fixed [Timeline](Timeline#historical-omostthanats); their full sequence is recorded in the [Post-Zanic Age](Post-Zanic-Age).
 
-## Sources
-
-Based on the development snapshot `3a042afacdefefa4d51d0c4121ae88b1adb96d59` (2026-10-24), especially `localization/english/Omniluxia/omni_shannah_crusade_l_english.yml`. Numeric costs and conversion rates are campaign balance values, not historical dates. The two historical expeditions above were added as original wiki lore on October 25, 2026; they expand the established persecution and revolt chronology rather than reproduce events from that development snapshot.
-
 ## Memory Beyond the Battlefield
 
 [Voices of the Chronicles](Voices-of-the-Chronicles) contrasts clerical, imperial, civic, and household interpretations of the two historical expeditions. Their later commemorations appear in [Pilgrimage and Festivals](Pilgrimage-and-Festivals), while [Everyday Life](Everyday-Life) follows the refugees and families behind the campaigns.
+
+## Current Campaign Requirements
+
+Calling an expedition requires peace, **250 gold**, **50 political influence**, and a **ten-year cooldown**, with no other holy campaign preparing or active. Target selection is free; confirmation pays the cost and rechecks eligibility. Existing range, treaty, and target restrictions still apply.
+
+[Shahanat Authority](Shannah#shahanat-authority) changes AI willingness to join or donate, from one-quarter of the baseline weight at the lowest tier to twice the baseline at the highest. These weights do not compel a ruler to participate. The [Helluvian Faith window](Shannah#the-faith-window) now provides the campaign controls alongside decrees and councils.
 
 *See also: [Helluvianism](Helluvianism), [Campaign Systems](Campaign-Systems), [Marenica Sea](Marenica-Sea), and [Sources](Sources).*

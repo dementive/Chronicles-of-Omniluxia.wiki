@@ -2,15 +2,16 @@
 
 <!-- primary-category: history -->
 
-Compare four turning points in the imperial world's history. These schematic maps explain relationships and changes in control; they do not reconstruct surveyed coastlines, territorial extents, or exact front lines. Open a dated panel and select a region to follow its article in the generated site. The chronological explanations and links remain available in the wiki.
+Compare four turning points in the imperial world's history. These schematic maps explain relationships and changes in control; they do not reconstruct surveyed coastlines, territorial extents, or exact front lines. Select a dated panel to compare regions and follow their histories.
 
-<aside class="lore-note" data-lore-status="recorded"><p><strong>Recorded history.</strong> Dates follow the age chronologies. The Open Harbors episode includes the original historical lore added to this wiki; the diagram does not imply it came from mod map data. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
+<aside class="lore-note"><p>Religious explanations reflect the beliefs of their adherents. Future campaigns may take different courses.</p></aside>
 
 ## 669 LC — Before the Rupture
 
 <details open>
 <summary>View the eve of the Great Collapse</summary>
 <div class="reader-map" data-reader-map="history-669"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/reader/history-669.svg" alt="669 LC schematic: connected continental inheritance, Zani military ascendancy, Petramonis under siege."></div>
+
 </details>
 
 The [Zani Empire](Zani-Empire) still operates across the continental inheritance that will become Luxterra and Morrigon. At [Petramonis](Great-Northern-War), a near-victory is about to become catastrophe. The shared land block depicts physical connection, not universal imperial ownership. The [Zanic Age](Zanic-Age) records the military sequence.

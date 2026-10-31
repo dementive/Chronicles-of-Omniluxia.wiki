@@ -1,6 +1,5 @@
 # Razani Empire
 
-
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="EGA">
   <figure>
@@ -80,15 +79,13 @@ The levy is built chiefly around **light infantry (55%)**, supported by heavy in
 
 The levy should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the territorial record shows the communities and resources supporting that force.
 
-## Council, Theons, and Slave Estates
+The **Imperial Council**, established under **Osezu the Reformer**, originally checked imperial power and gave the minor Zani houses a voice. Its later kingmaking helped bring about the **Imperial Purge of 690 LC**, instigated by [Rozunse Razani](Rozunse-Razani) after the murder of O-punnz the Great Restorer.
 
-The October development accounts expand the institutions behind the succession crisis. The **Imperial Council**, established under **Osezu the Reformer**, originally checked imperial power and gave the minor Zani houses a voice. Its later kingmaking helped bring about the **Imperial Purge of 690 LC**, instigated by [Rozunse Razani](Rozunse-Razani) after the murder of O-punnz the Great Restorer.
+## Council, Theons, and Slave Estates
 
 The **Theon System** developed around the reign of **Brenzun Razani** in the 800s LC. Inspired by the early empire's Gashanuzte System, it delegated civil and military authority to governors. Powerful **Vadatheons** and **Lisintheons** could defend and administer the battered realm cheaply, but their entrenched power came to challenge the central government.
 
 The **Amsinenne** are large slave estates accumulated by noble families over generations. Together with the Theon System, they concentrate wealth and political influence in a few houses. In possible reform campaigns, abolishing the council or estates may provoke noble rebellions; council support for a claimant can also be granted and withdrawn. These outcomes are possibilities, rather than completed reforms in 1000 LC.
-
-Source: `localization/english/eventsrazanicivil_l_english.yml` at the [October development snapshot](Sources).
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->

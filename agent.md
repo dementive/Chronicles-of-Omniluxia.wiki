@@ -107,3 +107,7 @@ When a new page is created:
 - Unsure whether to consolidate related pages or keep them separate
 - Questions about world-building that affect multiple pages
 - Requests that involve rewriting or significantly changing existing creative content
+
+## Public Wiki Voice
+
+Keep published articles immersive. Do not include development snapshots, commit hashes, checkout or synchronization dates, localization keys, source-code paths, implementation notes, or statements about when lore was written for the wiki. Keep maintenance provenance in non-Markdown files under tools, outside the published archive. Describe belief, disputed history, and possible campaign outcomes in natural language without editorial provenance labels. Catalogue generators must not emit missing-localization notices.

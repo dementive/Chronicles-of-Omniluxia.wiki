@@ -1,10 +1,10 @@
 # Sertem Family History
 
-> **Canon status — development genealogy:** Named canon figures are identified in the tables. Entries marked **bridge** are proposed connective characters, not established lore, and should not be cited as canon.
+> **Uncertain descent.** These genealogies combine recorded figures with conjectural connections. Entries marked **conjectural** should be read as proposed links where the descent is uncertain.
 
 A historical genealogy tracing the House of Sertem from **Ara Sertem**, Queen of Baetep, back to **Srandenr Sertem**, the admiral rewarded by [Zanis the Great](Zanis) with the governorship of Baetep in 58 LC.
 
-Dates are LC. People marked **canon** are named in the wiki, timeline, or current character setup. People marked **bridge** are invented to fill plausible dynastic gaps.
+Dates are LC. Recorded figures and conjectural connections are distinguished where noted.
 
 ## House of Sertem
 

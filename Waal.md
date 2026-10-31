@@ -12,8 +12,8 @@ Waal exists beside [Jaam](Jaam), the other major Gnomish language. The two are r
 
 The [Kuulvaal](Kuulvaal) faith provides one documented comparison between the languages. The creator god [Wielkopan](Wielkopan) is called **Wekuu** in Waal and **Wekuaa** in Jaam. Gnomish religious life also recognizes the **Taalvut**, angels whose icons and pendants are used in everyday devotion.
 
-## Limits of the Record
+Waal is a living language with multiple dialects. Its grammar and writing are little documented beyond surviving names and religious terms.
 
-The wiki does not currently describe Waal grammar, writing, or a larger vocabulary. Names and religious terms establish that it is a living language with multiple dialects, but they are not sufficient to reconstruct rules that the source material does not state.
+## Limits of the Record
 
 *See also: [Gnomes](Gnome), [Jaam](Jaam), [Kuulvaal](Kuulvaal), [Wielkopan](Wielkopan), and [Regions](Regions).*

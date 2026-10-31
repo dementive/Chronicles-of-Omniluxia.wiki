@@ -12,4 +12,8 @@ The [Hundred Schools of Kagayamashko](New-World-Faiths) disagree over whether mi
 
 Mycelar formation paths include **Sporewood**, **Gloomhold**, and **Duskcap**, culminating in the **Fungal Empire** or **Dusk Empire**.
 
+## Monyo and the Limits of the Imperial Mind
+
+The Purple Imperium rests on a limitation: the Purple Emperors cannot command an unlimited number of minds directly. **Emperor Komshike** established the **Monyo** eight years after Yokoshkyo's founding: autonomous regional lords charged with subduing new lands and incorporating their inhabitants into Kagayamashko. Their local independence has also encouraged rivalry between imperial feudatories. Rish, Oush, Shush, and Vush belong to this network; Muyohoshii instead preserves the Hundred Schools in a democratic republic at New Umshyo after survivors fled to Hyoshin.
+
 *See also: [New World](New-World), [New World Faiths](New-World-Faiths), [Races](Races), [Vothkin](Vothkin), and [Chivix](Chivix).*

@@ -4,7 +4,7 @@ The **Ular-Pria** are the Snakefolk of the [Austropetolian](Austropetolian) Isle
 
 ## Biology
 
-Current wiki sources preserve little detailed biology beyond their identity as Serpent People or Snakefolk. They are closely associated with the Snake Isles, deep cave networks, and the inter-island societies that survived the collapse of their empire.
+Surviving accounts preserve little detailed biology beyond their identity as Serpent People or Snakefolk. They are closely associated with the Snake Isles, deep cave networks, and the inter-island societies that survived the collapse of their empire.
 
 ## Society
 
@@ -18,16 +18,16 @@ The Great Collapse sent ruinous tsunamis through the Central Omniluxian Sea and 
 
 These powers fought the brutal **War of the Snakes**, remembered abroad as one of the bloodiest conflicts ever waged among the Ular-Pria. The prize was supremacy over the Austropetolian Archipelago. A prophesied king may yet reunite the scattered tribes into a restored **Empire of the Ular-Pria**.
 
-## Magical Affinity
+Chroniclers rate the Ular-Pria at **Level 3** in [Development Rankings](Development-Rankings), with a 13.5 total and a 4/3/3/3 profile.
 
-Current development notes rate the Ular-Pria at **Level 3** in [Development Rankings](Development-Rankings), with a 13.5 total and a 4/3/3/3 profile.
+## Magical Affinity
 
 Their mana stores are naturally low, comparable to the [Silver](Silver-Dwarf) and [Gold Dwarves](Gold-Dwarf), and their society tends to value physical power over public spellcasting. Even so, dedicated Snakefolk have created secret schools and techniques that operate in the shadows.
 
 Magicians are often employed by kings or chiefs as soothsayers or displays of power, but few serve large governments directly. Most prefer their own magical communities, which function as secret inter-island societies.
 
-## Cultures and Figures
+Surviving accounts preserve only fragmentary notes for specific Ular-Pria cultures and figures. The War of the Snakes, Mignadg, Kraklaz, and the Euryalid Kingdom are among the better-remembered parts of their history.
 
-The current wiki preserves only fragmentary notes for specific Ular-Pria cultures and figures. The War of the Snakes, Mignadg, Kraklaz, and the Euryalid Kingdom are the clearest anchors for future expansion.
+## Cultures and Figures
 
 *See also: [Austropetolian](Austropetolian), [Great Collapse](Great-Collapse), [Magic](Magic), [Development Rankings](Development-Rankings), and [Shamanist](Shamanist).*

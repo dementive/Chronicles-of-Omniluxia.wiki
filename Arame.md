@@ -12,6 +12,4 @@ Because the Arame appear in the record at this exact threshold, they belong to t
 
 Very little is currently preserved about Arame society, religion, or later migrations. What can be stated from the timeline is that they were already recognized as a race by the Wonder Age and that their emergence was remembered as part of the same cluster of events that reshaped the divine order.
 
-Later wiki expansion should look for Arame references in cultures, province histories, and localization before adding social details. For now, the Arame are best treated as an ancient people whose known history begins with the crisis of the Primordial Wells.
-
 *See also: [Timeline](Timeline), [Melodias](Melodias), [Zerywani](Zerywani), [Divine Wells](Divine-Wells), and [The Emergence](The-Emergence).*

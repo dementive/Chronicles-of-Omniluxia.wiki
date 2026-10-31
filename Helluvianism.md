@@ -40,4 +40,14 @@ The [Omostthanat](Omostthanat) is the Shannah's call to a sacred expedition, ans
 
 The [Ularian explorer](Ularian-Explorer) carries another face of the faith: a company of persecuted families asking foreign rulers for somewhere to live and worship. Depending on their reception, their voyage may end in refuge at court, a protected subject settlement, or the founding of Etenazun.
 
+## The Apostolic Palace and the Faithful Courts
+
+The [Shannah](Shannah) claims Pouirruipa's spiritual succession from the Apostolic Palace at Ddu-Nuinop. The expanded campaign system distinguishes the **Authority** of the Shahanat, foreign realms' **recognition** of the incumbent, and the personal **Favor** held by individual rulers. Decrees include blessings, holy missions, crown recognition, absolution, excommunication, and restoration to communion. Condemned realms can face Wars of Penance by other Helluvian rulers.
+
+[The Shannah's Court](Shannahs-Court) describes patronage and petitions. A [Pastoral Council](Pastoral-Council) brings delegations together to vote on common measures, negotiate with dissenters, and confront disputes within the clergy. These systems allow sacred leadership to be accepted, bargained over, or challenged without assuming that all Helluvian realms form a single political state.
+
+## Gathering of the Ashes
+
+The new [Gathering of the Ashes](Gathering-of-the-Ashes) account recalls Pouirruipa's First Gathering in **672 LC**. Its campaign proclamation anticipates the 330th anniversary in **1002 LC**, calling for pilgrims, care of the hungry and sick, and a two-year **Peace of the Ashes**. Each eligible ruler may accept or refuse; the resulting peace or broken oath is a campaign outcome.
+
 *See also: [O-Peliaz](O-Peliaz), [Uttarasmake](Uttarasmake), [Great Collapse](Great-Collapse), [Razani Empire](Razani-Empire), [Kingdom of Ytalia](Kingdom-of-Ytalia), and [Marenica Sea](Marenica-Sea).*

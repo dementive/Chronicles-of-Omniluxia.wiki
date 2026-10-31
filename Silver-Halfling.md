@@ -14,8 +14,8 @@ Because Silver Dwarven familial values make relationships with other races taboo
 
 Their social position makes them useful figures for understanding the harder edges of dwarven tradition. They are not foreign invaders or magical monsters, but family members whose existence challenges ideas of lineage, inheritance, and communal purity.
 
-## Historical Role
+Surviving accounts preserve little political history for Silver Halflings as a group. They should be treated as rare individuals rather than a large nation. Their lives are most likely shaped by the border zones where Silver Dwarves and humans meet, especially regions touched by Srrorum, Saptarum, and later human expansion.
 
-Current wiki sources preserve little political history for Silver Halflings as a group. They should be treated as rare individuals rather than a large nation. Their lives are most likely shaped by the border zones where Silver Dwarves and humans meet, especially regions touched by Srrorum, Saptarum, and later human expansion.
+## Historical Role
 
 *See also: [Silver Dwarf](Silver-Dwarf), [Human](Human), [Halfling](Halfling), [Kingdom of Srrorum](Kingdom-of-Srrorum), and [Races](Races).*

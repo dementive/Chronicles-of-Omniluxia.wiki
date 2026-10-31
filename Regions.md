@@ -4,11 +4,10 @@ The world of Omniluxia is divided among several great continents, island-worlds,
 
 For a province-by-province guide to the places marked by history, faith, or craft, see [Historical Sites](Historical-Sites).
 
-## The Old World
-
-### [Luxterra](Luxterra)
-
 Luxterra is the central and most storied continent, heartland of the [Zani](Zani-Empire) and their successor states.
+
+## The Old World
+### [Luxterra](Luxterra)
 
 Major subregions include:
 
@@ -51,7 +50,6 @@ Austropetolia is the archipelago of the Snake Isles and Bloody Isles. It include
 The Marenica Sea is home to mercantile [Illorian](Illorians) city-states, the Helluvian Shannah, Werhenlander migrants, and old coastal powers competing for trade.
 
 ## The New World
-
 ### [Gurin, Dawostir, and the Arame Islands](New-World)
 
 Gurin is divided into northern, central, and southern regions. Dawostir, formerly labeled the Jade Island in development material, has distinct northern and southern realms. The Arame island complex includes Ousri Nomas, Yugjigun, and Wuruwijab.

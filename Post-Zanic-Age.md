@@ -4,7 +4,7 @@
 
 The **Post-Zanic Age** spans **670 LC to 957 LC**. The divided successor world, religious transformation, migrations, and wars after the Great Collapse.
 
-<aside class="lore-note" data-lore-status="mixed"><p><strong>History and interpretation.</strong> The dated chronology includes the wiki-authored Veiled Lamps and Open Harbors expeditions. Their editorial origin is recorded in Sources. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
+<aside class="lore-note"><p>Religious explanations reflect the beliefs of their adherents. Future campaigns may take different courses.</p></aside>
 
 ## Chronology
 

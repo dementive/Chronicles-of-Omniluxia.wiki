@@ -65,7 +65,7 @@ Snakefolk lodge traditions include:
 * **Serpentine Scrying** - adds army experience.
 * **Serpentine Swords** - attacks an army.
 
-[Vampires](Vampire) are associated with **Beastly Transformation**, granting martial traits. [Wraith](Wraith) folk practices are recorded but not yet detailed in current wiki sources.
+[Vampires](Vampire) are associated with **Beastly Transformation**, granting martial traits. [Wraith](Wraith) folk practices are recorded but not yet detailed in surviving accounts.
 
 ## Religious Folk Magic
 
@@ -83,16 +83,14 @@ Several folk rites are explicitly religious:
 
 The current campaign accounts describe folk knowledge passing from master to apprentice through war, migration, and changes of faith. **Mage Towers** teach the traditions of the surrounding people, while **wizard huts** preserve particular entrusted spells even when local culture or religion changes. A pupil's ancestry or foreign tongue need not prevent instruction, and academy schooling is not required.
 
-An eligible adult can visit a teacher through the character's City interaction menu and permanently learn an offered spell. Each lesson costs **50 personal gold**. An ordinary first-time pupil becomes a **Folk Practitioner**, receiving 25 starting mana, a reserve of at least 200, and base regeneration of at least 2 mana per month before fatigue. Later lessons grant knowledge without refilling mana or granting academy disciplines. These numbers describe the October development rules.
+An eligible adult can visit a teacher through the character's City interaction menu and permanently learn an offered spell. Each lesson costs **50 personal gold**. An ordinary first-time pupil becomes a **Folk Practitioner**, receiving 25 starting mana, a reserve of at least 100 mana, and base regeneration of at least 2 mana per month before other modifiers. Later lessons grant knowledge without refilling mana or granting academy disciplines. Mage-trained characters retain their own magical progression; additional folk lessons do not repeatedly award starting mana. A regional wizard-hut directory helps locate fixed teachers, and visiting still requires ownership, control, or military access.
 
 ### Kinweaving
 
 **Kinweaving** transforms one local inhabitant into the ruling people's form and primary culture, bypassing normal racial assimilation penalties while preserving religion and social class. In campaign terms, it affects one pop in an owned, controlled territory at the caster's location or that of a commanded army. Its base cost is 100 mana, modified by terrain and caster rank; the same territory cannot receive another ritual for 365 days.
 
-These additions are recorded in `mechanics/omni_folk_discovery_l_english.yml`, `mechanics/omni_folk_practitioner_l_english.yml`, and `mechanics/omni_kinweaving_l_english.yml` under the English localization directory at the [October source snapshot](Sources).
+[Everyday Life](Everyday-Life) describes the social relationships around local practitioners, their teachers, and the households that seek their help.
 
 ## Teachers in Daily Life
-
-[Everyday Life](Everyday-Life) describes the social relationships around local practitioners, their teachers, and the households that seek their help. These original regional customs supplement the campaign rules above.
 
 *See also: [Magic](Magic), [Magic Styles](Magic-Styles), [Spell](Spell), [Kino](Kino), [Zainudianism](Zainudianism), and [Stellaric](Stellaric).*

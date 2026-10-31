@@ -61,9 +61,9 @@ Once they accept an outsider, Silver Dwarves can be warm and treat friends as fa
 * **998 LC** - Ivarr Hrunn is crowned King of Jaraharum.
 * **1000 LC** - Hartbaltt I Talmoggen is crowned King of Duggmannrum.
 
-## Magical Affinity
+Silver Dwarves inherit the dwarven suspicion of magic and have relatively low mana stores. Chroniclers place them at **Level 2** in [Development Rankings](Development-Rankings), with a 7.5 total and a 2/2/1/2 profile.
 
-Silver Dwarves inherit the dwarven suspicion of magic and have relatively low mana stores. Current development notes place them at **Level 2** in [Development Rankings](Development-Rankings), with a 7.5 total and a 2/2/1/2 profile.
+## Magical Affinity
 
 The Anvindr and Dolin have very limited magical development, with only a few sorcerers living as hermits in the Green Valley's mountains. The Galmar are somewhat more receptive to magic because of their wider contact with outsiders.
 

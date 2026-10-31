@@ -29,6 +29,4 @@ The **Ullas** is the sacred text of Helluvianism. A copy once owned by the explo
 
 ## Sources
 
-Based on `localization/english/event_chains/choo_ularianexplorer_l_english.yml` at development commit `3a042afacdefefa4d51d0c4121ae88b1adb96d59` (2026-10-24). The localization now resolves the explorer's name from character 330; the [character roster](Character-Roster-L-R) records him as Ok-Opun.
-
 *See also: [Helluvianism](Helluvianism), [Nazani Empire](Nazani-Empire), [Austropetolia](Austropetolia), [Campaign Systems](Campaign-Systems), and [Sources](Sources).*

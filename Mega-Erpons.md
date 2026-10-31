@@ -12,8 +12,8 @@ Mega-Erpons therefore stand at the beginning of the draconic and serpentine sequ
 
 The Mega-Erpons matter because so many later terrors and sacred beings descend from the reptilian deep past. World Serpents, Old Dragons, serpentine peoples, draconic races, and later dragon-kin all exist in a world whose oldest great animals were Mega-Erpons.
 
-## Limits of the Record
+No surviving account describes individual Mega-Erpon species, societies, or named figures. Their importance is chronological and ancestral.
 
-No surviving wiki account describes individual Mega-Erpon species, societies, or named figures. Their importance is chronological and ancestral.
+## Limits of the Record
 
 *See also: [Kosmic Beings](Kosmic), [Old Dragons](Old-Dragon), [Dragon](Dragon), [Sea Serpent](Sea-Serpent), and [Timeline](Timeline).*

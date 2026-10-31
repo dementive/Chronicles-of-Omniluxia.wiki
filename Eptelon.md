@@ -1,6 +1,5 @@
 # Eptelon
 
-
 <!-- continent-atlas:start -->
 <figure class="country-map continent-map">
   <img src="assets/maps/continents/eptelon.png" alt="Map silhouette of Eptelon">
@@ -62,5 +61,11 @@ Eptelon connects most strongly to:
 * [Ular-Pria](Ular-Pria), [Austropetolia](Austropetolia), and the Snake Isles
 * [Great Collapse](Great-Collapse), which shattered old maritime orders
 * [Horteon](Horteon), [Polaria](Polaria), and the wider Melodian continents
+
+## Revised Colonial Independence Route
+
+**A Capital Fit To Govern** prepares the colonial capital before **An Oath To Our Own Shore** resolves independence. A subject can accept a bargain to send five pops as slaves to its former lord's capital every five years, or refuse and declare an independence war. Already independent countries owe no such slave oath. The Ascendic unification and its bloodline require a High Elf or Half Elf ruler.
+
+Opening claims cover the capital province and one foreign-held neighboring province in the home region when available; a later step grants claims across the capital region. These are mission rules, not evidence that any particular colonial realm achieved independence.
 
 *See also: [Continents](Continents), [Regions](Regions), [Arteon](Arteon), [Austropetolia](Austropetolia), [High Elf](High-Elf), and [Ular-Pria](Ular-Pria).*

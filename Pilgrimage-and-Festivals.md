@@ -4,25 +4,25 @@
 
 Sacred journeys connect places that politics divides. A road can lead to a prophet's birthplace, an ancestral cave, a ruined palace, or a hill where a revelation was heard. Festivals bring those memories into the year through light, food, work, and public promises.
 
-<aside class="lore-note" data-lore-status="mixed"><p><strong>History and interpretation.</strong> The sacred places and calendar observances below come from existing articles. The named harbor festivals and local hospitality practices are original wiki additions, identified in their sections. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
+<aside class="lore-note"><p>Sacred journeys and observances vary between communities.</p></aside>
 
 ## The Road of Helluvius
 
 The established [Historical Sites](Historical-Sites) record pilgrims gathering at **Ka-Shorrnnurr**, Helluvius's birthplace, before taking the road to **Ddu-Nuinop**, where he was burned. For [Helluvian](Helluvianism) travelers, the journey joins the prophet's beginning to his final sacrifice. Participation is an act of devotion; it does not make every traveler accept the same explanation of the [Great Collapse](Great-Collapse).
 
-As a new local custom, some communities on this road keep a **traveler's bowl** near the hearth. Food offered in it is intended for a stranger who cannot pay, with the host asking the guest to offer the same kindness elsewhere when able. The custom is a household obligation rather than a tax collected by the Shannah. Wealthier hosts sometimes advertise their generosity more loudly than those who can spare the least.
+Some communities on this road keep a **traveler's bowl** near the hearth. Food offered in it is intended for a stranger who cannot pay, with the host asking the guest to offer the same kindness elsewhere when able. The custom is a household obligation rather than a tax collected by the Shannah. Wealthier hosts sometimes advertise their generosity more loudly than those who can spare the least.
+
+Among descendants of the families rescued in **748 LC**, and in Helluvian ports that commemorate them, households hold the **Keeping of the Veiled Lamps**. It recalls the failed [Omostthanat](Omostthanat), the blinded prisoners of Bubdonno, and the ships that returned with people rather than trophies.
 
 ## The Keeping of the Veiled Lamps
-
-**Original regional observance.** Among descendants of the families rescued in **748 LC**, and in Helluvian ports that commemorate them, households hold the **Keeping of the Veiled Lamps**. It recalls the failed [Omostthanat](Omostthanat), the blinded prisoners of Bubdonno, and the ships that returned with people rather than trophies.
 
 At dusk a cloth-covered lamp is placed beside an unoccupied seat. The names of the missing are read before the cloth is lifted. Contributions go toward a shared meal and aid for displaced families. Some clergy speak of mercy surviving defeat; others warn that a beautiful ceremony must not excuse the captains who abandoned the campaign. Neither interpretation erases the families who survived it.
 
 There is no archive-wide calendar date for this rite. The participating communities observe their own remembered anniversary of the return voyage, which avoids imposing a single date on ships that reached different ports.
 
-## The Harbor Bells
+Some Central Intermarenican ports commemorate the settlement of **902 LC** with the **Harbor Bells**. Chapel bells answer ship bells across the water, recalling the reopening of public worship and the end of the [Open Harbors expedition](Omostthanat).
 
-**Original regional observance.** Some Central Intermarenican ports commemorate the settlement of **902 LC** with the **Harbor Bells**. Chapel bells answer ship bells across the water, recalling the reopening of public worship and the end of the [Open Harbors expedition](Omostthanat).
+## The Harbor Bells
 
 The morning ceremony belongs to the clergy; the quay meal belongs to the port council and the households that provision it. Captains renew the promise of passage for pilgrims and relief ships. The division is deliberate: it remembers a shared victory while affirming that spiritual recognition did not surrender civic government to the Shannah. Councils sometimes compete over which port rings first, turning a festival of solidarity into a small display of municipal pride.
 
@@ -47,5 +47,9 @@ Zanisolizan and Cyrolizan also reveal the politics of observance: Zanis placed h
 ## The Cost of a Sacred Journey
 
 A pilgrim still needs provisions, safe passage, time away from work, and someone to care for dependents. A refuge promised by a festival may become essential when war closes a road. The [Ularian explorer](Ularian-Explorer) story shows how journeys in the name of faith can become searches for permanent shelter; its possible outcomes remain separate from the fixed histories of these pilgrim sites.
+
+## The Gathering of the Ashes
+
+The [Gathering of the Ashes](Gathering-of-the-Ashes) traces its origin to Pouirruipa's gathering of survivors in 672 LC. Lamps, bread, welcome for strangers, and care for the sick figure in its sacred memory. The campaign's Third Great Gathering anticipates the 330th anniversary in 1002 LC and invites rulers to a two-year Peace of the Ashes.
 
 *See also: [Everyday Life](Everyday-Life), [Historical Sites](Historical-Sites), [Religions](Religions), [Omostthanat](Omostthanat), and [Sources](Sources).*

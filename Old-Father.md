@@ -27,8 +27,8 @@ Important figures include:
 * **Babur-sin** - rose as King of the Azar Gold Dwarves to defend Tiuban amid the collapse that followed the deaths of Summsir and Ava.
 * **Wadat-ninirta** - an ancient Azari trader who established a Grand Bazaar and developed the spice trade.
 
-## The Copper Father
+Surviving accounts preserve less detail for the Copper branch, but Copper Dwarven tradition centers on [Frei](Frei), [Dwadais](Dwadais), [Anempanso](Anempanso), and later figures such as Edis the Grim of [Qoes](Kingdom-of-Edis).
 
-Current wiki sources preserve less detail for the Copper branch, but Copper Dwarven tradition centers on [Frei](Frei), [Dwadais](Dwadais), [Anempanso](Anempanso), and later figures such as Edis the Grim of [Qoes](Kingdom-of-Edis).
+## The Copper Father
 
 *See also: [The Emergence](The-Emergence), [Stone Father](Stone-Father), [Silver Dwarves](Silver-Dwarf), [Gold Dwarves](Gold-Dwarf), [Copper Dwarves](Copper-Dwarf), and [Kingdom of Edis](Kingdom-of-Edis).*

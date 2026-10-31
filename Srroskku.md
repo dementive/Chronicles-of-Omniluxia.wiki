@@ -4,7 +4,7 @@
 
 ## Phonology
 
-Current wiki sources preserve only limited phonological notes. Chroniclers describe Srroskku as gruff or angry to many outsiders, though specialists argue that its dialects remain surprisingly intelligible across distant Silver Dwarven communities.
+Surviving accounts preserve only limited phonological notes. Chroniclers describe Srroskku as gruff or angry to many outsiders, though specialists argue that its dialects remain surprisingly intelligible across distant Silver Dwarven communities.
 
 ## Dictionary
 

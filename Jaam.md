@@ -12,8 +12,8 @@ The split between Jaam and Waal reflects the separation of Gnomish peoples into 
 
 The shared [Kuulvaal](Kuulvaal) religion preserves one direct comparison. [Wielkopan](Wielkopan), creator of the Gnomes and the sole true god of the faith, is known as **Wekuaa** in Jaam and **Wekuu** in Waal. Gnomes also honor the **Taalvut**, angels who assist believers in ordinary life.
 
-## Limits of the Record
+Surviving accounts identify Jaam's speakers, dialects, and several religious terms but does not define its grammar or writing system. Those gaps should remain open until source material gives more language data.
 
-The existing wiki identifies Jaam's speakers, dialects, and several religious terms but does not define its grammar or writing system. Those gaps should remain open until source material gives more language data.
+## Limits of the Record
 
 *See also: [Gnomes](Gnome), [Waal](Waal), [Kuulvaal](Kuulvaal), [Wielkopan](Wielkopan), and [Regions](Regions).*

@@ -4,6 +4,15 @@
 
 This page records public-facing wiki and presentation-layer changes. It is intentionally separate from the mod's full development changelog.
 
+## 2026-10-31 — Helluvian Institutions and Development Sync
+
+* Reviewed the local mod through `072abbb2` against the October 24 source snapshot.
+* Added Shannah, The Shannah's Court, Pastoral Council, and Gathering of the Ashes, covering public Authority, recognition, decrees, personal Favor, petitions, council votes, and the sacred peace.
+* Updated Helluvianism, Omostthanat, navigation hubs, and campaign guides with the new systems and explicit campaign-versus-history labels.
+* Added four New World sacred-site traditions and relics, and restored all six New World starting monuments to Great Wonders. Updated the catalogue generators to retain this coverage.
+* Updated Folk Practitioner mana rules and hut navigation, Eptelonian independence terms, the Djedhid campaign, Monyo institutions, Morxiln's barrows, and Zerywani gathering and succession possibilities.
+* Preserved the unfinished Order of St Balthazar tree and related material without incorporating it.
+
 ## 2026-10-25 — Live Atlas Removed
 
 * Removed the live world atlas, its controls, dedicated assets, navigation links, and generator at the author’s request.

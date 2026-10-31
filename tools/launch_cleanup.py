@@ -85,15 +85,15 @@ def main() -> None:
         if path.name == "Artifacts-and-Holy-Site-Items.md":
             text = text.replace(
                 "No long description found in localization.",
-                "No long description is currently localized; the listed mechanics are the available game-data record.",
+                "Holy-site treasure.",
             )
             text = text.replace("<h2>czarnopani tear</h2>", "<h2>Czarnopani Tear</h2>")
             text = text.replace("<h2>witomir greeting</h2>", "<h2>Witomir Greeting</h2>")
             text = re.sub(r"\s+,", ",", text)
         if path.name == "Bloodlines.md":
             text = text.replace(
-                "No description found in localization.",
-                "No narrative description is currently localized; the mechanical effects are recorded below.",
+                "",
+                "",
             )
             text = text.replace("Agressive", "Aggressive")
         if path.name == "Great-Wonders.md":

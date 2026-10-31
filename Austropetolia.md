@@ -1,6 +1,5 @@
 # Austropetolia
 
-
 <!-- continent-atlas:start -->
 <figure class="country-map continent-map">
   <img src="assets/maps/continents/austropetolia.png" alt="Map silhouette of Austropetolia">
@@ -39,9 +38,9 @@ The Bloody Isles contain the Orcish homelands of **Rendun** and **Remun**, ruled
 
 Orcish history elsewhere includes migration, exile, colonization, and mainland conflict, especially in [Morrigon](Morrigon) and the [Borderlands](Borderlands). Austropetolia preserves the homeland side of that story.
 
-## Magic, Trade, and Secret Societies
+Ular-Pria magical development is uneven. Chroniclers rate them at Level 3 in [Development Rankings](Development-Rankings), with low natural mana stores compared to many peoples, but secretive magical communities still exist. Magicians often serve kings or chiefs as soothsayers or displays of power, while independent schools operate across islands.
 
-Ular-Pria magical development is uneven. Current development notes rate them at Level 3 in [Development Rankings](Development-Rankings), with low natural mana stores compared to many peoples, but secretive magical communities still exist. Magicians often serve kings or chiefs as soothsayers or displays of power, while independent schools operate across islands.
+## Magic, Trade, and Secret Societies
 
 Trade is just as important as magic. Diamonds from deep caves, sugarcane latifundia, silk, and Nagarajian mercenaries give Austropetolian cities reasons to compete even when foreign merchants fear them.
 

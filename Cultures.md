@@ -5,7 +5,6 @@ Omniluxia contains hundreds of cultures and culture groups. Many peoples share a
 This page is a cultural index. For biological ancestry, see [Races](Races). For political states, see [Countries](Countries).
 
 ## Human and Near-Human
-
 ### [Geallian](Geallian) (Gellaiaus)
 
 The peoples of the [Zani](Zani-Empire) world and their descendants, including Weagelians, Vetalians, Ytalians, Enentans, colonial Zani, and related imperial cultures.
@@ -84,4 +83,4 @@ Eastern faithful and steppe peoples, including Zinduidians, [Zarakens](Zarakens)
 
 ## Life Within the Cultures
 
-[Everyday Life](Everyday-Life) follows food, households, work, marriage, mourning, and ordinary magical practice. Its original regional customs are grounded in the existing setting and identified separately from the development sources. [Pilgrimage and Festivals](Pilgrimage-and-Festivals) connects communities through sacred places and annual observances.
+[Everyday Life](Everyday-Life) follows food, households, work, marriage, mourning, and ordinary magical practice. Its regional customs are grounded in the existing setting and identified separately from the development sources. [Pilgrimage and Festivals](Pilgrimage-and-Festivals) connects communities through sacred places and annual observances.

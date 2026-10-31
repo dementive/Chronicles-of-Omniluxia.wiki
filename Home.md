@@ -91,3 +91,7 @@ Search the mapped states of 1000 LC by realm, capital, people, faith, government
 * **Watch the world change:** [Historical Maps](Historical-Maps) compares 669, 690, 902, and 1000 LC with schematic diagrams and chronological explanations.
 * **Meet the people between the wars:** [Everyday Life](Everyday-Life) and [Pilgrimage and Festivals](Pilgrimage-and-Festivals) follow households, work, marriage, mourning, sacred journeys, and communal observances.
 * **Compare what people remember:** [Voices of the Chronicles](Voices-of-the-Chronicles) offers contrasting in-world perspectives; [Reading the Chronicles](Reading-the-Chronicles) explains history, belief, uncertainty, and campaign possibilities.
+
+## Faith, Authority, and Sacred Memory
+
+Explore the [Shannah](Shannah), [personal Favor and petitions](Shannahs-Court), [Pastoral Council](Pastoral-Council), and [Gathering of the Ashes](Gathering-of-the-Ashes). Explore also [New World sacred sites](New-World-Faiths#local-sacred-sites-and-treasures), [Folk Magic](Folk-Magic), and [campaign systems](Campaign-Systems).

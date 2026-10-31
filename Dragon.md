@@ -14,10 +14,10 @@ By roughly 25,000 BLC, **Wyrms** had developed from modern Dragons on Arteonia. 
 
 Around 18,000 BLC, **Udanalankar**, remembered as the Last of the Dragons, foresaw the future dominance of humanity. He used his blood to create the modern Dragkhanic race in the Dragon Mountains and led it on a Grand Exodus toward the Zainddian Steppes. The modern [Dragkhans](Dragkhan) therefore trace their origin to Dragons but are not identical to the Old Dragkhans of the Primordial War.
 
+Dragon history connects several ages of history: the reptilian natural history of the [Mega-Erpons](Mega-Erpons), the Old Dragon pact with the Lord of the Winds, the destruction caused by the Old Dragkhans, the Wyrms of Arteonia, and the eventual rise of modern Dragkhan peoples.
+
+Surviving accounts emphasizes this ancestry and chronology more than the society of Dragons themselves. No modern Dragon kingdom or detailed Dragon culture is currently described.
+
 ## Historical role
-
-Dragon history connects several otherwise separate ages of the wiki: the reptilian natural history of the [Mega-Erpons](Mega-Erpons), the Old Dragon pact with the Lord of the Winds, the destruction caused by the Old Dragkhans, the Wyrms of Arteonia, and the eventual rise of modern Dragkhan peoples.
-
-The surviving wiki material emphasizes this ancestry and chronology more than the society of Dragons themselves. No modern Dragon kingdom or detailed Dragon culture is currently described.
 
 *See also: [Old Dragons](Old-Dragon), [Old Dragkhans](Old-Dragkhan), [Dragkhans](Dragkhan), and [Timeline](Timeline).*

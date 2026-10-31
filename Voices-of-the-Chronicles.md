@@ -4,10 +4,9 @@
 
 The same event can be a deliverance, a rebellion, a failure of duty, or an opportunity to claim authority. These short perspectives let different people speak beside the chronology without replacing it.
 
-<aside class="lore-note" data-lore-status="original"><p><strong>Original wiki lore.</strong> These are newly written in-world vignettes voiced by unnamed composite narrators. They are not quotations from recovered manuscripts, named canonical authors, or mod localization. The chronological anchors distinguish recorded events from each speaker’s judgment. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
+<aside class="lore-note"><p>These perspectives reflect the loyalties and judgments of their speakers.</p></aside>
 
 ## The Veiled Lamps, 748 LC
-
 ### A Helluvian relief keeper
 
 > They asked whether our ships had brought home victory. I asked them to count the children sleeping beneath the benches. There were no horses left aboard to carry a captain through a triumph, but the little ones had room to lie down. If that is the measure of our disgrace, let the lamps burn for it.
@@ -23,7 +22,6 @@ The same event can be a deliverance, a rebellion, a failure of duty, or an oppor
 **Chronological anchor:** the [Veiled Lamps Omostthanat](Omostthanat) failed to retain territory but evacuated families. Local Holy Militias continued their struggle. The speakers disagree about what counts as success and whose experience belongs in the record.
 
 ## The Open Harbors Settlement, 902 LC
-
 ### A preacher in the Shannah's following
 
 > The bells had been silent, and now they answered us from every quay. Yet the men who opened the chapel doors would not open the council chamber to our governors. They accepted our blessing as though it were a sail they might lower when the wind changed.
@@ -39,7 +37,6 @@ The same event can be a deliverance, a rebellion, a failure of duty, or an oppor
 **Chronological anchor:** the [Open Harbors expedition](Omostthanat) helped free Central Intermarenica. The councils recognized spiritual authority while retaining civic government. Western Intermarenica remained under imperial rule until 912 LC. None of the speakers can turn that limited settlement into a liberation of the whole coast.
 
 ## Living After the Collapse
-
 ### A Helluvian pilgrim
 
 > At the birthplace we heard how his life began. At the place of burning we heard how he chose to end it. Between them we walked through fields where people still had to plant. I understood the road better there than at either shrine.
@@ -58,6 +55,6 @@ The same event can be a deliverance, a rebellion, a failure of duty, or an oppor
 
 A clerk can report a held road accurately while omitting suffering. A preacher can celebrate a real rescue while minimizing military failure. A council can defend genuine independence while overlooking the households that paid for it. Read each voice beside the dated record, and ask what its speaker needs remembered.
 
-For a named, established partisan work, follow [Tales from the Zanic Age](Tales-from-the-Zanic-Age). Its source and narrative history are separate from the newly composed passages on this page.
+[Tales from the Zanic Age](Tales-from-the-Zanic-Age) offers another partisan perspective through the writings of Zorgolis of Gevanni.
 
 *See also: [Reading the Chronicles](Reading-the-Chronicles), [Timeline](Timeline), [Everyday Life](Everyday-Life), [Omostthanat](Omostthanat), and [Sources](Sources).*

@@ -1,19 +1,19 @@
 # Razani and Nazani Family Histories
 
-> **Canon status — development genealogy:** Named canon figures are identified in the tables. Entries marked **bridge** are proposed connective characters, not established lore, and should not be cited as canon.
+> **Uncertain descent.** These genealogies combine recorded figures with conjectural connections. Entries marked **conjectural** should be read as proposed links where the descent is uncertain.
 
 A historical genealogy tracing the ancestry of the imperial houses of Razani and Nazani back to **Zanis Zani "the Great"** across the 671 LC imperial split.
 
-Dates are LC. People marked **canon** are named in the wiki timeline, country pages, or current character setup. People marked **bridge** are invented to fill plausible dynastic gaps.
+Dates are LC. Recorded figures and conjectural connections are distinguished where noted.
+
+The eastern Razani and western Nazani houses trace their ancestry to a shared Zani line. The descent between Zanis and the Crisis of the 7th Century remains incomplete.
 
 ## Shared Zani Ancestry
-
-This shared trunk should exist once, then branch into the eastern Razani and western Nazani lines. The main line is kept deliberately broad: it gives the game a readable ancestry without pretending we have every emperor between Zanis and the Crisis of the 7th Century.
 
 | Generation | Character | Life | Role | Notes |
 |---|---:|---:|---|---|
 | 1 | **Zanis Zani "the Great"** | 20-97 | First Emperor | Founder of the Zani Empire. Renowned for exceptional martial prowess and zeal. |
-| 2 | **Unnopun Zani "the Far-Marching"** | 56-124 | Emperor | Canon son named in 89 LC. Conqueror of Bhanmrexcthem; stern frontier ruler. |
+| 2 | **Unnopun Zani "the Far-Marching"** | 56-124 | Emperor | Son named in the records of 89 LC. Conqueror of Bhanmrexcthem; stern frontier ruler. |
 | 3 | **O-Zanun Zani "the Settler"** | 86-151 | Emperor | Consolidated Geallian colonies planted by Zanis and Unnopun. |
 | 4 | **Zunnesu Zani "the Lawgiver"** | 119-185 | Emperor | Early administrator; remembered as an adept legalist and administrator. |
 | 5 | **Rhuzon Zani "the Quiet"** | 151-218 | Emperor | Long peaceful reign, a useful contrast to later crises. |
@@ -31,12 +31,12 @@ This shared trunk should exist once, then branch into the eastern Razani and wes
 | 17 | **O-Zzunnes Zani "the Fading Sun"** | 572-637 | Emperor | Last comfortable pre-collapse emperor. |
 | 18 | **Zzunnon Zani "the Northern Hammer"** | 607-670 | Emperor | Began the Great Northern War in 652; died in the Incident with his appointed heir. |
 | 18b | **Pzenne Razani "the Uncle"** | 617-682 | Eastern emperor | Younger brother or close agnatic kinsman of Zzunnon; gives the direct Razani line a clean route back to Zanis. |
-| 19E | **O-Dzunn Razani "the Council's Emperor"** | 641-672 | Eastern claimant | Declared emperor in Durobaeste in 670, puppet of the Imperial Council, assassinated; important named kinsman, but not the direct ancestor of Rhuzemes in this draft. |
+| 19E | **O-Dzunn Razani "the Council's Emperor"** | 641-672 | Eastern claimant | Declared emperor in Durobaeste in 670, puppet of the Imperial Council, assassinated; important named kinsman, but not the direct ancestor of Rhuzemes in this genealogy. |
 | 19W | **O-Bunn Nazani "the Sea-Cut"** | 638-678 | Western claimant | Declared emperor in Bharamuntacho Zani in 671; killed and eaten by goblins at Rantatotum. |
 
-## Razani Branch
+The Razani line begins as the eastern, council-backed imperial line in 670-671 LC, then becomes formally distinct in 690 under Rozunse Razani. This genealogy traces the 1000 LC ruler **Rhuzemes Razani** as a direct descendant of Rozunse and, through him, Pzenne and Zanis. O-Dzunn begins the eastern claim, while this genealogy places Pzenne in the direct ancestral line.
 
-The Razani line begins as the eastern, council-backed imperial line in 670-671 LC, then becomes formally distinct in 690 under Rozunse Razani. This version makes the 1000 LC ruler **Rhuzemes Razani** a direct descendant of Rozunse and, through him, Pzenne and Zanis. O-Dzunn is still included as a canon branch figure because he begins the eastern claim, but the direct click-through parent chain should pass through Pzenne.
+## Razani Branch
 
 | Generation | Character | Life | Role | Notes |
 |---|---:|---:|---|---|

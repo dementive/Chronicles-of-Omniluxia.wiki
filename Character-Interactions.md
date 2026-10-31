@@ -1,6 +1,6 @@
 # Character Interactions
 
-This page lists current Omniluxia-specific character interactions verified against the local mod files. It intentionally excludes inherited vanilla or Invictus interactions unless Omniluxia has a distinct current implementation for them.
+Characters can pursue magical study, religious duties, personal trials, and relationships through the interactions described below.
 
 Open a character and press the character interactions button. If an option is missing, the target usually fails an access rule: the wrong country, status, age, trait, prisoner state, loyalty, cooldown, government, religion, culture, magic training, mana amount, or war/peace condition. City services are covered in [City Instructions](City-Instructions), while broader spellcasting and study are covered in [Magic Instructions](Magic-Instructions).
 

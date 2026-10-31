@@ -30,4 +30,15 @@ The coastal and island peoples of Gurin follow several related Mothers tradition
 
 **Destwa Hebred** is the Jade Dwarven branch of the Old Father tradition. Its shamans claim descent from all six children of the Stone Father, wear jade and precious metals as signs of closeness to the divine earth, and continue the dwarven practices of hero-worship and deified kings.
 
+## Local Sacred Sites and Treasures
+
+| Place and monument | Sacred tradition | Treasure |
+| --- | --- | --- |
+| Luthrhunith — Hall of the Six Stoneborn | **The Sixfold Ancestor**: Jade Dwarven lineages honor all six children of the Stone Father around a shared hearth, binding craft and defense to common ancestry. | **Oathstone of the Six Hearths**: six interlocking jade tablets; priests teach that an oath sworn on only one is incomplete. |
+| Eresteria — Shrine of the Unbroken Watch | **The Beacon That Waits**: harbor-wardens maintain a sea light for Na'athran's promised return and guide ships through the shoals. | **Lantern of the Last Watch**: custodians say its inner flame has passed between generations without going out. |
+| Yokoshkyo — Sanctuary of the First Spore | **The First Spore**: imperial priest-gardeners believe their living archive preserves a lineage reaching back to Kagayamashko's first awakening. | **Amber of the First Bloom**: an enclosed filament and living fungus used in granary blessings and magical teaching. |
+| Mimgong — Steps of the Everywhen | **The Sleeper Between Ages**: dream-keepers seek a figure in Ijminga who remembers the first ancestor and last descendant; witnesses disagree about its face. | **Mask of the Unborn Ancestor**: an elder's face on one side and an uncarved face on the other, used when seeking guidance from ancestors and future generations. |
+
+The associated monuments are indexed in [Great Wonders](Great-Wonders), and the relics in [Holy-Site Treasures](Holy-Site-Treasures).
+
 *See also: [New World](New-World), [Religions](Religions), [Four Great Gods](Four-Great-Gods), [Old Father](Old-Father), [Chivix](Chivix), and [Mycelar](Mycelar).*

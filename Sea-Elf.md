@@ -22,6 +22,4 @@ The masters of the waters keep their affairs separate from the mainland. Contact
 
 A current campaign account follows Sea Elven navigators returning from the **Ashkarun Isles** with charts of a natural harbor. Their report describes deep coves, untouched forests, and shores claimed by no settled realm. They ask permission to turn a small camp into a permanent colony and a base for further exploration. This is a possible expedition outcome, rather than a colony assumed to exist at the campaign start.
 
-Source: `me_zorgoomni.109_desc` in `localization/english/Omniluxia/omniluxia_zorgo_l_english.yml` at the [October development snapshot](Sources).
-
 *See also: [Naathran](Naathran), [High Elf](High-Elf), [Ular-Pria](Ular-Pria), [Great Collapse](Great-Collapse), [Marenica Sea](Marenica-Sea), and [Races](Races).*

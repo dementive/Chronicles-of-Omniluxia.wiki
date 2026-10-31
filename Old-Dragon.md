@@ -18,6 +18,6 @@ After roughly a millennium of war, the Sky Empire lacked the numbers to defeat t
 
 The new Old Dragkhan hordes won the Battle of the Dragon’s Head and shattered the Terran Coalition, but their victory did not restore the Old Dragons to their former position. The transformation marked the end of Old Dragon dominance and the beginning of later draconic peoples.
 
-Old Dragons survive in the historical and religious memory of Goblins and followers of the Old Pantheon. The wiki does not describe a surviving Old Dragon state in the modern age.
+Old Dragons survive in the historical and religious memory of Goblins and followers of the Old Pantheon. Surviving accounts do not describe a surviving Old Dragon state in the modern age.
 
 *See also: [Old Dragkhans](Old-Dragkhan), [Dragons](Dragon), [Old Pantheon](Old-Pantheon), and [Primordials](Primordial).*

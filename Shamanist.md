@@ -27,6 +27,4 @@ Current deity accounts describe **Zyalassr** as the First Prophet who taught tha
 
 A newly recorded prophet, **Nenataulong**, was the lakan of the imperium's first dynasty. His followers included orphans and wanderers displaced by incessant wars. Victories in his effort to unite serpentkind were interpreted as divine approval; he entered the older pantheon and was later remembered as a prophet following the reforms.
 
-Source: `localization/english/deities/deities_shamanist_beliefs_l_english.yml` at the [October development snapshot](Sources). The account preserves the distinction between older deification and later prophetic interpretation.
-
 *See also: [Ular-Pria](Ular-Pria), [Austropetolians](Austropetolian), [Sea Serpent](Sea-Serpent), [Religions](Religions), and [Timeline](Timeline).*

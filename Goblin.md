@@ -34,9 +34,9 @@ Goblins with greater mana reserves often hold more prestige. Nobles may boast la
 * **698 LC** - feral Kanai hordes under the O'ohune tribe invade and destabilize eastern Morrigon; Dolin are spared because of the Treaty of the Two Friends.
 * **707 LC** - the Kanai are pushed back to the Inner Dragon's Pass, and a Victory Stele is erected at Barramukto by the Nazani.
 
-## Magical Affinity
+Chroniclers rate Goblins at **Level 1** in [Development Rankings](Development-Rankings), with a 6 total and a 1/1/1/2 profile.
 
-Current development notes rate Goblins at **Level 1** in [Development Rankings](Development-Rankings), with a 6 total and a 1/1/1/2 profile.
+## Magical Affinity
 
 Pure-blood Goblins have no ordinary magical community because they cannot restore mana by eating and therefore cannot safely practice spellcasting. Their unique mana absorption through hearts is not a school of magic so much as a Melodian curse-gift.
 

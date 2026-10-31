@@ -16,6 +16,4 @@ Because of this, Wraiths are not simply dangerous in battle. Their presence alte
 
 ## Society
 
-Current wiki sources preserve little about Wraith social organization. Given their corruptive nature, they are best understood as isolated or feared beings rather than a conventional nation. Future expansion should look for event, province, or localization references before adding political structures.
-
 *See also: [Great Collapse](Great-Collapse), [Melodias](Melodias), [Vampire](Vampire), [Drow](Drow), [Goblin](Goblin), and [Races](Races).*

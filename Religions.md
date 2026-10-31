@@ -47,7 +47,7 @@ Above the mortal faiths stand the [Four Great Gods](Four-Great-Gods): [Wishtheon
 
 The [Divine Wells](Divine-Wells) explain why Wishtheon, Naathran, and Melodias were sealed away while Wielkopan remained an exception native to Omniluxia itself.
 
-## Further Reading from the October Archive
+## Further Reading
 
 * [Omostthanat](Omostthanat) — the Shannah’s sacred expeditions and the responses of Helluvian rulers.
 * [The Ularian Explorer](Ularian-Explorer) — persecuted families, foreign courts, and possible homes for a refugee community.
@@ -55,3 +55,10 @@ The [Divine Wells](Divine-Wells) explain why Wishtheon, Naathran, and Melodias w
 ## Lived Religion and Sacred Memory
 
 [Pilgrimage and Festivals](Pilgrimage-and-Festivals) connects established sacred sites and calendar associations with new regional customs. [Voices of the Chronicles](Voices-of-the-Chronicles) contrasts clergy, councils, and ordinary households; [Reading the Chronicles](Reading-the-Chronicles) explains when a claim describes belief rather than agreed history.
+
+## Helluvian Institutions and Observances
+
+* [Shannah](Shannah) — the Apostolic Palace, succession, recognition, decrees, excommunication, and Shahanat Authority.
+* [The Shannah's Court](Shannahs-Court) — personal Favor, gifts, services, and petitions.
+* [Pastoral Council](Pastoral-Council) — delegations, ballots, agendas, dissent, and clerical disputes.
+* [Gathering of the Ashes](Gathering-of-the-Ashes) — the First Gathering of 672 LC and the campaign's Peace of the Ashes.

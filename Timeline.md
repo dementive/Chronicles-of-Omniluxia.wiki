@@ -4,7 +4,7 @@ The history of Omniluxia stretches from the first shaping of the world to the in
 
 The late Zanic period is also summarized in the [Visual History of the Zani Empire, 619–1001 LC](https://www.youtube.com/watch?v=IlOfHsAzH1U); see the [source record](Sources) for context.
 
-<aside class="lore-note" data-lore-status="mixed"><p><strong>History and interpretation.</strong> This is the working chronology. Religious explanations remain attributed, the two historical Omostthanats are original wiki additions, and later campaign possibilities are identified separately. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
+<aside class="lore-note"><p>Religious explanations reflect the beliefs of their adherents. Future campaigns may take different courses.</p></aside>
 
 ## Historical Ages
 
@@ -30,8 +30,8 @@ Two [Omostthanats](Omostthanat), or Helluvian crusades, illustrate the growing r
 
 For a shorter thematic route through the same history, use [Historical Events](Historical-Events). Readers following the imperial story can move from the [Zanic Age](Zanic-Age) through the [Great Northern War](Great-Northern-War), [Great Collapse](Great-Collapse), [Razani–Nazani Split](Razani-Nazani-Split), and [Post-Zanic Age](Post-Zanic-Age) into [Recent Events](Recent-Events).
 
-## Compare Maps and Memories
+Follow [Historical Maps](Historical-Maps) through 669, 690, 902, and 1000 LC, or compare the contrasting perspectives in [Voices of the Chronicles](Voices-of-the-Chronicles). [Reading the Chronicles](Reading-the-Chronicles) explains dates, narrator bias, and possible campaign outcomes.
 
-Follow [Historical Maps](Historical-Maps) through 669, 690, 902, and 1000 LC, or compare the original in-world perspectives in [Voices of the Chronicles](Voices-of-the-Chronicles). [Reading the Chronicles](Reading-the-Chronicles) explains dates, narrator bias, and possible campaign outcomes.
+## Compare Maps and Memories
 
 *See also: [History](History), [Historical Events](Historical-Events), [Luxterran Calendar](Luxterran-Calendar), and [Recent Events](Recent-Events).*

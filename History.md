@@ -24,7 +24,7 @@ The **History** hub gathers the major chronological pages of Omniluxia, from the
 * [Recent Events](Recent-Events) - the political and religious situation near the current start date.
 * [Sources](Sources) - a record of the source traditions used to cross-check the chronicle.
 
-## Further Reading from the October Archive
+## Further Reading
 
 * [Omostthanat](Omostthanat) — the Shannah’s sacred expeditions and the responses of Helluvian rulers.
 * [The Ularian Explorer](Ularian-Explorer) — persecuted families, foreign courts, and possible homes for a refugee community.
@@ -33,7 +33,7 @@ The **History** hub gathers the major chronological pages of Omniluxia, from the
 
 * [The World in 1000 LC](World-in-1000-LC) — a starting point for the current political and religious landscape.
 * [Historical Maps](Historical-Maps) — four schematic comparisons, with dates and explanatory limits.
-* [Voices of the Chronicles](Voices-of-the-Chronicles) — original in-world perspectives beside their chronological anchors.
-* [Reading the Chronicles](Reading-the-Chronicles) — distinguish recorded history, belief, disputes, new wiki lore, and campaign possibilities.
+* [Voices of the Chronicles](Voices-of-the-Chronicles) — contrasting perspectives beside their chronological anchors.
+* [Reading the Chronicles](Reading-the-Chronicles) — distinguish recorded history, belief, disputes, local traditions, and campaign possibilities.
 
 *See also: [Zani Empire](Zani-Empire), [Religions](Religions), [Races](Races), and [Countries](Countries).*

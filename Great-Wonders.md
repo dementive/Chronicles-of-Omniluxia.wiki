@@ -54,7 +54,7 @@ Great Wonders are the completed ancient monuments known to stand in 1000 LC. Eac
 <article class="data-entry">
 <h2>Mausoleum of Jaoz</h2>
 <p class="data-key">Building · Kyaxares · Zarakens</p>
-<p>An ancient Great Wonder standing in Kyaxares. Its recorded architectural form is Greek Academy.</p>
+<p>An ancient Great Wonder standing in Kyaxares. Its recorded architectural form is Great Academy.</p>
 <p class="mechanics"><strong>Religious Education</strong> (Tier 4)</p>
 </article>
 <article class="data-entry">
@@ -76,7 +76,7 @@ Great Wonders are the completed ancient monuments known to stand in 1000 LC. Eac
 <p class="mechanics"><strong>Friendly Diplomacy</strong> (Tier 1)<br><strong>Country:</strong> Integrate Speed +10%, Improve Relation Impact +0.1</p>
 </article>
 <article class="data-entry">
-<h2>Theatre of Emildar</h2>
+<h2>Theater of Emildar</h2>
 <p class="data-key">Building · Ddemedoch · Iargiagos</p>
 <p>An ancient Great Wonder standing in Ddemedoch. Its recorded architectural form is Wonder Dodona Oracle.</p>
 <p class="mechanics"><strong>Friendly Diplomacy</strong> (Tier 1)<br><strong>Country:</strong> Integrate Speed +10%, Improve Relation Impact +0.1</p>
@@ -122,6 +122,42 @@ Great Wonders are the completed ancient monuments known to stand in 1000 LC. Eac
 <p class="data-key">Building · Zemmairthia Jarenam · Jarenam Empire</p>
 <p>An ancient Great Wonder standing in Zemmairthia Jarenam. Its recorded architectural form is Wonder Temple Of Jupiter.</p>
 <p class="mechanics"><strong>Slave Labor</strong> (Tier 1)<br><strong>Country:</strong> Global Slaves Output +5%, Enslavement Efficiency +0.025</p>
+</article>
+<article class="data-entry">
+<h2>Hall of the Six Stoneborn</h2>
+<p class="data-key">Building · Luthrhunith · Bolbao</p>
+<p>An ancient Great Wonder standing in Luthrhunith. Its recorded architectural form is Hall of the Six Stoneborn.</p>
+<p class="mechanics"><strong>Hall of the Six Stoneborn</strong> (Tier 3)<br><strong>Country:</strong> Global Defensive +0.15, Heavy Infantry Discipline +5%, Build Cost -8%</p>
+</article>
+<article class="data-entry">
+<h2>Shrine of the Unbroken Watch</h2>
+<p class="data-key">Building · Eresteria · Eresteria</p>
+<p>An ancient Great Wonder standing in Eresteria. Its recorded architectural form is Shrine of the Unbroken Watch.</p>
+<p class="mechanics"><strong>Shrine of the Unbroken Watch</strong> (Tier 3)<br><strong>Country:</strong> Navy Maintenance Cost -10%, Global Ship Start Experience +15, Global Commerce Modifier +10%</p>
+</article>
+<article class="data-entry">
+<h2>Sanctuary of the First Spore</h2>
+<p class="data-key">Building · Yokoshkyo · Kyosh Teshikshyo</p>
+<p>An ancient Great Wonder standing in Yokoshkyo. Its recorded architectural form is Sanctuary of the First Spore.</p>
+<p class="mechanics"><strong>Sanctuary of the First Spore</strong> (Tier 3)<br><strong>Country:</strong> Global Monthly Food Modifier +10%, Global Population Growth +5%, Global Mages Output +10%</p>
+</article>
+<article class="data-entry">
+<h2>Skyloom Spire</h2>
+<p class="data-key">Building · Melithr · Lodwao</p>
+<p>An ancient Great Wonder standing in Melithr. Its recorded architectural form is Skyloom Spire.</p>
+<p class="mechanics"><strong>Friendly Diplomacy</strong> (Tier 2)<br><strong>Country:</strong> Integrate Speed +20%, Improve Relation Impact +0.2</p>
+</article>
+<article class="data-entry">
+<h2>Deepstone Vault</h2>
+<p class="data-key">Building · Aeltzak · Oush Monyo</p>
+<p>An ancient Great Wonder standing in Aeltzak. Its recorded architectural form is Deepstone Vault.</p>
+<p class="mechanics"><strong>Engineering</strong> (Tier 3)<br><strong>Country:</strong> Build Cost -8%, Build Time -0.225, Global Building Slot +1</p>
+</article>
+<article class="data-entry">
+<h2>Steps of the Everywhen</h2>
+<p class="data-key">Building · Mimgong · Mimgong</p>
+<p>An ancient Great Wonder standing in Mimgong. Its recorded architectural form is Steps of the Everywhen.</p>
+<p class="mechanics"><strong>Steps of the Everywhen</strong> (Tier 3)<br><strong>Country:</strong> Omen Power +0.15, Religious Tech Investment +10%, Monthly Character Experience +8%</p>
 </article>
 </div>
 

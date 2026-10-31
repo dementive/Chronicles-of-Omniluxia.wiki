@@ -20,9 +20,9 @@ The wiki describes the campaign world at **1000 LC**. Read the [Countries](Count
 * Compare [Cultures](Cultures) and [Races](Races) when a page uses both terms; culture describes institutions and traditions, while race describes ancestry and peoplehood.
 * Explore [Gameplay Systems](Gameplay-Systems) for items, magic, bloodlines, interactions, and wonders.
 
-## Troubleshooting and Contributions
+## Troubleshooting
 
-For a bug, include the mod version, game version, whether the problem reproduces in a new campaign, and a short reproduction path. Keep the wiki's [Sources](Sources) distinctions intact when adding material; the generated site's Credits & Licences page records the presentation-layer artwork and typography. Mark uncertain or deliberately withheld canon rather than presenting it as settled fact.
+For a bug, include the mod version, game version, whether the problem reproduces in a new campaign, and a short reproduction path.
 
 ## Explore the Setting
 

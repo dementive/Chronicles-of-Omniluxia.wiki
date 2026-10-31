@@ -4,7 +4,7 @@
 
 Most people encounter the world through a household, a workplace, a road, and the people who depend on them. An emperor's succession matters when it changes the tax collector; a holy war matters when a familiar ship sails without returning. This guide follows ordinary life beneath the grand chronology.
 
-<aside class="lore-note" data-lore-status="original"><p><strong>Original wiki lore.</strong> The regional customs below are new worldbuilding grounded in existing peoples, institutions, and events. They describe particular communities, not universal practices for an entire race. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
+<aside class="lore-note"><p>These customs belong to particular communities and need not be shared by every people.</p></aside>
 
 ## Food, Hearth, and Hospitality
 

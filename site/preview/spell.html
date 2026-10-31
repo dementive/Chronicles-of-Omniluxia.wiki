@@ -64,13 +64,13 @@
       <a class="eyebrow" href="c-magic.html">Magic</a>
       <h1>Spells</h1>
 
-      <p class="meta"><span>1,960 words</span><i>&middot;</i><span>9 min read</span></p>
+      <p class="meta"><span>1,897 words</span><i>&middot;</i><span>9 min read</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#how-spell-effects-work">How Spell Effects Work</a></li><li><a href="#omnic-spells">Omnic Spells</a></li><li><a href="#aldic-spells">Aldic Spells</a></li><li><a href="#amten-spells">Amten Spells</a></li><li><a href="#melodian-spells">Melodian Spells</a></li><li><a href="#folk-and-divine-spells">Folk And Divine Spells</a></li><li><a href="#divine-blessings">Divine Blessings</a></li><li><a href="#friendly-battle-spells">Friendly Battle Spells</a></li><li><a href="#siege-spells">Siege Spells</a></li><li><a href="#source-notes">Source Notes</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#how-spell-effects-work">How Spell Effects Work</a></li><li><a href="#omnic-spells">Omnic Spells</a></li><li><a href="#aldic-spells">Aldic Spells</a></li><li><a href="#amten-spells">Amten Spells</a></li><li><a href="#melodian-spells">Melodian Spells</a></li><li><a href="#folk-and-divine-spells">Folk And Divine Spells</a></li><li><a href="#divine-blessings">Divine Blessings</a></li><li><a href="#friendly-battle-spells">Friendly Battle Spells</a></li><li><a href="#siege-spells">Siege Spells</a></li></ol></nav>
     <div class="prose">
 
       <p>Spells are active magical workings used by trained mages, folk casters, and divine traditions in Omniluxia. In game terms, most spells spend a caster's <strong>mana</strong>, then apply an immediate effect, a timed modifier, or both.</p>
@@ -84,7 +84,7 @@
 <li><strong>Siege spells</strong> affect the besieged settlement or the besieging army.</li>
 <li><strong>Folk and divine spells</strong> depend on culture, religion, or a special unlock rather than only a formal school.</li>
 </ul>
-<p>Spell cost is paid from the caster's mana pool. The mod scales that cost by local terrain and caster rank, so the listed cost is the base cost before those adjustments.</p>
+<p>Spell cost is paid from the caster's mana pool. That cost varies with local terrain and caster rank, so the listed cost is the base cost before those adjustments.</p>
 <h2 id="omnic-spells">Omnic Spells<a class="headerlink" href="#omnic-spells" title="Permanent link">¶</a></h2>
 <p><a href="omnic.html">Omnic</a> magic emphasizes light, warding, revelation, divine force, and structured battlefield control.</p>
 <table>
@@ -666,56 +666,18 @@
 </table>
 <h3 id="divine-blessings">Divine Blessings<a class="headerlink" href="#divine-blessings" title="Permanent link">¶</a></h3>
 <p>Divine blessings are realm-wide spells that last one year.</p>
-<table>
-<thead>
-<tr>
-<th>Blessing</th>
-<th>Effect</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Sword of Zanis</td>
-<td>Light and heavy infantry offense increase by 10%.</td>
-</tr>
-<tr>
-<td>Light of True Faith</td>
-<td>Pop conversion speed increases by 25%.</td>
-</tr>
-<tr>
-<td>Divine Ceremonies</td>
-<td>Population happiness increases by 5%.</td>
-</tr>
-<tr>
-<td>Hand of Adaralu</td>
-<td>Population growth increases by 5%.</td>
-</tr>
-<tr>
-<td>Golden Fingers of the Pharon</td>
-<td>National tax increases by 10%.</td>
-</tr>
-<tr>
-<td>Arrows of Lavas</td>
-<td>Archers gain a 15% forest combat bonus.</td>
-</tr>
-<tr>
-<td>Feast of Ugone</td>
-<td>National food production increases by 25%.</td>
-</tr>
-<tr>
-<td>Magical Construction</td>
-<td>Build cost and build time are reduced by 10%.</td>
-</tr>
-<tr>
-<td>Winds of Pedentrutzu</td>
-<td>Ship movement speed increases by 10%.</td>
-</tr>
-<tr>
-<td>Hammer of Melodias</td>
-<td>Assault ability increases by 15%.</td>
-</tr>
-</tbody>
-</table>
+<p>| Blessing | Effect |</p>
+<p>|---|---|
+| Sword of Zanis | Light and heavy infantry offense increase by 10%. |
+| Light of True Faith | Pop conversion speed increases by 25%. |
+| Divine Ceremonies | Population happiness increases by 5%. |
+| Hand of Adaralu | Population growth increases by 5%. |
+| Golden Fingers of the Pharon | National tax increases by 10%. |
+| Arrows of Lavas | Archers gain a 15% forest combat bonus. |
+| Feast of Ugone | National food production increases by 25%. |
+| Magical Construction | Build cost and build time are reduced by 10%. |
+| Winds of Pedentrutzu | Ship movement speed increases by 10%. |
+| Hammer of <a href="melodias.html">Melodias</a> | Assault ability increases by 15%. |</p>
 <h2 id="friendly-battle-spells">Friendly Battle Spells<a class="headerlink" href="#friendly-battle-spells" title="Permanent link">¶</a></h2>
 <p>These are cast on friendly armies or navies. They are practical combat tools rather than lore-school showcases.</p>
 <table>
@@ -860,8 +822,6 @@
 </tr>
 </tbody>
 </table>
-<h2 id="source-notes">Source Notes<a class="headerlink" href="#source-notes" title="Permanent link">¶</a></h2>
-<p>This page is based on the implemented spell options and modifiers in the Omniluxia mod files, especially <code>events/zorgo_magic_events.txt</code>, <code>common/modifiers/SPELLS_mods.txt</code>, <code>common/scripted_effects/OMNI_magic_spell_effects.txt</code>, and the spell localization files. Some older spell names remain as learning or unlock entries even where the current playable effect is represented through a newer battle, siege, or modifier implementation.</p>
     </div>
   </div>
   <section class="related"><div class="rule" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none">

@@ -20,10 +20,11 @@ Fai hate bright light and fade easily into shadow. Their presence makes the Eldr
 
 Because Fai emerge from many different species, behavior varies widely. Some act like territorial beasts. Others show malicious intelligence. The rarest forms, such as [Wendaghan](Wendaghan), blur the line between transformed creature, cursed person, and forest horror.
 
+* **Sauhir** - a recorded Fai type, though surviving accounts preserve little detail.
+* **Zhon** - a recorded Fai type, also known only from fragmentary accounts.
+
 ## Known Species
 
-* **Sauhir** - a recorded Fai type, though current wiki sources preserve little detail.
-* **Zhon** - a recorded Fai type, also awaiting fuller source material.
 * **[Wendaghan](Wendaghan)** - rare transformed humans associated with the deepest Eldritch Forests.
 
 *See also: [Eldritch Forest](Eldritch-Forest), [Forest Elves](Forest-Elf), [Wendaghan](Wendaghan), [Melodias](Melodias), and [The Incident](Theolosius).*

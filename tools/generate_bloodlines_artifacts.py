@@ -125,7 +125,7 @@ def generate_bloodlines() -> None:
         if re.search(r"^\s*type\s*=\s*status", block, re.M) is None:
             continue
         name = clean_loc(loc.get(key, pretty_key(key)))
-        desc = clean_loc(loc.get(f"{key}_desc", "No description found in localization."))
+        desc = clean_loc(loc.get(f"{key}_desc", ""))
         if key == "blood_of_girm":
             # Girm is the Hobgoblin realm; Balkar Zalthu is its unifier.
             desc = desc.replace("Girm Zalthu", "Balkar Zalthu").replace("Lord Girm", "Lord Balkar")
@@ -157,9 +157,9 @@ def generate_bloodlines() -> None:
 def parse_treasures():
     text = read(MOD / "setup" / "main" / "02_treasures.txt")
     out = []
-    for m in re.finditer(r"(?m)^\s*(\d+)\s*=\s*\{\s*#\s*([^\r\n]+)", text):
+    for m in re.finditer(r"(?m)^\s*(\d+)\s*=\s*\{[^\S\r\n]*(?:#\s*([^\r\n]+))?", text):
         num = m.group(1)
-        comment = m.group(2).strip()
+        comment = (m.group(2) or "").strip()
         start = m.end()
         depth = 1
         i = start
@@ -176,7 +176,8 @@ def parse_treasures():
         if state:
             for eff_key, eff_val in re.findall(r"(?m)^\s*([A-Za-z0-9_]+)\s*=\s*([A-Za-z0-9_.\-]+)", state):
                 effects["Province"].append(f"{pretty_key(eff_key)} {value(eff_val)}")
-        out.append((int(num), comment, key.group(1) if key else "", effects))
+        if key:
+            out.append((int(num), comment or pretty_key(key.group(1)), key.group(1), effects))
     return out
 
 
@@ -185,6 +186,7 @@ def generate_artifacts() -> None:
         MOD / "localization" / "english" / "choo_items_l_english.yml",
         MOD / "localization" / "english" / "treasures_l_english.yml",
         MOD / "localization" / "english" / "treasure_l_english.yml",
+        MOD / "localization" / "english" / "deities" / "deities_new_world_sacred_sites_l_english.yml",
     ])
     skip_prefixes = (
         "item_category_",
@@ -207,7 +209,7 @@ def generate_artifacts() -> None:
     artifact_rows = []
     for key in item_keys:
         name = clean_loc(loc[key])
-        desc = clean_loc(loc.get(f"{key}_desc", "No description found in localization."))
+        desc = clean_loc(loc.get(f"{key}_desc", ""))
         if key.endswith("_modifier") or not desc:
             continue
         artifact_rows.append((name, key, desc))
@@ -264,7 +266,7 @@ def generate_artifacts() -> None:
     ]
     for num, comment, key, effects in treasure_rows:
         name = clean_loc(loc.get(key, comment))
-        desc = clean_loc(loc.get(f"{key}_desc", "Holy-site treasure. No long description found in localization."))
+        desc = clean_loc(loc.get(f"{key}_desc", "Holy-site treasure."))
         treasures.append(
             f'<article class="data-entry"><div><h2>{html.escape(name)}</h2>'
             f"<p>{html.escape(desc)}</p>"
