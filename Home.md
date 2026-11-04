@@ -14,6 +14,8 @@ This wiki is both an atlas and a chronicle. Follow a country from its flag and b
 * **For help navigating the archive:** use the [GitHub wiki search](https://github.com/dementive/Chronicles-of-Omniluxia/search?type=wikis), [Glossary](Glossary), [Realm Register](Realm-Register), or [Historical Sites](Historical-Sites).
 * **For a story inside the story:** read [Tales from the Zanic Age](Tales-from-the-Zanic-Age), Zorgolis's partisan and incomplete account of the world that followed the Collapse.
 
+For campaign mechanics and event chains, see [Gameplay Systems](Gameplay-Systems) and [Campaign Systems](Campaign-Systems).
+
 ## Explore Omniluxia 🌍
 
 Dive deeper into the heart of Omniluxia through the following sections:

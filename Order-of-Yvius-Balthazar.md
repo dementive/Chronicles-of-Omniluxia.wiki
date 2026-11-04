@@ -53,3 +53,11 @@ The levy should be read together with the terrain and economy above: it shows wh
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->
+
+## The Shield and the Iron Crown
+
+The Order's campaign mission begins with a divided brotherhood and rival claimants to Herue. The knights must restore the chapter's strength, settle its leadership, and establish a lasting northern watch.
+
+The mission includes relief for the capital, grain agreements, and preparations for defense. Leadership can be shared between the Sword Master and Faith Master under the Founding Covenant, or vested in a single Lord Protector. The Order's encounters with the Drow and the Bound Herald test how far the chapter will go to keep the north secure.
+
+*See also [Campaign Systems](Campaign-Systems) and [Kingdom of Herue](Kingdom-of-Herue).*

@@ -22,9 +22,30 @@ Territories can suffer floods, avalanches, landslides, drought and famine, great
 
 ## Adventures
 
-Eligible realms can assemble an adventuring party of at least three available adult characters, choose a destination, and make final preparations. Character traits such as Brave, Cautious, Pious, Suspicious, or Scholar open different approaches.
+Move your ruler to the territory containing an **Adventurer's Guild**, then use the **Go on Adventure** character interaction. A guild elsewhere in the realm or in a neighboring territory does not qualify. Your realm must be at peace and have at least three eligible companions. Candidates must be available adults with at least 40 loyalty. Adventures have a three-year cooldown.
 
-Expeditions resolve through themed encounters in mountains, holy sites, arcane faults, cities, coasts, forests, caverns, and uncertain routes. Results range from failure to legendary success and can return experience, realm rewards, artifacts, or generated equipment suited to the destination.
+Choose a guild contract before choosing companions. The guild marks candidates who match the job.
+
+| Contract | Preferred companion |
+| --- | --- |
+| Rescue or intrigue | Diplomat with Charisma 9 or higher |
+| Monster hunt or escort | Warrior with Martial 9 or higher, or Brave |
+| Ruin | Scout with Finesse 9 or higher, Cautious, or Suspicious |
+| Relic | Scholar with Zeal 9 or higher, Scholar, Pious, Mage, or Cleric |
+
+Preparations and specialists improve the odds on the road. Supplies help with physical and social gambles, scouts help with tests of wits, and rituals help with lore. A successful gamble raises Expedition Readiness sharply. Failure lowers it and can wound a companion. Playing it safe costs some readiness and avoids injury from that choice.
+
+The contract and route determine what the party faces. Outcomes range from an unresolved contract to a legendary success, with rewards that can include experience, artifacts, or generated equipment from the destination's culture. See [Items](Items) for equipment.
+
+## New Campaign Chains
+
+* **Kinone survey.** A coastal survey grows into a contest over charts, pilots, harbor access, and the value of publishing what the expedition learns. The chain can involve trade agreements and fleet soundings. See [Kinones](Kinones).
+* **Demodamas.** A visitor at the harbor offers a figurine in trade. The ruler can accept the bargain, dismiss him, or offer him a place at court.
+* **The Rift.** Reports from the surface give the realm a choice between sending captains to investigate and guarding the exits. As the situation develops, the authorities can fund the watch and shelter villagers or call the village watches to arms.
+* **Soveneria and Girm.** Audits at Kainaxarthos lead into a dispute over the banners of Aonghullean and Zmetya. Girm's muster at Dragon's Pass offers a separate choice over how to assemble its forces, followed by decisions about frontier defense and the terms imposed after war. See [Girm](Girm) and [Aonghullean Soveneria](Aonghullean-Soveneria).
+* **The Oath.** The oath-bearer's rise can lead to written guarantees for towns around Kainaxarthos or a campaign to compel them. Across the water, the ruler can negotiate for a harbor or prepare a crossing, then decide how to take and renew oaths.
+* **Zorg incursions.** [Void Forges](Void-Forges) muster new armies during war. Defenders can find their locations and interrupt a muster by occupying the site.
+
 
 ## Piracy and Privateering
 
@@ -32,7 +53,7 @@ Fleets may **Engage in Piracy** against vulnerable foreign coasts. Productive ta
 
 ## Equipment and Magic
 
-Characters and armies can purchase and equip weapons, armor, and artifacts suited to their roles. Magical study opens further choices in spellcraft and military equipment.
+Characters and armies can purchase and equip weapons, armor, and artifacts suited to their roles. Magical study opens further choices in spellcraft and military equipment. A **Magical Mercenary** captain can cast spells. The mercenary list shows the captain tier, hiring-price multiplier, and additional monthly arcane upkeep.
 
 ## Religious Expeditions and Refugee Settlements
 

@@ -21,3 +21,7 @@ The Zorg are still too new for a settled history, but their presence may become 
 > *Not to be confused with [Zorgolis of Gevanni](Zorgolis), the human writer of the late Razani Empire.*
 
 *See also: [Wraith](Wraith), [Kosmic Beings](Kosmic), [New World](New-World), and [Races](Races).*
+
+## Void Forges
+
+In campaigns involving the Zorg, [Void Forges](Void-Forges) muster legions under spellcasting Void Marshals. Defenders can locate the sites and attack them before their legions deploy.

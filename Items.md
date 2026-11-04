@@ -46,3 +46,7 @@ Personal accessories that improve character attributes or development. [Common (
 Each catalogue can be searched by design name, people, weapon family, terrain, personal quality, or attributed effect. The focus control narrows a catalogue to designs associated with a particular troop type or with individual and general qualities.
 
 *See also: [Item Instructions](Item-Instructions), [Artifacts and Holy Site Items](Artifacts-and-Holy-Site-Items), [Bloodlines](Bloodlines), and [City Instructions](City-Instructions).*
+
+## Regional Equipment Pools
+
+Jade Dwarven, Serenthian Golem, Purplecap Mycelar, Wild Arame, High Arame, and Sporling cultures each have a dedicated pool of 20 generated items. Each pool contains 13 common, five uncommon, and two rare designs. The pools supply local shops and destination-based [adventure](Campaign-Systems#adventures) loot.

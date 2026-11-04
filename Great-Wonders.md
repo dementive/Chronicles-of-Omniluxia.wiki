@@ -159,6 +159,11 @@ Great Wonders are the completed ancient monuments known to stand in 1000 LC. Eac
 <p>An ancient Great Wonder standing in Mimgong. Its recorded architectural form is Steps of the Everywhen.</p>
 <p class="mechanics"><strong>Steps of the Everywhen</strong> (Tier 3)<br><strong>Country:</strong> Omen Power +0.15, Religious Tech Investment +10%, Monthly Character Experience +8%</p>
 </article>
+<article class="data-card">
+<h2>The Dawnward Stair</h2>
+<p class="data-key">Ziggurat · Yeza</p>
+<p>At the summit shrine, Viktreic priests proclaim the Victory Goddess's favor and spread her rites to the cities of the floodplain.</p>
+</article>
 </div>
 
 *See also: [Artifacts and Holy Site Items](Artifacts-and-Holy-Site-Items), [Items](Items), [Countries](Countries), and [Magic](Magic).*
