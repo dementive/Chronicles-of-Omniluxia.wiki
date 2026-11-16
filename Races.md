@@ -72,3 +72,5 @@ Omniluxia is home to many intelligent races, each with its own cultures, subcult
 ## Constructed Life
 
 * [Golem](Golem) — a mage-created living shell sustained by an imbued soul, mana, or replacement souls.
+
+*See also: [Peoples and Realms lore](Lore-Peoples-and-Realms).*

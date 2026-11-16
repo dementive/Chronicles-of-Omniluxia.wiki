@@ -56,3 +56,5 @@ Arteon is most relevant to players as a continent of fractured power and inherit
 * the [High Elven Civil War](High-Elven-Civil-War), [Great Collapse](Great-Collapse), and postwar High Elven Peace
 
 *See also: [Continents](Continents), [Regions](Regions), [High Elf](High-Elf), [Aralans](Aralans), [Eptelon](Eptelon), and [Vampire](Vampire).*
+
+*See also: [Wars, Missions, and Expeditions lore](Lore-Wars-Missions-and-Expeditions).*

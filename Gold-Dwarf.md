@@ -35,3 +35,5 @@ In reclaiming the **Karksm** regions and their Mekian tribes, the Azari also fig
 * The Yamhadi, City of the Hammer.
 
 *See also: [Summsir](Summsir), [Ava](Ava), [The Emergence](The-Emergence), [Old Father](Old-Father), [Zani Empire](Zani-Empire), and [Luxterra](Luxterra).*
+
+*See also: [Azar and the Golden Dwarves lore](Lore-Azar-and-the-Golden-Dwarves).*

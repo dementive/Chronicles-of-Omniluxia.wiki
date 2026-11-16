@@ -89,3 +89,5 @@ The **Amsinenne** are large slave estates accumulated by noble families over gen
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->
+
+*See also: [Wars, Missions, and Expeditions lore](Lore-Wars-Missions-and-Expeditions).*

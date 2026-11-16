@@ -82,3 +82,5 @@ Sea convoys and overland caravans follow an outbound journey, acquire cargo, ret
 A vampire dominion draws power from an owned province through rites and intimidation. The revised accounts include sacrificed inhabitants, drained herds, unnatural mist, wolves, and shared nightmares. The thrall rite requires a territory with at least six pops so that sacrificing five does not empty it; only three missions in the restricted row may be selected. These are possible campaign atrocities and supernatural events, rather than a universal history of vampire realms.
 
 *See also: [Gameplay Systems](Gameplay-Systems), [Items](Items), [Artifacts and Holy Site Items](Artifacts-and-Holy-Site-Items), [Magic Instructions](Magic-Instructions), and [Character Interactions](Character-Interactions).*
+
+*See also: [Lore Updates](Lore-Updates).*

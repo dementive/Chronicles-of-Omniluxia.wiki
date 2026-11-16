@@ -32,3 +32,5 @@ Later incidents can test the settlement. A firebrand may criticize palace luxury
 High Authority improves prospects for successful embassies, debates, and favorable incidents. Weak standing makes firebrands and heresy more likely and risky responses less reliable. Reported miracles remain claims by witnesses and clergy rather than an omniscient confirmation of divine intervention.
 
 *See also: [Shannah](Shannah), [The Shannah's Court](Shannahs-Court), [Helluvianism](Helluvianism), and [Sources](Sources).*
+
+*See also: [Orders, Covenants, and Courts lore](Lore-Orders-Covenants-and-Courts).*

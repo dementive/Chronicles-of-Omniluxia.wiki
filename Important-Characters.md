@@ -4,6 +4,7 @@ This section collects the named figures who shape the history, religions, and le
 
 ## Mythic and divine figures
 
+* [Gaelsa Mossthorn](Gaelsa-Mossthorn) — Seedwatcher of Wenelru and last living descendant of the Root of First Spring.
 * [Wishtheon](Wishtheon) — one of the Four Great Gods and creator of the goblins.
 * [Wielkopan](Wielkopan) — one of the Four Great Gods, creator of the gnomes and lord of the Peaceful Valley.
 * [Melodias](Melodias) — the imprisoned and later awakened goddess whose influence shaped goblins, hobgoblins, drow, and vampires.

@@ -37,3 +37,5 @@ Favor is spent **on submission**, even if the Shannah refuses or the recipient l
 Private influence can become public embarrassment. A scandal does not revoke an already granted religious act, but can damage reputations and the standing of the office.
 
 *See also: [Helluvianism](Helluvianism), [Shannah](Shannah), [Pastoral Council](Pastoral-Council), and [Sources](Sources).*
+
+*See also: [Orders, Covenants, and Courts lore](Lore-Orders-Covenants-and-Courts).*

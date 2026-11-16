@@ -21,3 +21,5 @@ Jaoz fell ill while crushing a Zakaren revolt and died in 726 LC at the age of 5
 The relocation of his tomb created a powerful Zainudian monument, linking the faith's prophetic origins to later struggles over Karksm, Kyaxares, and Makok.
 
 *See also: [Bachin](Bachin), [Zainudianism](Zainudianism), [Zainudian World](Zainudian-World), [Zarakens](Zarakens), and [Timeline](Timeline).*
+
+*See also: [Zarakens and the Keepers lore](Lore-Zarakens-and-the-Keepers).*

@@ -25,3 +25,5 @@ The Zorg are still too new for a settled history, but their presence may become 
 ## Void Forges
 
 In campaigns involving the Zorg, [Void Forges](Void-Forges) muster legions under spellcasting Void Marshals. Defenders can locate the sites and attack them before their legions deploy.
+
+*See also: [Wonders, Relics, and Magic lore](Lore-Wonders-Relics-and-Magic).*

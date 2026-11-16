@@ -62,3 +62,5 @@ Current design notes preserve a rough cooldown structure:
 * Tier 3 spells - four years.
 
 *See also: [Magic Styles](Magic-Styles), [Spell](Spell), [Folk Magic](Folk-Magic), [Magic Instructions](Magic-Instructions), [Items](Items), [Bloodlines](Bloodlines), [Artifacts and Holy Site Items](Artifacts-and-Holy-Site-Items), [Development Rankings](Development-Rankings), and [Magonis the Wise](Magonis-the-Wise).*
+
+*See also: [Wonders, Relics, and Magic lore](Lore-Wonders-Relics-and-Magic).*

@@ -25,3 +25,5 @@ Beyond the great forest, isolated pockets of Aneic faithful are scattered across
 * **Morrigon Forest Elves**
 
 *See also: [Aneic](Aneic), [Mother Earth](Mother-Earth), [High Elf](High-Elf), [Drow](Drow), [Eldritch Forest](Eldritch-Forest), and [Races](Races).*
+
+*See also: [Wenelru and the First Spring lore](Lore-Wenelru-and-the-First-Spring).*

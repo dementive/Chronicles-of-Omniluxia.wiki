@@ -51,3 +51,5 @@ The [Shannah](Shannah) claims Pouirruipa's spiritual succession from the Apostol
 The new [Gathering of the Ashes](Gathering-of-the-Ashes) account recalls Pouirruipa's First Gathering in **672 LC**. Its campaign proclamation anticipates the 330th anniversary in **1002 LC**, calling for pilgrims, care of the hungry and sick, and a two-year **Peace of the Ashes**. Each eligible ruler may accept or refuse; the resulting peace or broken oath is a campaign outcome.
 
 *See also: [O-Peliaz](O-Peliaz), [Uttarasmake](Uttarasmake), [Great Collapse](Great-Collapse), [Razani Empire](Razani-Empire), [Kingdom of Ytalia](Kingdom-of-Ytalia), and [Marenica Sea](Marenica-Sea).*
+
+*See also: [Orders, Covenants, and Courts lore](Lore-Orders-Covenants-and-Courts).*

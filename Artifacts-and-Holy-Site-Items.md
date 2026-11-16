@@ -12,3 +12,5 @@ This reference separates two distinct collections: artifacts carried by notable 
 Each catalogue preserves the available descriptions and powers in text form.
 
 *See also: [Items](Items), [Item Instructions](Item-Instructions), [Bloodlines](Bloodlines), [Religions](Religions), and [Magic](Magic).*
+
+*See also: [Wonders, Relics, and Magic lore](Lore-Wonders-Relics-and-Magic).*

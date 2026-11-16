@@ -21,3 +21,5 @@ Not every member of the wider Yedidyah culture group is necessarily a vampire. [
 Yedidyhan's story connects vampires to the same chain of events that reawakened goblins, empowered drow, destroyed Petramonis, and split Omniluxia. He is one of the clearest examples of the Great Collapse creating new supernatural powers rather than only destroying old ones.
 
 *See also: [Virfigoriaa](Virfigoriaa), [Vampire](Vampire), [Melodias](Melodias), [Great Collapse](Great-Collapse), [Theolosius](Theolosius), and [Religions](Religions).*
+
+*See also: [Orders, Covenants, and Courts lore](Lore-Orders-Covenants-and-Courts).*

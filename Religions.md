@@ -62,3 +62,5 @@ The [Divine Wells](Divine-Wells) explain why Wishtheon, Naathran, and Melodias w
 * [The Shannah's Court](Shannahs-Court) — personal Favor, gifts, services, and petitions.
 * [Pastoral Council](Pastoral-Council) — delegations, ballots, agendas, dissent, and clerical disputes.
 * [Gathering of the Ashes](Gathering-of-the-Ashes) — the First Gathering of 672 LC and the campaign's Peace of the Ashes.
+
+*See also: [Peoples and Realms lore](Lore-Peoples-and-Realms).*

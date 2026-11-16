@@ -75,3 +75,5 @@ The two halves of the fractured [Zani Empire](Zani-Empire) remain the dominant c
 ## The Political Landscape
 
 [The World in 1000 LC](World-in-1000-LC) connects these realms to current crises. Use [Regions](Regions) to choose a region or [Historical Maps](Historical-Maps) to compare earlier imperial settlements.
+
+*See also: [Peoples and Realms lore](Lore-Peoples-and-Realms).*

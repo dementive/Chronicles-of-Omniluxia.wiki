@@ -12,3 +12,5 @@ The chronicles draw together imperial histories, sacred traditions, genealogies,
 [Pilgrimage and Festivals](Pilgrimage-and-Festivals) follows the places and observances through which those memories endure. [Historical Sites](Historical-Sites) connects remembered events to their locations.
 
 *See also: [Reading the Chronicles](Reading-the-Chronicles), [History](History), and [World in 1000 LC](World-in-1000-LC).*
+
+*See also: [Lore Updates](Lore-Updates).*

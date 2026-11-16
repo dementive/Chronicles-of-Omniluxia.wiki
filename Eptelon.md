@@ -69,3 +69,5 @@ Eptelon connects most strongly to:
 Opening claims cover the capital province and one foreign-held neighboring province in the home region when available; a later step grants claims across the capital region. These are mission rules, not evidence that any particular colonial realm achieved independence.
 
 *See also: [Continents](Continents), [Regions](Regions), [Arteon](Arteon), [Austropetolia](Austropetolia), [High Elf](High-Elf), and [Ular-Pria](Ular-Pria).*
+
+*See also: [Wars, Missions, and Expeditions lore](Lore-Wars-Missions-and-Expeditions).*

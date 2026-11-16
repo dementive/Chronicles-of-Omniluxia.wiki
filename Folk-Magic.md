@@ -94,3 +94,5 @@ An eligible adult can visit a teacher through the character's City interaction m
 ## Teachers in Daily Life
 
 *See also: [Magic](Magic), [Magic Styles](Magic-Styles), [Spell](Spell), [Kino](Kino), [Zainudianism](Zainudianism), and [Stellaric](Stellaric).*
+
+*See also: [Wonders, Relics, and Magic lore](Lore-Wonders-Relics-and-Magic).*

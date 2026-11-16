@@ -82,3 +82,5 @@ The [Ularian explorer](Ularian-Explorer) event account follows a Helluvian noble
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->
+
+*See also: [Wars, Missions, and Expeditions lore](Lore-Wars-Missions-and-Expeditions).*

@@ -30,3 +30,5 @@ The **Ullas** is the sacred text of Helluvianism. A copy once owned by the explo
 ## Sources
 
 *See also: [Helluvianism](Helluvianism), [Nazani Empire](Nazani-Empire), [Austropetolia](Austropetolia), [Campaign Systems](Campaign-Systems), and [Sources](Sources).*
+
+*See also: [Wars, Missions, and Expeditions lore](Lore-Wars-Missions-and-Expeditions).*

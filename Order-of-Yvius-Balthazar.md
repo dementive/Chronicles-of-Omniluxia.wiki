@@ -61,3 +61,5 @@ The Order's campaign mission begins with a divided brotherhood and rival claiman
 The mission includes relief for the capital, grain agreements, and preparations for defense. Leadership can be shared between the Sword Master and Faith Master under the Founding Covenant, or vested in a single Lord Protector. The Order's encounters with the Drow and the Bound Herald test how far the chapter will go to keep the north secure.
 
 *See also [Campaign Systems](Campaign-Systems) and [Kingdom of Herue](Kingdom-of-Herue).*
+
+*See also: [Orders, Covenants, and Courts lore](Lore-Orders-Covenants-and-Courts).*

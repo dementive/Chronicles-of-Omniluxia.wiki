@@ -45,3 +45,5 @@ Pure-blood Goblins have no ordinary magical community because they cannot restor
 Known Goblin cultures include **Ta'ata**, **Klumik**, and **Kanai**. The best-known figure in current sources is **Mahinaua**, founder of the Kanai Hui'ui.
 
 *See also: [Melodias](Melodias), [Wishtheon](Wishtheon), [Hobgoblin](Hobgoblin), [Silver Dwarves](Silver-Dwarf), [Magic](Magic), and [Development Rankings](Development-Rankings).*
+
+*See also: [Wenelru and the First Spring lore](Lore-Wenelru-and-the-First-Spring).*

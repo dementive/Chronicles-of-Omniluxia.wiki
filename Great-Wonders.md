@@ -167,3 +167,5 @@ Great Wonders are the completed ancient monuments known to stand in 1000 LC. Eac
 </div>
 
 *See also: [Artifacts and Holy Site Items](Artifacts-and-Holy-Site-Items), [Items](Items), [Countries](Countries), and [Magic](Magic).*
+
+*See also: [Wonders, Relics, and Magic lore](Lore-Wonders-Relics-and-Magic).*

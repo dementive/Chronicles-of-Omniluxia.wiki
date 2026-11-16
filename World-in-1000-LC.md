@@ -46,3 +46,5 @@ The [New World](New-World) has its own dynasties, ancestral claims, hive societi
 * **Perspective:** compare [Voices of the Chronicles](Voices-of-the-Chronicles) with [Reading the Chronicles](Reading-the-Chronicles).
 
 *See also: [Recent Events](Recent-Events), [Countries](Countries), [Realm Register](Realm-Register), and [Sources](Sources).*
+
+*See also: [Peoples and Realms lore](Lore-Peoples-and-Realms).*

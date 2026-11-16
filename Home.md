@@ -6,6 +6,8 @@ This wiki is both an atlas and a chronicle. Follow a country from its flag and b
 
 ## Where Should I Begin?
 
+* **For the latest additions:** browse [Lore Updates](Lore-Updates) for campaign introductions, stories, and regional lore.
+
 * **For the grand story:** start with the [Timeline](Timeline), then read the [Great Collapse](Great-Collapse), [Great Northern War](Great-Northern-War), and [Recent Events](Recent-Events).
 * **For the world in 1000 LC:** open [Countries](Countries), [Continents](Continents), and [Regions](Regions). Country articles connect their maps and territorial records to the peoples and beliefs behind them.
 * **For the newly populated eastern setting:** begin with the [New World](New-World), its [peoples](Races), and its [faiths](New-World-Faiths).

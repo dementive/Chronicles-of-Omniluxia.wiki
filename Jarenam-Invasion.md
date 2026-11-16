@@ -27,3 +27,5 @@ In 987 LC, Jarenam's army reached Baetep and conquered much of Lower Baetep. Thi
 In 989 LC, Jarenam was decisively defeated by the Razani at the Battle of Gesma. He spent the rest of his reign putting down rebellions. In 993 LC he died of illness without naming a successor, triggering a succession crisis among generals and nobles. Several conquered territories broke away, and the empire he built entered the unstable age that eventually brought the House of Totrazi to power.
 
 *See also: [Jarenam Empire](Jarenam-Empire), [Jarenam](Jarenam), [Sakhir Totrazi](Sakhir-Totrazi), [Razani Empire](Razani-Empire), [Kingdom of Baetep](Kingdom-of-Baetep), and [Timeline](Timeline).*
+
+*See also: [Wars, Missions, and Expeditions lore](Lore-Wars-Missions-and-Expeditions).*

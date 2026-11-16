@@ -9,7 +9,7 @@
   <dl>
     <dt>Capital</dt><dd>Venerurich</dd>
     <dt>Ruler</dt><dd>Gaelsa Mossthorn</dd>
-    <dt>Government</dt><dd>Tribal Kingdom</dd>
+    <dt>Government</dt><dd>Covenant of the First Spring</dd>
     <dt>Primary Culture</dt><dd>Waldonian</dd>
     <dt>Faith</dt><dd>Mother Earth Pantheon</dd>
     <dt>Realm in 1000 LC</dt><dd>10 recorded territories</dd>
@@ -26,11 +26,11 @@
 <!-- campaign-profile:start -->
 ## The Realm in 1000 LC
 
-**Wenelru** is recorded from **Venerurich** as a **Tribal Kingdom** state led by a **Waldonian** political core and professing **Mother Earth Pantheon**. The survey below gathers what is known of its ruler, people, land, and institutions in 1000 LC.
+**Wenelru** is recorded from **Venerurich** under the **Covenant of the First Spring** led by a **Waldonian** political core and professing **Mother Earth Pantheon**. The survey below gathers what is known of its ruler, people, land, and institutions in 1000 LC.
 
 ### Recorded Ruler
 
-The national record names **Gaelsa Mossthorn** as ruler in 1000 LC, born in **981 LC**. The surviving character account associates the ruler with Scholar, Loving, Poet, and Lustful.
+The national record names **[Gaelsa Mossthorn](Gaelsa-Mossthorn)** as Seedwatcher in 1000 LC, born on **20 May 971 LC**. She is the last living bearer of the blood of the Eldritch Forest, descended from the Root of First Spring itself. The surviving character account associates the ruler with Scholar, Loving, Poet, and Lustful.
 
 ### Peoples and Cultural World
 
@@ -46,7 +46,7 @@ In 1000 LC it controls **10 recorded territories**, making it a compact regional
 
 ### Government and Army
 
-Its **Tribal Kingdom** presents the country as a union of communities or war-bands. That political form matters as much as its borders: cohesion must be maintained across constituent groups.
+Under the **Covenant of the First Spring**, Wenelru's clan leaders choose a Seedwatcher to serve for life.
 
 The levy is built chiefly around **light infantry (41%)**, supported by archers (41%), light cavalry (9%), horse archers (9%). This describes the forces attributed to the state in 1000 LC, not a single martial tradition shared by every inhabitant.
 
@@ -54,3 +54,5 @@ The levy should be read together with the terrain and economy above: it shows wh
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->
+
+*See also: [Wenelru and the First Spring lore](Lore-Wenelru-and-the-First-Spring).*

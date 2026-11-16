@@ -23,3 +23,5 @@ It was here that the archmage **Rzezimir**, from the rejected class of elixir-br
 The Zechii dream of reuniting their people, reconquering ancestral lands, and founding the **Kingdom of Souls**.
 
 *See also: [Zerywanic](Zerywanic), [Luxterra](Luxterra), [Aldic](Aldic), [Soul Cult](Soul_Cult), and [Folk Magic](Folk-Magic).*
+
+*See also: [Wars, Missions, and Expeditions lore](Lore-Wars-Missions-and-Expeditions).*
