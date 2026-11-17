@@ -53,5 +53,3 @@ A pilgrim still needs provisions, safe passage, time away from work, and someone
 The [Gathering of the Ashes](Gathering-of-the-Ashes) traces its origin to Pouirruipa's gathering of survivors in 672 LC. Lamps, bread, welcome for strangers, and care for the sick figure in its sacred memory. The campaign's Third Great Gathering anticipates the 330th anniversary in 1002 LC and invites rulers to a two-year Peace of the Ashes.
 
 *See also: [Everyday Life](Everyday-Life), [Historical Sites](Historical-Sites), [Religions](Religions), [Omostthanat](Omostthanat), and [Sources](Sources).*
-
-*See also: [Zarakens and the Keepers lore](Lore-Zarakens-and-the-Keepers).*

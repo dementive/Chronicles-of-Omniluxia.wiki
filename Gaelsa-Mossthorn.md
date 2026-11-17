@@ -1,23 +1,25 @@
 # Gaelsa Mossthorn
 
-**Gaelsa Mossthorn** is the Seedwatcher of [Wenelru](Wenelru) in 1000 LC and the last living bearer of the **blood of the Eldritch Forest**. Her ancient ancestor was the **Root of First Spring** itself. To the [Aneic](Aneic) faithful, Gaelsa is a holy figure in whom the lineage of their sacred tree still lives.
+*The Seedwatcher of Venerurich. Last of the Eldritch blood. Keeper of the Root of First Spring.*
 
-## Venerurich and the Peaceful Valley
+Every new hearth in [Wenelru](Wenelru) begins the same way: with a family on the road to Venerurich, carrying a bowl of their own soil. At the end of that road waits **Gaelsa Mossthorn**. She presses a single leaf from the Root of First Spring into the earth they have brought, and in the hush that follows she hears the names of those who will work the ground. The family carries the leaf home and turns it into their first furrow. Come spring, they owe Mother Cafea the first green shoots, if the ground has given any.
 
-Gaelsa was born in **Venerurich** on **20 May 971 LC**. A Waldonian wood elf of House Mossthorn and a child of divinity, she grew up studying at the city's Magic Academy. She became a scholar and poet as well as a druid.
+The Root is Gaelsa's ancestor. She is the last living bearer of the blood of the [Eldritch Forest](Eldritch-Forest), and the [Aneic](Aneic) faithful revere her as a child of divinity. Even so, the families still bring their own soil. The gods bless the ground. They do not carry it.
 
-As a young adult she spent time in **Pfa-Pfa Mbv'au**, the capital of Mpo-Bu in the [Peaceful Valley](Peaceful-Valley). She took on Adventure Guild quests alongside Mpo-Bu's ruler. Those adventures sharpened her druidcraft and forged a friendship that helped sustain the alliance between Mpo-Bu and Wenelru. The Woodland Elves of Luxterra count the valley's [Kinones](Kinones) among their friends.
+## The academy and the guild
 
-## The Seedwatcher
+Gaelsa was born in Venerurich on 20 May 971 LC, into the Waldonian House of Mossthorn. At the city's Magic Academy she gave herself to scholarship, poetry, and druidry, and might have stayed in the libraries forever. She did not. As a young woman she struck out for Pfa-Pfa Mbv'au, capital of Mpo-Bu in the [Peaceful Valley](Peaceful-Valley), and took Adventure Guild contracts alongside Mpo-Bu's future ruler. Contracts go wrong; that is what they are for. Between the two of them, they learned exactly how the other behaved when a job turned bad. Few future allies ever get so honest an education.
 
-Gaelsa returned to Wenelru at twenty-five, an accomplished druid, and became Seedwatcher. Under the Covenant of the First Spring, Wenelru's clan leaders choose the Seedwatcher to serve for life. Gaelsa continues to study and hone her magic while carrying out the duties of the office.
+She was twenty-five and still living out of a guild pack when the news came: the Seedwatcher was dead. Gaelsa did not wait to be summoned. She knew her turn had come, and she went home to Wenelru. The Covenant of the First Spring gave the choice to the clan leaders, and they chose her. The office is for life. Her studies now fit into whatever hours the Root leaves her.
 
-When a new hearth is founded, its people bring a bowl of soil to Venerurich. Beneath the Root of First Spring, Gaelsa presses a fallen leaf into the soil and hears the names of the families who will tend the hearth. They take the leaf home to turn into their first furrow. In spring they bring their first shoots back as an offering to Mother Cafea.
+The friendship survived the crown. Gaelsa and Mpo-Bu's ruler still trust each other the way only old guild partners can, and that trust keeps the alliance between Wenelru and Mpo-Bu sound.
 
-## The defense of the Root
+## The forest in 1000 LC
 
-By 1000 LC, goblin tribes had been raiding the Woodland Elves of Luxterra for more than twenty years. **Voh** and **Pouho** were among the most persistent raiders. Instability in the Werhenlander and Werhenssian realms also keeps the elves of the World's Lungs Forest on guard. [Helluvian](Helluvianism) neighbors give little weight to the antiquity of the Aneic faith, and many [Werhenlander](Werhenlanders) lords hunt in the forest and covet its lands. The Drow are a growing danger too, with the Kinones facing the more immediate threat.
+By the time Gaelsa took office, [goblin](Goblin) raids had shadowed most of her childhood in the World's Lungs Forest. By 1000 LC they had run for more than twenty years, with the Voh and the Pouho striking hardest and most often. In the western foothills, goblin elders can still point to the valleys where their grandmothers gathered food, and name the Waldonian clans that grow barley there now. Neither side has forgotten whose ground it was first.
 
-Surrounded by stronger enemies whose power is growing, the Woodland Elves look to Gaelsa as their greatest hope for survival. The mightiest gods of the Aneic faith stand with Gaelsa. They are united in their hope that she will save the Root of First Spring from the threatened [goblin](Goblin) and [drow](Drow) invasions. The tree she is called to defend is both the center of Wenelru's rites and the living ancestor of her bloodline.
+Beyond the trees, the Werhenlander and Werhenssian realms are restless, and the woodland settlements sleep lightly because of it. Many [Werhenlander](Werhenlanders) lords already hunt in the forest and would gladly own the ground beneath their horses. Their [Helluvian](Helluvianism) neighbors care nothing for how long an Aneic shrine has stood. And in the Peaceful Valley, the [Drow](Drow) have come more than once, testing its defenses and dragging hundreds of [Kinones](Kinones) away in chains. For now, the next Drow raid is a problem for Gaelsa's friends in the valley. It will not stay theirs forever.
 
-*See also [Wenelru and the First Spring](Lore-Wenelru-and-the-First-Spring), [Aneic](Aneic), and the [Eldritch Forest](Eldritch-Forest).*
+The woodland elves are ringed by stronger enemies, and the balance tilts further against them each year. The mightiest Aneic gods stand behind Gaelsa, trusting her to hold the Root against goblin and Drow alike. Her people trust her with the same task.
+
+And on the road to Venerurich, another family is walking, a bowl of soil in their hands.

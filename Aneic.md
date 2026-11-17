@@ -39,8 +39,6 @@ Aneic faith preserves Forest Elven closeness to the World's Lungs Forest, the cy
 
 *See also: [Forest Elf](Forest-Elf), [Mother Earth](Mother-Earth), [Fai](Fai), [Eldritch Forest](Eldritch-Forest), and [Religions](Religions).*
 
-*See also: [Wenelru and the First Spring lore](Lore-Wenelru-and-the-First-Spring).*
-
 ## The last descendant of the Root
 
 [Gaelsa Mossthorn](Gaelsa-Mossthorn), the Seedwatcher of [Wenelru](Wenelru), is revered as the last living bearer of the blood of the Eldritch Forest. The Root of First Spring itself is her ancestor, and the mightiest Aneic gods stand with her as goblin and drow invasions threaten the tree.

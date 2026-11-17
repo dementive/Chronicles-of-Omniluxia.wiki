@@ -54,5 +54,3 @@ The levy should be read together with the terrain and economy above: it shows wh
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->
-
-*See also: [Wenelru and the First Spring lore](Lore-Wenelru-and-the-First-Spring).*
