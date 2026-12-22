@@ -158,3 +158,71 @@
     );
   });
 }());
+
+/* Contested histories: several tellings of one event, one at a time. Without this script they read in sequence. */
+(function () {
+  "use strict";
+  function wire(box) {
+    var parts = Array.prototype.slice.call(box.querySelectorAll(".telling"));
+    if (parts.length < 2) return;
+    var bar = document.createElement("div");
+    bar.className = "telling-tabs"; bar.setAttribute("role", "tablist"); bar.setAttribute("aria-label", "Whose telling");
+    var tabs = parts.map(function (part, i) {
+      var head = part.querySelector("h3"), tab = document.createElement("button");
+      tab.type = "button"; tab.id = head.id + "-tab"; tab.textContent = head.firstChild.textContent; tab.setAttribute("role", "tab"); tab.setAttribute("aria-controls", part.id = head.id + "-telling");
+      part.setAttribute("role", "tabpanel"); part.setAttribute("aria-labelledby", tab.id);
+      tab.addEventListener("click", function () { show(i); });
+      bar.appendChild(tab); return tab;
+    });
+    function show(n, focus) { parts.forEach(function (p, i) { p.hidden = i !== n; tabs[i].setAttribute("aria-selected", String(i === n)); tabs[i].tabIndex = i === n ? 0 : -1; }); if (focus) tabs[n].focus(); }
+    bar.addEventListener("keydown", function (e) {
+      var i = tabs.indexOf(document.activeElement), d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+      if (i >= 0 && d) { show((i + d + tabs.length) % tabs.length, true); e.preventDefault(); }
+    });
+    box.insertBefore(bar, box.firstChild); box.classList.add("is-live");
+    var asked = parts.findIndex(function (p) { return "#" + p.querySelector("h3").id === location.hash; });
+    show(asked < 0 ? 0 : asked);
+  }
+  document.addEventListener("DOMContentLoaded", function () { document.querySelectorAll("[data-tellings]").forEach(wire); });
+}());
+
+/* The front page: a realm, a relic, and a rumor that change at midnight, and the theme. */
+(function () {
+  "use strict";
+  document.addEventListener("DOMContentLoaded", function () {
+    var data = document.getElementById("daily-data"), box = document.querySelector("[data-daily]");
+    if (data && box) {
+      var D = JSON.parse(data.textContent), now = new Date(), day = Math.floor((now - now.getTimezoneOffset() * 60000) / 86400000);
+      var step = { realm: 7, relic: 11, rumor: 5 };
+      Object.keys(step).forEach(function (kind) {
+        var list = D[kind], pace = step[kind]; while (list.length % pace === 0) pace += 2; // visit every entry before repeating one
+        var x = list[(day * pace) % list.length], card = box.querySelector('[data-kind="' + kind + '"]');
+        card.href = x.url; card.querySelector("h3").textContent = x.name; card.querySelector("p").textContent = x.text;
+        var art = card.querySelector(".day-art"); if (art && x.art) art.style.backgroundImage = "url('" + x.art + "')";
+      });
+      var line = box.querySelector("[data-date]"); if (line) line.textContent = now.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
+    }
+    var button = document.querySelector("[data-theme-song]");
+    if (!button) return;
+    var song = null, label = button.querySelector("span"); button.hidden = false;
+    button.addEventListener("click", function () {
+      if (!song) {
+        song = new Audio(button.getAttribute("data-theme-song")); song.volume = 0.7;
+        song.addEventListener("ended", rest); song.addEventListener("error", function () { label.textContent = "The musicians are not here"; });
+      }
+      if (song.paused) { var p = song.play(); if (p) p.catch(function () { rest(); }); label.textContent = "Quiet the hall"; button.setAttribute("aria-pressed", "true"); button.classList.add("is-playing"); }
+      else { song.pause(); rest(); }
+    });
+    function rest() { label.textContent = "Play the theme"; button.setAttribute("aria-pressed", "false"); button.classList.remove("is-playing"); }
+  });
+}());
+
+/* The header's real height, for the parts of a page that stick beneath it. */
+(function () {
+  "use strict";
+  document.addEventListener("DOMContentLoaded", function () {
+    var bar = document.querySelector(".topbar");
+    if (!bar || !window.ResizeObserver) return;
+    new ResizeObserver(function () { document.documentElement.style.setProperty("--top", bar.offsetHeight + "px"); }).observe(bar);
+  });
+}());

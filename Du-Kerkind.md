@@ -3,7 +3,7 @@
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="DKK">
   <figure>
-    <img src="assets/flags/du-kerkind.png" alt="Flag of Du Kerkind">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/du-kerkind.png" alt="Flag of Du Kerkind">
     <figcaption>Du Kerkind flag</figcaption>
   </figure>
   <dl>
@@ -18,7 +18,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/du-kerkind.png" alt="Map silhouette of Du Kerkind">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/du-kerkind.png" alt="Map silhouette of Du Kerkind">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

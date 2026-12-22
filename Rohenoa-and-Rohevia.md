@@ -1,10 +1,13 @@
 # The Kingdoms of Rohenoa and Rohevia
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/aurezdun.jpg" alt="The gate at Naoned, seat of Aurezdun."><figcaption>The gate at Naoned, seat of Aurezdun.</figcaption></figure>
+<!-- painting:end -->
 
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="ARL">
   <figure>
-    <img src="assets/flags/rohenoa-and-rohevia.png" alt="Flag of Aralans Kingdom">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/rohenoa-and-rohevia.png" alt="Flag of Aralans Kingdom">
     <figcaption>Aralans Kingdom flag</figcaption>
   </figure>
   <dl>
@@ -19,7 +22,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/rohenoa-and-rohevia.png" alt="Map silhouette of Aralans Kingdom">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/rohenoa-and-rohevia.png" alt="Map silhouette of Aralans Kingdom">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

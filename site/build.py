@@ -13,9 +13,9 @@ Usage:
     python3 site/build.py [--wiki PATH] [--out PATH] [--base URL]
 
 NOTE ON PUBLISHING: a GitHub wiki repository cannot serve GitHub Pages and
-cannot run GitHub Actions, so the output here is for local viewing only. Open
-site/preview/index.html in a browser. To publish it for real, this directory
-needs to live in an ordinary repository -- see site/README.txt.
+cannot run GitHub Actions. Open site/preview/index.html to view the site locally.
+The public copy is built by a workflow in the mod repository, which checks out
+this one -- see site/README.txt.
 """
 
 import argparse
@@ -259,6 +259,21 @@ FEATURED = ["Timeline", "Magic", "Items", "Bloodlines", "Zani-Empire", "Races", 
 
 ALIASES = {"sumun": "sumun-the-great"}
 
+# Interactive pages. A page asks for one with <div data-omni-app="map"></div>;
+# whatever is inside that div is what GitHub and readers without scripts see.
+APPS = {
+    "map":       ["data/world-map.js", "data/world-relief.js", "map.js"],
+    "journey":   ["data/world-map.js", "data/world-relief.js", "data/journeys.js", "map.js"],
+    "roads":     ["data/world-map.js", "data/world-relief.js", "data/journeys.js", "map.js"],
+    "spellbook": ["data/spellbook.js", "spellbook.js"],
+    "quiz":      ["quiz.js"],
+}
+RAW_ASSETS = ("https://raw.githubusercontent.com/wiki/dementive/"
+              "Chronicles-of-Omniluxia/site/assets/")
+PAINTING_RE = re.compile(
+    r'<!-- painting:start -->\s*<figure class="painting"><img src="([^"]+)"[^>]*>'
+    r'<figcaption>(.*?)</figcaption></figure>\s*<!-- painting:end -->\s*', re.S)
+
 
 # ---------------------------------------------------------------------------
 # Helpers
@@ -298,6 +313,25 @@ def visible_word_count(text):
     text = re.sub(r"<[^>]+>", " ", html.unescape(text))
     text = re.sub(r"`+([^`]*)`+", r"\1", text)
     return len(re.findall(r"\b[\w'’-]+\b", text))
+
+
+def image_size(path):
+    """Width and height from a PNG or JPEG header, or None."""
+    with open(path, "rb") as f:
+        head = f.read(26)
+        if head[:8] == b"\x89PNG\r\n\x1a\n":
+            return int.from_bytes(head[16:20], "big"), int.from_bytes(head[20:24], "big")
+        if head[:2] != b"\xff\xd8":
+            return None
+        f.seek(2)
+        while True:
+            marker = f.read(4)
+            if len(marker) < 4 or marker[0] != 0xFF:
+                return None
+            if 0xC0 <= marker[1] <= 0xCF and marker[1] not in (0xC4, 0xC8, 0xCC):
+                frame = f.read(5)
+                return int.from_bytes(frame[3:5], "big"), int.from_bytes(frame[1:3], "big")
+            f.seek(int.from_bytes(marker[2:4], "big") - 2, 1)
 
 
 def reading_time(text):
@@ -354,6 +388,15 @@ class Page:
                                 self.title).strip()
             body = body[m.end():]
 
+        # The painting becomes the article's header on this site.
+        self.painting = self.painting_caption = ""
+        art = PAINTING_RE.search(body)
+        if art:
+            self.painting = art.group(1).replace(RAW_ASSETS, "")
+            self.painting_caption = html.unescape(art.group(2))
+            body = body[:art.start()] + body[art.end():]
+        self.apps = re.findall(r'data-omni-app="([a-z]+)"', body)
+
         m = re.match(r"\s*>\s*(.+?)\n(?:\s*\n|$)", body, re.S)
         if m:
             quote = " ".join(l.strip().lstrip(">").strip()
@@ -397,13 +440,30 @@ class Site:
         self.by_key = {}
         self.by_category = defaultdict(list)
         digest = hashlib.sha256()
-        for asset_name in ("style.css", "site.js"):
-            with open(os.path.join(HERE, "assets", asset_name), "rb") as asset:
-                digest.update(asset.read())
+        scripts = sorted({f for files in APPS.values() for f in files})
+        for asset_name in ["style.css", "site.js"] + scripts:
+            path = os.path.join(HERE, "assets", asset_name)
+            if os.path.isfile(path):
+                with open(path, "rb") as asset:
+                    digest.update(asset.read())
         self.asset_version = digest.hexdigest()[:10]
+        self.lands = defaultdict(int)       # territories held, by realm tag
+        world_file = os.path.join(HERE, "assets", "data", "world-map.js")
+        if os.path.isfile(world_file):
+            with open(world_file, encoding="utf-8") as f:
+                text = f.read()
+            world = json.loads(text[text.index("=") + 1:text.rindex("}") + 1])
+            for row in world["rows"]:
+                if row[3] >= 0:
+                    self.lands[world["tags"][row[3]]] += 1
+        self.realm_images = {}
 
     def canonical_for(self, output_name):
         return f"{self.base}/{output_name}" if self.base else ""
+
+    def app_pages(self):
+        found = {a: p for p in self.pages for a in getattr(p, "apps", [])}
+        return [found[a] for a in ("map", "roads", "quiz", "spellbook") if a in found]
 
     def public_pages(self):
         return [p for p in self.pages if not p.is_home and not p.is_alias]
@@ -466,6 +526,12 @@ class Site:
             if len(group) > 1:
                 for p in group:
                     p.title = titleize(p.name)
+
+        # The map drawn for each realm, wherever it appears, for the quiz.
+        for p in self.pages:
+            for tag, src in re.findall(r'data-(?:country|realm)-tag="(\w+)">(?:(?!data-(?:country|realm)-tag).)*?'
+                                       r'src="[^"]*?assets/(maps/countries/[^"]+)"', p.raw, re.S):
+                self.realm_images.setdefault(tag, "assets/" + src)
 
         print(f"  loaded {len(self.pages)} pages")
 
@@ -584,9 +650,7 @@ class Site:
         ], extension_configs={"toc": {"permalink": "¶",
                                      "toc_depth": "2-3"}})
         # GitHub wiki images use the raw wiki endpoint; site assets stay local.
-        source_md = p.body_md.replace(
-            "https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/",
-            "assets/")
+        source_md = p.body_md.replace(RAW_ASSETS, "assets/")
         body = self.rewrite_links(source_md)
         body = self.promote_era_markers(body)
         # Resolve HTML anchors produced by nested Markdown image links too.
@@ -619,6 +683,18 @@ class Site:
         out = self.enhance_data_entries(out)
         out = self.link_data_references(out, p)
 
+        out = self.link_world_map(out)
+        out = self.wrap_tellings(out)
+        out = self.lay_trail(out, p)
+
+        # Reserve each picture's space, so links to a heading land on it even
+        # while the pictures above are still loading.
+        def sized(m):
+            path = os.path.join(HERE, m.group(1))
+            size = image_size(path) if os.path.isfile(path) else None
+            return m.group(0) + (f' width="{size[0]}" height="{size[1]}"' if size else "")
+        out = re.sub(r'<img\b(?![^>]*\bwidth=)[^>]*?src="(assets/[^"]+)"', sized, out)
+
         # External links open in a new tab and get a marker.
         out = re.sub(r'<a href="(https?://[^"]+)"',
                      r'<a href="\1" target="_blank" rel="noopener" class="ext"',
@@ -635,6 +711,82 @@ class Site:
         elif p.epigraph:
             p.summary = p.epigraph
         return out
+
+    def link_world_map(self, out):
+        """Realm panels and realm maps lead to the same realm on the living map."""
+        if "world-map" not in self.by_key:
+            return out
+
+        def link(tag, label):
+            return f'<a class="to-map" href="world-map.html#realm={tag}">{label}</a>'
+
+        def panel(m):
+            if not self.lands.get(m.group(2)):
+                return m.group(0)
+            return (f'{m.group(1)}<dt>On the map</dt><dd>{link(m.group(2), "Find it in the world")}</dd></dl>')
+
+        out = re.sub(r'(<section class="nation-panel" data-country-tag="(\w+)">(?:(?!</dl>).)*)</dl>',
+                     panel, out, flags=re.S)
+        out = re.sub(r'(<figure class="country-map[^"]*" data-realm-tag="(\w+)">(?:(?!</figcaption>).)*)</figcaption>',
+                     lambda m: f'{m.group(1)} &middot; {link(m.group(2), "Find it in the world")}</figcaption>'
+                     if self.lands.get(m.group(2)) else m.group(0), out, flags=re.S)
+
+        def throne(m):
+            tag = m.group(1)
+            image = self.realm_images.get(tag, "")
+            return f'<span data-realm="{tag}" data-map="{image}" data-lands="{self.lands.get(tag, 0)}"'
+        return re.sub(r'<span data-realm="(\w+)"', throne, out)
+
+    @staticmethod
+    def wrap_tellings(out):
+        """Rival accounts, each in its own section; site.js shows one at a time."""
+        def block(m):
+            head, *parts = re.split(r'(?=<h3\b)', m.group(1))
+            last, close, record = parts[-1].rpartition("<p><strong>What the record holds:")
+            if close:
+                parts[-1], record = last, close + record
+            tellings = "".join(f'<section class="telling">{t}</section>' for t in parts)
+            return (f'<div class="tellings" data-tellings>{head}{tellings}</div>'
+                    f'<div class="telling-record">{record}</div>')
+        return re.sub(r'<!-- tellings:start -->(.*?)<!-- tellings:end -->', block, out, flags=re.S)
+
+    def lay_trail(self, out, p):
+        """Some articles carry a mark that is easy to miss. site/hidden/ says where it leads."""
+        for step in self.trail:
+            if normalize_key(step["page"]) != p.key:
+                continue
+            if out.count(step["after"]) != 1:
+                raise SystemExit(f"site/hidden/trail.json: {p.name} no longer contains {step['after']!r} exactly once")
+            out = out.replace(step["after"], step["after"] + f'<a class="mark" href="{step["to"]}.html" '
+                              'aria-label="A small star has been scratched here">&#10022;</a>')
+        return out
+
+    @property
+    def trail(self):
+        path = os.path.join(HERE, "hidden", "trail.json")
+        if not os.path.isfile(path):
+            return []
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+
+    def render_hidden(self, name):
+        """A page of the trail: in no index, no search, and no sitemap."""
+        with open(os.path.join(HERE, "hidden", name + ".txt"), encoding="utf-8") as f:
+            text = f.read()
+        title, _, text = text.partition("\n")
+        title = title.lstrip("# ").strip()
+        prose = self.rewrite_links(markdown.markdown(self.rewrite_links(text), extensions=["extra", "sane_lists"]))
+        body = f"""
+<article class="page">
+  <div class="hero hero-slim" style="--plate:url('img/hero-08-1280.jpg');--plate-sm:url('img/hero-08-800.jpg')">
+    <div class="hero-art" aria-hidden="true"></div>
+    <div class="hero-in"><span class="eyebrow static">&#10022;</span><h1>{html.escape(title)}</h1></div>
+    <div class="hero-fade" aria-hidden="true"></div>
+  </div>
+  <div class="wrap" id="main"><div class="prose">{prose}</div></div>
+</article>
+"""
+        return self.shell(title=title, desc="", body=body, page_class="article hidden-page", listed=False)
 
     def render_inline_markdown(self, text):
         """Render the small Markdown subset used in titles and epigraphs."""
@@ -752,6 +904,9 @@ class Site:
             r"<(h2|p)(\s[^>]*)?>(.*?)((?:</h2>|</p>))", re.S | re.I)
         return entry_re.sub(field_repl, out)
 
+    def texture_for(self, p):
+        return p.painting or f"img/tex-{self.plate_for(p):02d}.jpg"
+
     def plate_for(self, p):
         cat = p.category or "lore"
         plates = CATEGORY_PLATES.get(cat, CATEGORY_PLATES["lore"])
@@ -767,12 +922,18 @@ class Site:
         return "\n        ".join(items)
 
     def shell(self, *, title, desc, body, active=None, page_class="",
-              canonical="", og_type="article"):
+              canonical="", og_type="article", apps=(), image="", listed=True):
         year = _dt.date.today().year
         desc_a = html.escape(re.sub(r"\s+", " ", desc or "")[:180], quote=True)
         full_title = "Chronicles of Omniluxia" if "homepage" in page_class else f"{title} — Chronicles of Omniluxia"
-        og = f"{self.base}/assets/img/sigils-800.jpg" if self.base else \
-             "assets/img/sigils-800.jpg"
+        og = f"{self.base}/" if self.base else ""
+        og += "assets/" + (image or "img/sigils-800.jpg")
+        scripts = []
+        for app in apps:
+            scripts += [f for f in APPS[app] if f not in scripts]
+        extra = "".join(f'\n<script src="assets/{f}?v={self.asset_version}" defer></script>' for f in scripts)
+        if not listed:
+            extra += '\n<meta name="robots" content="noindex">'
         return f"""<!DOCTYPE html>
 <html lang="en" class="{page_class}">
 <head>
@@ -796,7 +957,7 @@ class Site:
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css?v={self.asset_version}">
-<script src="assets/site.js?v={self.asset_version}" defer></script>
+<script src="assets/site.js?v={self.asset_version}" defer></script>{extra}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -816,8 +977,11 @@ class Site:
       <nav class="nav" id="site-nav" aria-label="Primary">
           {self.nav(active)}
           <a href="all.html">All Pages</a>
+          {'<a class="nav-map" href="world-map.html">World Map</a>' if "world-map" in self.by_key else ""}
       </nav>
     </details>
+    <script>/* close the menu on small screens before the page is drawn, so nothing below it moves */
+    if (window.matchMedia("(max-width: 1300px)").matches) document.querySelector(".nav-menu").open = false;</script>
   </div>
 </header>
 
@@ -839,6 +1003,7 @@ class Site:
       </div>
       <div>
         <h4>The Archive</h4>
+        {"".join(f'<a href="{p.out}">{html.escape(p.title)}</a>' for p in self.app_pages())}
         <a href="history.html">Historical Ages</a>
         <a href="timeline.html">Complete Timeline</a>
         <a href="glossary.html">Glossary</a>
@@ -901,7 +1066,9 @@ class Site:
                              p.html, re.S)
             if len(h3s) >= 4:
                 heads = h3s
-        if len(heads) >= 3:
+        spoken = set(re.findall(r'<section class="telling"><h3 id="([^"]+)"', p.html))
+        heads = [h for h in heads if h[0] not in spoken]
+        if len(heads) >= 3 and not p.apps:
             items = "".join(
                 f'<li><a href="#{hid}">{strip_tags(txt).replace("¶","").strip()}</a></li>'
                 for hid, txt in heads)
@@ -1051,9 +1218,20 @@ class Site:
         else:
             meta = (f'<p class="meta"><span>{p.words:,} words</span><i>&middot;</i>'
                     f'<span>{rt} min read</span></p>')
+        hero_class = " has-toc-hero" if toc_html else ""
+        hero_style = f"--plate:url('img/hero-{plate:02d}-1280.jpg');--plate-sm:url('img/hero-{plate:02d}-800.jpg')"
+        caption = ""
+        if p.painting:
+            hero_class += " hero-painting"
+            hero_style = f"--plate:url('{p.painting.removeprefix('assets/')}');--plate-sm:var(--plate)"
+            caption = f'<p class="hero-caption">{html.escape(p.painting_caption)}</p>'
+        elif p.apps:
+            hero_class += " hero-slim"
+        if p.apps:
+            meta = ""
         body = f"""
 <article class="page">
-  <div class="hero{' has-toc-hero' if toc_html else ''}" style="--plate:url('img/hero-{plate:02d}-1280.jpg');--plate-sm:url('img/hero-{plate:02d}-800.jpg')">
+  <div class="hero{hero_class}" style="{hero_style}">
     <div class="hero-art" aria-hidden="true"></div>
     <div class="hero-in">
       <a class="eyebrow" href="c-{cat}.html">{catlabel}</a>
@@ -1061,6 +1239,7 @@ class Site:
       {epi}
       {meta}
     </div>
+    {caption}
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
@@ -1076,8 +1255,9 @@ class Site:
 </article>
 """
         return self.shell(title=p.title, desc=p.summary or p.epigraph or "",
-                          body=body, active=cat, page_class="article",
-                          canonical=self.canonical_for(p.out))
+                          body=body, active=cat,
+                          page_class=" ".join(["article"] + [f"app-{a}" for a in p.apps]),
+                          canonical=self.canonical_for(p.out), apps=p.apps, image=p.painting)
 
     def render_category(self, ckey):
         pages = self.by_category[ckey]
@@ -1096,7 +1276,7 @@ class Site:
             card_title = "Overview" if is_hub else p.title
             action = f"Read {label}" if is_hub else "Read"
             cards.append(f"""
-      <a class="card" href="{p.out}" style="--tex:url('img/tex-{self.plate_for(p):02d}.jpg')">
+      <a class="card" href="{p.out}" style="--tex:url('{self.texture_for(p)}')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>{html.escape(card_title)}</h3>
@@ -1128,6 +1308,60 @@ class Site:
                           canonical=self.canonical_for(f"c-{ckey}.html"),
                           og_type="website")
 
+    def render_daily(self):
+        """A realm, a relic, and a rumor for the front page. site.js turns them over at midnight."""
+        def short(text, limit=210):
+            text = re.sub(r"\s+", " ", text).strip()
+            if len(text) <= limit:
+                return text
+            cut = text[:limit]
+            stop = cut.rfind(". ")
+            return cut[:stop + 1] if stop > 80 else cut.rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+        realms = [{"name": p.title, "url": p.out, "text": short(p.summary), "art": "assets/" + p.painting.removeprefix("assets/")}
+                  for p in self.public_pages()
+                  if p.painting and p.summary and p.category in ("countries", "continents", "regions") and not p.apps]
+
+        relics = []
+        for name in ("Character-Artifacts", "Holy-Site-Treasures"):
+            p = self.by_key.get(normalize_key(name))
+            for entry in re.findall(r'<article class="data-entry" id="([^"]+)"[^>]*>(.*?)</article>', p.html if p else "", re.S):
+                title = html.unescape(strip_tags(re.search(r"<h2[^>]*>(.*?)</h2>", entry[1], re.S).group(1))).replace("¶", "").strip()
+                for attrs, text in re.findall(r"<p([^>]*)>(.*?)</p>", entry[1], re.S):
+                    text = re.split(r"\s[+-]\d", html.unescape(strip_tags(text)))[0].strip()
+                    if "class" not in attrs and len(text) >= 70 and text.endswith("."):
+                        relics.append({"name": title, "url": f"{p.out}#{entry[0]}", "text": short(text)})
+                        break
+
+        rumors = []
+        with open(os.path.join(HERE, "rumors.txt"), encoding="utf-8") as f:
+            for line in f:
+                if line.strip() and not line.startswith("#"):
+                    text, _, page = line.strip().rpartition(" | ")
+                    page, _, anchor = page.partition("#")
+                    target = self.by_key.get(normalize_key(page))
+                    if not target:
+                        raise SystemExit(f"site/rumors.txt: no such page: {page}")
+                    rumors.append({"name": "Overheard", "url": target.out + (f"#{anchor}" if anchor else ""), "text": text})
+        if not (realms and relics and rumors):
+            return ""
+        data = json.dumps({"realm": realms, "relic": relics, "rumor": rumors},
+                          ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+
+        def card(kind, label, x, art=""):
+            return (f'<a class="day-card day-{kind}" data-kind="{kind}" href="{html.escape(x["url"])}">{art}'
+                    f'<div class="day-in"><span class="day-kind">{label}</span><h3>{html.escape(x["name"])}</h3>'
+                    f'<p>{html.escape(x["text"])}</p></div></a>')
+        art = f"""<div class="day-art" aria-hidden="true" style="background-image:url('{realms[0]["art"]}')"></div>"""
+        return f"""<section class="wrap wide daily" id="main" data-daily>
+    <header class="sec-head">
+      <h2>Today in the Chronicles</h2>
+      <p data-date>One realm, one relic, and one rumor.</p>
+    </header>
+    <div class="days">{card("realm", "The realm of the day", realms[0], art)}{card("relic", "From the treasury", relics[0])}{card("rumor", "Rumor", rumors[0])}</div>
+    <script type="application/json" id="daily-data">{data}</script>
+  </section>"""
+
     def render_home(self):
         home = self.by_key.get("home")
         public = self.public_pages()
@@ -1158,7 +1392,7 @@ class Site:
                 self.render_markdown(p)
             summ = html.escape((p.summary or "")[:150])
             feats.append(f"""
-        <a class="feat" href="{p.out}" style="--tex:url('img/tex-{self.plate_for(p):02d}.jpg')">
+        <a class="feat" href="{p.out}" style="--tex:url('{self.texture_for(p)}')">
           <div class="feat-tex" aria-hidden="true"></div>
           <div class="feat-in">
             <span class="feat-cat">{CATEGORY_LABEL.get(p.category,'Lore')}</span>
@@ -1181,6 +1415,15 @@ class Site:
                 f'<a class="quick-link" href="{p.out}"><strong>{html.escape(p.title)}</strong>'
                 f'<span>{html.escape((p.summary or "").strip()[:150])}</span></a>')
 
+        doors = "".join(
+            f'<a class="quick-link" href="{p.out}"><strong>{html.escape(p.title)}</strong>'
+            f'<span>{html.escape(blurb)}</span></a>'
+            for p, blurb in ((p, {
+                "map": "Every realm, town, and shore of 1000 LC. Color it by crown, people, or faith, and set the years turning.",
+                "roads": "Nineteen roads, walked a paragraph at a time, with the map moving beside you. One goes to World's End.",
+                "quiz": "Five questions from an old chamberlain, and three thrones that would have you.",
+                "spellbook": "Raise a mage on paper, and find out what the education will cost.",
+            }[p.apps[0]]) for p in self.app_pages()))
         body = f"""
 <div class="page home">
   <div class="splash">
@@ -1192,11 +1435,12 @@ class Site:
       empire &mdash; three centuries after the Great Collapse shattered the old order.</p>
       <div class="splash-cta">
         <a class="btn primary" href="c-history.html">Enter the Chronicle</a>
-        <a class="btn" href="all.html">Browse all {total} pages</a>
+        {'<a class="btn" href="world-map.html">Open the World Map</a>' if "world-map" in self.by_key else ""}
+        <button type="button" class="btn song" data-theme-song="assets/audio/theme.mp3" aria-pressed="false" hidden><span>Play the theme</span></button>
       </div>
       <div class="splash-stats">
         <div><strong>{total}</strong><span>articles</span></div>
-        <div><strong>76</strong><span>mapped realms</span></div>
+        <div><strong>{sum(1 for n in self.lands.values() if n) or 115}</strong><span>mapped realms</span></div>
         <div><strong>670 LC</strong><span>year of the great collapse</span></div>
         <div><strong>1000 LC</strong><span>atlas year</span></div>
       </div>
@@ -1204,7 +1448,18 @@ class Site:
     <div class="splash-scroll" aria-hidden="true"><span></span></div>
   </div>
 
-  <section class="wrap wide" id="main">
+  {self.render_daily()}
+
+  <section class="wrap wide doors-sec">
+    <header class="sec-head">
+      <h2>Ways In</h2>
+      <p>Four doors into the world that are not articles.</p>
+    </header>
+    <div class="quick-links doors">{doors}</div>
+  </section>
+
+  <section class="wrap wide">
+    {self.RULE}
     <header class="sec-head">
       <h2>The Compendium</h2>
       <p>{len(CATEGORIES)} roads into the world. Follow whichever one calls.</p>
@@ -1273,6 +1528,7 @@ class Site:
             # Embedded atlas styling is not reader-visible search content.
             search_body = re.sub(r"<(style|script)\b[^>]*>[\s\S]*?</\1>", " ",
                                  p.html or "", flags=re.I)
+            search_body = re.sub(r'<a class="mark".*?</a>', "", search_body, flags=re.S)
             body_text = html.unescape(strip_tags(search_body))
             body_text = re.sub(r"\s+", " ", body_text).replace("¶", "").strip()
             search_rows.append({
@@ -1352,32 +1608,24 @@ class Site:
       site is a generated presentation layer over it.</p>
 
       <h2 id="art">Artwork</h2>
-      <p>Every image on this site is taken from the mod files used by the project.
-      Before redistributing the generated site, confirm the project has permission
-      to publish each source image and retain any upstream attribution required by
-      the mod or its contributors. Each one is colour-graded at build time so that
-      text stays legible over it, but the underlying art is unaltered:</p>
+      <p>Every picture here was made for Chronicles of Omniluxia. No art from
+      <em>Imperator: Rome</em>, or from any other mod, appears on this site.</p>
       <ul>
-        <li><strong>Hero backgrounds</strong> &mdash; the fifteen loading screens from
-        <code>gfx/loadingscreens/</code>, softened, desaturated and pushed toward the
-        site's palette. The same plates, blurred further, fill the card backgrounds.</li>
-        <li><strong>The sigil motif</strong> behind the front page &mdash;
-        <code>gfx/interface/frontend/main_menu_background.dds</code>, the mod's main
-        menu background. The site's entire colour scheme is sampled from it.</li>
-        <li><strong>Wordmark</strong>, in the header and as the favicon &mdash;
-        <code>gfx/interface/frontend/game_logo_main_menu.dds</code>.</li>
+        <li><strong>Paintings</strong> &mdash; the backdrops and event scenes made for the mod, shown
+        at the head of articles. Fifteen of them, dimmed, stand behind pages that have no painting
+        of their own.</li>
+        <li><strong>The sigil motif</strong> behind the front page &mdash; the mod's main menu
+        background. The site's colour scheme is sampled from it.</li>
+        <li><strong>Wordmark</strong>, in the header and as the favicon &mdash; the mod's own logo.</li>
+        <li><strong>Maps</strong> &mdash; drawn from the mod's own map of the world.</li>
+        <li><strong>Music</strong> &mdash; the mod's main theme.</li>
       </ul>
-      <p>These background and wordmark sources comprise seventeen files. The
-      source files remain subject to the permissions and attribution terms that
-      apply to the mod and its credited contributors.</p>
       <p class="callout"><strong>Imperator: Rome.</strong> <em>Imperator: Rome</em>
       is a game developed and published by Paradox Interactive. Imperator: Rome,
       its name, trademarks, and original copyrighted material belong to Paradox
       Interactive and their respective rights holders. Chronicles of Omniluxia is
       an unofficial fan project, not affiliated with or endorsed by Paradox, and is
-      distributed under the terms that apply to mods for their games. If you add
-      imagery to the wiki, keep it to the project's own work or to material that is
-      public domain or CC0, and record it here.</p>
+      distributed under the terms that apply to mods for their games.</p>
 
       <p><strong>Reader maps.</strong> The four historical relationship diagrams, generated by
       <code>tools/generate_reader_maps.py</code>, are schematic chronology aids.
@@ -1398,8 +1646,7 @@ class Site:
       <pre><code>git pull
 python3 site/build.py</code></pre>
       <p>The artwork is only regenerated when the mod's own art changes, and needs to
-      be pointed at the mod repository, since that is where the source
-      <code>.dds</code> files live:</p>
+      be pointed at the mod repository, since that is where the originals live:</p>
       <pre><code>python3 site/build_art.py --mod /path/to/mod/Omniluxia</code></pre>
     </div>
   </div>
@@ -1420,7 +1667,8 @@ python3 site/build.py</code></pre>
       <span class="eyebrow static">404</span>
       <h1>This road leads nowhere</h1>
       <p class="lede">The page you asked for is not in the chronicle. It may have been
-      renamed, or it may never have been written.</p>
+      renamed, or it may never have been written. If you are truly lost, steer by the stars:
+      the apprentices at Lhaegard copy them out every night, all but one.</p>
       <div class="splash-cta">
         <a class="btn primary" href="index.html">Return to the beginning</a>
         <a class="btn" href="all.html">See every page</a>
@@ -1458,6 +1706,9 @@ python3 site/build.py</code></pre>
                 shutil.copy2(src, dst)
 
         n = 0
+        for step in self.trail:
+            save(os.path.join(self.out, step["to"] + ".html"), self.render_hidden(step["to"]))
+            n += 1
         for p in self.pages:
             if p.is_home or p.is_alias:
                 continue

@@ -1,5 +1,9 @@
 # Copper Dwarves
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/dwarven-tent.jpg" alt="A dwarven field tent, in better order than most houses."><figcaption>A dwarven field tent, in better order than most houses.</figcaption></figure>
+<!-- painting:end -->
+
 The **Copper Dwarves** are the youngest of the three dwarven races, descended from the pair [Frei](Frei) and [Dwadais](Dwadais). Their history is tied to [Anempanso](Anempanso), Skyreach, Bad-Furqorin, and the survival of [Edis the Grim](Edis-the-Grim)'s kingdom.
 
 ## Biology

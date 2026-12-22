@@ -1,10 +1,13 @@
 # Jarenam Empire
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/zemmairthia.jpg" alt="Zemmairthia Jarenam, the city its conqueror was once sold in."><figcaption>Zemmairthia Jarenam, the city its conqueror was once sold in.</figcaption></figure>
+<!-- painting:end -->
 
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="JRE">
   <figure>
-    <img src="assets/flags/jarenam-empire.png" alt="Flag of Jarenam Empire">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/jarenam-empire.png" alt="Flag of Jarenam Empire">
     <figcaption>Jarenam Empire flag</figcaption>
   </figure>
   <dl>
@@ -19,14 +22,14 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/jarenam-empire.png" alt="Map silhouette of Jarenam Empire">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/jarenam-empire.png" alt="Map silhouette of Jarenam Empire">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
 The **Jarenam Empire** was the realm created by [Jarenam the Formidable](Jarenam) during his slave revolt and conquest of western [Luxterra](Luxterra). It rose from enslaved Yarenamians in Bhaxnmrechtem and, at its height, rivaled the [Zani Empire](Zani-Empire)'s successor states.
 
 <section class="nation-panel" data-country-tag="JRE">
-  <img src="assets/flags/jarenam-empire.png" alt="Flag of the Jarenam Empire">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/jarenam-empire.png" alt="Flag of the Jarenam Empire">
   <dl>
     <dt>Tag</dt><dd>JRE</dd>
     <dt>Founded</dt><dd>977 LC, after Jarenam's revolt at Zemmairthia.</dd>

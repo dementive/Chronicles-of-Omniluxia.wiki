@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=9ac67d1705">
-<script src="assets/site.js?v=9ac67d1705" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=cd2afb55d3">
+<script src="assets/site.js?v=cd2afb55d3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,8 +51,11 @@
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
           <a href="all.html">All Pages</a>
+          <a class="nav-map" href="world-map.html">World Map</a>
       </nav>
     </details>
+    <script>/* close the menu on small screens before the page is drawn, so nothing below it moves */
+    if (window.matchMedia("(max-width: 1300px)").matches) document.querySelector(".nav-menu").open = false;</script>
   </div>
 </header>
 
@@ -64,13 +67,14 @@
       <a class="eyebrow" href="c-lore.html">Lore</a>
       <h1>Character Interactions</h1>
 
-      <p class="meta"><span>1,255 words</span><i>&middot;</i><span>6 min read</span></p>
+      <p class="meta"><span>1,744 words</span><i>&middot;</i><span>8 min read</span></p>
     </div>
+
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#scheme-mana">Scheme: Mana</a></li><li><a href="#seduce">Seduce</a></li><li><a href="#imperial-blinding">Imperial Blinding</a></li><li><a href="#go-raiding">Go Raiding</a></li><li><a href="#go-on-a-hushunga">Go On A Hushunga</a></li><li><a href="#consume-mana">Consume Man'a</a></li><li><a href="#educate-child">Educate Child</a></li><li><a href="#cast-offensive-spells">Cast Offensive Spells</a></li><li><a href="#cast-plant-growth">Cast Plant Growth</a></li><li><a href="#summon-dryads">Summon Dryads</a></li><li><a href="#access-notes">Access Notes</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#scheme-mana">Scheme: Mana</a></li><li><a href="#seduce">Seduce</a></li><li><a href="#imperial-blinding">Imperial Blinding</a></li><li><a href="#go-raiding">Go Raiding</a></li><li><a href="#go-on-a-hushunga">Go On A Hushunga</a></li><li><a href="#consume-mana">Consume Man'a</a></li><li><a href="#consume-heart">Consume Heart</a></li><li><a href="#divine-eyes-enthrall-and-sever-the-bond">Divine Eyes, Enthrall, and Sever the Bond</a></li><li><a href="#challenge-to-a-duel">Challenge to a Duel</a></li><li><a href="#hold-a-royal-tournament">Hold a Royal Tournament</a></li><li><a href="#scheme-purge-court">Scheme: Purge Court</a></li><li><a href="#educate-child">Educate Child</a></li><li><a href="#cast-offensive-spells">Cast Offensive Spells</a></li><li><a href="#cast-plant-growth">Cast Plant Growth</a></li><li><a href="#summon-dryads">Summon Dryads</a></li><li><a href="#access-notes">Access Notes</a></li></ol></nav>
     <div class="prose">
 
       <p>Characters can pursue magical study, religious duties, personal trials, and relationships through the interactions described below.</p>
@@ -99,6 +103,30 @@
 <p><strong>Consume Man'a</strong> is a prisoner interaction for rulers with the goblin or lich condition. It is defined as <code>eat_soul_char</code>.</p>
 <p>The target must be a valid prisoner who is not a ruler, co-ruler, mercenary, rebel, barbarian, pirate, or protected disloyal successor. The actor's current ruler must be available for court action and must have the required soul-eating identity. The country must not already be on the recent soul-eating cooldown and must have room to gain tyranny.</p>
 <p>Using it costs stability, adds tyranny scaled from the victim's power base, starts a short cooldown, and fires the soul-consumption event. The interaction is tied most directly to <a href="goblin.html">Goblin</a> and darker magical ruler paths connected to <a href="magic.html">Magic</a>.</p>
+<h2 id="consume-heart">Consume Heart<a class="headerlink" href="#consume-heart" title="Permanent link">¶</a></h2>
+<p>A court served by a living, unimprisoned <a href="lichdom.html">lich</a> may give it a prisoner. The lich gains health, along with a share of the victim's mana. Each heart eaten in the past year makes the next one worth 25% less, down to a quarter of its full value. At least a month must pass between meals.</p>
+<h2 id="divine-eyes-enthrall-and-sever-the-bond">Divine Eyes, Enthrall, and Sever the Bond<a class="headerlink" href="#divine-eyes-enthrall-and-sever-the-bond" title="Permanent link">¶</a></h2>
+<p>These belong to mages who have performed one of the <a href="magic-instructions.html#the-great-rites">Great Rites</a>.</p>
+<ul>
+<li><strong>Divine Eyes</strong> asks an <strong>Oracle</strong> for a vision. The realm chooses one: <strong>Learning</strong> for research, <strong>Plenty</strong> for commerce and food, or <strong>Omens</strong> for stability and calm. The vision guides the country for two years, and the Oracle can be asked again when it ends.</li>
+<li><strong>Enthrall</strong> lets a <strong>Mindlord</strong> reach into another mind. One of your own characters gains 25 loyalty for ten years. A foreign character loses 30 loyalty for five. A foreign ruler's realm thinks 50 points better of yours, and the feeling fades by 10 a year. Any personal ward blocks the attempt and is spent.</li>
+<li><strong>Sever the Bond</strong> wounds the dragon an enemy commander leads, or frees it if it is already badly hurt. It cannot be used while the dragon is in battle.</li>
+</ul>
+<p>Enthrall and Sever the Bond share a cooldown of three years.</p>
+<h2 id="challenge-to-a-duel">Challenge to a Duel<a class="headerlink" href="#challenge-to-a-duel" title="Permanent link">¶</a></h2>
+<p>A tribal ruler can call a <strong>rival</strong> into the ring and settle the quarrel in front of the whole tribe. The fight lasts up to three rounds, and either fighter may die in it. <a href="duels-and-tournaments.html#trial-by-combat">Duels and Tournaments</a> explains the choice of weapons and what the elders look for.</p>
+<h2 id="hold-a-royal-tournament">Hold a Royal Tournament<a class="headerlink" href="#hold-a-royal-tournament" title="Permanent link">¶</a></h2>
+<p>Aralan, Rohenoan, Vetalian, and Werhenlander rulers at peace may announce a tournament at the capital once every ten years. The ruler needs 100 gold of personal wealth, and some confidence in the saddle if they intend to ride. See <a href="duels-and-tournaments.html#the-royal-tournament">Duels and Tournaments</a>.</p>
+<h2 id="scheme-purge-court">Scheme: Purge Court<a class="headerlink" href="#scheme-purge-court" title="Permanent link">¶</a></h2>
+<p>For one year the ruler hears charges against members of the court. A laundress brings a stained pillowcase. A carpenter brings two receipts for the same gate. The clerk writes it all down, and the ruler decides what it means.</p>
+<p>The purge costs the ruler 2 gold of personal wealth each month and 1 Finesse while it lasts. The first eligible month brings a hearing, and every later one has a one-in-three chance of another. No courtier can be heard twice in the same purge.</p>
+<ul>
+<li><strong>Dismissing</strong> a charge is free.</li>
+<li>A corrupt courtier may <strong>repay 10 gold</strong> and keep their place.</li>
+<li><strong>Exile, prison, torture, and death</strong> add tyranny and sometimes corruption.</li>
+<li>A ruler with 10 or more in an attribute has another way to close the matter. <strong>Martial</strong> makes a public example. <strong>Finesse</strong> arranges a quiet passage abroad. <strong>Charisma</strong> turns the court against the accused. <strong>Zeal</strong> brings in the priests.</li>
+</ul>
+<p>Finishing a purge that reached a verdict adds a last measure of tyranny and corruption, and no new one can begin for three years.</p>
 <h2 id="educate-child">Educate Child<a class="headerlink" href="#educate-child" title="Permanent link">¶</a></h2>
 <p><strong>Educate Child</strong> is Omniluxia's child education interaction. It targets a living non-adult character in your country who has not already been educated.</p>
 <p>The target needs enough loyalty to accept. On use, the child receives the education marker and gains increased magic, maximum magic, and monthly magic growth. The code comments note that the ordinary focuses provide a modest mana reserve, while a magical focus expands capacity without granting free spells.</p>
@@ -126,8 +154,8 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="aldic.html"><span class="chip-c">Magic</span>Aldic</a><a class="chip" href="amten.html"><span class="chip-c">Magic</span>Amten</a><a class="chip" href="city-instructions.html"><span class="chip-c">Items</span>City Instructions</a><a class="chip" href="fai.html"><span class="chip-c">Races</span>Fai</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="goblin.html"><span class="chip-c">Races</span>Goblins</a><a class="chip" href="item-instructions.html"><span class="chip-c">Items</span>Item Instructions</a><a class="chip" href="magic.html"><span class="chip-c">Magic</span>Magic</a><a class="chip" href="magic-instructions.html"><span class="chip-c">Magic</span>Magic Instructions</a><a class="chip" href="magic-styles.html"><span class="chip-c">Magic</span>Magic Styles</a><a class="chip" href="melodian.html"><span class="chip-c">Magic</span>Melodian</a><a class="chip" href="nazani-empire.html"><span class="chip-c">Countries</span>Nazani Empire</a></div></section>
-  <nav class="pagenav"><a class="pn prev" href="campaign-systems.html"><span>Previous</span><strong>Campaign Systems</strong></a><a class="pn next" href="gameplay-systems.html"><span>Next</span><strong>Gameplay Systems</strong></a></nav>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="aldic.html"><span class="chip-c">Magic</span>Aldic</a><a class="chip" href="amten.html"><span class="chip-c">Magic</span>Amten</a><a class="chip" href="city-instructions.html"><span class="chip-c">Items</span>City Instructions</a><a class="chip" href="duels-and-tournaments.html"><span class="chip-c">Lore</span>Duels and Tournaments</a><a class="chip" href="fai.html"><span class="chip-c">Races</span>Fai</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="goblin.html"><span class="chip-c">Races</span>Goblins</a><a class="chip" href="item-instructions.html"><span class="chip-c">Items</span>Item Instructions</a><a class="chip" href="lichdom.html"><span class="chip-c">Magic</span>Lichdom</a><a class="chip" href="magic.html"><span class="chip-c">Magic</span>Magic</a><a class="chip" href="magic-instructions.html"><span class="chip-c">Magic</span>Magic Instructions</a><a class="chip" href="magic-styles.html"><span class="chip-c">Magic</span>Magic Styles</a></div></section>
+  <nav class="pagenav"><a class="pn prev" href="lore-azar-and-the-golden-dwarves.html"><span>Previous</span><strong>Azar and the Golden Dwarves</strong></a><a class="pn next" href="duels-and-tournaments.html"><span>Next</span><strong>Duels and Tournaments</strong></a></nav>
 </article>
 
 
@@ -147,6 +175,7 @@
       </div>
       <div>
         <h4>The Archive</h4>
+        <a href="world-map.html">The World Map</a><a href="journeys.html">Journeys</a><a href="find-your-realm.html">Find Your Realm</a><a href="spellbook.html">The Spellbook</a>
         <a href="history.html">Historical Ages</a>
         <a href="timeline.html">Complete Timeline</a>
         <a href="glossary.html">Glossary</a>

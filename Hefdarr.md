@@ -22,4 +22,4 @@ Hefdarr died in 669 LC. After his death, the Second Kingdom of Srrorum dissolved
 
 His legacy remained immense. He was the king who united the Anvindr Silver Dwarves, resisted the Zani at their imperial height, and briefly restored Srrorum as a major force. Later dreams of Srrorum's reformation drew on the memory of his achievement.
 
-*See also: [Silver Dwarf](Silver-Dwarf), [Kingdom of Srrorum](Kingdom-of-Srrorum), [Zani Empire](Zani-Empire), [Timeline](Timeline), and [Great Northern War](Great-Northern-War).*
+*See also: [The King's Hammer](Journeys-of-the-Old-Empire#the-kings-hammer), [Silver Dwarf](Silver-Dwarf), [Kingdom of Srrorum](Kingdom-of-Srrorum), [Zani Empire](Zani-Empire), [Timeline](Timeline), and [Great Northern War](Great-Northern-War).*

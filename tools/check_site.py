@@ -38,7 +38,8 @@ def main() -> int:
             target = (page.parent / unquote(parsed.path)).resolve()
             if not target.exists():
                 missing.append(f"{page.name}: {href}")
-            if parsed.fragment and target.exists() and target.suffix == ".html":
+            # "#realm=EGA" is read by the page's own script, not an anchor.
+            if parsed.fragment and "=" not in parsed.fragment and target.exists() and target.suffix == ".html":
                 target_ids = set(re.findall(r'id=["\']([^"\']+)', target.read_text(encoding="utf-8")))
                 if parsed.fragment not in target_ids:
                     anchors.append(f"{page.name}: {href}")

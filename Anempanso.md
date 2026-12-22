@@ -2,7 +2,7 @@
 
 <section class="nation-panel">
   <figure>
-    <img src="assets/flags/kingdom-of-edis.png" alt="Flag of the Kingdom of Edis, modern Qoes">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/kingdom-of-edis.png" alt="Flag of the Kingdom of Edis, modern Qoes">
     <figcaption>Modern Qoes flag</figcaption>
   </figure>
   <dl>
@@ -16,7 +16,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/kingdom-of-edis.png" alt="Map silhouette of the modern Qoes realm">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/kingdom-of-edis.png" alt="Map silhouette of the modern Qoes realm">
   <figcaption>Modern Qoes, the current start-country heir to the Anempanso restoration claim.</figcaption>
 </figure>
 

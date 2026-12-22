@@ -18,6 +18,7 @@ This compact reference defines the calendar, identity, geography, and system ter
 * **Race** — a people or ancestry category used by the setting and game data. See [Races](Races).
 * **Faith** — a religion or official state belief. See [Religions](Religions).
 * **State faith** — the faith recorded for a country at the campaign start; it does not imply that every subject worships identically.
+* **Emra** — a High Elven slur for half-elves, claimed as a proud name by the people of [Auravel](Western-Isles#auravel).
 * **Shannah** — the spiritual head of [Helluvianism](Helluvianism), an office first held by Pouirruipa after the death of Helluvius.
 * **Kalif** — a Zainudian religious and political leadership title associated with succession to the prophets and the rule of a Kephal.
 * **Kephal** — a Zainudian polity organized under a Kalif, including the early Zi'had Kephal and the later Zakara Kephal.
@@ -28,11 +29,17 @@ This compact reference defines the calendar, identity, geography, and system ter
 
 * **Peaceful Valley / Jaaltuvesk** — the Kinone homeland and mythic Gnomish birthplace in Luxterra. It is not the [Green Valley](Green-Valley) of the Silver Dwarves.
 * **Old World** — the established continents and regions known to the main historical record.
+* **Western Isles** — the islands off Arteon and southwestern Morrigon, also called the Southern Isles. See [The Western Isles](Western-Isles).
+* **World's End** — the port of Linupom, called Branrhylvilelli on older charts, beyond which no land is known. See [Lindum](Lindum).
 * **New World** — the broad eastern setting of the mainland, Gurin, Dawostir, the Arame islands, Wiishmshoo, and the Hebreaden Archipelago. Its campaign setup now includes nations, peoples, faiths, bloodlines, and regional formables; individual political histories remain in development. See [The New World](New-World).
 
 ## Systems
 
 * **Bloodline** — an inherited status trait with character, country, province, or unit effects.
+* **Draconic Dominion** — a monarchy ruled by a mated pair of dragons. See [Wild Dragons and Draconic Dominions](Wild-Dragons-and-Dominions).
+* **Great Rite** — one of the four Tier IV spells that crown a school of magic. See [Magic Instructions](Magic-Instructions#the-great-rites).
+* **Phylactery** — the vessel that holds a lich's last breath. See [Lichdom](Lichdom).
+* **Slaver Concord** — a republic of shipmasters and market guilds that lives from the chain trade.
 * **Great Wonder** — a completed ancient monument with a controller and active doctrine or construction effect.
 * **Holy-site item** — a treasure associated with a sacred location and its local effects.
 * **Theon System / THEME Reforms** — Razani military-administrative systems that tied frontier defense to local landed power. See [Razani Empire](Razani-Empire).

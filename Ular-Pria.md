@@ -1,5 +1,9 @@
 # Ular-Pria
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/snakefolk-harbor.jpg" alt="A Snakefolk harbor among the mangroves."><figcaption>A Snakefolk harbor among the mangroves.</figcaption></figure>
+<!-- painting:end -->
+
 The **Ular-Pria** are the Snakefolk of the [Austropetolian](Austropetolian) Isles and the heirs of the old Ular-Pria Empire. Their civilization was devastated by the [Great Collapse](Great-Collapse), but their rival cities, island kingdoms, and secretive magical societies continue to shape the Austropetolian Archipelago.
 
 ## Biology
@@ -30,4 +34,4 @@ Surviving accounts preserve only fragmentary notes for specific Ular-Pria cultur
 
 ## Cultures and Figures
 
-*See also: [Austropetolian](Austropetolian), [Great Collapse](Great-Collapse), [Magic](Magic), [Development Rankings](Development-Rankings), and [Shamanist](Shamanist).*
+*See also: [The Wave](Journeys-of-the-Breaking#the-wave), [Austropetolian](Austropetolian), [Great Collapse](Great-Collapse), [Magic](Magic), [Development Rankings](Development-Rankings), and [Shamanist](Shamanist).*

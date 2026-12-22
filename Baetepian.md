@@ -1,5 +1,9 @@
 # Baetepian
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/tariku.jpg" alt="Tariku, in Lower Baetep. The kings beneath the stones never bowed to Zanis."><figcaption>Tariku, in Lower Baetep. The kings beneath the stones never bowed to Zanis.</figcaption></figure>
+<!-- painting:end -->
+
 The **Baetepian** faith is the ancient polytheistic religion of [Baetep](Kingdom-of-Dune), organized around generations of gods and the ruling **Order of Khetet**.
 
 ## The Order of Khetet

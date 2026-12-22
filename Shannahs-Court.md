@@ -2,6 +2,10 @@
 
 <!-- primary-category: religions -->
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/ddu-nuinop.jpg" alt="The audience gallery of the Apostolic Palace at Ddu-Nuinop."><figcaption>The audience gallery of the Apostolic Palace at Ddu-Nuinop.</figcaption></figure>
+<!-- painting:end -->
+
 The [Shannah](Shannah)'s court receives rulers and envoys seeking religious assistance. Temple repairs, patronage, gifts, and services can earn a ruler **Favor**, a personal understanding with the incumbent rather than an inherited right or an automatic friendship.
 
 <aside class="lore-note"><p>The following guide describes choices and possible outcomes during a campaign.</p></aside>

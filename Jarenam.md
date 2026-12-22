@@ -1,6 +1,28 @@
 # Jarenam the Formidable
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/zemmairthia.jpg" alt="Zemmairthia Jarenam, the city its conqueror was once sold in."><figcaption>Zemmairthia Jarenam, the city its conqueror was once sold in.</figcaption></figure>
+<!-- painting:end -->
+
 **Jarenam the Formidable Dragon** was a Yarenamian slave, general, statesman, rebel, and conqueror. Born in 957 LC to a noble Bhaxian family in Zemmairthia, he became the founder of the [Jarenam Empire](Jarenam-Empire) and one of the most disruptive figures of the Middle Age.
+
+## As they tell it
+
+<!-- tellings:start -->
+### A Razani tax clerk
+
+> Entered under losses: one general, educated at a noble family's expense in arithmetic, law, and the movement of armies. I have seen the tutor's receipts. We paid for the pen, the ink, and the maps. If an auditor should ask how a slave came to know where every granary in Bhaxnmrechtem was kept, I will show him the receipt.
+
+### A woman who carried water at Zemmairthia
+
+> You want me to say that he was cruel. He was. I was there when the gates went, and I will not tell you what I stepped over. But I had a number before that day, and afterward a man with a list asked what I was called. I had to think about it. He waited.
+
+### An Esquelian lord, in exile
+
+> My grandfather gave that boy a horse. People leave that out. He ate at our table, or near it. I have turned it over every night for twenty years, and I still cannot find what more he could have wanted from us.
+
+**What the record holds:** Jarenam was born into slavery at Zemmairthia in 957 LC, was taught to govern and command by the people who owned him, and took the city from them in 977 LC. The three speakers agree on every one of those facts.
+<!-- tellings:end -->
 
 ## Enslaved Education
 
@@ -20,4 +42,4 @@ Jarenam was decisively defeated by the Razani at the Battle of Gesma in 989 LC. 
 
 He died of illness in 993 LC without naming a successor. The resulting crisis allowed conquered peoples, generals, nobles, and rival houses to break the empire apart. In 998 LC, the House of Totrazi seized control under [Sakhir Totrazi](Sakhir-Totrazi), but the realm remained unstable.
 
-*See also: [Jarenam Invasion](Jarenam-Invasion), [Jarenam Empire](Jarenam-Empire), [Sakhir Totrazi](Sakhir-Totrazi), [Razani Empire](Razani-Empire), [Esquelians](Esquelian), and [Timeline](Timeline).*
+*See also: [The Dragon's Road](Journeys-of-the-New-Crowns#the-dragons-road), [Jarenam Invasion](Jarenam-Invasion), [Jarenam Empire](Jarenam-Empire), [Sakhir Totrazi](Sakhir-Totrazi), [Razani Empire](Razani-Empire), [Esquelians](Esquelian), and [Timeline](Timeline).*

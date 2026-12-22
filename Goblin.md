@@ -1,5 +1,9 @@
 # Goblins
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/goblin-council.jpg" alt="A goblin council room between meetings, which are loud."><figcaption>A goblin council room between meetings, which are loud.</figcaption></figure>
+<!-- painting:end -->
+
 **Goblins** are cave-dwelling peoples found deep within Omniluxia. They are infamous as bloodthirsty savages, but that reputation comes from a long history of magical deformity, feral collapse, and survival under [Melodias](Melodias)'s influence rather than simple nature.
 
 ## Origin
@@ -45,3 +49,5 @@ Pure-blood Goblins have no ordinary magical community because they cannot restor
 Known Goblin cultures include **Ta'ata**, **Klumik**, and **Kanai**. The best-known figure in current sources is **Mahinaua**, founder of the Kanai Hui'ui.
 
 *See also: [Melodias](Melodias), [Wishtheon](Wishtheon), [Hobgoblin](Hobgoblin), [Silver Dwarves](Silver-Dwarf), [Magic](Magic), and [Development Rankings](Development-Rankings).*
+
+*See also: [The King's Hammer](Journeys-of-the-Old-Empire#the-kings-hammer), [The Goblin Invasion of the World's Lungs](Campaign-Systems#the-goblin-invasion-of-the-worlds-lungs).*

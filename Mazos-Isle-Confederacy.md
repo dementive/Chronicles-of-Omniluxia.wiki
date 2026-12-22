@@ -1,9 +1,13 @@
 # Mazos Isle Confederacy
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/mazos.jpg" alt="The Grand Port of Mazos on a clear morning."><figcaption>The Grand Port of Mazos on a clear morning.</figcaption></figure>
+<!-- painting:end -->
+
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="ITC">
   <figure>
-    <img src="assets/flags/mazos-isle-confederacy.png" alt="Flag of Mazos Isle Confederacy">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/mazos-isle-confederacy.png" alt="Flag of Mazos Isle Confederacy">
     <figcaption>Mazos Isle Confederacy flag</figcaption>
   </figure>
   <dl>
@@ -17,7 +21,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/mazos-isle-confederacy.png" alt="Map silhouette of Mazos Isle Confederacy">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/mazos-isle-confederacy.png" alt="Map silhouette of Mazos Isle Confederacy">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

@@ -2,6 +2,10 @@
 
 <!-- primary-category: religions -->
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/shannah-accession.jpg" alt="The accession of a Shannah."><figcaption>The accession of a Shannah.</figcaption></figure>
+<!-- painting:end -->
+
 The **Shannah** is the spiritual head of [Helluvianism](Helluvianism), claiming the authority inherited from **Pouirruipa the Follower**, who guided the faithful after Helluvius's death. From the **Apostolic Palace** at **Ddu-Nuinop**, the office preserves the teachings of Hellas and tends the faithful's **Inner Flame**. The ruler's realm is the **Shahanat**.
 
 The palace's influence extends beyond its borders. Blessings strengthen foreign rulers, recognition lends weight to crowns, and excommunication can turn religious disputes into wars. Acceptance of this authority varies between courts; recognition, gifts, councils, and private petitions make the office a center of diplomacy as well as worship.

@@ -1,9 +1,13 @@
 # Wenelru
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/deep-wood.jpg" alt="A meeting place in the deep wood. The path to it is easy to miss, and is meant to be."><figcaption>A meeting place in the deep wood. The path to it is easy to miss, and is meant to be.</figcaption></figure>
+<!-- painting:end -->
+
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="LF6">
   <figure>
-    <img src="assets/flags/wenelru.png" alt="Flag of Wenelru">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/wenelru.png" alt="Flag of Wenelru">
     <figcaption>Wenelru flag</figcaption>
   </figure>
   <dl>
@@ -18,7 +22,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/wenelru.png" alt="Map silhouette of Wenelru">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/wenelru.png" alt="Map silhouette of Wenelru">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
@@ -54,3 +58,5 @@ The levy should be read together with the terrain and economy above: it shows wh
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->
+
+*See also: [The Goblin Invasion of the World's Lungs](Campaign-Systems#the-goblin-invasion-of-the-worlds-lungs).*

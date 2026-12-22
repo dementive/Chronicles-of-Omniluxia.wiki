@@ -1,10 +1,13 @@
 # Nazani Empire
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/nazani-decline.jpg" alt="The forum of Bharamuntacho Zani in 1000 LC. Grass has come up between the stones."><figcaption>The forum of Bharamuntacho Zani in 1000 LC. Grass has come up between the stones.</figcaption></figure>
+<!-- painting:end -->
 
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="WGA">
   <figure>
-    <img src="assets/flags/nazani-empire.png" alt="Flag of Nazani Empire">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/nazani-empire.png" alt="Flag of Nazani Empire">
     <figcaption>Nazani Empire flag</figcaption>
   </figure>
   <dl>
@@ -19,7 +22,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/nazani-empire.png" alt="Map silhouette of Nazani Empire">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/nazani-empire.png" alt="Map silhouette of Nazani Empire">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

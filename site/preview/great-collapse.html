@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=9ac67d1705">
-<script src="assets/site.js?v=9ac67d1705" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=cd2afb55d3">
+<script src="assets/site.js?v=cd2afb55d3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,8 +51,11 @@
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
           <a href="all.html">All Pages</a>
+          <a class="nav-map" href="world-map.html">World Map</a>
       </nav>
     </details>
+    <script>/* close the menu on small screens before the page is drawn, so nothing below it moves */
+    if (window.matchMedia("(max-width: 1300px)").matches) document.querySelector(".nav-menu").open = false;</script>
   </div>
 </header>
 
@@ -64,17 +67,35 @@
       <a class="eyebrow" href="c-history.html">History</a>
       <h1>The Great Collapse</h1>
 
-      <p class="meta"><span>509 words</span><i>&middot;</i><span>2 min read</span></p>
+      <p class="meta"><span>731 words</span><i>&middot;</i><span>3 min read</span></p>
     </div>
+
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#the-end-of-the-great-northern-war">The End of the Great Northern War</a></li><li><a href="#physical-effects">Physical Effects</a></li><li><a href="#magical-and-religious-effects">Magical and Religious Effects</a></li><li><a href="#political-aftermath">Political Aftermath</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#as-they-tell-it">As they tell it</a></li><li><a href="#the-end-of-the-great-northern-war">The End of the Great Northern War</a></li><li><a href="#physical-effects">Physical Effects</a></li><li><a href="#magical-and-religious-effects">Magical and Religious Effects</a></li><li><a href="#political-aftermath">Political Aftermath</a></li></ol></nav>
     <div class="prose">
 
       <p>The <strong>Great Collapse</strong> was the global crisis that followed <a href="theolosius.html">The Incident</a> in northern <a href="luxterra.html">Luxterra</a>. It began in 670 LC, when the opening of <a href="melodias.html">Melodias</a>'s <a href="divine-wells.html">Divine Well</a> destroyed Petramonis and shattered the old geopolitical order.</p>
 <aside class="lore-note" data-lore-status="mixed"><p><strong>History and interpretation.</strong> The catastrophe is dated to 670 LC. Theological explanations and remembered divine motives should be read alongside the physical and political consequences. <a href="reading-the-chronicles.html">How to read the archive</a>.</p></aside>
+
+<h2 id="as-they-tell-it">As they tell it<a class="headerlink" href="#as-they-tell-it" title="Permanent link">¶</a></h2>
+<div class="tellings" data-tellings>
+<section class="telling"><h3 id="a-pilgrim-on-the-road-to-ddu-nuinop">A pilgrim on the road to Ddu-Nuinop<a class="headerlink" href="#a-pilgrim-on-the-road-to-ddu-nuinop" title="Permanent link">¶</a></h3>
+<blockquote>
+<p>He burned for three days, and on the third day he died, and in that same hour the world broke. You may talk to me about wells and wizards if you like. I ask only that you look at the calendar.</p>
+</blockquote>
+</section><section class="telling"><h3 id="a-razani-historian-privately">A Razani historian, privately<a class="headerlink" href="#a-razani-historian-privately" title="Permanent link">¶</a></h3>
+<blockquote>
+<p>A frightened old man in a cellar read a book that should have been burned. That is all. I am told I must not publish it, since the Church wants a martyr, the court wants a traitor, and nobody at all wants an old man. But I have read his letters. He asked for more candles. He thought it was going to work.</p>
+</blockquote>
+</section><section class="telling"><h3 id="a-sea-elf-whose-city-is-under-the-water">A Sea Elf, whose city is under the water<a class="headerlink" href="#a-sea-elf-whose-city-is-under-the-water" title="Permanent link">¶</a></h3>
+<blockquote>
+<p>The mainland speaks of the day the land split. We had no land to split. We had eleven cities, and a warning that lasted as long as it takes the sea to go out farther than you have ever seen it go. My people do not argue over whose fault it was. We remember which way to run.</p>
+</blockquote>
+</section></div><div class="telling-record"><p><strong>What the record holds:</strong> Theolosius opened the Well beneath Petramonis in 670 LC, and the chronicles set the death of Helluvius in the same hour. No surviving account explains why both should be true.</p>
+</div>
 
 <h2 id="the-end-of-the-great-northern-war">The End of the Great Northern War<a class="headerlink" href="#the-end-of-the-great-northern-war" title="Permanent link">¶</a></h2>
 <p>As the <a href="great-northern-war.html">Great Northern War</a> neared its end, a <a href="zani-empire.html">Zanic</a> victory over the <a href="northern-empire.html">Northern Empire</a> seemed inevitable. Two northern capitals had already fallen, and Zani armies surrounded Petramonis, the final capital.</p>
@@ -90,7 +111,7 @@
 <h2 id="political-aftermath">Political Aftermath<a class="headerlink" href="#political-aftermath" title="Permanent link">¶</a></h2>
 <p>The Great Collapse destroyed the Northern Empire and triggered the Crisis of the 7th Century. Emperor Zzunnon and his appointed heir died in the explosion, leaving the <a href="zani-empire.html">Zani Empire</a> without stable succession. O-Dzunn of the Razani branch was declared emperor in Durobaeste, while later events produced the <a href="razani-empire.html">Razani</a>-<a href="nazani-empire.html">Nazani</a> split.</p>
 <p>The collapse also opened space for revolts, invasions, and new states. Goblin hordes surged across <a href="luxterra.html">Luxterra</a> and <a href="morrigon.html">Morrigon</a>, Illorian and <a href="baetepian.html">Baetepian</a> regions rebelled, and distant provinces slipped from imperial control. In this sense the Great Collapse was not one disaster but the beginning of a new world.</p>
-<p><em>See also: <a href="theolosius.html">Theolosius</a>, <a href="melodias.html">Melodias</a>, <a href="divine-wells.html">Divine Wells</a>, <a href="northern-empire.html">Northern Empire</a>, <a href="razani-empire.html">Razani Empire</a>, and <a href="nazani-empire.html">Nazani Empire</a>.</em></p>
+<p><em>See also: <a href="journeys-of-the-breaking.html#the-wave">The Wave</a>, <a href="theolosius.html">Theolosius</a>, <a href="melodias.html">Melodias</a>, <a href="divine-wells.html">Divine Wells</a>, <a href="northern-empire.html">Northern Empire</a>, <a href="razani-empire.html">Razani Empire</a>, and <a href="nazani-empire.html">Nazani Empire</a>.</em></p>
     </div>
   </div>
   <section class="related"><div class="rule" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none">
@@ -98,7 +119,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="austropetolia.html"><span class="chip-c">Continents</span>Austropetolia</a><a class="chip" href="divine-wells.html"><span class="chip-c">Magic</span>Divine Wells</a><a class="chip" href="drow.html"><span class="chip-c">Races</span>Drow</a><a class="chip" href="eldritch-forest.html"><span class="chip-c">Regions</span>Eldritch Forests</a><a class="chip" href="eptelon.html"><span class="chip-c">Continents</span>Eptelon</a><a class="chip" href="four-great-gods.html"><span class="chip-c">Religions</span>Four Great Gods of Omniluxia</a><a class="chip" href="great-northern-war.html"><span class="chip-c">History</span>Great Northern War</a><a class="chip" href="helluvianism.html"><span class="chip-c">Religions</span>Helluvianism</a><a class="chip" href="high-elven-civil-war.html"><span class="chip-c">History</span>High Elven Civil War</a><a class="chip" href="luxterra.html"><span class="chip-c">Continents</span>Luxterra</a><a class="chip" href="melodias.html"><span class="chip-c">Characters</span>Melodias</a><a class="chip" href="morrigon.html"><span class="chip-c">Continents</span>Morrigon</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="austropetolia.html"><span class="chip-c">Continents</span>Austropetolia</a><a class="chip" href="divine-wells.html"><span class="chip-c">Magic</span>Divine Wells</a><a class="chip" href="drow.html"><span class="chip-c">Races</span>Drow</a><a class="chip" href="eldritch-forest.html"><span class="chip-c">Regions</span>Eldritch Forests</a><a class="chip" href="eptelon.html"><span class="chip-c">Continents</span>Eptelon</a><a class="chip" href="four-great-gods.html"><span class="chip-c">Religions</span>Four Great Gods of Omniluxia</a><a class="chip" href="great-northern-war.html"><span class="chip-c">History</span>Great Northern War</a><a class="chip" href="helluvianism.html"><span class="chip-c">Religions</span>Helluvianism</a><a class="chip" href="high-elven-civil-war.html"><span class="chip-c">History</span>High Elven Civil War</a><a class="chip" href="journeys-of-the-breaking.html"><span class="chip-c">Regions</span>Journeys of the Breaking</a><a class="chip" href="luxterra.html"><span class="chip-c">Continents</span>Luxterra</a><a class="chip" href="melodias.html"><span class="chip-c">Characters</span>Melodias</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="the-emergence.html"><span>Previous</span><strong>The Emergence</strong></a><a class="pn next" href="ularian-explorer.html"><span>Next</span><strong>The Ularian Explorer</strong></a></nav>
 </article>
 
@@ -119,6 +140,7 @@
       </div>
       <div>
         <h4>The Archive</h4>
+        <a href="world-map.html">The World Map</a><a href="journeys.html">Journeys</a><a href="find-your-realm.html">Find Your Realm</a><a href="spellbook.html">The Spellbook</a>
         <a href="history.html">Historical Ages</a>
         <a href="timeline.html">Complete Timeline</a>
         <a href="glossary.html">Glossary</a>

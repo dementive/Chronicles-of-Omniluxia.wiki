@@ -1,5 +1,9 @@
 # The Zerywani
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/wattle-hall.jpg" alt="A clan hall under thatch, swept for company."><figcaption>A clan hall under thatch, swept for company.</figcaption></figure>
+<!-- painting:end -->
+
 The **Zerywani** are horse-nomads of the vast plains of [Luxterra](Luxterra). The **Zerywani Plains** are considered the ancestral origin of humanity itself, and Zerywani identity is tied to the Three Brothers: **Zehi**, **Rossovi**, and **Lechi**.
 
 ## History

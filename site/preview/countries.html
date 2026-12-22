@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=9ac67d1705">
-<script src="assets/site.js?v=9ac67d1705" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=cd2afb55d3">
+<script src="assets/site.js?v=cd2afb55d3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,8 +51,11 @@
         <a href="c-countries.html" class="on">Countries</a>
         <a href="c-characters.html">Characters</a>
           <a href="all.html">All Pages</a>
+          <a class="nav-map" href="world-map.html">World Map</a>
       </nav>
     </details>
+    <script>/* close the menu on small screens before the page is drawn, so nothing below it moves */
+    if (window.matchMedia("(max-width: 1300px)").matches) document.querySelector(".nav-menu").open = false;</script>
   </div>
 </header>
 
@@ -64,19 +67,20 @@
       <a class="eyebrow" href="c-countries.html">Countries</a>
       <h1>Countries</h1>
 
-      <p class="meta"><span>924 words</span><i>&middot;</i><span>4 min read</span></p>
+      <p class="meta"><span>1,105 words</span><i>&middot;</i><span>5 min read</span></p>
     </div>
+
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#atlas-of-realms">Atlas of Realms</a></li><li><a href="#the-new-world">The New World</a></li><li><a href="#the-zani-successor-states">The Zani Successor States</a></li><li><a href="#the-jarenamid-and-baetepian-south">The Jarenamid and Baetepian South</a></li><li><a href="#the-zainudian-and-zaraken-east">The Zainudian and Zaraken East</a></li><li><a href="#morrigon">Morrigon</a></li><li><a href="#arteon-eptelon-and-horteon">Arteon, Eptelon, and Horteon</a></li><li><a href="#the-isles-and-waters">The Isles and Waters</a></li><li><a href="#the-wilds-and-deep-places">The Wilds and Deep Places</a></li><li><a href="#the-political-landscape">The Political Landscape</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#atlas-of-realms">Atlas of Realms</a></li><li><a href="#the-new-world">The New World</a></li><li><a href="#the-zani-successor-states">The Zani Successor States</a></li><li><a href="#the-jarenamid-and-baetepian-south">The Jarenamid and Baetepian South</a></li><li><a href="#the-zainudian-and-zaraken-east">The Zainudian and Zaraken East</a></li><li><a href="#morrigon">Morrigon</a></li><li><a href="#arteon-eptelon-and-horteon">Arteon, Eptelon, and Horteon</a></li><li><a href="#the-lesser-isles">The Lesser Isles</a></li><li><a href="#the-isles-and-waters">The Isles and Waters</a></li><li><a href="#the-wilds-and-deep-places">The Wilds and Deep Places</a></li><li><a href="#the-political-landscape">The Political Landscape</a></li></ol></nav>
     <div class="prose">
 
       <p>There are countless countries throughout Omniluxia, each with its own history, culture, and ambitions. This atlas records the political world of <strong>1000 LC</strong>, three centuries after the <a href="great-collapse.html">Great Collapse</a> and the <a href="razani-nazani-split.html">Razani–Nazani Split</a> shattered the old order. It combines a complete register of mapped realms with guided routes through the world's major regions and rivalries.</p>
-<p>For direct comparison across the atlas, use the searchable <a href="realm-register.html">Realm Register</a>, which can be filtered by government and territorial scale.</p>
+<p>Open <a href="world-map.html">The World Map</a> to see every crown beside its neighbors, or let <a href="find-your-realm.html">Find Your Realm</a> choose one for you. For direct comparison across the atlas, use the searchable <a href="realm-register.html">Realm Register</a>, which can be filtered by government and territorial scale.</p>
 <h2 id="atlas-of-realms">Atlas of Realms<a class="headerlink" href="#atlas-of-realms" title="Permanent link">¶</a></h2>
-<p>The <a href="realm-register.html">Realm Register</a> is the complete alphabetical atlas of the 76 realms recorded in 1000 LC. It can be searched by country, capital, people, faith, or government and narrowed by political form or territorial scale. The regional sections below offer a second route through the same world, grouping states by shared geography and history rather than by name.</p>
+<p>The <a href="realm-register.html">Realm Register</a> is the complete alphabetical atlas of the 115 realms recorded in 1000 LC. It can be searched by country, capital, people, faith, or government and narrowed by political form or territorial scale. The regional sections below offer a second route through the same world, grouping states by shared geography and history rather than by name.</p>
 <h2 id="the-new-world">The New World<a class="headerlink" href="#the-new-world" title="Permanent link">¶</a></h2>
 <p>The <a href="new-world.html">New World</a> contains dozens of states across the mainland and the island realms of Gurin, Dawostir, the Arame islands, Wiishmshoo, and the Hebreaden Archipelago. Recorded polities include Zsskarath, Volssk, Kazthan, Chivix, Mantheen, Hkkru, Ayrith, Skrael, Condar, Mycelar, Sporn, Tsaalan, Qadiir, Vothkin, Grimmel, Ulvenar, Garruk, Tenmari, Maru, Tzanar, Mushroot, Correnael, and Roothal.</p>
 <p>Many of their individual political histories remain fragmentary. The archive therefore gathers them through the <a href="new-world.html">New World</a>, <a href="races.html">Races</a>, <a href="cultures.html">Cultures</a>, and <a href="new-world-faiths.html">New World Faiths</a> pages rather than inventing narratives where the record is silent.</p>
@@ -93,7 +97,7 @@
 <li>Jarenam's Heirs and the Totrazi - the crumbling empire built by <a href="jarenam.html">Jarenam the Formidable Dragon</a>, stabilized under a cunning new ruler but surrounded by enemies.</li>
 <li><a href="kingdom-of-baetep.html">Sertemic Kingdom of Baetep</a> - Zanicized Phanicians of the House of Sertem, who seized Baetep amid the Jarenamid invasions.</li>
 <li><a href="kingdom-of-dune.html">Kingdom of Dune and Upper Baetep</a> - the True Pharon and his allies, who seek to restore Djehid rule and cast out the false god Zanis.</li>
-<li>Phanician Kingdoms - rival successor states carved from Jarenam's realm.</li>
+<li><a href="phanicia-kingdom.html">Phanician Kingdoms</a> - rival successor states carved from Jarenam's realm: Phrytheria, Gellazani, Phanuqiyari, and Corcantina.</li>
 <li><a href="gold-dwarf.html">Gold Dwarves of Azari</a> - heirs of the fallen Mahdad Sho-Tan'Maat Ma'Azari, yearning to rebuild Etemenazari and reclaim their Golden Kingdom.</li>
 </ul>
 <h2 id="the-zainudian-and-zaraken-east">The Zainudian and Zaraken East<a class="headerlink" href="#the-zainudian-and-zaraken-east" title="Permanent link">¶</a></h2>
@@ -119,6 +123,15 @@
 <li>Horteon and the Gnomes - the Continent of Fire and Ice, where Horteonians, Eptelonians, native <a href="gnome.html">Gnomes</a>, and the Atheusian High Elven slaver-empire compete.</li>
 <li>Polaria - Gnomes of Kemi, united under the Jemskoo king and armed with Projection Magic, poised to retake their homeland from the Northerners.</li>
 </ul>
+<h2 id="the-lesser-isles">The Lesser Isles<a class="headerlink" href="#the-lesser-isles" title="Permanent link">¶</a></h2>
+<p>The small islands between the continents belong to realms that most mainland courts learned about too late.</p>
+<ul>
+<li><a href="western-isles.html">The Western Isles</a> - sixteen realms west of Arteon, where the free half-elven harbor of <strong>Auravel</strong> and the watchfires of <strong>Searvari</strong> face the slave markets of <strong>Eshqara</strong>, the lamps of <strong>Therys</strong>, and the reavers of <strong>Yaravun</strong>.</li>
+<li><a href="luxterra-offshore-isles.html">The Luxterra Offshore Isles</a> - the toll-jarls of <strong>Lhaegard</strong>, the hidden reef of <strong>Sir-Veylan</strong>, the elven citadel of <strong>Vaerel</strong>, the orchards of <strong>Leshava</strong>, and the three quarreling harbors of <strong>Kharaz</strong>.</li>
+<li><a href="passage-isles.html">The Passage Isles</a> - trading republics of coffee, spice, amber, and timber, along with the dragon court of <strong>Targuzh</strong>.</li>
+<li><a href="urzhaketh.html">Urzhaketh</a> - the silver isle ruled for fifty years by the dragon Sarthovar.</li>
+<li><a href="bazhar.html">Bazhar</a> - Orcish exiles from Rendun who sell their blades to any king who can pay.</li>
+</ul>
 <h2 id="the-isles-and-waters">The Isles and Waters<a class="headerlink" href="#the-isles-and-waters" title="Permanent link">¶</a></h2>
 <ul>
 <li>The Snake Isles and <a href="ular-pria.html">Ular-Pria</a> - rebuilt Snakefolk cities after the Great Collapse devastated their empire.</li>
@@ -132,6 +145,7 @@
 <li><a href="drow.html">Blood-Stained Drow</a> - dark-faithed Elves who erupted from the deep to conquer Norrfalian tribes.</li>
 <li><a href="kingdom-of-herue.html">Kingdom of Herue</a> - a Helluvian bastion on the ruins of a Drow kingdom, now torn by four claimants to the Iron Crown.</li>
 <li><a href="zerywanic.html">Zerywani</a> - horse-nomads descended from the Three Brothers Zehi, Rossovi, and Lechi.</li>
+<li><a href="pomeran-confederacy.html">Pomeran Confederacy</a> - clans of the Elven Sea, bound by an oath to the hill-fort of Gardowie and close to breaking it.</li>
 <li><a href="dzunge-duny.html">Five Tribes of Dzunge Duny</a> - sky-worshipping steppe raiders on the edge of the Geallian world.</li>
 <li><a href="kingdom-of-edis.html">Qoes</a> - Copper Dwarven descendants of Edis the Grim, holding Bad-Furqorin, the City of Cinnabar, on the Skyreach Steppes.</li>
 <li><a href="kinones.html">Kinones</a> - clans and city-states of the Peaceful Valley, bound by faith in Kon.</li>
@@ -139,6 +153,7 @@
 </ul>
 <h2 id="the-political-landscape">The Political Landscape<a class="headerlink" href="#the-political-landscape" title="Permanent link">¶</a></h2>
 <p><a href="world-in-1000-lc.html">The World in 1000 LC</a> connects these realms to current crises. Use <a href="regions.html">Regions</a> to choose a region or <a href="historical-maps.html">Historical Maps</a> to compare earlier imperial settlements.</p>
+<p><em>See also: <a href="lore-peoples-and-realms.html">Peoples and Realms lore</a>.</em></p>
     </div>
   </div>
   <section class="related"><div class="rule" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none">
@@ -146,7 +161,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="aneic.html"><span class="chip-c">Religions</span>Aneic</a><a class="chip" href="aralans.html"><span class="chip-c">Races</span>Aralans</a><a class="chip" href="borderlands.html"><span class="chip-c">Regions</span>The Borderlands</a><a class="chip" href="cultures.html"><span class="chip-c">Cultures</span>Cultures</a><a class="chip" href="cyrogelos.html"><span class="chip-c">Characters</span>Cyrogelos the Loyal</a><a class="chip" href="dragkhan.html"><span class="chip-c">Races</span>Dragkhans</a><a class="chip" href="drow.html"><span class="chip-c">Races</span>Drow</a><a class="chip" href="duggmannrum.html"><span class="chip-c">Countries</span>Kingdom of Duggmannrum</a><a class="chip" href="dzunge-duny.html"><span class="chip-c">Countries</span>The Five Tribes of Dzunge Duny</a><a class="chip" href="gnome.html"><span class="chip-c">Races</span>Gnome</a><a class="chip" href="gold-dwarf.html"><span class="chip-c">Races</span>Gold Dwarves</a><a class="chip" href="great-collapse.html"><span class="chip-c">History</span>The Great Collapse</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="aneic.html"><span class="chip-c">Religions</span>Aneic</a><a class="chip" href="aralans.html"><span class="chip-c">Races</span>Aralans</a><a class="chip" href="bazhar.html"><span class="chip-c">Countries</span>Bazhar</a><a class="chip" href="borderlands.html"><span class="chip-c">Regions</span>The Borderlands</a><a class="chip" href="cultures.html"><span class="chip-c">Cultures</span>Cultures</a><a class="chip" href="cyrogelos.html"><span class="chip-c">Characters</span>Cyrogelos the Loyal</a><a class="chip" href="dragkhan.html"><span class="chip-c">Races</span>Dragkhans</a><a class="chip" href="drow.html"><span class="chip-c">Races</span>Drow</a><a class="chip" href="duggmannrum.html"><span class="chip-c">Countries</span>Kingdom of Duggmannrum</a><a class="chip" href="dzunge-duny.html"><span class="chip-c">Countries</span>The Five Tribes of Dzunge Duny</a><a class="chip" href="find-your-realm.html"><span class="chip-c">Countries</span>Find Your Realm</a><a class="chip" href="gnome.html"><span class="chip-c">Races</span>Gnome</a></div></section>
   <nav class="pagenav"><a class="pn next" href="akhekh.html"><span>Next</span><strong>Akhekh</strong></a></nav>
 </article>
 
@@ -167,6 +182,7 @@
       </div>
       <div>
         <h4>The Archive</h4>
+        <a href="world-map.html">The World Map</a><a href="journeys.html">Journeys</a><a href="find-your-realm.html">Find Your Realm</a><a href="spellbook.html">The Spellbook</a>
         <a href="history.html">Historical Ages</a>
         <a href="timeline.html">Complete Timeline</a>
         <a href="glossary.html">Glossary</a>

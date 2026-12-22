@@ -26,4 +26,4 @@ Uttarasmake died in 902 LC. By then, the Soventeir Empire had become a major pow
 
 Uttarasmake's legacy is the creation of a Dragkhanic imperial state that claimed Zani inheritance while embracing Helluvian faith. Later descriptions of the Soventeir as legitimate heirs of the Zani world depend heavily on the political and religious synthesis he began.
 
-*See also: [Soventeir Empire](Soventeir-Empire), [Dragkhan](Dragkhan), [Helluvianism](Helluvianism), [Razani Empire](Razani-Empire), [Nazani Empire](Nazani-Empire), and [Timeline](Timeline).*
+*See also: [Sold Twice](Journeys-of-the-New-Crowns#sold-twice), [Soventeir Empire](Soventeir-Empire), [Dragkhan](Dragkhan), [Helluvianism](Helluvianism), [Razani Empire](Razani-Empire), [Nazani Empire](Nazani-Empire), and [Timeline](Timeline).*

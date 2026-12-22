@@ -18,4 +18,8 @@ The prominence of Wielkopan also connects the Zerywani to older divine geography
 
 The faith gives religious shape to Zerywani identity. It explains why war and death are treated as sacred forces rather than mere dangers, and why the Zerywani preserve a distinct spiritual world despite contact with Zani, Zainudian, and other neighboring traditions.
 
+## Rosalkaï of the sea
+
+On the shores of the Elven Sea, the [Pomerans](Pomeran-Confederacy) add a goddess of their own. **Rosalkaï** was born off their coast, where the waters of Mount Pomair meet the sea, and rose into the clouds. She guides sailors and merchants, and she keeps the storms.
+
 *See also: [Zerywani](Zerywani), [Wielkopan](Wielkopan), [Four Great Gods](Four-Great-Gods), [Religions](Religions), and [Timeline](Timeline).*

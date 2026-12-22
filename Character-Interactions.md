@@ -52,6 +52,41 @@ The target must be a valid prisoner who is not a ruler, co-ruler, mercenary, reb
 
 Using it costs stability, adds tyranny scaled from the victim's power base, starts a short cooldown, and fires the soul-consumption event. The interaction is tied most directly to [Goblin](Goblin) and darker magical ruler paths connected to [Magic](Magic).
 
+## Consume Heart
+
+A court served by a living, unimprisoned [lich](Lichdom) may give it a prisoner. The lich gains health, along with a share of the victim's mana. Each heart eaten in the past year makes the next one worth 25% less, down to a quarter of its full value. At least a month must pass between meals.
+
+## Divine Eyes, Enthrall, and Sever the Bond
+
+These belong to mages who have performed one of the [Great Rites](Magic-Instructions#the-great-rites).
+
+* **Divine Eyes** asks an **Oracle** for a vision. The realm chooses one: **Learning** for research, **Plenty** for commerce and food, or **Omens** for stability and calm. The vision guides the country for two years, and the Oracle can be asked again when it ends.
+* **Enthrall** lets a **Mindlord** reach into another mind. One of your own characters gains 25 loyalty for ten years. A foreign character loses 30 loyalty for five. A foreign ruler's realm thinks 50 points better of yours, and the feeling fades by 10 a year. Any personal ward blocks the attempt and is spent.
+* **Sever the Bond** wounds the dragon an enemy commander leads, or frees it if it is already badly hurt. It cannot be used while the dragon is in battle.
+
+Enthrall and Sever the Bond share a cooldown of three years.
+
+## Challenge to a Duel
+
+A tribal ruler can call a **rival** into the ring and settle the quarrel in front of the whole tribe. The fight lasts up to three rounds, and either fighter may die in it. [Duels and Tournaments](Duels-and-Tournaments#trial-by-combat) explains the choice of weapons and what the elders look for.
+
+## Hold a Royal Tournament
+
+Aralan, Rohenoan, Vetalian, and Werhenlander rulers at peace may announce a tournament at the capital once every ten years. The ruler needs 100 gold of personal wealth, and some confidence in the saddle if they intend to ride. See [Duels and Tournaments](Duels-and-Tournaments#the-royal-tournament).
+
+## Scheme: Purge Court
+
+For one year the ruler hears charges against members of the court. A laundress brings a stained pillowcase. A carpenter brings two receipts for the same gate. The clerk writes it all down, and the ruler decides what it means.
+
+The purge costs the ruler 2 gold of personal wealth each month and 1 Finesse while it lasts. The first eligible month brings a hearing, and every later one has a one-in-three chance of another. No courtier can be heard twice in the same purge.
+
+* **Dismissing** a charge is free.
+* A corrupt courtier may **repay 10 gold** and keep their place.
+* **Exile, prison, torture, and death** add tyranny and sometimes corruption.
+* A ruler with 10 or more in an attribute has another way to close the matter. **Martial** makes a public example. **Finesse** arranges a quiet passage abroad. **Charisma** turns the court against the accused. **Zeal** brings in the priests.
+
+Finishing a purge that reached a verdict adds a last measure of tyranny and corruption, and no new one can begin for three years.
+
 ## Educate Child
 
 **Educate Child** is Omniluxia's child education interaction. It targets a living non-adult character in your country who has not already been educated.

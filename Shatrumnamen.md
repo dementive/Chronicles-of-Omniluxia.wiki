@@ -3,7 +3,7 @@
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="MH3">
   <figure>
-    <img src="assets/flags/shatrumnamen.png" alt="Flag of Shatrumnamen">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/shatrumnamen.png" alt="Flag of Shatrumnamen">
     <figcaption>Shatrumnamen flag</figcaption>
   </figure>
   <dl>
@@ -17,7 +17,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/shatrumnamen.png" alt="Map silhouette of Shatrumnamen">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/shatrumnamen.png" alt="Map silhouette of Shatrumnamen">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

@@ -1,8 +1,12 @@
 # Austropetolia
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/snakefolk-harbor.jpg" alt="A Snakefolk harbor among the mangroves."><figcaption>A Snakefolk harbor among the mangroves.</figcaption></figure>
+<!-- painting:end -->
+
 <!-- continent-atlas:start -->
 <figure class="country-map continent-map">
-  <img src="assets/maps/continents/austropetolia.png" alt="Map silhouette of Austropetolia">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/continents/austropetolia.png" alt="Map silhouette of Austropetolia">
   <figcaption>Archipelagic continent of the Snake Isles, Bloody Isles, Ular-Pria successors, Naga, and Orcish homelands.</figcaption>
 </figure>
 <!-- continent-atlas:end -->
@@ -36,7 +40,7 @@ This disaster changed the political meaning of the ocean. The sea that once join
 
 The Bloody Isles contain the Orcish homelands of **Rendun** and **Remun**, ruled by the Great Families of the Nurhanuoragias. This links Austropetolia to [Orc](Orc) history as well as to Snakefolk and Naga lore.
 
-Orcish history elsewhere includes migration, exile, colonization, and mainland conflict, especially in [Morrigon](Morrigon) and the [Borderlands](Borderlands). Austropetolia preserves the homeland side of that story.
+Orcish history elsewhere includes migration, exile, colonization, and mainland conflict, especially in [Morrigon](Morrigon) and the [Borderlands](Borderlands). Austropetolia preserves the homeland side of that story. Beyond Rendun lie the bare skerries of [Bazhar](Bazhar), settled by crews who lost a feud and would not kneel.
 
 Ular-Pria magical development is uneven. Chroniclers rate them at Level 3 in [Development Rankings](Development-Rankings), with low natural mana stores compared to many peoples, but secretive magical communities still exist. Magicians often serve kings or chiefs as soothsayers or displays of power, while independent schools operate across islands.
 

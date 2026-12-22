@@ -36,4 +36,4 @@ Tsunndomtu is married to **Eudokia Nazani**, a shrewd and ambitious Weagelian no
 
 That makes him harder to dismiss than an ordinary noble rebel. He is close enough to Dasrunp for his ambition to sound dynastic, popular enough for his discontent to become military politics, and distant enough from the throne for every slight to become proof that the court fears him. The family quarrel therefore divides the House of Nazani between legality and force, palace continuity and battlefield legitimacy.
 
-*See also: [Dasrunp Nazani](Dasrunp-Nazani), [Nazani Empire](Nazani-Empire), [Zani Empire](Zani-Empire), [Borderlands](Borderlands), [Soventeir Empire](Soventeir-Empire), and [Timeline](Timeline).*
+*See also: [The Bad Peace](Journeys-of-the-New-Crowns#the-bad-peace), [Dasrunp Nazani](Dasrunp-Nazani), [Nazani Empire](Nazani-Empire), [Zani Empire](Zani-Empire), [Borderlands](Borderlands), [Soventeir Empire](Soventeir-Empire), and [Timeline](Timeline).*

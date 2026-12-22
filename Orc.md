@@ -1,5 +1,9 @@
 # Orcs
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/tharros.jpg" alt="Gozon&#x27;s Mound rising over Tharros, on Rendun."><figcaption>Gozon's Mound rising over Tharros, on Rendun.</figcaption></figure>
+<!-- painting:end -->
+
 The **Orcs** are a proud people whose earliest history begins on the northern lands of Morrigon and the misted slopes of **Mount Arteth**. They later became closely associated with the **Bloody Isles** of Rendun and Remun. Across Omniluxia, Orcs are highly valued as soldiers, guards, and mercenaries, and an Orc in a royal or imperial retinue is not unusual.
 
 ## Early History
@@ -32,6 +36,6 @@ The [Nazani Empire](Nazani-Empire) later supplied Orcish colonies in hopes of de
 
 A feared court is rumored to worship the **Black Flame**, teaching that one's Inner Flame can be regulated only by consuming the flames of others. Many Orcs reject this as monstrous, but the rumor captures the danger at the center of Orcish spiritual life: discipline can preserve the flame, while appetite can corrupt it.
 
-Many Orcs still await the **Krozon**, a prophesied unifier who would bring order to the scattered Orcish powers.
+Many Orcs still await the **Krozon**, a prophesied unifier who would bring order to the scattered Orcish powers. On the skerries of [Bazhar](Bazhar), where the beaten crews of Rendun have made themselves into the most sought-after sea-blades in the west, some whisper that he will come from among the exiles.
 
-*See also: [Onageter](Onageter), [Guer](Guer), [Morrigon](Morrigon), [Old Dragkhan](Old-Dragkhan), and [Borderlands](Borderlands).*
+*See also: [Bazhar](Bazhar), [Onageter](Onageter), [Guer](Guer), [Morrigon](Morrigon), [Old Dragkhan](Old-Dragkhan), and [Borderlands](Borderlands).*

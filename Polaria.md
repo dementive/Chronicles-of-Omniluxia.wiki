@@ -1,9 +1,12 @@
 # Polaria
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/polaria.jpg" alt="A Polarian village after a night of snow. The path was dug this morning."><figcaption>A Polarian village after a night of snow. The path was dug this morning.</figcaption></figure>
+<!-- painting:end -->
 
 <!-- continent-atlas:start -->
 <figure class="country-map continent-map">
-  <img src="assets/maps/continents/polaria.png" alt="Map silhouette of Polaria">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/continents/polaria.png" alt="Map silhouette of Polaria">
   <figcaption>Arctic Gnomish homeland of Kemi, Wuskouu, Waal, Jaam, Kuulvaal, hearth-cities, and Projection Magic.</figcaption>
 </figure>
 <!-- continent-atlas:end -->

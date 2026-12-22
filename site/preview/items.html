@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=9ac67d1705">
-<script src="assets/site.js?v=9ac67d1705" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=cd2afb55d3">
+<script src="assets/site.js?v=cd2afb55d3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,8 +51,11 @@
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
           <a href="all.html">All Pages</a>
+          <a class="nav-map" href="world-map.html">World Map</a>
       </nav>
     </details>
+    <script>/* close the menu on small screens before the page is drawn, so nothing below it moves */
+    if (window.matchMedia("(max-width: 1300px)").matches) document.querySelector(".nav-menu").open = false;</script>
   </div>
 </header>
 
@@ -64,13 +67,14 @@
       <a class="eyebrow" href="c-items.html">Items</a>
       <h1>Items</h1>
 
-      <p class="meta"><span>251 words</span><i>&middot;</i><span>1 min read</span></p>
+      <p class="meta"><span>296 words</span><i>&middot;</i><span>1 min read</span></p>
     </div>
+
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#browse-by-loadout-slot">Browse by loadout slot</a></li><li><a href="#what-the-categories-mean">What the categories mean</a></li><li><a href="#weapons">Weapons</a></li><li><a href="#ranged-weapons">Ranged Weapons</a></li><li><a href="#armor">Armor</a></li><li><a href="#shields">Shields</a></li><li><a href="#emblems">Emblems</a></li><li><a href="#trinkets">Trinkets</a></li><li><a href="#using-the-catalogues">Using the catalogues</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#browse-by-loadout-slot">Browse by loadout slot</a></li><li><a href="#what-the-categories-mean">What the categories mean</a></li><li><a href="#weapons">Weapons</a></li><li><a href="#ranged-weapons">Ranged Weapons</a></li><li><a href="#armor">Armor</a></li><li><a href="#shields">Shields</a></li><li><a href="#emblems">Emblems</a></li><li><a href="#trinkets">Trinkets</a></li><li><a href="#using-the-catalogues">Using the catalogues</a></li><li><a href="#regional-equipment-pools">Regional Equipment Pools</a></li></ol></nav>
     <div class="prose">
 
       <p>These catalogues gather the weapons, armour, shields, ranged arms, trinkets, and emblems found in Omniluxian markets and arsenals. Designs are arranged first by their use and then by their recorded rarity, making the collection browsable without treating thousands of entries as one undifferentiated list.</p>
@@ -147,6 +151,8 @@
 <h2 id="using-the-catalogues">Using the catalogues<a class="headerlink" href="#using-the-catalogues" title="Permanent link">¶</a></h2>
 <p>Each catalogue can be searched by design name, people, weapon family, terrain, personal quality, or attributed effect. The focus control narrows a catalogue to designs associated with a particular troop type or with individual and general qualities.</p>
 <p><em>See also: <a href="item-instructions.html">Item Instructions</a>, <a href="artifacts-and-holy-site-items.html">Artifacts and Holy Site Items</a>, <a href="bloodlines.html">Bloodlines</a>, and <a href="city-instructions.html">City Instructions</a>.</em></p>
+<h2 id="regional-equipment-pools">Regional Equipment Pools<a class="headerlink" href="#regional-equipment-pools" title="Permanent link">¶</a></h2>
+<p>Jade Dwarven, Serenthian Golem, Purplecap Mycelar, Wild Arame, High Arame, and Sporling cultures each have a dedicated pool of 20 generated items. Each pool contains 13 common, five uncommon, and two rare designs. The pools supply local shops and destination-based <a href="campaign-systems.html#adventures">adventure</a> loot.</p>
     </div>
   </div>
   <section class="related"><div class="rule" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none">
@@ -154,7 +160,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="artifacts-and-holy-site-items.html"><span class="chip-c">Items</span>Artifacts and Holy Site Items</a><a class="chip" href="bloodlines.html"><span class="chip-c">Bloodlines</span>Bloodlines</a><a class="chip" href="city-instructions.html"><span class="chip-c">Items</span>City Instructions</a><a class="chip" href="item-instructions.html"><span class="chip-c">Items</span>Item Instructions</a><a class="chip" href="items-armor-common.html"><span class="chip-c">Items</span>Common Armor</a><a class="chip" href="items-armor-uncommon.html"><span class="chip-c">Items</span>Uncommon Armor</a><a class="chip" href="items-emblems-common.html"><span class="chip-c">Items</span>Common Emblems</a><a class="chip" href="items-emblems-rare.html"><span class="chip-c">Items</span>Rare Emblems</a><a class="chip" href="items-ranged-weapons-common.html"><span class="chip-c">Items</span>Common Ranged Weapons</a><a class="chip" href="items-ranged-weapons-uncommon.html"><span class="chip-c">Items</span>Uncommon Ranged Weapons</a><a class="chip" href="items-shields-common.html"><span class="chip-c">Items</span>Common Shields</a><a class="chip" href="items-trinkets-common.html"><span class="chip-c">Items</span>Common Trinkets</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="artifacts-and-holy-site-items.html"><span class="chip-c">Items</span>Artifacts and Holy Site Items</a><a class="chip" href="bloodlines.html"><span class="chip-c">Bloodlines</span>Bloodlines</a><a class="chip" href="campaign-systems.html"><span class="chip-c">Items</span>Campaign Systems</a><a class="chip" href="city-instructions.html"><span class="chip-c">Items</span>City Instructions</a><a class="chip" href="item-instructions.html"><span class="chip-c">Items</span>Item Instructions</a><a class="chip" href="items-armor-common.html"><span class="chip-c">Items</span>Common Armor</a><a class="chip" href="items-armor-uncommon.html"><span class="chip-c">Items</span>Uncommon Armor</a><a class="chip" href="items-emblems-common.html"><span class="chip-c">Items</span>Common Emblems</a><a class="chip" href="items-emblems-rare.html"><span class="chip-c">Items</span>Rare Emblems</a><a class="chip" href="items-ranged-weapons-common.html"><span class="chip-c">Items</span>Common Ranged Weapons</a><a class="chip" href="items-ranged-weapons-uncommon.html"><span class="chip-c">Items</span>Uncommon Ranged Weapons</a><a class="chip" href="items-shields-common.html"><span class="chip-c">Items</span>Common Shields</a></div></section>
   <nav class="pagenav"><a class="pn next" href="artifacts-and-holy-site-items.html"><span>Next</span><strong>Artifacts and Holy Site Items</strong></a></nav>
 </article>
 
@@ -175,6 +181,7 @@
       </div>
       <div>
         <h4>The Archive</h4>
+        <a href="world-map.html">The World Map</a><a href="journeys.html">Journeys</a><a href="find-your-realm.html">Find Your Realm</a><a href="spellbook.html">The Spellbook</a>
         <a href="history.html">Historical Ages</a>
         <a href="timeline.html">Complete Timeline</a>
         <a href="glossary.html">Glossary</a>

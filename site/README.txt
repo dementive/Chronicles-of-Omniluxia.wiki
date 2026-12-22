@@ -13,11 +13,21 @@ WHAT'S HERE
 -----------
 
   build.py                       The generator: markdown in, designed HTML out.
-  build_art.py                   Grades the mod's .dds art into web images.
+  art.json                       The list of paintings allowed on the wiki, which
+                                 article each belongs to, and how it is known to
+                                 be ours.
+  build_art.py                   Turns the art on that list into web images.
+  rumors.txt                     The front page's rumors, one a line.
+  hidden/                        Pages no index mentions, and trail.json, which
+                                 says where the marks leading to them appear.
   assets/style.css               The entire visual design. No framework.
+  assets/site.js                 Search, rival tellings, the daily front page.
+  assets/map.js                  The World Map and Journeys.
+  assets/quiz.js, spellbook.js   Find Your Realm and the Spellbook planner.
+  assets/data/                   Generated data for the map and the planner.
   preview/                       Build output. Open preview/index.html.
-  publish-workflow.yml.reference A GitHub Actions workflow, kept for later.
-                                 It does nothing here (see PUBLISHING below).
+  publish-workflow.yml.reference The workflow that publishes the site, ready to
+                                 paste (see PUBLISHING below).
 
 
 VIEWING IT
@@ -50,40 +60,40 @@ Requires Python 3.9+ and the markdown package (pip install markdown).
 build.py defaults to reading the markdown in its own parent directory, which is
 this repo, so it needs no arguments when run from the repo root.
 
-The artwork only needs regenerating when the mod's own art changes:
+The artwork only needs regenerating when art.json changes:
 
   python3 site/build_art.py --mod "C:/path/to/mod/Omniluxia"
+  python3 tools/place_paintings.py
 
-That one needs the mod repository because the source images are .dds files in
-the mod's gfx/ folder. It also reads OMNI_MOD from the environment, or you can
-set OMNI_MOD or pass --mod to the script. Pillow is required for this step.
+The first needs the mod repository, because that is where the originals are (it
+also reads OMNI_MOD). The second puts each painting on its article.
+
+When the mod's map, realms, faiths, or spells change:
+
+  python3 tools/generate_living_map.py      the World Map, Journeys, and world.jpg
+  python3 tools/generate_spellbook.py       the Spellbook planner
+
+When the stops in the Journeys pages change:
+
+  python3 tools/generate_journey_routes.py  the roads drawn beside them. Each stop is
+                                 <span data-stop="TERRITORY" data-by="sea">, where
+                                 data-by is sea, land, lost (land drowned in 670),
+                                 or wave (a shock spreading from the first stop).
 
 
 PUBLISHING  -- IMPORTANT
 ------------------------
 
-This site CANNOT be published from this repository.
+A GitHub wiki repo (.wiki.git) cannot serve GitHub Pages or run GitHub Actions,
+so the public site is built by a workflow in the mod repository, on its main
+branch: .github/workflows/wiki-site.yml.
 
-A GitHub wiki repo (.wiki.git) is a special kind of repo. GitHub Pages will not
-serve from it and GitHub Actions will not run in it. Everything here therefore
-works for local viewing only.
-
-To put it on the web, this site/ folder needs to live in an ordinary repository.
-Two options:
-
-  1. A separate repo of its own, e.g. omniluxia-wiki-site. Its workflow checks
-     out this wiki for the text and the mod repo for the art at build time.
-     Nothing gets added to the mod repo. Publishes to
-     <you>.github.io/omniluxia-wiki-site
-
-  2. Inside the mod repository, with the workflow triggered by the "gollum"
-     event, which GitHub fires whenever anyone edits the wiki. The site then
-     rebuilds itself about a minute after any wiki edit, with no local step.
-     Publishes to <owner>.github.io/Chronicles-of-Omniluxia
-
-publish-workflow.yml.reference is written for option 2. Moving it to
-.github/workflows/wiki-site.yml in an ordinary repo, and switching on
-Settings -> Pages -> Source -> GitHub Actions, is all it needs.
+ONE-TIME STEP. The workflow there now uses an older copy of this folder, kept in
+the mod repository's tools/wiki_site. Replace its contents with
+publish-workflow.yml.reference, on main. From then on everything is built from
+the wiki repository, and editing a page republishes the site in a minute or two.
+A push that changes only code or images does not trigger it: open Actions ->
+Build wiki site -> Run workflow for those.
 
 Note that publishing does not change the wiki. github.com/.../wiki keeps its
 standard grey GitHub theme no matter what; wikis accept no custom CSS. The
@@ -155,20 +165,16 @@ DESIGN NOTES
   * The palette is sampled from the mod's own main_menu_background.dds - gold
     sigils on near-black.
 
-  * Hero backgrounds are the fifteen loading screens, softened, desaturated and
-    pushed through an obsidian/gold duotone. Ungraded they are obviously bright
-    gameplay captures and text is illegible over them.
+  * An article with a painting wears it as its header. The rest use one of fifteen
+    paintings from art.json's "plates" list, dimmed so text stays legible.
 
   * Each category draws its plates from a terrain-appropriate subset
     (CATEGORY_PLATES) so a category looks coherent without every page being
     identical.
 
-  * A tiny progressive-enhancement script powers only search fields and the
-    mobile navigation details element. Scroll reveals use animation-timeline:
-    view() behind an @supports guard, so browsers without it simply show the
-    content. prefers-reduced-motion is respected.
-
-  * About 2.6 MB of art for the whole site, shared across every page.
+  * Every page reads without scripts. The interactive pages keep a still image or
+    plain text inside their <div data-omni-app="..."> for GitHub and for readers
+    without WebGL. prefers-reduced-motion is respected throughout.
 
   * One gotcha: url() inside a CSS custom property resolves relative to the
     stylesheet, not the HTML document. The generator emits
@@ -178,19 +184,28 @@ DESIGN NOTES
 ADDING ART
 ----------
 
-Every image on the site is currently the mod's own: the fifteen loading screens,
-the main menu background and the wordmark. Seventeen source files, nothing
-external. Keep it that way where you can.
+ONLY ART MADE FOR OMNILUXIA. No Paradox art, and none borrowed from Invictus or
+any other mod. This is the author's rule, and it has no exceptions.
 
-Put new images in site/assets/img/ and reference them from a page or from
-style.css. If you add anything, add a line to the Artwork section of
-preview/credits.html describing what it is and where it came from. Credit only
-what is actually on the site - a credits page listing sources that go unused is
-worse than no credits page.
+To add a painting, add an entry to art.json with its source file, its proof
+("record": a saved prompt or generation record in the mod's
+assets/portrait_backgrounds; "signature": the original file carries its
+generator's embedded signature), its page, and a caption. Then run the two
+commands above. build_art.py refuses an entry without proof.
 
-build_art.py only emits sizes the site loads: 1280 for desktop hero plates, 800
-for narrow viewports and the social preview. If you add a new size, wire it up
-in style.css, or don't generate it.
+Flags the game assembles from parts are redrawn by COMPOSED_FLAGS in
+tools/generate_country_atlas.py, because many of the parts are Paradox's or
+Invictus's. BORROWED_ICONS in tools/generate_bloodlines_artifacts.py keeps
+borrowed icons off the Bloodlines page.
+
+
+REMOVING THE WORLD MAP
+----------------------
+
+Delete World-Map.md and the Journeys pages, site/assets/map.js, world-map.js,
+world-relief.js, and journeys.js in site/assets/data, site/assets/maps/world.jpg, tools/generate_living_map.py, and
+the "map", "journey", and "roads" lines in build.py's APPS. The rest of the site carries on
+without them; tools/check_site.py lists the pages that still link to them.
 
 
 ARCHIVE SEARCH

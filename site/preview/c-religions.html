@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=9ac67d1705">
-<script src="assets/site.js?v=9ac67d1705" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=cd2afb55d3">
+<script src="assets/site.js?v=cd2afb55d3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,8 +51,11 @@
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
           <a href="all.html">All Pages</a>
+          <a class="nav-map" href="world-map.html">World Map</a>
       </nav>
     </details>
+    <script>/* close the menu on small screens before the page is drawn, so nothing below it moves */
+    if (window.matchMedia("(max-width: 1300px)").matches) document.querySelector(".nav-menu").open = false;</script>
   </div>
 </header>
 
@@ -94,7 +97,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="baetepian.html" style="--tex:url('img/tex-12.jpg')">
+      <a class="card" href="baetepian.html" style="--tex:url('art/tariku.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Baetepian</h3>
@@ -118,7 +121,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="gathering-of-the-ashes.html" style="--tex:url('img/tex-12.jpg')">
+      <a class="card" href="gathering-of-the-ashes.html" style="--tex:url('art/gathering-of-the-ashes.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Gathering of the Ashes</h3>
@@ -126,7 +129,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="helluvianism.html" style="--tex:url('img/tex-07.jpg')">
+      <a class="card" href="helluvianism.html" style="--tex:url('art/shannah-blessing.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Helluvianism</h3>
@@ -142,7 +145,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="kuulvaal.html" style="--tex:url('img/tex-07.jpg')">
+      <a class="card" href="kuulvaal.html" style="--tex:url('art/iaawu-hearth.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Kuulvaal</h3>
@@ -166,7 +169,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="omostthanat.html" style="--tex:url('img/tex-05.jpg')">
+      <a class="card" href="omostthanat.html" style="--tex:url('art/omostthanat.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Omostthanat</h3>
@@ -174,7 +177,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="pastoral-council.html" style="--tex:url('img/tex-08.jpg')">
+      <a class="card" href="pastoral-council.html" style="--tex:url('art/pastoral-council.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Pastoral Council</h3>
@@ -182,7 +185,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="pilgrimage-and-festivals.html" style="--tex:url('img/tex-12.jpg')">
+      <a class="card" href="pilgrimage-and-festivals.html" style="--tex:url('art/wayside-shrine.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Pilgrimage and Festivals</h3>
@@ -190,7 +193,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="polaric.html" style="--tex:url('img/tex-12.jpg')">
+      <a class="card" href="polaric.html" style="--tex:url('art/polaria.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Polaric</h3>
@@ -198,7 +201,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="seekism.html" style="--tex:url('img/tex-08.jpg')">
+      <a class="card" href="seekism.html" style="--tex:url('art/hill-ganara.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Seekism</h3>
@@ -214,7 +217,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="shannah.html" style="--tex:url('img/tex-08.jpg')">
+      <a class="card" href="shannah.html" style="--tex:url('art/shannah-accession.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Shannah</h3>
@@ -230,7 +233,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="stellaric.html" style="--tex:url('img/tex-12.jpg')">
+      <a class="card" href="stellaric.html" style="--tex:url('art/cuwa.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Stellaric (The Fallen Star Pantheon)</h3>
@@ -262,7 +265,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="shannahs-court.html" style="--tex:url('img/tex-08.jpg')">
+      <a class="card" href="shannahs-court.html" style="--tex:url('art/ddu-nuinop.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>The Shannah&#x27;s Court</h3>
@@ -339,6 +342,7 @@
       </div>
       <div>
         <h4>The Archive</h4>
+        <a href="world-map.html">The World Map</a><a href="journeys.html">Journeys</a><a href="find-your-realm.html">Find Your Realm</a><a href="spellbook.html">The Spellbook</a>
         <a href="history.html">Historical Ages</a>
         <a href="timeline.html">Complete Timeline</a>
         <a href="glossary.html">Glossary</a>

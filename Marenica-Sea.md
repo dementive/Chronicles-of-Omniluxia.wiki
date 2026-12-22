@@ -2,6 +2,10 @@
 
 <!-- primary-category: regions -->
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/mazos.jpg" alt="The Grand Port of Mazos on a clear morning."><figcaption>The Grand Port of Mazos on a clear morning.</figcaption></figure>
+<!-- painting:end -->
+
 The shores of the **Marenica Sea**, also called the **Great Green Sea**, are home to the various [Illorian](Illorians) peoples as well as [Halflings](Halfling), [Geallians](Geallian), [Werhenlanders](Werhenlanders), and Phanicians. Its coast is one of the most commercially important and politically fractured regions of western Omniluxia.
 
 ## Historical Background

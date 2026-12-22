@@ -1,5 +1,9 @@
 # Kingdom of Duggmannrum
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/gerrbaen.jpg" alt="The terraced gardens of Gerrbaen, in the Green Valley."><figcaption>The terraced gardens of Gerrbaen, in the Green Valley.</figcaption></figure>
+<!-- painting:end -->
+
 **Duggmannrum** is one of the six [Silver Dwarven](Silver-Dwarf) kingdoms of the [Green Valley](Green-Valley), risen from the historic principality of **Duggmannri** around its capital. Its ambitious young king seeks to restore the [Second Kingdom of Srrorum](Kingdom-of-Srrorum) and the legacy of [Hefdarr](Hefdarr) "to Togg."
 
 ## Unification of the Valley

@@ -3,7 +3,7 @@
 
 <!-- continent-atlas:start -->
 <figure class="country-map continent-map">
-  <img src="assets/maps/continents/morrigon.png" alt="Map silhouette of Morrigon">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/continents/morrigon.png" alt="Map silhouette of Morrigon">
   <figcaption>Western Old World continent: Silver Dwarves, Dragkhans, Rohenoans, Borderlanders, Orcish colonies, and Nazani heirs.</figcaption>
 </figure>
 <!-- continent-atlas:end -->
@@ -31,4 +31,4 @@ By the later timeline, southern Morrigon was heavily shaped by Sovenerian rule, 
 
 Important Morrigon-linked pages include [Nazani Empire](Nazani-Empire), [Soventeir Empire](Soventeir-Empire), [Borderlands](Borderlands), [Werhenlanders](Werhenlanders), [Dragkhan](Dragkhan), [Orc](Orc), [Rohenoa and Rohevia](Rohenoa-and-Rohevia), and [Zani Empire](Zani-Empire).
 
-*See also: [Luxterra](Luxterra), [Great Collapse](Great-Collapse), [Timeline](Timeline), [Regions](Regions), and [Countries](Countries).*
+*See also: [Western Isles](Western-Isles), [Urzhaketh](Urzhaketh), [Luxterra](Luxterra), [Great Collapse](Great-Collapse), [Timeline](Timeline), [Regions](Regions), and [Countries](Countries).*

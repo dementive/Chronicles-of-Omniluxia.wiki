@@ -42,7 +42,7 @@ Omniluxia is home to many intelligent races, each with its own cultures, subcult
 ## Draconic
 
 * [Dragkhan](Dragkhan) - modern Dragkhonic peoples created by Udanalankar's blood.
-* [Dragon](Dragon) - descendants and inheritors of ancient draconic power.
+* [Dragon](Dragon) - descendants and inheritors of ancient draconic power, two pairs of whom now rule kingdoms.
 * [Old Dragkhan](Old-Dragkhan) - elder Dragkhan hordes of the Mythic Age.
 * [Old Dragon](Old-Dragon) - ancient draconic beings from the world's early eras.
 

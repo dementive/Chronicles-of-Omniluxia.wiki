@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=9ac67d1705">
-<script src="assets/site.js?v=9ac67d1705" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=cd2afb55d3">
+<script src="assets/site.js?v=cd2afb55d3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -41,7 +41,7 @@
       <nav class="nav" id="site-nav" aria-label="Primary">
           <a href="c-history.html">History</a>
         <a href="c-magic.html">Magic</a>
-        <a href="c-items.html">Items</a>
+        <a href="c-items.html" class="on">Items</a>
         <a href="c-bloodlines.html">Bloodlines</a>
         <a href="c-races.html">Races</a>
         <a href="c-religions.html">Religions</a>
@@ -51,8 +51,11 @@
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
           <a href="all.html">All Pages</a>
+          <a class="nav-map" href="world-map.html">World Map</a>
       </nav>
     </details>
+    <script>/* close the menu on small screens before the page is drawn, so nothing below it moves */
+    if (window.matchMedia("(max-width: 1300px)").matches) document.querySelector(".nav-menu").open = false;</script>
   </div>
 </header>
 
@@ -61,16 +64,17 @@
   <div class="hero has-toc-hero" style="--plate:url('img/hero-11-1280.jpg');--plate-sm:url('img/hero-11-800.jpg')">
     <div class="hero-art" aria-hidden="true"></div>
     <div class="hero-in">
-      <a class="eyebrow" href="c-lore.html">Lore</a>
+      <a class="eyebrow" href="c-items.html">Items</a>
       <h1>Campaign Systems</h1>
 
-      <p class="meta"><span>922 words</span><i>&middot;</i><span>4 min read</span></p>
+      <p class="meta"><span>1,864 words</span><i>&middot;</i><span>8 min read</span></p>
     </div>
+
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#libraries-and-scrolls">Libraries and Scrolls</a></li><li><a href="#disease-outbreaks">Disease Outbreaks</a></li><li><a href="#natural-disasters">Natural Disasters</a></li><li><a href="#adventures">Adventures</a></li><li><a href="#piracy-and-privateering">Piracy and Privateering</a></li><li><a href="#equipment-and-magic">Equipment and Magic</a></li><li><a href="#religious-expeditions-and-refugee-settlements">Religious Expeditions and Refugee Settlements</a></li><li><a href="#learning-local-folk-magic">Learning Local Folk Magic</a></li><li><a href="#helluvian-authority-councils-and-patronage">Helluvian Authority, Councils, and Patronage</a></li><li><a href="#zerywani-gatherings-and-the-jelenian-dominion">Zerywani Gatherings and the Jelenian Dominion</a></li><li><a href="#trade-ventures-and-vampire-dominion">Trade Ventures and Vampire Dominion</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#libraries-and-scrolls">Libraries and Scrolls</a></li><li><a href="#disease-outbreaks">Disease Outbreaks</a></li><li><a href="#natural-disasters">Natural Disasters</a></li><li><a href="#adventures">Adventures</a></li><li><a href="#new-campaign-chains">New Campaign Chains</a></li><li><a href="#the-goblin-invasion-of-the-worlds-lungs">The Goblin Invasion of the World's Lungs</a></li><li><a href="#dragons-duels-and-the-dead">Dragons, Duels, and the Dead</a></li><li><a href="#slaver-concords-and-reaver-hosts">Slaver Concords and Reaver Hosts</a></li><li><a href="#piracy-and-privateering">Piracy and Privateering</a></li><li><a href="#fleets-against-the-shore">Fleets Against the Shore</a></li><li><a href="#equipment-and-magic">Equipment and Magic</a></li><li><a href="#religious-expeditions-and-refugee-settlements">Religious Expeditions and Refugee Settlements</a></li><li><a href="#learning-local-folk-magic">Learning Local Folk Magic</a></li><li><a href="#helluvian-authority-councils-and-patronage">Helluvian Authority, Councils, and Patronage</a></li><li><a href="#zerywani-gatherings-and-the-jelenian-dominion">Zerywani Gatherings and the Jelenian Dominion</a></li><li><a href="#trade-ventures-and-vampire-dominion">Trade Ventures and Vampire Dominion</a></li></ol></nav>
     <div class="prose">
 
       <p>Campaigns bring rulers into contact with libraries, disease, disasters, adventurers, pirates, magical teachers, and religious authorities. These guides explain the choices available to them.</p>
@@ -85,12 +89,102 @@
 <h2 id="natural-disasters">Natural Disasters<a class="headerlink" href="#natural-disasters" title="Permanent link">¶</a></h2>
 <p>Territories can suffer floods, avalanches, landslides, drought and famine, great sandstorms or snowstorms, locust swarms, and fungal spore blooms. Several disasters can spread or produce secondary effects. Preparation, quarantine, relief, and infrastructure spending reduce some consequences, while neglect risks population loss, damaged buildings, lost production, and longer regional recovery.</p>
 <h2 id="adventures">Adventures<a class="headerlink" href="#adventures" title="Permanent link">¶</a></h2>
-<p>Eligible realms can assemble an adventuring party of at least three available adult characters, choose a destination, and make final preparations. Character traits such as Brave, Cautious, Pious, Suspicious, or Scholar open different approaches.</p>
-<p>Expeditions resolve through themed encounters in mountains, holy sites, arcane faults, cities, coasts, forests, caverns, and uncertain routes. Results range from failure to legendary success and can return experience, realm rewards, artifacts, or generated equipment suited to the destination.</p>
+<p>Move your ruler to the territory containing an <strong>Adventurer's Guild</strong>, then use the <strong>Go on Adventure</strong> character interaction. A guild elsewhere in the realm or in a neighboring territory does not qualify. Your realm must be at peace and have at least three eligible companions. Candidates must be available adults with at least 40 loyalty. Adventures have a three-year cooldown.</p>
+<p>Choose a guild contract before choosing companions. The guild marks candidates who match the job.</p>
+<table>
+<thead>
+<tr>
+<th>Contract</th>
+<th>Preferred companion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rescue or intrigue</td>
+<td>Diplomat with Charisma 9 or higher</td>
+</tr>
+<tr>
+<td>Monster hunt or escort</td>
+<td>Warrior with Martial 9 or higher, or Brave</td>
+</tr>
+<tr>
+<td>Ruin</td>
+<td>Scout with Finesse 9 or higher, Cautious, or Suspicious</td>
+</tr>
+<tr>
+<td>Relic</td>
+<td>Scholar with Zeal 9 or higher, Scholar, Pious, Mage, or Cleric</td>
+</tr>
+</tbody>
+</table>
+<p>Preparations and specialists improve the odds on the road. Supplies help with physical and social gambles, scouts help with tests of wits, and rituals help with lore. A successful gamble raises Expedition Readiness sharply. Failure lowers it and can wound a companion. Playing it safe costs some readiness and avoids injury from that choice.</p>
+<p>The contract and route determine what the party faces. Outcomes range from an unresolved contract to a legendary success, with rewards that can include experience, artifacts, or generated equipment from the destination's culture. See <a href="items.html">Items</a> for equipment.</p>
+<h2 id="new-campaign-chains">New Campaign Chains<a class="headerlink" href="#new-campaign-chains" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Kinone survey.</strong> A coastal survey grows into a contest over charts, pilots, harbor access, and the value of publishing what the expedition learns. The chain can involve trade agreements and fleet soundings. See <a href="kinones.html">Kinones</a>.</li>
+<li><strong>Demodamas.</strong> A visitor at the harbor offers a figurine in trade. The ruler can accept the bargain, dismiss him, or offer him a place at court.</li>
+<li><strong>The Rift.</strong> Reports from the surface give the realm a choice between sending captains to investigate and guarding the exits. As the situation develops, the authorities can fund the watch and shelter villagers or call the village watches to arms.</li>
+<li><strong>Soveneria and Girm.</strong> Audits at Kainaxarthos lead into a dispute over the banners of Aonghullean and Zmetya. Girm's muster at Dragon's Pass offers a separate choice over how to assemble its forces, followed by decisions about frontier defense and the terms imposed after war. See <a href="girm.html">Girm</a> and <a href="aonghullean-soveneria.html">Aonghullean Soveneria</a>.</li>
+<li><strong>The Oath.</strong> The oath-bearer's rise can lead to written guarantees for towns around Kainaxarthos or a campaign to compel them. Across the water, the ruler can negotiate for a harbor or prepare a crossing, then decide how to take and renew oaths.</li>
+<li><strong>Zorg incursions.</strong> <a href="void-forges.html">Void Forges</a> muster new armies during war. Defenders can find their locations and interrupt a muster by occupying the site.</li>
+</ul>
+<h2 id="the-goblin-invasion-of-the-worlds-lungs">The Goblin Invasion of the World's Lungs<a class="headerlink" href="#the-goblin-invasion-of-the-worlds-lungs" title="Permanent link">¶</a></h2>
+<p>Every bowl of soil carried to the Root of First Spring has meant another valley cleared for an elven hearth, and in the western foothills the <a href="goblin.html">goblin</a> elders have kept count. A goblin realm that holds enough of the <strong>Passages of Skyreach</strong> can call the clans together and march on the Root itself.</p>
+<p>The keepers of <a href="wenelru.html">Wenelru</a> have about sixty days of warning, usually from herders who come down the foothill road a month early and leave their cheese behind. They can call in the hearths, buy timber and grain for the walls, or decide that the herders have been wrong before. If the host takes <strong>Venerurich</strong>, the Root burns, and every <a href="aneic.html">Aneic</a> realm loses stability and mourns for ten years. If the walls hold, the keepers read every name aloud and pay the levies.</p>
+<h2 id="dragons-duels-and-the-dead">Dragons, Duels, and the Dead<a class="headerlink" href="#dragons-duels-and-the-dead" title="Permanent link">¶</a></h2>
+<p>Several of the stranger parts of a campaign have guides of their own.</p>
+<ul>
+<li><a href="wild-dragons-and-dominions.html">Wild Dragons and Draconic Dominions</a> covers the beasts that raid the countryside, the ones that take thrones, and the ones a mage can bind.</li>
+<li><a href="duels-and-tournaments.html">Duels and Tournaments</a> explains battlefield challenges, trial by combat, and the Royal Tournament.</li>
+<li><a href="lichdom.html">Lichdom</a> follows a mage past the point where most careers end.</li>
+<li><a href="stellarix-voyage.html">The Stellarix Voyage</a> sends Wakvircu's envoy to the last port in the known world.</li>
+</ul>
+<h2 id="slaver-concords-and-reaver-hosts">Slaver Concords and Reaver Hosts<a class="headerlink" href="#slaver-concords-and-reaver-hosts" title="Permanent link">¶</a></h2>
+<p>Some island realms live from the chain trade, and their governments are built around it.</p>
+<ul>
+<li>A <strong>Slaver Concord</strong> is a republic of shipmasters, factors, and market guilds who vote on the season's sailings. Its ruler, the <strong>Master of the Chain</strong>, serves a term of twenty years. <a href="western-isles.html#therys">Therys</a>, <a href="western-isles.html#eshqara">Eshqara</a>, <a href="luxterra-offshore-isles.html#qaruzhta">Qaruzhta</a>, and <a href="luxterra-offshore-isles.html#otrar">Otrar</a> are governed this way.</li>
+<li>A <strong>Reaver Host</strong> is a war-leader and his sworn crews, who raid the coasts and sell what they take. <a href="western-isles.html#yaravun">Yaravun</a>, <a href="luxterra-offshore-isles.html#vaerel">Vaerel</a>, and <a href="bazhar.html">Bazhar</a> follow this custom.</li>
+</ul>
+<p>Their armies can carry out a <strong>Slave Raid</strong>, which seizes one captive from the foreign territory where they stand. It costs tyranny and corruption, and raiding a country in peacetime also adds aggressive expansion. An army must wait 30 days between raids, and a territory can be raided only once a year. Allies, subjects, and truce partners cannot be targeted.</p>
+<p>Other realms can take up the trade through the <strong>Chain Companies</strong> invention, which unlocks the raid and allows a government to become a Slaver Concord by decision. The neighbors will remember. <a href="western-isles.html#auravel">Auravel</a> keeps a list.</p>
 <h2 id="piracy-and-privateering">Piracy and Privateering<a class="headerlink" href="#piracy-and-privateering" title="Permanent link">¶</a></h2>
 <p>Fleets may <strong>Engage in Piracy</strong> against vulnerable foreign coasts. Productive targets include populous ports, marketplaces, cities, and metropolises; larger fleets can extract more value. Privateering increases national commerce income but harms raided ports, creates diplomatic resentment, and can end in rich plunder, costly fighting, or outright repulse.</p>
+<h2 id="fleets-against-the-shore">Fleets Against the Shore<a class="headerlink" href="#fleets-against-the-shore" title="Permanent link">¶</a></h2>
+<p>A fleet lying beside a hostile coast can do more than wait. It must be stationary and out of combat, and its admiral must be loyal enough to follow the order.</p>
+<table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>What it needs</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Naval Bombardment</strong></td>
+<td>A heavy ship, and a coastal fort your army is already besieging</td>
+<td>Opens a breach. The ship loses 30% strength, and the fleet waits 90 days.</td>
+</tr>
+<tr>
+<td><strong>Port Capture</strong></td>
+<td>Two heavy ships, and an undefended port without walls</td>
+<td>Seizes the port. Each ship loses 50% strength, and the fleet waits 30 days.</td>
+</tr>
+<tr>
+<td><strong>Port Assault</strong></td>
+<td>A mega galley, and an undefended port</td>
+<td>Destroys one level of fortifications. The galley loses 70% strength, and the fleet waits 90 days.</td>
+</tr>
+<tr>
+<td><strong>Sea-Cast Tremor</strong></td>
+<td>An <a href="amten.html">Amten</a> admiral who knows Breaching Tremor, and a besieged coastal fort without a ward</td>
+<td>Opens a breach for mana. Admiral and fleet both wait 90 days.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sambuca</strong> siege equipment lightens the losses in captures and assaults.</p>
 <h2 id="equipment-and-magic">Equipment and Magic<a class="headerlink" href="#equipment-and-magic" title="Permanent link">¶</a></h2>
-<p>Characters and armies can purchase and equip weapons, armor, and artifacts suited to their roles. Magical study opens further choices in spellcraft and military equipment.</p>
+<p>Characters and armies can purchase and equip weapons, armor, and artifacts suited to their roles. Magical study opens further choices in spellcraft and military equipment. A <strong>Magical Mercenary</strong> captain can cast spells. The mercenary list shows the captain tier, hiring-price multiplier, and additional monthly arcane upkeep.</p>
 <h2 id="religious-expeditions-and-refugee-settlements">Religious Expeditions and Refugee Settlements<a class="headerlink" href="#religious-expeditions-and-refugee-settlements" title="Permanent link">¶</a></h2>
 <p>The <a href="omostthanat.html">Omostthanat</a> system lets the Shannah prepare a Helluvian expedition, solicit military pledges or offerings, and launch, postpone, or cancel the undertaking. The <a href="ularian-explorer.html">Ularian explorer</a> chain now supports refuge at foreign courts, small feudatory settlements, and alternative paths to Etenazun, alongside failure and death reports. These are branching campaign possibilities.</p>
 <h2 id="learning-local-folk-magic">Learning Local Folk Magic<a class="headerlink" href="#learning-local-folk-magic" title="Permanent link">¶</a></h2>
@@ -105,6 +199,7 @@
 <p>Sea convoys and overland caravans follow an outbound journey, acquire cargo, return, and settle accounts. Foreign markets can offer knowledge as well as goods, and a venture may establish a permanent overseas presence. Storms, raiders, and an envoy's illness threaten its return.</p>
 <p>A vampire dominion draws power from an owned province through rites and intimidation. The revised accounts include sacrificed inhabitants, drained herds, unnatural mist, wolves, and shared nightmares. The thrall rite requires a territory with at least six pops so that sacrificing five does not empty it; only three missions in the restricted row may be selected. These are possible campaign atrocities and supernatural events, rather than a universal history of vampire realms.</p>
 <p><em>See also: <a href="gameplay-systems.html">Gameplay Systems</a>, <a href="items.html">Items</a>, <a href="artifacts-and-holy-site-items.html">Artifacts and Holy Site Items</a>, <a href="magic-instructions.html">Magic Instructions</a>, and <a href="character-interactions.html">Character Interactions</a>.</em></p>
+<p><em>See also: <a href="lore-updates.html">Lore Updates</a>.</em></p>
     </div>
   </div>
   <section class="related"><div class="rule" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none">
@@ -112,8 +207,8 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="artifacts-and-holy-site-items.html"><span class="chip-c">Items</span>Artifacts and Holy Site Items</a><a class="chip" href="character-interactions.html"><span class="chip-c">Lore</span>Character Interactions</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="gameplay-systems.html"><span class="chip-c">Lore</span>Gameplay Systems</a><a class="chip" href="gathering-of-the-ashes.html"><span class="chip-c">Religions</span>Gathering of the Ashes</a><a class="chip" href="items.html"><span class="chip-c">Items</span>Items</a><a class="chip" href="magic-instructions.html"><span class="chip-c">Magic</span>Magic Instructions</a><a class="chip" href="omostthanat.html"><span class="chip-c">Religions</span>Omostthanat</a><a class="chip" href="pastoral-council.html"><span class="chip-c">Religions</span>Pastoral Council</a><a class="chip" href="reading-the-chronicles.html"><span class="chip-c">History</span>Reading the Chronicles</a><a class="chip" href="shannah.html"><span class="chip-c">Religions</span>Shannah</a><a class="chip" href="shannahs-court.html"><span class="chip-c">Religions</span>The Shannah&#x27;s Court</a></div></section>
-  <nav class="pagenav"><a class="pn next" href="character-interactions.html"><span>Next</span><strong>Character Interactions</strong></a></nav>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="amten.html"><span class="chip-c">Magic</span>Amten</a><a class="chip" href="aneic.html"><span class="chip-c">Religions</span>Aneic</a><a class="chip" href="aonghullean-soveneria.html"><span class="chip-c">Characters</span>Aonghullean Soveneria</a><a class="chip" href="artifacts-and-holy-site-items.html"><span class="chip-c">Items</span>Artifacts and Holy Site Items</a><a class="chip" href="bazhar.html"><span class="chip-c">Countries</span>Bazhar</a><a class="chip" href="character-interactions.html"><span class="chip-c">Lore</span>Character Interactions</a><a class="chip" href="duels-and-tournaments.html"><span class="chip-c">Lore</span>Duels and Tournaments</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="gameplay-systems.html"><span class="chip-c">Lore</span>Gameplay Systems</a><a class="chip" href="gathering-of-the-ashes.html"><span class="chip-c">Religions</span>Gathering of the Ashes</a><a class="chip" href="girm.html"><span class="chip-c">Countries</span>Girm</a><a class="chip" href="goblin.html"><span class="chip-c">Races</span>Goblins</a></div></section>
+  <nav class="pagenav"><a class="pn prev" href="artifacts-and-holy-site-items.html"><span>Previous</span><strong>Artifacts and Holy Site Items</strong></a><a class="pn next" href="character-artifacts.html"><span>Next</span><strong>Character Artifacts</strong></a></nav>
 </article>
 
 
@@ -133,6 +228,7 @@
       </div>
       <div>
         <h4>The Archive</h4>
+        <a href="world-map.html">The World Map</a><a href="journeys.html">Journeys</a><a href="find-your-realm.html">Find Your Realm</a><a href="spellbook.html">The Spellbook</a>
         <a href="history.html">Historical Ages</a>
         <a href="timeline.html">Complete Timeline</a>
         <a href="glossary.html">Glossary</a>

@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=9ac67d1705">
-<script src="assets/site.js?v=9ac67d1705" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=cd2afb55d3">
+<script src="assets/site.js?v=cd2afb55d3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,8 +51,11 @@
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
           <a href="all.html">All Pages</a>
+          <a class="nav-map" href="world-map.html">World Map</a>
       </nav>
     </details>
+    <script>/* close the menu on small screens before the page is drawn, so nothing below it moves */
+    if (window.matchMedia("(max-width: 1300px)").matches) document.querySelector(".nav-menu").open = false;</script>
   </div>
 </header>
 
@@ -64,7 +67,7 @@
       <span class="eyebrow static">Compendium</span>
       <h1>Races</h1>
       <p class="lede">The peoples of the world, from the near-human to the utterly alien.</p>
-      <p class="meta"><span>47 entries</span></p>
+      <p class="meta"><span>48 entries</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
@@ -78,7 +81,7 @@
           <span class="card-more">Read Races &rarr;</span>
         </div>
       </a>
-      <a class="card" href="aralans.html" style="--tex:url('img/tex-00.jpg')">
+      <a class="card" href="aralans.html" style="--tex:url('art/racgerrac.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Aralans</h3>
@@ -94,7 +97,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="austropetolian.html" style="--tex:url('img/tex-00.jpg')">
+      <a class="card" href="austropetolian.html" style="--tex:url('art/snakefolk-tent.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Austropetolians (Naga)</h3>
@@ -118,7 +121,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="copper-dwarf.html" style="--tex:url('img/tex-04.jpg')">
+      <a class="card" href="copper-dwarf.html" style="--tex:url('art/dwarven-tent.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Copper Dwarves</h3>
@@ -134,7 +137,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="dragkhan.html" style="--tex:url('img/tex-00.jpg')">
+      <a class="card" href="dragkhan.html" style="--tex:url('art/dragkhan-tent.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Dragkhans</h3>
@@ -142,7 +145,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="dragon.html" style="--tex:url('img/tex-00.jpg')">
+      <a class="card" href="dragon.html" style="--tex:url('art/dragon-roost.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Dragons</h3>
@@ -150,7 +153,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="drow.html" style="--tex:url('img/tex-00.jpg')">
+      <a class="card" href="drow.html" style="--tex:url('art/drow-lakeshore.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Drow</h3>
@@ -166,7 +169,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="forest-elf.html" style="--tex:url('img/tex-00.jpg')">
+      <a class="card" href="forest-elf.html" style="--tex:url('art/senekas.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Forest Elves</h3>
@@ -174,7 +177,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="gnome.html" style="--tex:url('img/tex-00.jpg')">
+      <a class="card" href="gnome.html" style="--tex:url('art/iaawu-hearth.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Gnome</h3>
@@ -182,7 +185,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="goblin.html" style="--tex:url('img/tex-00.jpg')">
+      <a class="card" href="goblin.html" style="--tex:url('art/goblin-council.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Goblins</h3>
@@ -198,7 +201,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="golem.html" style="--tex:url('img/tex-06.jpg')">
+      <a class="card" href="golem.html" style="--tex:url('art/golem-assembly.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Golem</h3>
@@ -206,7 +209,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="half-elf.html" style="--tex:url('img/tex-06.jpg')">
+      <a class="card" href="half-elf.html" style="--tex:url('art/werhenssian-estate.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Half Elves</h3>
@@ -222,7 +225,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="high-elf.html" style="--tex:url('img/tex-04.jpg')">
+      <a class="card" href="high-elf.html" style="--tex:url('art/ascendic-court.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>High Elves</h3>
@@ -230,7 +233,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="hobgoblin.html" style="--tex:url('img/tex-04.jpg')">
+      <a class="card" href="hobgoblin.html" style="--tex:url('art/droishuilco.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Hobgoblins</h3>
@@ -238,7 +241,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="human.html" style="--tex:url('img/tex-06.jpg')">
+      <a class="card" href="human.html" style="--tex:url('art/lime-court.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Humans</h3>
@@ -270,7 +273,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="mycelar.html" style="--tex:url('img/tex-00.jpg')">
+      <a class="card" href="mycelar.html" style="--tex:url('art/fungal-settlement.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Mycelar</h3>
@@ -302,11 +305,19 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="orc.html" style="--tex:url('img/tex-06.jpg')">
+      <a class="card" href="orc.html" style="--tex:url('art/tharros.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Orcs</h3>
           <p>The Orcs are a proud people whose earliest history begins on the northern lands of Morrigon and the misted slopes of Mount Arteth. They later became closely associated with the Bloody Isles &hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="lore-peoples-and-realms.html" style="--tex:url('img/tex-08.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Peoples and Realms</h3>
+          <p>Lore Updates · Countries · Cultures · Religions · Races · World in 1000 LC</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -326,7 +337,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="sea-elf.html" style="--tex:url('img/tex-04.jpg')">
+      <a class="card" href="sea-elf.html" style="--tex:url('art/sea-elf-pavilion.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Sea Elves</h3>
@@ -350,7 +361,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="silver-dwarf.html" style="--tex:url('img/tex-08.jpg')">
+      <a class="card" href="silver-dwarf.html" style="--tex:url('art/jarahabi.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Silver Dwarves</h3>
@@ -374,7 +385,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="zerywani.html" style="--tex:url('img/tex-00.jpg')">
+      <a class="card" href="zerywani.html" style="--tex:url('art/wattle-hall.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>The Zerywani</h3>
@@ -390,7 +401,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="ular-pria.html" style="--tex:url('img/tex-08.jpg')">
+      <a class="card" href="ular-pria.html" style="--tex:url('art/snakefolk-harbor.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Ular-Pria</h3>
@@ -467,6 +478,7 @@
       </div>
       <div>
         <h4>The Archive</h4>
+        <a href="world-map.html">The World Map</a><a href="journeys.html">Journeys</a><a href="find-your-realm.html">Find Your Realm</a><a href="spellbook.html">The Spellbook</a>
         <a href="history.html">Historical Ages</a>
         <a href="timeline.html">Complete Timeline</a>
         <a href="glossary.html">Glossary</a>

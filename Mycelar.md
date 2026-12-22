@@ -1,5 +1,9 @@
 # Mycelar
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/fungal-settlement.jpg" alt="A Mycelar settlement, grown rather than built."><figcaption>A Mycelar settlement, grown rather than built.</figcaption></figure>
+<!-- painting:end -->
+
 The **Mycelar** are the fungus-folk of the [New World](New-World), living beings whose communities and memories are intertwined with fungal networks beneath the earth. They are patient, resilient, and inclined to measure political change across centuries.
 
 ## Society and Belief

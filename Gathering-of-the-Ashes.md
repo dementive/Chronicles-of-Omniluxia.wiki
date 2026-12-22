@@ -2,6 +2,10 @@
 
 <!-- primary-category: religions -->
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/gathering-of-the-ashes.jpg" alt="A crown is recognized before the faithful."><figcaption>A crown is recognized before the faithful.</figcaption></figure>
+<!-- painting:end -->
+
 The **Gathering of the Ashes** recalls Helluvius's death and the survivors who gathered under **Pouirruipa** after the [Great Collapse](Great-Collapse). The new Helluvian account dates the **First Gathering** to **672 LC**, when failing fields and widespread darkness brought the survivors together with lamps, bread, and aid for strangers.
 
 In the [Shannah](Shannah)'s proclamation, Helluvius's three days of burning and the preservation of his ashes give sacred meaning to this act of mutual care. These are the faith's interpretation of the catastrophe and its aftermath.

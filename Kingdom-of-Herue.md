@@ -1,5 +1,9 @@
 # Kingdom of Herue
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/northlander-hall.jpg" alt="A northern hall, with the fire built up and the door left open for the dogs."><figcaption>A northern hall, with the fire built up and the door left open for the dogs.</figcaption></figure>
+<!-- painting:end -->
+
 The **Kingdom of Herue** is a bastion of [Helluvianism](Helluvianism) and humanity among the warring Norrfalian tribes, built upon the ruins of the [Drow](Drow) kingdom of **Iolsim**.
 
 ## Foundation

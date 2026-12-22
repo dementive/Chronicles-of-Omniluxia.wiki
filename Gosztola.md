@@ -3,7 +3,7 @@
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="AU9">
   <figure>
-    <img src="assets/flags/gosztola.png" alt="Flag of Gosztola">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/gosztola.png" alt="Flag of Gosztola">
     <figcaption>Gosztola flag</figcaption>
   </figure>
   <dl>
@@ -17,7 +17,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/gosztola.png" alt="Map silhouette of Gosztola">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/gosztola.png" alt="Map silhouette of Gosztola">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

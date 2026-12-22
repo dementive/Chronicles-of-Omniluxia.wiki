@@ -2,6 +2,10 @@
 
 <!-- primary-category: religions -->
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/pastoral-council.jpg" alt="Judgment is read before the council."><figcaption>Judgment is read before the council.</figcaption></figure>
+<!-- painting:end -->
+
 A **Pastoral Council** gathers Helluvian clergy and foreign delegations at the **Apostolic Palace**. Attendance expresses a court's relationship to the [Shannah](Shannah): a full delegation, observers, a refusal, or a clandestine agent each sends a different message.
 
 <aside class="lore-note"><p>The following guide describes choices and possible outcomes during a campaign.</p></aside>

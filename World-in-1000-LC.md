@@ -34,6 +34,10 @@ The [Marenica Sea](Marenica-Sea) carries grain, pilgrims, soldiers, and ideas be
 
 [Arteon](Arteon), [Eptelon](Eptelon), and [Horteon](Horteon) remain shaped by High Elven colonies, native resistance, and the legacies of the civil war. The High Elven Peace has not made the slave routes harmless. [Polaria](Polaria)'s Gnomish powers seek recovery with Projection Magic, while [Austropetolia](Austropetolia)'s Snakefolk successors rebuild around the remains of an older imperial world.
 
+## The Isles Between
+
+The lesser isles have quarrels that owe little to emperors. In the [Western Isles](Western-Isles), half-elven merchants and Iwuregan fishermen have sworn to answer one another's fires, while the slave market at Eshqara grows rich on whoever did not see them in time. The shipmasters of [Kharaz](Luxterra-Offshore-Isles#the-kharaz-roads) fed Jarenam's armies and now feed on his coasts. On [Urzhaketh](Urzhaketh), a dragon has sat on a silver mine for fifty years, and lately he has been looking at the mainland.
+
 ## Beyond the Old Imperial Story
 
 The [New World](New-World) has its own dynasties, ancestral claims, hive societies, fungal philosophies, and contested island realms. Its peoples are not waiting for an Old World explorer to begin their history. The current archive gives stronger coverage to their setup and traditions than to a continuous dated chronology; larger formation paths remain campaign possibilities.

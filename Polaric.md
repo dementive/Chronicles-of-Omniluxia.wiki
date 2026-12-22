@@ -1,5 +1,9 @@
 # Polaric
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/polaria.jpg" alt="A Polarian village after a night of snow. The path was dug this morning."><figcaption>A Polarian village after a night of snow. The path was dug this morning.</figcaption></figure>
+<!-- painting:end -->
+
 The **Polaric** faith is the harsh pantheon of the **Polarians** and **Northlanders** who settled the arctic lands of Polaria. It reflects the brutal realities of survival in the far north and the post-Collapse history of peoples driven toward the ice.
 
 ## Mayen the Bear God

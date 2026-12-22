@@ -34,6 +34,12 @@ Great Wonders are the completed ancient monuments known to stand in 1000 LC. Eac
 <p class="mechanics"><strong>Honored Admirals</strong> (Tier 4)<br><strong>Country:</strong> Naval Morale Modifier +10%, Admiral Loyalty +12, Naval Morale Recovery +10%</p>
 </article>
 <article class="data-entry">
+<h2>Lighthouse of Kharazgapt</h2>
+<p class="data-key">Building · Kharazgapt · Qaruzhta</p>
+<p>A tower built into the cleft of the split summit while the shipmasters of Kharaz were feeding Jarenam's armies by sea. In fog its keepers rang a bronze bell hauled from a wreck, and on clear nights a copper reflector threw the fire as far as Otrar and Karetxem. The three harbors quarrel about everything else, but each still sends oil for the winter, and pilots from all of them meet at its foot to mark new shoals on the common charts.</p>
+<p class="mechanics"><strong>The Three Harbor Lights</strong> (Tier 2)<br><strong>Country:</strong> Naval Unit Attrition -0.05, Ship Repair At Sea +0.02<br><strong>State:</strong> Local State Trade Routes +2</p>
+</article>
+<article class="data-entry">
 <h2>Djeba Temple</h2>
 <p class="data-key">Pyramid · Djeba · Kingdom of Dune</p>
 <p>An ancient Great Wonder standing in Djeba. Its recorded architectural form is Djeba Temple.</p>

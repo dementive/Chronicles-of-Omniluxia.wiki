@@ -1,5 +1,9 @@
 # Jaoz the Bold
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/kyaxares.jpg" alt="The empty tomb at Kyaxares. Jaoz was carried to Makok in 946 LC."><figcaption>The empty tomb at Kyaxares. Jaoz was carried to Makok in 946 LC.</figcaption></figure>
+<!-- painting:end -->
+
 **Jaoz the Bold** was a noble of Dui-Ttaushu, a warrior and tactician, and one of the two founding prophets of [Zainudianism](Zainudianism). He became [Bachin](Bachin)'s first convert in 698 LC and helped turn Bachin's revelations into a conquering religious movement.
 
 ## First Convert
@@ -20,4 +24,4 @@ Jaoz fell ill while crushing a Zakaren revolt and died in 726 LC at the age of 5
 
 The relocation of his tomb created a powerful Zainudian monument, linking the faith's prophetic origins to later struggles over Karksm, Kyaxares, and Makok.
 
-*See also: [Bachin](Bachin), [Zainudianism](Zainudianism), [Zainudian World](Zainudian-World), [Zarakens](Zarakens), and [Timeline](Timeline).*
+*See also: [The Two Prophets](Journeys-of-the-Breaking#the-two-prophets), [Bachin](Bachin), [Zainudianism](Zainudianism), [Zainudian World](Zainudian-World), [Zarakens](Zarakens), and [Timeline](Timeline).*

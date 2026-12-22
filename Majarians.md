@@ -3,7 +3,7 @@
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="MJR">
   <figure>
-    <img src="assets/flags/majarians.png" alt="Flag of Majarians">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/majarians.png" alt="Flag of Majarians">
     <figcaption>Majarians flag</figcaption>
   </figure>
   <dl>
@@ -18,7 +18,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/majarians.png" alt="Map silhouette of Majarians">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/majarians.png" alt="Map silhouette of Majarians">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

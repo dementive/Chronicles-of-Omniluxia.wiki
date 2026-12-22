@@ -34,6 +34,7 @@ This section collects the named figures who shape the history, religions, and le
 * [Dasrunp Nazani](Dasrunp-Nazani) - Nazani emperor whose Treaty of Telamon ended the Marshlander war and split the court from the army.
 * [Tsunndomtu Nazani](Tsunndomtu-Nazani) - commander of the Gonessionem VII "Weagalia" and charismatic rival of Dasrunp.
 * [Aonghullean Soveneria](Aonghullean-Soveneria) — young Soventeir ruler whose reform program is opposed by his brother's court faction.
+* [Sarthovar, the Silver Wyrm](Urzhaketh) — dragon king of Urzhaketh, who took a mining city fifty years ago and never left.
 * [Balkar Zalthu](Balkar-Zalthu) — Droishu warlord who united the Hobgoblins and founded the realm of Girm.
 * [Krstoff Aspatta](Krstoff-Aspatta) — final claimant of the War of the Empty Throne.
 

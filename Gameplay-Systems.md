@@ -6,7 +6,9 @@ The setting is easiest to understand when its lore and game systems are read tog
 
 ## Character and Realm Systems
 
-* [Campaign Systems](Campaign-Systems) — libraries, diseases, disasters, adventures, piracy, and recent equipment automation.
+* [Campaign Systems](Campaign-Systems) — libraries, diseases, disasters, adventures, invasions, piracy, naval operations, and the chain trade.
+* [Duels and Tournaments](Duels-and-Tournaments) — battlefield challenges, trial by combat, and jousting.
+* [Wild Dragons and Draconic Dominions](Wild-Dragons-and-Dominions) — hunting them, serving them, and summoning them.
 * [Character Interactions](Character-Interactions) — named actions and relationships between characters.
 * [City Instructions](City-Instructions) — city-level decisions and development choices.
 * [Item Instructions](Item-Instructions) — how equipment enters the market and reaches characters.
@@ -18,7 +20,9 @@ The setting is easiest to understand when its lore and game systems are read tog
 
 * [Magic](Magic) — the broad disciplines of mana and spellcraft.
 * [Magic Styles](Magic-Styles) — styles and their associated abilities.
-* [Magic Instructions](Magic-Instructions) — the practical rules for using magic.
+* [Magic Instructions](Magic-Instructions) — study, spell points, the Spellbook, the Great Rites, and wards.
+* [Spells](Spell) — what every spell costs and what it does.
+* [Lichdom](Lichdom) — the phylactery and the Second Rite.
 * [Divine Wells](Divine-Wells) — the cosmological source of divine power and sealing.
 
 ## Recent Campaign Guides
@@ -29,7 +33,7 @@ The setting is easiest to understand when its lore and game systems are read tog
 * [Gathering of the Ashes](Gathering-of-the-Ashes) — the two-year sacred peace.
 * [Campaign Systems](Campaign-Systems) — Zerywani gatherings, trade ventures, vampire dominion, and other systems.
 * [Eptelon](Eptelon#revised-colonial-independence-route) — revised colonial independence terms.
-
-## Reading Mechanical Data
+* [The Stellarix Voyage](Stellarix-Voyage) — Wakvircu's expedition to World's End.
+* [The Pomeran Confederacy](Pomeran-Confederacy) — ten years to hold a league together.
 
 *See also: [Campaign Systems](Campaign-Systems), [Getting Started](Getting-Started), [Items](Items), [Magic](Magic), [Bloodlines](Bloodlines), [Great Wonders](Great-Wonders), and [Sources](Sources).*

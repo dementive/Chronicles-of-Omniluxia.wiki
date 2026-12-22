@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Spells — Chronicles of Omniluxia</title>
-<meta name="description" content="Spells are active magical workings used by trained mages, folk casters, and divine traditions in Omniluxia. In game terms, most spells spend a caster&#x27;s mana, then apply an immediat">
+<meta name="description" content="Every spell in the realm&#x27;s Spellbook belongs to one of four families, and every family answers a different question. Omnic magic asks what is holy. Aldic magic asks what is on your">
 <meta property="og:title" content="Spells — Chronicles of Omniluxia">
-<meta property="og:description" content="Spells are active magical workings used by trained mages, folk casters, and divine traditions in Omniluxia. In game terms, most spells spend a caster&#x27;s mana, then apply an immediat">
+<meta property="og:description" content="Every spell in the realm&#x27;s Spellbook belongs to one of four families, and every family answers a different question. Omnic magic asks what is holy. Aldic magic asks what is on your">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Spells — Chronicles of Omniluxia">
-<meta name="twitter:description" content="Spells are active magical workings used by trained mages, folk casters, and divine traditions in Omniluxia. In game terms, most spells spend a caster&#x27;s mana, then apply an immediat">
+<meta name="twitter:description" content="Every spell in the realm&#x27;s Spellbook belongs to one of four families, and every family answers a different question. Omnic magic asks what is holy. Aldic magic asks what is on your">
 <meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=9ac67d1705">
-<script src="assets/site.js?v=9ac67d1705" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=cd2afb55d3">
+<script src="assets/site.js?v=cd2afb55d3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,8 +51,11 @@
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
           <a href="all.html">All Pages</a>
+          <a class="nav-map" href="world-map.html">World Map</a>
       </nav>
     </details>
+    <script>/* close the menu on small screens before the page is drawn, so nothing below it moves */
+    if (window.matchMedia("(max-width: 1300px)").matches) document.querySelector(".nav-menu").open = false;</script>
   </div>
 </header>
 
@@ -64,764 +67,988 @@
       <a class="eyebrow" href="c-magic.html">Magic</a>
       <h1>Spells</h1>
 
-      <p class="meta"><span>1,897 words</span><i>&middot;</i><span>9 min read</span></p>
+      <p class="meta"><span>3,179 words</span><i>&middot;</i><span>14 min read</span></p>
     </div>
+
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#how-spell-effects-work">How Spell Effects Work</a></li><li><a href="#omnic-spells">Omnic Spells</a></li><li><a href="#aldic-spells">Aldic Spells</a></li><li><a href="#amten-spells">Amten Spells</a></li><li><a href="#melodian-spells">Melodian Spells</a></li><li><a href="#folk-and-divine-spells">Folk And Divine Spells</a></li><li><a href="#divine-blessings">Divine Blessings</a></li><li><a href="#friendly-battle-spells">Friendly Battle Spells</a></li><li><a href="#siege-spells">Siege Spells</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#reading-the-tables">Reading the tables</a></li><li><a href="#omnic-spells">Omnic Spells</a></li><li><a href="#aldic-spells">Aldic Spells</a></li><li><a href="#amten-spells">Amten Spells</a></li><li><a href="#melodian-spells">Melodian Spells</a></li><li><a href="#special-traditions">Special Traditions</a></li><li><a href="#folk-spells">Folk Spells</a></li></ol></nav>
     <div class="prose">
 
-      <p>Spells are active magical workings used by trained mages, folk casters, and divine traditions in Omniluxia. In game terms, most spells spend a caster's <strong>mana</strong>, then apply an immediate effect, a timed modifier, or both.</p>
-<p>See also: <a href="magic.html">Magic</a>, <a href="magic-styles.html">Magic Styles</a>, <a href="aldic.html">Aldic</a>, <a href="amten.html">Amten</a>, <a href="melodian.html">Melodian</a>, <a href="omnic.html">Omnic</a>, and <a href="folk-magic.html">Folk Magic</a>.</p>
-<h2 id="how-spell-effects-work">How Spell Effects Work<a class="headerlink" href="#how-spell-effects-work" title="Permanent link">¶</a></h2>
-<p>Most spells fall into one of five practical uses:</p>
+      <p>Every spell in the realm's <strong>Spellbook</strong> belongs to one of four families, and every family answers a different question. <a href="omnic.html">Omnic</a> magic asks what is holy. <a href="aldic.html">Aldic</a> magic asks what is on your mind. <a href="amten.html">Amten</a> magic asks the ground. <a href="melodian.html">Melodian</a> magic asks what you would give up, and does not always wait for the answer.</p>
+<p>This page lists what each spell does and what it costs. To learn how spells are bought, cast, and blocked, begin with <a href="magic-instructions.html">Magic Instructions</a>.</p>
+<h2 id="reading-the-tables">Reading the tables<a class="headerlink" href="#reading-the-tables" title="Permanent link">¶</a></h2>
 <ul>
-<li><strong>Battlefield spells</strong> affect armies or navies already in combat. They usually last 30 days and use unit modifiers.</li>
-<li><strong>Offensive character spells</strong> harm, curse, maim, blind, or otherwise alter a target character.</li>
-<li><strong>Support spells</strong> strengthen the caster's realm, a province, a friendly force, or the caster.</li>
-<li><strong>Siege spells</strong> affect the besieged settlement or the besieging army.</li>
-<li><strong>Folk and divine spells</strong> depend on culture, religion, or a special unlock rather than only a formal school.</li>
+<li><strong>Mana</strong> is the base cost. Harsh terrain beneath a mage's army raises it by half, and fertile terrain lowers it by 15%. Archmages pay 40% less, and a Magus Supreme pays half.</li>
+<li><strong>Cooldown</strong> applies to the mage who cast the spell. Where it says <em>realm</em>, every mage in the country shares it. Where no time is given, the Spellbook lists no cooldown.</li>
+<li><strong>Realm-wide blessings</strong> cannot be cast again while they are still in effect.</li>
+<li><strong>Siege magic</strong> is slower. The strongest battle spells recover in a day when they are thrown at an army, but in 90 or 180 days when they are thrown at a city.</li>
+<li><strong>Wards</strong> break after absorbing one spell and take 30 days to rearm.</li>
+<li>Battle spells usually last 30 days, and many can also be turned on a besieged city.</li>
 </ul>
-<p>Spell cost is paid from the caster's mana pool. That cost varies with local terrain and caster rank, so the listed cost is the base cost before those adjustments.</p>
 <h2 id="omnic-spells">Omnic Spells<a class="headerlink" href="#omnic-spells" title="Permanent link">¶</a></h2>
-<p><a href="omnic.html">Omnic</a> magic emphasizes light, warding, revelation, divine force, and structured battlefield control.</p>
+<p><a href="omnic.html">Omnic</a> magic works with pure mana and divine authority. <strong>Diviners</strong> ward, blind, and burn with light. <strong>Hierophants</strong> bless, reveal, and cast out.</p>
 <table>
 <thead>
 <tr>
 <th>Spell</th>
-<th style="text-align: right;">Path</th>
-<th style="text-align: right;">Base cost</th>
-<th>Target</th>
+<th>Class and tier</th>
+<th>Mana and cooldown</th>
 <th>Effect</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Light Shields</td>
-<td style="text-align: right;">Diviner T1</td>
-<td style="text-align: right;">25</td>
-<td>Friendly battle</td>
-<td>Defensive light magic for battlefield protection.</td>
-</tr>
-<tr>
-<td>Light Rays</td>
-<td style="text-align: right;">Diviner T1</td>
-<td style="text-align: right;">25</td>
-<td>Enemy force</td>
-<td>Damages an enemy unit by 7%.</td>
+<td>Battle Clarity</td>
+<td>Diviner I</td>
+<td>25</td>
+<td>30 days: morale recovery +10%, discipline +3%.</td>
 </tr>
 <tr>
 <td>Blinding Flash</td>
-<td style="text-align: right;">Diviner T1</td>
-<td style="text-align: right;">15</td>
-<td>Enemy army or navy in combat</td>
-<td>Applies <strong>Blinding Flash</strong> for 30 days: morale, discipline, and naval damage done are reduced.</td>
+<td>Diviner I</td>
+<td>15</td>
+<td>30 days: morale −5%, discipline −5%, ship damage −5%.</td>
 </tr>
 <tr>
-<td>Light Rays II</td>
-<td style="text-align: right;">Diviner T2</td>
-<td style="text-align: right;">25</td>
-<td>Enemy force</td>
-<td>Stronger offensive light attack.</td>
+<td>Light Rays</td>
+<td>Diviner I</td>
+<td>25</td>
+<td>The target loses 2 health.</td>
 </tr>
 <tr>
-<td>Light Walls</td>
-<td style="text-align: right;">Diviner T2</td>
-<td style="text-align: right;">50</td>
-<td>Province</td>
-<td>Applies a defensive province modifier.</td>
+<td>Light Shields</td>
+<td>Diviner I</td>
+<td>25</td>
+<td>Personal Ward I on the caster for 90 days. The caster's chariots, heavy cavalry, and heavy infantry gain defense +5%.</td>
 </tr>
 <tr>
-<td>Chain Lightning</td>
-<td style="text-align: right;">Diviner T2</td>
-<td style="text-align: right;">40</td>
-<td>Enemy army or navy in combat</td>
-<td>Applies <strong>Chain Lightning</strong> for 30 days: morale is reduced.</td>
-</tr>
-<tr>
-<td>Gravity Well</td>
-<td style="text-align: right;">Diviner T3</td>
-<td style="text-align: right;">100</td>
-<td>Enemy army or navy in combat</td>
-<td>Applies <strong>Gravity Well</strong> for 30 days: morale, discipline, and naval damage done are reduced.</td>
-</tr>
-<tr>
-<td>Spirit Bomb</td>
-<td style="text-align: right;">Diviner T3</td>
-<td style="text-align: right;">125</td>
-<td>Province</td>
-<td>Devastating siege/province attack that sharply weakens local defenses and growth.</td>
-</tr>
-<tr>
-<td>Chronostasis Field</td>
-<td style="text-align: right;">Diviner mastery</td>
-<td style="text-align: right;">175</td>
-<td>Enemy army or navy in combat</td>
-<td>Applies <strong>Chronostasis Field</strong> for 30 days: severe reductions to morale, discipline, and naval damage done.</td>
-</tr>
-<tr>
-<td>Exorcism</td>
-<td style="text-align: right;">Hierophant T1</td>
-<td style="text-align: right;">50</td>
-<td>Character</td>
-<td>Removes or counters corrupting magical conditions.</td>
+<td>Exorcism I</td>
+<td>Hierophant I</td>
+<td>50</td>
+<td>Lifts the Curse of Power, Blood Angel Curse, Skull Curse, or Blood Curse from a character in your country.</td>
 </tr>
 <tr>
 <td>Revelation</td>
-<td style="text-align: right;">Hierophant T1</td>
-<td style="text-align: right;">75</td>
-<td>Caster or realm</td>
-<td>Grants a knowledge or advancement benefit.</td>
+<td>Hierophant I</td>
+<td>25</td>
+<td>180 days: a character gains +5 Finesse. A governor also adds 10% local research, and a ruler adds 25% technology speed.</td>
+</tr>
+<tr>
+<td>Sword of Zanis</td>
+<td>Hierophant I</td>
+<td>25</td>
+<td>365 days: light and heavy infantry offense +10%.</td>
+</tr>
+<tr>
+<td>Chain Lightning</td>
+<td>Diviner II</td>
+<td>40</td>
+<td>30 days: morale −10%.</td>
+</tr>
+<tr>
+<td>Light Rays II</td>
+<td>Diviner II</td>
+<td>50 · 1 day</td>
+<td>The target force loses 8% of its strength.</td>
+</tr>
+<tr>
+<td>Light Shields II</td>
+<td>Diviner II</td>
+<td>50</td>
+<td>90 days: a troop ward that absorbs one hostile spell of Tier II or lower. Discipline +2.5% and morale recovery +5%.</td>
+</tr>
+<tr>
+<td>Light Walls</td>
+<td>Diviner II</td>
+<td>25</td>
+<td>180 days: local fort defense +25% where the caster stands in your own land.</td>
+</tr>
+<tr>
+<td>Personal Ward</td>
+<td>Diviner II</td>
+<td>50</td>
+<td>Protects your ruler or one friendly mage for 90 days. Absorbs one hostile character spell of Tier II or lower.</td>
+</tr>
+<tr>
+<td>Battle Hymn</td>
+<td>Hierophant II</td>
+<td>40 · 1 day</td>
+<td>30 days: morale +20%, morale recovery +10%. Restores 0.75 morale at once.</td>
 </tr>
 <tr>
 <td>Blessing</td>
-<td style="text-align: right;">Hierophant T2</td>
-<td style="text-align: right;">75</td>
-<td>Character</td>
-<td>Adds zeal.</td>
+<td>Hierophant II</td>
+<td>50</td>
+<td>365 days: +8 Zeal and slowly improving health. A blessed ruler adds 50% omen power.</td>
 </tr>
 <tr>
 <td>Exorcism II</td>
-<td style="text-align: right;">Hierophant T2</td>
-<td style="text-align: right;">75</td>
-<td>Melodian target</td>
-<td>Higher exorcism effect, including lethal use against Melodian targets.</td>
+<td>Hierophant II</td>
+<td>75</td>
+<td>Kills an enemy commander who is a vampire, drow, deep gnome, goblin, wraith, necromancer, warlock, or lich. Mindlords are immune, and a Tier II or higher personal ward absorbs it.</td>
+</tr>
+<tr>
+<td>Light of True Faith</td>
+<td>Hierophant II</td>
+<td>50</td>
+<td>365 days: conversion speed +25%.</td>
+</tr>
+<tr>
+<td>Gravity Well</td>
+<td>Diviner III</td>
+<td>100 · 1 day</td>
+<td>30 days: morale −10%, discipline −10%, ship damage −10%.</td>
+</tr>
+<tr>
+<td>Greater Personal Ward</td>
+<td>Diviner III</td>
+<td>90</td>
+<td>Protects your ruler or one friendly mage for 90 days. Absorbs one hostile character spell of Tier III or lower.</td>
+</tr>
+<tr>
+<td>Spirit Bomb</td>
+<td>Diviner III</td>
+<td>125 · 90 days</td>
+<td>Cast by an army standing in enemy land. Kills up to one pop in three and strips the territory's defenses for 64 days.</td>
+</tr>
+<tr>
+<td>Blessing of War</td>
+<td>Hierophant III</td>
+<td>75</td>
+<td>30 days: movement speed +15%, morale +15%, discipline +5%, ship damage +5%, ship damage taken −5%. Restores 1 morale at once.</td>
+</tr>
+<tr>
+<td>Divine Ceremonies</td>
+<td>Hierophant III</td>
+<td>75</td>
+<td>365 days: happiness +5%.</td>
+</tr>
+<tr>
+<td>Harbor Ward</td>
+<td>Hierophant III</td>
+<td>50</td>
+<td>Chosen port, 365 days: local defense +15%, garrison +10%, food +10%.</td>
+</tr>
+<tr>
+<td>Realm Ward</td>
+<td>Hierophant III</td>
+<td>100 · 1 year, realm</td>
+<td>Removes Pestilence, or guards the country for 180 days against the next hostile country curse of Tier III or lower. Once a year per country.</td>
 </tr>
 <tr>
 <td>Revelation II</td>
-<td style="text-align: right;">Hierophant T3</td>
-<td style="text-align: right;">125</td>
-<td>Realm</td>
-<td>Grants an innovation.</td>
+<td>Hierophant III</td>
+<td>150 · 5 years</td>
+<td>Grants one innovation, with a small chance of two or three.</td>
+</tr>
+<tr>
+<td>Chronostasis Field</td>
+<td>Diviner IV</td>
+<td>175 · 1 day</td>
+<td>30 days: morale −50%, discipline −50%, ship damage −50%.</td>
+</tr>
+<tr>
+<td>Rite of the Oracle</td>
+<td>Diviner / Hierophant IV</td>
+<td>350 · once per mage</td>
+<td>Great Rite. The caster becomes an Oracle. See <a href="magic-instructions.html#the-great-rites">Magic Instructions</a>.</td>
 </tr>
 </tbody>
 </table>
 <h2 id="aldic-spells">Aldic Spells<a class="headerlink" href="#aldic-spells" title="Permanent link">¶</a></h2>
-<p><a href="aldic.html">Aldic</a> magic covers healing, soul work, illusion, inspiration, and destructive arcane force.</p>
+<p><a href="aldic.html">Aldic</a> magic concerns the mind, the soul, and healing. <strong>Clerics</strong> mend the body and steady the realm. <strong>Illusionists</strong> work on courage, thought, and flesh.</p>
 <table>
 <thead>
 <tr>
 <th>Spell</th>
-<th style="text-align: right;">Path</th>
-<th style="text-align: right;">Base cost</th>
-<th>Target</th>
+<th>Class and tier</th>
+<th>Mana and cooldown</th>
 <th>Effect</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Restoration</td>
-<td style="text-align: right;">Cleric T1</td>
-<td style="text-align: right;">25</td>
-<td>Friendly army</td>
-<td>Restores or reinforces army manpower.</td>
+<td>Hand of Adaralu</td>
+<td>Cleric I</td>
+<td>25</td>
+<td>365 days: population growth +4%.</td>
 </tr>
 <tr>
-<td>Healing Light</td>
-<td style="text-align: right;">Cleric T1</td>
-<td style="text-align: right;">25</td>
-<td>Character</td>
-<td>Removes lighter illness or injury effects.</td>
-</tr>
-<tr>
-<td>Healing Light II</td>
-<td style="text-align: right;">Cleric T2</td>
-<td style="text-align: right;">50</td>
-<td>Character</td>
-<td>Removes more severe disease or physical conditions.</td>
-</tr>
-<tr>
-<td>Vitality</td>
-<td style="text-align: right;">Cleric T2</td>
-<td style="text-align: right;">75</td>
-<td>Character</td>
-<td>Adds health.</td>
-</tr>
-<tr>
-<td>Pestilence</td>
-<td style="text-align: right;">Cleric T3</td>
-<td style="text-align: right;">150</td>
-<td>Enemy country</td>
-<td>Applies <strong>Pestilence</strong> for 365 days: food, population growth, and happiness are reduced.</td>
-</tr>
-<tr>
-<td>Altered Inspiration</td>
-<td style="text-align: right;">Illusionist T1</td>
-<td style="text-align: right;">50</td>
-<td>Friendly force</td>
-<td>Raises battlefield morale.</td>
+<td>Healing Light I</td>
+<td>Cleric I</td>
+<td>50</td>
+<td>Cures one ailment per cast: lung disease, pox, dysentery, infection, inflammation, arthritis, gout, or Puka Spots.</td>
 </tr>
 <tr>
 <td>Inspired Thoughts</td>
-<td style="text-align: right;">Illusionist T1</td>
-<td style="text-align: right;">50</td>
-<td>Realm</td>
-<td>Adds legitimacy.</td>
+<td>Cleric I</td>
+<td>40 · 1 year</td>
+<td>+15 legitimacy.</td>
 </tr>
 <tr>
-<td>Mind Break</td>
-<td style="text-align: right;">Illusionist T2</td>
-<td style="text-align: right;">75</td>
-<td>Character</td>
-<td>Adds a random severe mental or physical affliction, such as incapable, dementia, brain damage, or similar traits.</td>
+<td>Restoration</td>
+<td>Cleric I</td>
+<td>50</td>
+<td>180 days: the chosen character gains the Restoration trait, which speeds the recovery of morale and manpower.</td>
 </tr>
 <tr>
-<td>Warped Flesh</td>
-<td style="text-align: right;">Illusionist T2</td>
-<td style="text-align: right;">50</td>
-<td>Enemy force</td>
-<td>Damages an enemy unit by 10%.</td>
+<td>Altered Inspiration</td>
+<td>Illusionist I</td>
+<td>50</td>
+<td>90 days: the caster's army gains morale +50%.</td>
 </tr>
 <tr>
-<td>Warped Flesh II</td>
-<td style="text-align: right;">Illusionist T3</td>
-<td style="text-align: right;">150</td>
-<td>Character</td>
-<td>Kills the target with magical death.</td>
+<td>Arcane Aegis</td>
+<td>Illusionist I</td>
+<td>35</td>
+<td>30 days: morale +10%, discipline +5%, and ship damage taken −5%. Absorbs one hostile Tier I troop spell.</td>
 </tr>
 <tr>
 <td>Arcane Volley</td>
-<td style="text-align: right;">Aldic T1 battle spell</td>
-<td style="text-align: right;">5</td>
-<td>Enemy army or navy in combat</td>
-<td>Applies <strong>Arcane Volley</strong> for 30 days: enemy morale is lightly reduced.</td>
+<td>Illusionist I</td>
+<td>15</td>
+<td>30 days: morale −2%.</td>
+</tr>
+<tr>
+<td>Golden Fingers of the Pharon</td>
+<td>Cleric II</td>
+<td>50</td>
+<td>365 days: national tax +10%.</td>
+</tr>
+<tr>
+<td>Healing Light II</td>
+<td>Cleric II</td>
+<td>100</td>
+<td>Cures one ailment per cast: vampiric fever, mania, epilepsy, invalidity, blindness, or mentagra.</td>
+</tr>
+<tr>
+<td>Unrest Cleansing</td>
+<td>Cleric II</td>
+<td>50</td>
+<td>365 days: unrest −0.05, happiness +5%.</td>
+</tr>
+<tr>
+<td>Vitality</td>
+<td>Cleric II</td>
+<td>100</td>
+<td>+3 health.</td>
 </tr>
 <tr>
 <td>Corrosive Rain</td>
-<td style="text-align: right;">Aldic T2 battle spell</td>
-<td style="text-align: right;">25</td>
-<td>Enemy army or navy in combat</td>
-<td>Applies <strong>Corrosive Rain</strong> for 30 days: discipline, morale, and naval damage done are reduced.</td>
+<td>Illusionist II</td>
+<td>40</td>
+<td>30 days: discipline −10%, ship damage −10%, morale −5%. Target territory, 90 days: local defense −10%.</td>
+</tr>
+<tr>
+<td>Counterward</td>
+<td>Illusionist II</td>
+<td>50</td>
+<td>Target territory, 90 days: local defense −15%, garrison −10%, food −10%.</td>
+</tr>
+<tr>
+<td>Illusion Walls</td>
+<td>Illusionist II</td>
+<td>50</td>
+<td>Target territory, 90 days: local defense +15%, garrison +25%.</td>
+</tr>
+<tr>
+<td>Mind Break</td>
+<td>Illusionist II</td>
+<td>75 · 180 days</td>
+<td>Inflicts lasting mental harm on the target.</td>
+</tr>
+<tr>
+<td>Warped Flesh</td>
+<td>Illusionist II</td>
+<td>50 · 1 day</td>
+<td>The target force loses 8% of its strength.</td>
+</tr>
+<tr>
+<td>Healing Light III</td>
+<td>Cleric III</td>
+<td>150</td>
+<td>Cures one ailment per cast: plague, bloody flux, cancer, gangrene, diphtheria, leprosy, brain damage, dementia, or paralysis.</td>
+</tr>
+<tr>
+<td>Greater Arcane Aegis</td>
+<td>Illusionist III</td>
+<td>75</td>
+<td>30 days: morale +10%, discipline +5%, and ship damage taken −5%. Absorbs one hostile troop spell of Tier III or lower.</td>
 </tr>
 <tr>
 <td>Meteor Strike</td>
-<td style="text-align: right;">Aldic T3 battle spell</td>
-<td style="text-align: right;">95</td>
-<td>Enemy force</td>
-<td>Damages a target unit by 20%.</td>
+<td>Illusionist III</td>
+<td>95 · 1 day</td>
+<td>The target force loses 15% of its strength. Target territory, 90 days: local defense −25%, garrison −25%. Opens a breach in a besieged fort.</td>
+</tr>
+<tr>
+<td>Pestilence</td>
+<td>Illusionist III</td>
+<td>150 · 1 year</td>
+<td>Enemy country, 365 days: food −15%, population growth −5%, and happiness −3%.</td>
+</tr>
+<tr>
+<td>Warped Flesh II</td>
+<td>Illusionist III</td>
+<td>150 · 180 days</td>
+<td>The target dies.</td>
+</tr>
+<tr>
+<td>Dominion of the Mind</td>
+<td>Cleric / Illusionist IV</td>
+<td>350 · once per mage</td>
+<td>Great Rite. The caster becomes a Mindlord. See <a href="magic-instructions.html#the-great-rites">Magic Instructions</a>.</td>
 </tr>
 <tr>
 <td>Word of Annihilation</td>
-<td style="text-align: right;">Illusionist mastery</td>
-<td style="text-align: right;">140</td>
-<td>Enemy army or navy in combat</td>
-<td>Applies <strong>Word of Annihilation</strong> for 30 days: morale is heavily reduced.</td>
+<td>Illusionist IV</td>
+<td>140 · 1 day</td>
+<td>30 days: morale −30%. Opens a breach in a besieged fort.</td>
 </tr>
 </tbody>
 </table>
 <h2 id="amten-spells">Amten Spells<a class="headerlink" href="#amten-spells" title="Permanent link">¶</a></h2>
-<p><a href="amten.html">Amten</a> magic draws on elements, stone, plants, animals, weather, and the productive force of the land.</p>
+<p><a href="amten.html">Amten</a> magic bends nature and the elements. <strong>Elementalists</strong> command stone, wind, and fire. <strong>Druids</strong> tend growing things, and call on creatures that are not tended by anyone.</p>
 <table>
 <thead>
 <tr>
 <th>Spell</th>
-<th style="text-align: right;">Path</th>
-<th style="text-align: right;">Base cost</th>
-<th>Target</th>
+<th>Class and tier</th>
+<th>Mana and cooldown</th>
 <th>Effect</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Detect Minerals</td>
-<td style="text-align: right;">Elementalist T1</td>
-<td style="text-align: right;">15</td>
-<td>Realm</td>
-<td>Adds money.</td>
+<td>Blighted Ground</td>
+<td>Druid I</td>
+<td>25</td>
+<td>30 days: army speed −20%, army morale −5%, discipline −3%.</td>
 </tr>
 <tr>
-<td>Winds of Pedentrutzu</td>
-<td style="text-align: right;">Elementalist T1</td>
-<td style="text-align: right;">25</td>
-<td>Enemy force</td>
-<td>Damages an enemy unit by 5%.</td>
-</tr>
-<tr>
-<td>Detect Minerals II</td>
-<td style="text-align: right;">Elementalist T2</td>
-<td style="text-align: right;">50</td>
-<td>Province</td>
-<td>Temporarily increases resource output.</td>
-</tr>
-<tr>
-<td>Rock Slide</td>
-<td style="text-align: right;">Elementalist T2</td>
-<td style="text-align: right;">50</td>
-<td>Enemy force</td>
-<td>Damages soldiers and weakens defenses.</td>
-</tr>
-<tr>
-<td>Summon Earthworks</td>
-<td style="text-align: right;">Elementalist T3</td>
-<td style="text-align: right;">150</td>
-<td>Province or realm</td>
-<td>Adds investment/building capacity.</td>
-</tr>
-<tr>
-<td>Frostbite Wind</td>
-<td style="text-align: right;">Amten T1 battle spell</td>
-<td style="text-align: right;">15</td>
-<td>Enemy army or navy in combat</td>
-<td>Applies <strong>Frostbite Wind</strong> for 30 days: army and navy movement speed are reduced.</td>
-</tr>
-<tr>
-<td>Seismic Tremor</td>
-<td style="text-align: right;">Amten T2 battle spell</td>
-<td style="text-align: right;">35</td>
-<td>Enemy army in combat</td>
-<td>Applies <strong>Seismic Tremor</strong> for 30 days: army speed and morale are reduced.</td>
-</tr>
-<tr>
-<td>Glacial Tomb</td>
-<td style="text-align: right;">Amten T3 battle spell</td>
-<td style="text-align: right;">85</td>
-<td>Enemy army or navy in combat</td>
-<td>Applies <strong>Glacial Tomb</strong> for 30 days: movement speed, discipline, and naval damage done are reduced.</td>
-</tr>
-<tr>
-<td>Summon Elemental Colossus</td>
-<td style="text-align: right;">Elementalist mastery</td>
-<td style="text-align: right;">150</td>
-<td>Friendly army in combat</td>
-<td>Applies <strong>Elemental Colossus</strong> for 30 days: siege ability and morale increase.</td>
+<td>Conjured Supply</td>
+<td>Druid I</td>
+<td>25</td>
+<td>30 days: supply limit +10%, national food +10%.</td>
 </tr>
 <tr>
 <td>Plant Growth</td>
-<td style="text-align: right;">Druid T1</td>
-<td style="text-align: right;">25</td>
-<td>Province</td>
-<td>Applies a food and production boost, especially to laboring pops, but reduces extra goods from slaves.</td>
+<td>Druid I</td>
+<td>25</td>
+<td>180 days: local food +15%, and tribesmen, serfs, and slaves produce 25% more.</td>
+</tr>
+<tr>
+<td>Summon Animal Auxiliaries</td>
+<td>Druid I</td>
+<td>75 · 1 year, realm</td>
+<td>Druids only. Raises Eagle Handlers and War Bears, four cohorts at Rank II and more as the druid advances.</td>
 </tr>
 <tr>
 <td>Summon Dryads</td>
-<td style="text-align: right;">Druid T1</td>
-<td style="text-align: right;">50</td>
-<td>Province</td>
-<td>Adds a dryad-related province modifier: defense, food, and population capacity increase.</td>
+<td>Druid I</td>
+<td>100</td>
+<td>Raises 3 Dryad cohorts, or more for a Druid or an Archmage, up to 10. For 365 days the land gains fort defense +15%, food +15%, and population capacity +10%.</td>
 </tr>
 <tr>
-<td>Plant Growth II</td>
-<td style="text-align: right;">Druid T2</td>
-<td style="text-align: right;">50</td>
-<td>Province</td>
-<td>Stronger plant growth effect that adds resources and food.</td>
+<td>Arrows of Lavas</td>
+<td>Elementalist I</td>
+<td>25</td>
+<td>365 days: archers in forests +15%.</td>
+</tr>
+<tr>
+<td>Burning Pitch</td>
+<td>Elementalist I</td>
+<td>25</td>
+<td>Target territory, 90 days: food −25%, garrison −25%, local defense −5%.</td>
+</tr>
+<tr>
+<td>Detect Minerals</td>
+<td>Elementalist I</td>
+<td>25</td>
+<td>Gains gold equal to six months of income.</td>
+</tr>
+<tr>
+<td>Fireball</td>
+<td>Elementalist I</td>
+<td>30</td>
+<td>The enemy commander loses 1 health. The target force loses 5% of its strength. 30 days: morale −15%. Target territory, 90 days: garrison −15%, food −15%.</td>
+</tr>
+<tr>
+<td>Frostbite Wind</td>
+<td>Elementalist I</td>
+<td>15</td>
+<td>30 days: movement speed −20%.</td>
+</tr>
+<tr>
+<td>Mudbind</td>
+<td>Elementalist I</td>
+<td>25</td>
+<td>30 days: army speed −35%, army morale recovery −5%.</td>
+</tr>
+<tr>
+<td>Winds of Pedentrutzu</td>
+<td>Elementalist I</td>
+<td>25</td>
+<td>365 days: liburnian and trireme speed +10%.</td>
+</tr>
+<tr>
+<td>Arboreal Armor</td>
+<td>Druid II</td>
+<td>50</td>
+<td>180 days: living bark absorbs a hostile Tier I troop spell and regrows once it has rested. Morale recovery +10%.</td>
+</tr>
+<tr>
+<td>Feast of Ugone</td>
+<td>Druid II</td>
+<td>50</td>
+<td>365 days: national food +25%.</td>
+</tr>
+<tr>
+<td>Migration Beacon</td>
+<td>Druid II</td>
+<td>50</td>
+<td>Chosen territory, 365 days: migration attraction +5, population growth +3%.</td>
 </tr>
 <tr>
 <td>Nature's Bounty</td>
-<td style="text-align: right;">Druid T2</td>
-<td style="text-align: right;">75</td>
-<td>Province or realm</td>
-<td>Adds stability and food-oriented province support.</td>
+<td>Druid II</td>
+<td>50</td>
+<td>+2 stability and +500 food in the affected province.</td>
+</tr>
+<tr>
+<td>Plant Growth II</td>
+<td>Druid II</td>
+<td>50</td>
+<td>180 days: a food-producing territory gains +1 base resource and local food +25%.</td>
+</tr>
+<tr>
+<td>Weathercall Growth</td>
+<td>Druid II</td>
+<td>50</td>
+<td>Chosen territory, 365 days: food +25%, population growth +2%.</td>
+</tr>
+<tr>
+<td>Breaching Tremor</td>
+<td>Elementalist II</td>
+<td>50</td>
+<td>Target territory, 90 days: local defense −5%. Opens a breach in a besieged fort.</td>
+</tr>
+<tr>
+<td>Detect Minerals II</td>
+<td>Elementalist II</td>
+<td>50</td>
+<td>180 days: a mining territory gains +1 base resource and needs 5 fewer slaves for a surplus.</td>
+</tr>
+<tr>
+<td>Earthen Armor</td>
+<td>Elementalist II</td>
+<td>50</td>
+<td>90 days: a troop ward that absorbs a hostile Tier I spell, then cracks into a weaker ward that absorbs one more. Discipline +5% and movement −15%.</td>
+</tr>
+<tr>
+<td>Rock Slide</td>
+<td>Elementalist II</td>
+<td>75 · 90 days</td>
+<td>Cast by an army standing in enemy land. Kills up to one pop in four and cuts local defense and garrison by 75% for 64 days.</td>
+</tr>
+<tr>
+<td>Seismic Tremor</td>
+<td>Elementalist II</td>
+<td>50</td>
+<td>30 days: army speed −10%, army morale −5%. Target territory, 90 days: local defense −5%. Opens a breach in a besieged fort.</td>
 </tr>
 <tr>
 <td>Nature's Bounty II</td>
-<td style="text-align: right;">Druid T3</td>
-<td style="text-align: right;">150</td>
-<td>Realm</td>
-<td>Applies a country modifier increasing population growth and food.</td>
+<td>Druid III</td>
+<td>150</td>
+<td>+5 stability. 365 days: population growth +7%, national food +50%.</td>
+</tr>
+<tr>
+<td>Glacial Tomb</td>
+<td>Elementalist III</td>
+<td>85 · 1 day</td>
+<td>30 days: movement speed −40%, discipline −10%, ship damage −10%. Target territory, 90 days: local defense −10%, garrison −10%.</td>
+</tr>
+<tr>
+<td>Magical Construction</td>
+<td>Elementalist III</td>
+<td>75</td>
+<td>365 days: build cost −10%, build time −10%.</td>
+</tr>
+<tr>
+<td>Summon Earthworks</td>
+<td>Elementalist III</td>
+<td>125 · 1 year</td>
+<td>Grants one free province investment.</td>
+</tr>
+<tr>
+<td>Summon Dragon</td>
+<td>Elementalist / Druid IV</td>
+<td>350 · 1 year, realm</td>
+<td>Great Rite. Calls a <a href="wild-dragons-and-dominions.html#bound-dragons">bound dragon</a> of 5,000 strength to the capital.</td>
+</tr>
+<tr>
+<td>Summon Elemental Colossus</td>
+<td>Elementalist IV</td>
+<td>200 · 1 year, realm</td>
+<td>Raises one Colossus of 5,000 strength. Its army gains siege ability +40%, and it can assault. It never heals, and each country may keep only one.</td>
 </tr>
 </tbody>
 </table>
 <h2 id="melodian-spells">Melodian Spells<a class="headerlink" href="#melodian-spells" title="Permanent link">¶</a></h2>
-<p><a href="melodian.html">Melodian</a> magic includes necromancy, curses, blood magic, fear, fire, and warlock battle magic.</p>
+<p><a href="melodian.html">Melodian</a> magic deals in curses, blood, and the dead. <strong>Necromancers</strong> wither and raise. <strong>Warlocks</strong> pay for power, or have somebody else pay.</p>
 <table>
 <thead>
 <tr>
 <th>Spell</th>
-<th style="text-align: right;">Path</th>
-<th style="text-align: right;">Base cost</th>
-<th>Target</th>
+<th>Class and tier</th>
+<th>Mana and cooldown</th>
 <th>Effect</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Curse</td>
-<td style="text-align: right;">Necromancer T1</td>
-<td style="text-align: right;">75</td>
-<td>Character</td>
-<td>Adds a random severe illness or curse-like condition.</td>
-</tr>
-<tr>
-<td>Summon Warborn</td>
-<td style="text-align: right;">Necromancer T1</td>
-<td style="text-align: right;">50</td>
-<td>Army</td>
-<td>Summons or reinforces Warborn forces.</td>
-</tr>
-<tr>
-<td>Hex</td>
-<td style="text-align: right;">Necromancer T2</td>
-<td style="text-align: right;">75</td>
-<td>Character</td>
-<td>Drains 3 health from the target and heals the caster by 2.</td>
-</tr>
-<tr>
-<td>Curse II</td>
-<td style="text-align: right;">Necromancer T2</td>
-<td style="text-align: right;">100</td>
-<td>Character</td>
-<td>Adds the <strong>Skull Curse</strong> trait.</td>
-</tr>
-<tr>
-<td>Raise Warborn II</td>
-<td style="text-align: right;">Necromancer T3</td>
-<td style="text-align: right;">150</td>
-<td>Province</td>
-<td>Adds a Warborn pop.</td>
-</tr>
-<tr>
-<td>Rage</td>
-<td style="text-align: right;">Warlock T1</td>
-<td style="text-align: right;">50</td>
-<td>Caster or friendly character</td>
-<td>Grants a temporary martial boost.</td>
-</tr>
-<tr>
-<td>Dark Offering</td>
-<td style="text-align: right;">Warlock T1</td>
-<td style="text-align: right;">75</td>
-<td>Friendly character and caster</td>
-<td>Trades injury or sacrifice for power.</td>
-</tr>
-<tr>
-<td>Death Ray</td>
-<td style="text-align: right;">Warlock T2</td>
-<td style="text-align: right;">50</td>
-<td>Enemy force</td>
-<td>Damages an enemy unit by 25%.</td>
-</tr>
-<tr>
-<td>Dark Visions</td>
-<td style="text-align: right;">Warlock T2</td>
-<td style="text-align: right;">50</td>
-<td>Character</td>
-<td>Gives a temporary Melodian warlock debuff trait for 180 days.</td>
-</tr>
-<tr>
-<td>Dark Offering II</td>
-<td style="text-align: right;">Warlock T3</td>
-<td style="text-align: right;">150</td>
-<td>Character</td>
-<td>Grants martial power at the cost of a character's life.</td>
-</tr>
-<tr>
-<td>Igniting Spark</td>
-<td style="text-align: right;">Melodian T1 battle spell</td>
-<td style="text-align: right;">10</td>
-<td>Enemy army or navy in combat</td>
-<td>Applies <strong>Igniting Spark</strong> for 30 days: morale is reduced.</td>
-</tr>
-<tr>
-<td>Fireball</td>
-<td style="text-align: right;">Melodian T2 battle spell</td>
-<td style="text-align: right;">30</td>
-<td>Enemy army or navy in combat</td>
-<td>Damages a unit by 5% and applies <strong>Fireball</strong> for 30 days, reducing morale.</td>
-</tr>
-<tr>
-<td>Plague Miasma</td>
-<td style="text-align: right;">Melodian T3 battle spell</td>
-<td style="text-align: right;">75</td>
-<td>Enemy army or navy in combat</td>
-<td>Applies <strong>Plague Miasma</strong> for 30 days: morale is strongly reduced.</td>
-</tr>
-<tr>
-<td>Cataclysmic Eruption</td>
-<td style="text-align: right;">Warlock mastery</td>
-<td style="text-align: right;">165</td>
-<td>Enemy army or navy in combat</td>
-<td>Damages a unit by 30% and applies <strong>Cataclysmic Eruption</strong> for 30 days, reducing morale, discipline, and naval damage done.</td>
-</tr>
-<tr>
-<td>Blood Curse</td>
-<td style="text-align: right;">Blood special</td>
-<td style="text-align: right;">50</td>
-<td>Character</td>
-<td>Injures the caster and gives the target the <strong>Blood Curse</strong> trait.</td>
-</tr>
-<tr>
-<td>Hymn of Frailty</td>
-<td style="text-align: right;">Melodian offensive spell</td>
-<td style="text-align: right;">25</td>
-<td>Enemy army</td>
-<td>Applies <strong>Hymn of Frailty</strong> for 60 days: light infantry morale is reduced.</td>
-</tr>
-<tr>
-<td>Cursed Rigging</td>
-<td style="text-align: right;">Warlock offensive spell</td>
-<td style="text-align: right;">50</td>
-<td>Enemy navy</td>
-<td>Applies <strong>Cursed Rigging</strong> for 365 days: navy speed and morale fall, and naval damage taken increases.</td>
-</tr>
-<tr>
-<td>Fear Hex</td>
-<td style="text-align: right;">Necromancer offensive spell</td>
-<td style="text-align: right;">75</td>
-<td>Enemy army or navy</td>
-<td>Applies <strong>Fear Hex</strong> for 365 days: morale, morale recovery, and discipline are reduced.</td>
-</tr>
-<tr>
-<td>Storm Wrack</td>
-<td style="text-align: right;">Warlock offensive spell</td>
-<td style="text-align: right;">50</td>
-<td>Enemy army or navy</td>
-<td>Applies <strong>Storm Wrack</strong> for 365 days: movement, morale, and naval durability are reduced.</td>
-</tr>
-</tbody>
-</table>
-<h2 id="folk-and-divine-spells">Folk And Divine Spells<a class="headerlink" href="#folk-and-divine-spells" title="Permanent link">¶</a></h2>
-<p><a href="folk-magic.html">Folk Magic</a> and religious magic are unlocked by culture, faith, or special conditions. These spells are often narrower than school magic, but can be extremely strong.</p>
-<table>
-<thead>
-<tr>
-<th>Spell</th>
-<th>Tradition</th>
-<th style="text-align: right;">Base cost</th>
-<th>Target</th>
-<th>Effect</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Great Flare of the Setting Sun</td>
-<td>Sunset Elf folk</td>
-<td style="text-align: right;">200</td>
-<td>Enemy unit</td>
-<td>Destroys a target unit.</td>
-</tr>
-<tr>
-<td>Blade Storm</td>
-<td>Alu-Sarian folk</td>
-<td style="text-align: right;">50</td>
-<td>Character</td>
-<td>Deals 2 health damage.</td>
-</tr>
-<tr>
-<td>Steal</td>
-<td>Gnome folk</td>
-<td style="text-align: right;">15</td>
-<td>Character or realm</td>
-<td>Removes 25 gold from the target and adds 25 gold to the caster's country.</td>
-</tr>
-<tr>
-<td>Stinging Nettles</td>
-<td>Thalmori Elf folk</td>
-<td style="text-align: right;">25</td>
-<td>Enemy force</td>
-<td>Damages a unit by 5%.</td>
-</tr>
-<tr>
-<td>Serpentine Swords</td>
-<td>Ishtari folk</td>
-<td style="text-align: right;">25</td>
-<td>Enemy force</td>
-<td>Damages a unit by 5%.</td>
-</tr>
-<tr>
-<td>Imperial Dragon's Claw</td>
-<td>Sovenerian folk</td>
-<td style="text-align: right;">25</td>
-<td>Enemy force</td>
-<td>Damages a unit by 8%.</td>
-</tr>
-<tr>
-<td>Sword of Jaoz</td>
-<td><a href="zainudianism.html">Zainudianism</a></td>
-<td style="text-align: right;">50</td>
-<td>Character</td>
-<td>Maims the target, or kills them if already maimed.</td>
-</tr>
-<tr>
-<td>Hellas' Light</td>
-<td><a href="helluvianism.html">Helluvianism</a></td>
-<td style="text-align: right;">50</td>
-<td>Character</td>
-<td>Blinds the target, or kills them if already blind.</td>
-</tr>
-<tr>
-<td>Spectral Sabres</td>
-<td>Revant condition</td>
-<td style="text-align: right;">25</td>
-<td>Enemy force</td>
-<td>Damages a unit by 5%.</td>
-</tr>
-<tr>
-<td>Blood Rush</td>
-<td>Blood Angel curse</td>
-<td style="text-align: right;">25</td>
-<td>Enemy force</td>
-<td>Damages a cursed target's unit by 25%.</td>
-</tr>
-<tr>
-<td>Coils of the Serpent</td>
-<td>Snakefolk folk</td>
-<td style="text-align: right;">Varies</td>
-<td>Country</td>
-<td>Applies <strong>Coils of the Serpent</strong> for a year: enslavement efficiency increases.</td>
-</tr>
-</tbody>
-</table>
-<h3 id="divine-blessings">Divine Blessings<a class="headerlink" href="#divine-blessings" title="Permanent link">¶</a></h3>
-<p>Divine blessings are realm-wide spells that last one year.</p>
-<p>| Blessing | Effect |</p>
-<p>|---|---|
-| Sword of Zanis | Light and heavy infantry offense increase by 10%. |
-| Light of True Faith | Pop conversion speed increases by 25%. |
-| Divine Ceremonies | Population happiness increases by 5%. |
-| Hand of Adaralu | Population growth increases by 5%. |
-| Golden Fingers of the Pharon | National tax increases by 10%. |
-| Arrows of Lavas | Archers gain a 15% forest combat bonus. |
-| Feast of Ugone | National food production increases by 25%. |
-| Magical Construction | Build cost and build time are reduced by 10%. |
-| Winds of Pedentrutzu | Ship movement speed increases by 10%. |
-| Hammer of <a href="melodias.html">Melodias</a> | Assault ability increases by 15%. |</p>
-<h2 id="friendly-battle-spells">Friendly Battle Spells<a class="headerlink" href="#friendly-battle-spells" title="Permanent link">¶</a></h2>
-<p>These are cast on friendly armies or navies. They are practical combat tools rather than lore-school showcases.</p>
-<table>
-<thead>
-<tr>
-<th>Spell</th>
-<th>Effect</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Battle Surge</td>
-<td>Morale increases by 25%.</td>
-</tr>
-<tr>
-<td>Dread Omen</td>
-<td>Enemy morale decreases by 25%.</td>
-</tr>
-<tr>
-<td>Heroic Resonance</td>
-<td>Morale increases by 50%.</td>
-</tr>
-<tr>
-<td>Crushing Terror</td>
-<td>Enemy morale decreases by 50%.</td>
-</tr>
-<tr>
-<td>Battle Hymn</td>
-<td>Morale increases by 20% and morale recovery by 10%.</td>
-</tr>
-<tr>
-<td>Iron Resolve</td>
-<td>Discipline and naval damage done increase by 5%; naval damage taken decreases by 5%.</td>
-</tr>
-<tr>
-<td>Spatial Rift</td>
-<td>Army movement speed increases dramatically.</td>
-</tr>
-<tr>
-<td>Blessing of War</td>
-<td>Movement, morale, discipline, and naval combat performance improve.</td>
-</tr>
-<tr>
-<td>Arcane Aegis</td>
-<td>Morale, discipline, and naval durability improve.</td>
-</tr>
-<tr>
-<td>Battle Clarity</td>
-<td>Morale recovery and discipline improve.</td>
-</tr>
-<tr>
-<td>Conjured Supply</td>
-<td>Supply limit and food output improve.</td>
+<td>Necromancer I</td>
+<td>75 · 180 days</td>
+<td>Afflicts the target with a lasting curse.</td>
 </tr>
 <tr>
 <td>Spectral Boarders</td>
-<td>Naval damage, durability, morale, and movement improve.</td>
+<td>Necromancer I</td>
+<td>50</td>
+<td>30 days: ship damage +10%, ship damage taken −5%, naval morale +10%, naval speed +10%.</td>
 </tr>
 <tr>
-<td>Panic Rout</td>
-<td>Enemy morale and morale recovery collapse, and the enemy commander may be wounded.</td>
+<td>Wasting Rot</td>
+<td>Necromancer I</td>
+<td>25</td>
+<td>Target territory, 90 days: garrison −50%, food −75%.</td>
 </tr>
 <tr>
-<td>Duel of Wills</td>
-<td>Caster and enemy commander contest directly; usually harms the enemy, but can backlash.</td>
+<td>Battle Surge</td>
+<td>Warlock I</td>
+<td>15 · 1 day</td>
+<td>30 days: morale +25%.</td>
 </tr>
 <tr>
-<td>Command Confusion</td>
-<td>Enemy morale recovery, discipline, and naval striking power are reduced.</td>
+<td>Cursed Rigging</td>
+<td>Warlock I</td>
+<td>50</td>
+<td>30 days: naval speed −35%, ship damage taken +10%, naval morale −5%.</td>
 </tr>
 <tr>
-<td>Blood Price</td>
-<td>Wounds both caster and enemy commander, damages an enemy unit, and weakens the enemy force.</td>
+<td>Dark Offering</td>
+<td>Warlock I</td>
+<td>75</td>
+<td>The caster gains 2 health. The victim is wounded.</td>
 </tr>
 <tr>
-<td>Turn Feet to Mud</td>
-<td>Enemy movement, morale, and discipline are reduced.</td>
+<td>Fear Hex</td>
+<td>Warlock I</td>
+<td>75</td>
+<td>30 days: morale −10%, morale recovery −5%, discipline −5%.</td>
+</tr>
+<tr>
+<td>Igniting Spark</td>
+<td>Warlock I</td>
+<td>10</td>
+<td>The enemy commander loses 0.5 health. 30 days: morale −5%. Target territory, 30 days: garrison −5%, food −10%.</td>
+</tr>
+<tr>
+<td>Rage</td>
+<td>Warlock I</td>
+<td>50</td>
+<td>90 days: the caster gains +8 Martial and loses 10 Charisma, Finesse, and Zeal. A raging ruler also unsettles the realm.</td>
+</tr>
+<tr>
+<td>Summon Warborn</td>
+<td>Warlock I</td>
+<td>75 · 1 year, realm</td>
+<td>Raises 8 Warborn cohorts under a skilled undead commander.</td>
+</tr>
+<tr>
+<td>Curse II</td>
+<td>Necromancer II</td>
+<td>100 · 180 days</td>
+<td>Places the Skull Curse on the target, draining attributes, health, and mana. When the victim dies, it rises as a wraith in the caster's service for a year of command.</td>
+</tr>
+<tr>
+<td>Hex</td>
+<td>Necromancer II</td>
+<td>75 · 90 days</td>
+<td>The target loses 3 health. The caster gains 2 health.</td>
+</tr>
+<tr>
+<td>Soul Armor</td>
+<td>Necromancer II</td>
+<td>75</td>
+<td>Caster only. Personal Ward III for 90 days, at a cost to health.</td>
+</tr>
+<tr>
+<td>Dark Visions</td>
+<td>Warlock II</td>
+<td>50</td>
+<td>180 days: the target loses 8 Martial, and armies under the target lose 30% morale.</td>
+</tr>
+<tr>
+<td>Death Ray</td>
+<td>Warlock II</td>
+<td>75 · 1 day</td>
+<td>The target force loses 12% of its strength.</td>
+</tr>
+<tr>
+<td>Disrupt Magic</td>
+<td>Warlock II</td>
+<td>50 · 180 days</td>
+<td>Strips an enemy commander's wards. For 90 days the target's spells cost 50% more and it cannot raise a new ward. A Tier III personal ward absorbs it.</td>
+</tr>
+<tr>
+<td>Hammer of Melodias</td>
+<td>Warlock II</td>
+<td>50</td>
+<td>365 days: assault ability +15%.</td>
+</tr>
+<tr>
+<td>Plague Miasma</td>
+<td>Necromancer III</td>
+<td>75 · 1 day</td>
+<td>The enemy commander loses 2 health. 30 days: morale −25%. Target territory, 90 days: garrison −25%, food −25%.</td>
+</tr>
+<tr>
+<td>Raise Workers</td>
+<td>Necromancer III</td>
+<td>50</td>
+<td>Creates 2 undead slave pops in the chosen territory.</td>
+</tr>
+<tr>
+<td>Dark Offering II</td>
+<td>Warlock III</td>
+<td>125</td>
+<td>The victim dies, and the caster grows stronger.</td>
+</tr>
+<tr>
+<td>Heroic Resonance</td>
+<td>Warlock III</td>
+<td>75 · 1 day</td>
+<td>30 days: morale +50%. Restores 1.5 morale at once.</td>
+</tr>
+<tr>
+<td>Storm Wrack</td>
+<td>Warlock III</td>
+<td>85 · 1 day</td>
+<td>30 days: movement speed −10%, morale −5%, ship damage taken +5%.</td>
+</tr>
+<tr>
+<td>Storm of the Siege</td>
+<td>Warlock III</td>
+<td>75 · 90 days</td>
+<td>90 days: assault ability +25%, siege ability +25%.</td>
+</tr>
+<tr>
+<td>Rite of Lichdom</td>
+<td>Necromancer / Warlock IV</td>
+<td>350 · once per mage</td>
+<td>Great Rite. The caster becomes a lich. See <a href="lichdom.html">Lichdom</a>.</td>
+</tr>
+<tr>
+<td>Cataclysmic Eruption</td>
+<td>Warlock IV</td>
+<td>165 · 1 day</td>
+<td>The enemy commander loses 4 health. The target force loses 25% of its strength. 30 days: morale −30%, discipline −15%, ship damage −15%. Opens a breach in a besieged fort. Target territory, 90 days: local defense −25%, garrison −50%.</td>
 </tr>
 </tbody>
 </table>
-<h2 id="siege-spells">Siege Spells<a class="headerlink" href="#siege-spells" title="Permanent link">¶</a></h2>
-<p>Siege spells target the besieged settlement or strengthen the besieging army.</p>
+<h2 id="special-traditions">Special Traditions<a class="headerlink" href="#special-traditions" title="Permanent link">¶</a></h2>
+<p>These workings belong to particular schools, courts, and bloodlines. They sit outside the four families, and most of them share one cooldown across the whole realm.</p>
 <table>
 <thead>
 <tr>
 <th>Spell</th>
+<th style="text-align: right;">Mana</th>
+<th>Cooldown</th>
 <th>Effect</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Breaching Tremor</td>
-<td>Reduces local defenses.</td>
+<td>Summon Eagle of Zanis</td>
+<td style="text-align: right;">25</td>
+<td>1 year</td>
+<td>An enemy force loses 7% of its strength.</td>
 </tr>
 <tr>
-<td>Wasting Rot</td>
-<td>Reduces garrison size and local food.</td>
+<td>Helluvius' Peace</td>
+<td style="text-align: right;">50</td>
+<td>5 years</td>
+<td>+5 stability.</td>
 </tr>
 <tr>
-<td>Storm of the Siege</td>
-<td>Improves the besieging army's assault ability and siege ability.</td>
+<td>Hellas' Providence</td>
+<td style="text-align: right;">75</td>
+<td>5 years</td>
+<td>The caster gains +1 Zeal.</td>
 </tr>
 <tr>
-<td>Burning Pitch</td>
-<td>Reduces local food, garrison size, and defenses.</td>
+<td>Taanka Battle Avatar</td>
+<td style="text-align: right;">75</td>
+<td>1 year</td>
+<td>180 days: the caster gains +8 Martial.</td>
 </tr>
 <tr>
-<td>Counterward</td>
-<td>Weakens local defenses, garrison size, and food.</td>
+<td>Dragonscale Dome</td>
+<td style="text-align: right;">75</td>
+<td>180 days</td>
+<td>180 days: local defense +25%. Blocks siege and city-strike magic of Tier II or lower.</td>
 </tr>
 <tr>
-<td>Illusion Walls</td>
-<td>Strengthens local defenses and garrison size.</td>
+<td>Dragonscale Shield</td>
+<td style="text-align: right;">125</td>
+<td>1 year</td>
+<td>365 days: local defense +50% and garrison +25%. Blocks siege and city-strike magic of Tier III or lower.</td>
 </tr>
 <tr>
-<td>Igniting Spark</td>
-<td>Siege version reduces garrison size and food.</td>
+<td>Silver Tongue Charm</td>
+<td style="text-align: right;">50</td>
+<td>1 year</td>
+<td>180 days: the caster gains +8 Charisma.</td>
 </tr>
 <tr>
-<td>Corrosive Rain</td>
-<td>Siege version weakens local defenses.</td>
+<td>Mended Anima</td>
+<td style="text-align: right;">100</td>
+<td>2 years</td>
+<td>The caster gains 2 health.</td>
 </tr>
 <tr>
-<td>Fireball</td>
-<td>Siege version reduces garrison size and food.</td>
+<td>Astral Search</td>
+<td style="text-align: right;">75</td>
+<td>5 years</td>
+<td>Strengthens the caster.</td>
 </tr>
 <tr>
-<td>Seismic Tremor</td>
-<td>Siege version weakens local defenses and may add a breach.</td>
+<td>Sculpt Buildings</td>
+<td style="text-align: right;">50</td>
+<td>1 year</td>
+<td>180 days: under a ruling stone mage, building costs and times fall by 75% and roads cost half.</td>
 </tr>
 <tr>
-<td>Plague Miasma</td>
-<td>Siege version reduces garrison size and food.</td>
+<td>Blood Curse</td>
+<td style="text-align: right;">50</td>
+<td>2 years</td>
+<td>Injures the caster and places a wasting curse on the target.</td>
 </tr>
 <tr>
-<td>Glacial Tomb</td>
-<td>Siege version weakens defenses and garrison size.</td>
+<td>Beastly Transformation</td>
+<td style="text-align: right;">25</td>
+<td>—</td>
+<td><a href="vampire.html">Vampires</a> only. 180 days: +8 Martial and −8 to every other attribute.</td>
 </tr>
 <tr>
-<td>Cataclysmic Eruption</td>
-<td>Siege version heavily damages defenses and garrison size.</td>
+<td>Vampiric Feeding</td>
+<td style="text-align: right;">None</td>
+<td>1 year</td>
+<td><a href="vampire.html">Vampires</a> only. The caster gains 2 health, and another adult in the country loses 3.</td>
+</tr>
+<tr>
+<td>Yedidyhan's Covenant</td>
+<td style="text-align: right;">None</td>
+<td>5 years</td>
+<td>Offers the blood-curse to a courtier. A loyal one may accept and rise as a vampire. See <a href="yedidyhan.html">Yedidyhan</a>.</td>
 </tr>
 </tbody>
 </table>
+<h2 id="folk-spells">Folk Spells<a class="headerlink" href="#folk-spells" title="Permanent link">¶</a></h2>
+<p><a href="folk-magic.html">Folk magic</a> is learned from teachers, one spell at a time, and costs no spell points. Several of these rites succeed only about one time in ten. Folk teachers will tell you this is not a flaw.</p>
+<table>
+<thead>
+<tr>
+<th>Spell</th>
+<th>Cooldown</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hearthward</td>
+<td>90 days</td>
+<td>180 days: local defense +10% and unrest −0.5 in the settlement where the caster's army stands. Blocks Tier I siege and city-strike magic. Every folk teacher knows it.</td>
+</tr>
+<tr>
+<td>Ancestral Rumination</td>
+<td>90 days</td>
+<td>A one-in-ten chance of military experience, an innovation, or +1 Zeal.</td>
+</tr>
+<tr>
+<td>Atheus' Blessing</td>
+<td>90 days</td>
+<td>365 days: a character gains +1 Charisma and fertility +25%.</td>
+</tr>
+<tr>
+<td>Berserker Rage</td>
+<td>180 days</td>
+<td>180 days: +10 Martial, −10 to every other attribute, and army morale +5%.</td>
+</tr>
+<tr>
+<td>Blade Storm</td>
+<td>90 days</td>
+<td>The target loses 2 health.</td>
+</tr>
+<tr>
+<td>Bloodlust</td>
+<td>180 days</td>
+<td>180 days: +10 Martial and −12 to every other attribute.</td>
+</tr>
+<tr>
+<td>Cafea's Blessing</td>
+<td>90 days</td>
+<td>365 days: a character gains +1 Charisma and fertility +35%.</td>
+</tr>
+<tr>
+<td>Cafea's Breath</td>
+<td>1 year</td>
+<td>A one-in-ten chance to heal one of the caster's lasting injuries.</td>
+</tr>
+<tr>
+<td>Channeled Stars</td>
+<td>90 days</td>
+<td>A one-in-ten chance of +1 to a random attribute.</td>
+</tr>
+<tr>
+<td>Coils of the Serpent</td>
+<td>1 year</td>
+<td>365 days: enslavement efficiency +10%.</td>
+</tr>
+<tr>
+<td>Craftsman's Knowledge</td>
+<td>90 days</td>
+<td>A one-in-ten chance of +1 Finesse.</td>
+</tr>
+<tr>
+<td>Dreaming</td>
+<td>90 days</td>
+<td>A one-in-ten chance of military experience, +1 Martial, or an innovation.</td>
+</tr>
+<tr>
+<td>Explosion</td>
+<td>1 day</td>
+<td>A one-in-ten chance to kill about a fifth of the pops where the caster's army stands in enemy land, and to halve its defenses for 64 days.</td>
+</tr>
+<tr>
+<td>Golden Hands</td>
+<td>90 days</td>
+<td>A one-in-ten chance of a free province investment.</td>
+</tr>
+<tr>
+<td>Gozon's Blessing</td>
+<td>90 days</td>
+<td>A one-in-ten chance of +1 to +3 Zeal.</td>
+</tr>
+<tr>
+<td>Great Flare of the Setting Sun</td>
+<td>1 day</td>
+<td>An enemy commander's army or navy takes 30% damage.</td>
+</tr>
+<tr>
+<td>Hellas' Light</td>
+<td>90 days</td>
+<td>A one-in-ten chance to blind the target, or to kill one already blind.</td>
+</tr>
+<tr>
+<td>Hypnosis</td>
+<td>180 days</td>
+<td>A one-in-ten chance to make a character of your own country submissive, then weak-willed, then loyal.</td>
+</tr>
+<tr>
+<td>Imperial Dragon's Claw</td>
+<td>1 day</td>
+<td>An enemy commander's unit takes 5% damage.</td>
+</tr>
+<tr>
+<td>Kinweaving</td>
+<td>1 year per territory</td>
+<td>Brings one local pop into the ruling people's culture and form. See <a href="folk-magic.html#kinweaving">Folk Magic</a>.</td>
+</tr>
+<tr>
+<td>Kon's Wisdom</td>
+<td>90 days</td>
+<td>A one-in-ten chance of +1 to a random attribute.</td>
+</tr>
+<tr>
+<td>Na'athran's Blessing</td>
+<td>90 days</td>
+<td>A one-in-ten chance of a free province investment.</td>
+</tr>
+<tr>
+<td>Psalm of the Three Days</td>
+<td>1 year</td>
+<td>Known only to the masters of the <a href="order-of-yvius-balthazar.html">Order of Yvius Balthazar</a>. Friendly armies in the battle gain 1 morale and enemies lose 0.5. The singer's armies fight harder for 90 days.</td>
+</tr>
+<tr>
+<td>Raging Dragon</td>
+<td>180 days</td>
+<td>180 days: cavalry and horse archers gain offense +7.5% and speed +12.5%.</td>
+</tr>
+<tr>
+<td>Revelations of the Way</td>
+<td>90 days</td>
+<td>A one-in-ten chance of +1 Zeal, +1 Martial, or an innovation.</td>
+</tr>
+<tr>
+<td>Scramble</td>
+<td>180 days</td>
+<td>180 days: infantry speed +7.5%.</td>
+</tr>
+<tr>
+<td>Serpentine Scrying</td>
+<td>30 days</td>
+<td>A one-in-ten chance of military experience.</td>
+</tr>
+<tr>
+<td>Serpentine Swords</td>
+<td>1 day</td>
+<td>An enemy commander's unit takes 4% damage.</td>
+</tr>
+<tr>
+<td>Steal</td>
+<td>30 days</td>
+<td>Takes 25 gold from an enemy commander's own purse.</td>
+</tr>
+<tr>
+<td>Stinging Nettles</td>
+<td>1 day</td>
+<td>An enemy commander's unit takes 4% damage.</td>
+</tr>
+<tr>
+<td>Summon Emzalian Alligators</td>
+<td>1 year, realm</td>
+<td>Raises three alligator cohorts that fight 35% better in marshes.</td>
+</tr>
+<tr>
+<td>Sword of Jaoz</td>
+<td>90 days</td>
+<td>A one-in-ten chance to maim the target, or to kill one already maimed.</td>
+</tr>
+<tr>
+<td>Unified Blades</td>
+<td>180 days</td>
+<td>180 days: infantry offense +12.5% and discipline +7.5%.</td>
+</tr>
+<tr>
+<td>Victory's Blessing</td>
+<td>180 days</td>
+<td>180 days: the caster gains +3 Martial, and commanded armies gain morale +25%.</td>
+</tr>
+<tr>
+<td>Water Walker</td>
+<td>180 days</td>
+<td>180 days: ship capture chance +85%, naval damage dealt +25%, and naval damage taken +25%.</td>
+</tr>
+</tbody>
+</table>
+<p><em>See also: <a href="spellbook.html">The Spellbook</a>, <a href="magic.html">Magic</a>, <a href="magic-instructions.html">Magic Instructions</a>, <a href="magic-styles.html">Magic Styles</a>, <a href="folk-magic.html">Folk Magic</a>, <a href="lichdom.html">Lichdom</a>, and <a href="wild-dragons-and-dominions.html">Wild Dragons and Draconic Dominions</a>.</em></p>
     </div>
   </div>
   <section class="related"><div class="rule" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none">
@@ -829,8 +1056,8 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="aldic.html"><span class="chip-c">Magic</span>Aldic</a><a class="chip" href="amten.html"><span class="chip-c">Magic</span>Amten</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="helluvianism.html"><span class="chip-c">Religions</span>Helluvianism</a><a class="chip" href="magic.html"><span class="chip-c">Magic</span>Magic</a><a class="chip" href="magic-styles.html"><span class="chip-c">Magic</span>Magic Styles</a><a class="chip" href="melodian.html"><span class="chip-c">Magic</span>Melodian</a><a class="chip" href="omnic.html"><span class="chip-c">Magic</span>Omnic</a><a class="chip" href="zainudianism.html"><span class="chip-c">Religions</span>Zainudianism</a><a class="chip" href="character-interactions.html"><span class="chip-c">Lore</span>Character Interactions</a><a class="chip" href="development-rankings.html"><span class="chip-c">Magic</span>Magical Development Rankings</a><a class="chip" href="magic-instructions.html"><span class="chip-c">Magic</span>Magic Instructions</a></div></section>
-  <nav class="pagenav"><a class="pn prev" href="omnic.html"><span>Previous</span><strong>Omnic</strong></a></nav>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="aldic.html"><span class="chip-c">Magic</span>Aldic</a><a class="chip" href="amten.html"><span class="chip-c">Magic</span>Amten</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="lichdom.html"><span class="chip-c">Magic</span>Lichdom</a><a class="chip" href="magic.html"><span class="chip-c">Magic</span>Magic</a><a class="chip" href="magic-instructions.html"><span class="chip-c">Magic</span>Magic Instructions</a><a class="chip" href="magic-styles.html"><span class="chip-c">Magic</span>Magic Styles</a><a class="chip" href="melodian.html"><span class="chip-c">Magic</span>Melodian</a><a class="chip" href="omnic.html"><span class="chip-c">Magic</span>Omnic</a><a class="chip" href="order-of-yvius-balthazar.html"><span class="chip-c">Countries</span>Order of Yvius Balthazar</a><a class="chip" href="spellbook.html"><span class="chip-c">Magic</span>The Spellbook</a><a class="chip" href="vampire.html"><span class="chip-c">Races</span>Vampires</a></div></section>
+  <nav class="pagenav"><a class="pn prev" href="omnic.html"><span>Previous</span><strong>Omnic</strong></a><a class="pn next" href="spellbook.html"><span>Next</span><strong>The Spellbook</strong></a></nav>
 </article>
 
 
@@ -850,6 +1077,7 @@
       </div>
       <div>
         <h4>The Archive</h4>
+        <a href="world-map.html">The World Map</a><a href="journeys.html">Journeys</a><a href="find-your-realm.html">Find Your Realm</a><a href="spellbook.html">The Spellbook</a>
         <a href="history.html">Historical Ages</a>
         <a href="timeline.html">Complete Timeline</a>
         <a href="glossary.html">Glossary</a>

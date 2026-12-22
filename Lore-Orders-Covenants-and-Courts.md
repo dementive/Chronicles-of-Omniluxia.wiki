@@ -1,5 +1,9 @@
 # Orders, Covenants, and Courts
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/mount-balthazar.jpg" alt="One of the ways beneath Mount Balthazar. The ewes that stray inside do not come back out."><figcaption>One of the ways beneath Mount Balthazar. The ewes that stray inside do not come back out.</figcaption></figure>
+<!-- painting:end -->
+
 *[Lore Updates](Lore-Updates) · [Order of Yvius Balthazar](Order-of-Yvius-Balthazar) · [Yedidyhan](Yedidyhan) · [Shannahs Court](Shannahs-Court) · [Pastoral Council](Pastoral-Council) · [Helluvianism](Helluvianism)*
 
 ## omni balthazarian endgame

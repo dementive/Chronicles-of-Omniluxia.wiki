@@ -3,7 +3,7 @@
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="PIL">
   <figure>
-    <img src="assets/flags/pileser.png" alt="Flag of Pileser">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/pileser.png" alt="Flag of Pileser">
     <figcaption>Pileser flag</figcaption>
   </figure>
   <dl>
@@ -17,7 +17,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/pileser.png" alt="Map silhouette of Pileser">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/pileser.png" alt="Map silhouette of Pileser">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

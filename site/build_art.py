@@ -2,206 +2,102 @@
 """
 Chronicles of Omniluxia - wiki site art pipeline.
 
-Reads the mod's own .dds art (loading screens, main menu background, logo,
-coats of arms) and produces web-ready, colour-graded imagery for the static
-wiki site.
-
-The loading screens are raw in-game captures: bright, high-detail, obviously
-gameplay. To serve as cinematic heroes behind text they are graded down into
-atmospheric plates -- softened, desaturated, crushed toward an obsidian-and-gold
-duotone, and vignetted. The result reads as mood, not as a screenshot.
-
-This script lives in the wiki repo but the source art lives in the mod repo, so
-it needs to be told where that is. In order of preference:
+Turns the mod's own paintings into web images. It reads site/art.json and nothing
+else: a picture that is not on that list cannot reach the wiki. The list's "rule"
+says what may be added to it. No Paradox art, and no art borrowed from other mods.
 
     python3 site/build_art.py --mod "C:/path/to/mod/Omniluxia"
-    set OMNI_MOD=C:/path/to/mod/Omniluxia   (env var)
-    pass --mod explicitly when running this script locally
+    set OMNI_MOD=C:/path/to/mod/Omniluxia   (instead of --mod)
 
-The graded output is committed alongside the site, so this only needs re-running
-when the mod's artwork itself changes.
-
-Usage:  python3 site/build_art.py [--mod PATH] [--out PATH]
+Writes, all committed with the site, so this only needs rerunning when art changes:
+    assets/art/<file>.jpg         the paintings, for articles and their headers
+    assets/img/hero-NN-*.jpg      dimmed plates for pages with no painting of their own
+    assets/img/tex-NN.jpg         blurred plates for cards
+    assets/img/sigils-*.jpg, logo.png   the mod's own menu background and wordmark
 """
 
 import argparse
+import json
 import os
 import sys
-from PIL import Image, ImageFilter, ImageEnhance
+
+from PIL import Image, ImageEnhance, ImageFilter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-
-MOD_ROOT = os.environ.get("OMNI_MOD")
-OUT = os.path.join(HERE, "assets", "img")
-
-# --- palette -----------------------------------------------------------------
-# Sampled from gfx/interface/frontend/main_menu_background.dds: the mod's own
-# glowing sigil rings. Shadow end is a cold near-black, highlight end warm gold.
-SHADOW = (10, 9, 14)
-MIDTONE = (74, 52, 38)
-HIGHLIGHT = (240, 186, 108)
-
-N_LOADSCREENS = 15
+IMG = os.path.join(HERE, "assets", "img")
+ART = os.path.join(HERE, "assets", "art")
 
 
-def duotone_ramp():
-    """256-entry RGB lookup ramp: obsidian -> warm brown -> gold."""
-    ramp = []
-    for i in range(256):
-        t = i / 255.0
-        if t < 0.5:
-            u = t / 0.5
-            a, b = SHADOW, MIDTONE
-        else:
-            u = (t - 0.5) / 0.5
-            a, b = MIDTONE, HIGHLIGHT
-        ramp.append(tuple(int(a[c] + (b[c] - a[c]) * u) for c in range(3)))
-    return ramp
+def trim(im):
+    """Cut the thin white or black edges some of the originals carry."""
+    im = im.convert("RGB")
+    grey = im.convert("L")
+    w, h = im.size
+
+    def flat(box):
+        lo, hi = grey.crop(box).getextrema()
+        return hi - lo < 14 and (lo > 235 or hi < 8)
+
+    top = bottom = 0
+    while top < h // 12 and flat((w // 10, top, w - w // 10, top + 1)):
+        top += 1
+    while bottom < h // 12 and flat((w // 10, h - bottom - 1, w - w // 10, h - bottom)):
+        bottom += 1
+    pad = 3 if top or bottom else 0
+    return im.crop((pad, top + pad, w - pad, h - bottom - pad))
 
 
-RAMP = duotone_ramp()
+def fit(im, width):
+    return im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
 
 
-def apply_duotone(img, strength=0.55):
-    """Blend the image toward the obsidian/gold duotone ramp."""
-    lum = img.convert("L")
-    flat = lum.point(lambda v: v)
-    r = flat.point([RAMP[i][0] for i in range(256)])
-    g = flat.point([RAMP[i][1] for i in range(256)])
-    b = flat.point([RAMP[i][2] for i in range(256)])
-    toned = Image.merge("RGB", (r, g, b))
-    return Image.blend(img, toned, strength)
+def cover(im, size):
+    scale = max(size[0] / im.width, size[1] / im.height)
+    im = im.resize((round(im.width * scale), round(im.height * scale)), Image.LANCZOS)
+    x, y = (im.width - size[0]) // 2, (im.height - size[1]) // 2
+    return im.crop((x, y, x + size[0], y + size[1]))
 
 
-def vignette(img, power=0.85):
-    """Radial darkening so text sits legibly over the centre and edges recede."""
-    w, h = img.size
-    # Build a small radial mask and upscale - far faster than per-pixel work.
-    small = 96
-    mask = Image.new("L", (small, small), 0)
-    px = mask.load()
-    cx = cy = (small - 1) / 2.0
-    maxd = (cx ** 2 + cy ** 2) ** 0.5
-    for y in range(small):
-        for x in range(small):
-            d = ((x - cx) ** 2 + (y - cy) ** 2) ** 0.5 / maxd
-            v = 1.0 - (d ** 1.7) * power
-            px[x, y] = max(0, min(255, int(v * 255)))
-    mask = mask.resize((w, h), Image.BICUBIC).filter(ImageFilter.GaussianBlur(w / 40))
-    black = Image.new("RGB", (w, h), (4, 4, 7))
-    return Image.composite(img, black, mask)
-
-
-def grade_hero(src_path):
-    """Full grade for a 1920x1080 cinematic hero plate."""
-    im = Image.open(src_path).convert("RGB")
-
-    # Soften the low-poly gameplay detail without erasing the landscape shape.
-    im = im.filter(ImageFilter.GaussianBlur(2.2))
-
-    # Pull saturation down, then re-tint through the duotone.
-    im = ImageEnhance.Color(im).enhance(0.42)
-    im = apply_duotone(im, strength=0.58)
-
-    # Crush toward the dark end so overlaid text always wins on contrast.
-    im = ImageEnhance.Brightness(im).enhance(0.46)
-    im = ImageEnhance.Contrast(im).enhance(1.14)
-
-    im = vignette(im, power=0.9)
-    return im
-
-
-def grade_texture(hero):
-    """Heavily blurred plate for section backgrounds and card fills."""
-    t = hero.resize((480, 270), Image.LANCZOS)
-    t = t.filter(ImageFilter.GaussianBlur(14))
-    t = ImageEnhance.Brightness(t).enhance(0.8)
-    return t
-
-
-def save_jpg(im, name, quality=82, widths=(1280, 800)):
-    """Write responsive widths; returns list of written filenames.
-
-    Every file is width-suffixed, with no bare-name variant. Only sizes the
-    site actually loads are produced: 1280 for the desktop hero plates, 800 for
-    narrow viewports and the social preview image. These are heavily blurred,
-    vignetted backgrounds, so a 1280 plate stretched across a wider display is
-    indistinguishable from a native-resolution one and costs a third as much.
-    """
-    written = []
-    for w in widths:
-        h = int(im.height * (w / im.width))
-        r = im.resize((w, h), Image.LANCZOS)
-        fn = f"{name}-{w}.jpg"
-        path = os.path.join(OUT, fn)
-        r.save(path, "JPEG", quality=quality, optimize=True, progressive=True)
-        written.append((fn, os.path.getsize(path)))
-    return written
+def save(im, path, quality):
+    im.save(path, "JPEG", quality=quality, optimize=True, progressive=True)
+    return os.path.getsize(path)
 
 
 def main():
-    global MOD_ROOT, OUT
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mod", default=MOD_ROOT,
-                    help="Path to the Omniluxia mod repository (source of the "
-                         ".dds artwork)")
-    ap.add_argument("--out", default=OUT, help="Where to write graded images")
+    ap.add_argument("--mod", default=os.environ.get("OMNI_MOD"), help="Path to the Omniluxia mod repository")
     a = ap.parse_args()
-    MOD_ROOT, OUT = a.mod, a.out
-
-    if not MOD_ROOT:
-        sys.exit("This script needs the mod repo for its source art. Pass "
-                 "--mod PATH or set OMNI_MOD.\n"
-                "The already-graded images in site/assets/img/ are "
-                 "committed, so you only need this when the art changes.")
-
-    if not os.path.isdir(os.path.join(MOD_ROOT, "gfx", "loadingscreens")):
-        sys.exit(f"No gfx/loadingscreens/ under: {MOD_ROOT}\n"
-                 f"This script needs the mod repo for its source art. Pass "
-                 f"--mod PATH or set OMNI_MOD.\n"
-                f"The already-graded images in site/assets/img/ are "
-                 f"committed, so you only need this when the art changes.")
-
-    os.makedirs(OUT, exist_ok=True)
-    total = 0
-
-    # --- loading screens -> hero plates --------------------------------------
-    ls_dir = os.path.join(MOD_ROOT, "gfx", "loadingscreens")
-    for i in range(N_LOADSCREENS):
-        src = os.path.join(ls_dir, f"load_{i}.dds")
-        if not os.path.exists(src):
-            print(f"  ! missing {src}", file=sys.stderr)
-            continue
-        hero = grade_hero(src)
-        for fn, size in save_jpg(hero, f"hero-{i:02d}"):
-            total += size
-        tex = grade_texture(hero)
-        tp = os.path.join(OUT, f"tex-{i:02d}.jpg")
-        tex.save(tp, "JPEG", quality=70, optimize=True)
-        total += os.path.getsize(tp)
-        print(f"  hero-{i:02d}  graded")
-
-    # --- main menu background: already dark and gold, needs only a light touch
-    mm = os.path.join(MOD_ROOT, "gfx", "interface", "frontend",
-                      "main_menu_background.dds")
-    if os.path.exists(mm):
-        im = Image.open(mm).convert("RGB")
-        im = ImageEnhance.Brightness(im).enhance(0.92)
-        im = vignette(im, power=0.45)
-        for fn, size in save_jpg(im, "sigils", quality=86):
-            total += size
-        print("  sigils   graded (main menu background)")
-
-    # --- logo -----------------------------------------------------------------
-    lg = os.path.join(MOD_ROOT, "gfx", "interface", "frontend",
-                      "game_logo_main_menu.dds")
-    if os.path.exists(lg):
-        im = Image.open(lg).convert("RGBA")
-        im = im.crop(im.getbbox() or (0, 0, im.width, im.height))
-        im.save(os.path.join(OUT, "logo.png"), optimize=True)
-        print("  logo     trimmed")
-
-    print(f"\nWrote art to {OUT}  ({total / 1024 / 1024:.1f} MB)")
+    if not a.mod or not os.path.isdir(os.path.join(a.mod, "gfx")):
+        sys.exit("Point --mod (or OMNI_MOD) at the mod repository. The finished images are already committed, "
+                 "so this is only needed when the art changes.")
+    with open(os.path.join(HERE, "art.json"), encoding="utf-8") as f:
+        plan = json.load(f)
+    root = os.path.join(a.mod, *plan["source_root"].split("/"))
+    os.makedirs(IMG, exist_ok=True)
+    os.makedirs(ART, exist_ok=True)
+    total, paintings = 0, {}
+    for entry in plan["paintings"]:
+        if entry.get("proof") not in ("record", "signature"):
+            sys.exit(f"{entry['file']}: say how this is known to be Omniluxia's own art (see the rule in art.json)")
+        im = trim(Image.open(os.path.normpath(os.path.join(root, entry["source"]))))
+        paintings[entry["file"]] = im
+        total += save(fit(im, 1600), os.path.join(ART, entry["file"] + ".jpg"), 80)
+    for i, name in enumerate(plan["plates"]):
+        plate = ImageEnhance.Color(cover(paintings[name], (1280, 720))).enhance(0.82)
+        plate = ImageEnhance.Brightness(plate).enhance(0.80)
+        total += save(plate, os.path.join(IMG, f"hero-{i:02d}-1280.jpg"), 78)
+        total += save(plate.resize((800, 450), Image.LANCZOS), os.path.join(IMG, f"hero-{i:02d}-800.jpg"), 78)
+        blur = plate.resize((480, 270), Image.LANCZOS).filter(ImageFilter.GaussianBlur(5))
+        total += save(blur, os.path.join(IMG, f"tex-{i:02d}.jpg"), 72)
+    front = os.path.join(a.mod, "gfx", "interface", "frontend")
+    menu, logo = os.path.join(front, "main_menu_background.dds"), os.path.join(front, "game_logo_main_menu.dds")
+    if os.path.exists(menu):
+        im = ImageEnhance.Brightness(Image.open(menu).convert("RGB")).enhance(0.92)
+        total += save(fit(im, 1280), os.path.join(IMG, "sigils-1280.jpg"), 86) + save(fit(im, 800), os.path.join(IMG, "sigils-800.jpg"), 86)
+    if os.path.exists(logo):
+        im = Image.open(logo).convert("RGBA")
+        im.crop(im.getbbox() or (0, 0, im.width, im.height)).save(os.path.join(IMG, "logo.png"), optimize=True)
+    print(f"{len(paintings)} paintings and {len(plan['plates'])} plates, {total / 1048576:.1f} MB")
 
 
 if __name__ == "__main__":

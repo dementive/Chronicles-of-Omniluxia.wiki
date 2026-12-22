@@ -1,9 +1,13 @@
 # Cymeva Atheus
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/cymeva-atheus.jpg" alt="The First City of Atheus, where the old scholars&#x27; hall has outlived the empire that built it."><figcaption>The First City of Atheus, where the old scholars' hall has outlived the empire that built it.</figcaption></figure>
+<!-- painting:end -->
+
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="ACY">
   <figure>
-    <img src="assets/flags/cymeva-atheus.png" alt="Flag of Cymeva Atheus">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/cymeva-atheus.png" alt="Flag of Cymeva Atheus">
     <figcaption>Cymeva Atheus flag</figcaption>
   </figure>
   <dl>
@@ -18,7 +22,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/cymeva-atheus.png" alt="Map silhouette of Cymeva Atheus">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/cymeva-atheus.png" alt="Map silhouette of Cymeva Atheus">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

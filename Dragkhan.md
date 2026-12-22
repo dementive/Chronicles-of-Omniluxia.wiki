@@ -1,5 +1,9 @@
 # Dragkhans
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/dragkhan-tent.jpg" alt="The tent of a Dragkhan commander on campaign."><figcaption>The tent of a Dragkhan commander on campaign.</figcaption></figure>
+<!-- painting:end -->
+
 The **Dragkhans** are one of the oldest races in Omniluxia, descended from dragons and tied to the long history of the Dragon Mountains, the Zainddian Steppes, Morrigon, and the [Soventeir Empire](Soventeir-Empire).
 
 ## Origins
@@ -25,4 +29,4 @@ This transformation let the Sovenerians claim to be legitimate heirs of the [Zan
 * Jarenamid Dragkhans, heirs of [Jarenam the Formidable](Jarenam)
 * Old Dragkhans
 
-*See also: [Soventeir Empire](Soventeir-Empire), [Uttarasmake](Uttarasmake), [Dragon](Dragon), [Old Dragkhan](Old-Dragkhan), [Morrigon](Morrigon), and [Races](Races).*
+*See also: [Western Isles](Western-Isles), [Urzhaketh](Urzhaketh), [Soventeir Empire](Soventeir-Empire), [Uttarasmake](Uttarasmake), [Dragon](Dragon), [Old Dragkhan](Old-Dragkhan), [Morrigon](Morrigon), and [Races](Races).*

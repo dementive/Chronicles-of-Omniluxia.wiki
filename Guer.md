@@ -1,5 +1,9 @@
 # Guer
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/mount-arteth.jpg" alt="Andi Luguidonis, at the foot of Mount Arteth."><figcaption>Andi Luguidonis, at the foot of Mount Arteth.</figcaption></figure>
+<!-- painting:end -->
+
 **Guer** was the human hero of the Party of the Great Heroes who became the legendary founder of the orcish **Gotzon** tradition. His victory over [Onageter](Onageter) redirected orcish history during the [Wonder Age](Wonder-Age).
 
 ## The Great Heroes

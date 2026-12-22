@@ -269,7 +269,7 @@ def draw_continent(
 def atlas_block(name: str, info: dict) -> str:
     slug = info["slug"]
     return f"""<figure class="country-map continent-map">
-  <img src="assets/maps/continents/{slug}.png" alt="Map silhouette of {name}">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/continents/{slug}.png" alt="Map silhouette of {name}">
   <figcaption>{info['summary']}</figcaption>
 </figure>"""
 

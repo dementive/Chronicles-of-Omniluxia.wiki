@@ -1,5 +1,9 @@
 # The Star Lords (Stellarics)
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/cuwa.jpg" alt="A guildhouse chamber at Cuwa, above Northstar Bay."><figcaption>A guildhouse chamber at Cuwa, above Northstar Bay.</figcaption></figure>
+<!-- painting:end -->
+
 The **Stellarics** are human civilizations around **Northstar Bay** in eastern [Luxterra](Luxterra). They are divided between settled tribes of plains and forests and the powerful **Stellaric Republics** centered on the **Tayngvw Mountains**.
 
 ## The Fallen Star
@@ -21,5 +25,9 @@ The Stellarics are famed craftsmen. They combine prized **dyes** and **glass** i
 Their great ambition is to unite the **Stellaric Faithful** and proclaim the **Stellaric Consortium**, a religious and economic bulwark against [Blood-Stained](Blood-Stained) [Drow](Drow) raiders to the north and the Norrskalkieans to the south.
 
 Ascendic [High Elves](High-Elf) hold a few coastal territories but remain too weak to challenge the Stellarics directly. Contact with elusive [Sea Elves](Sea-Elf) still brings rare visitors sailing into Stellaric ports.
+
+## The road to World's End
+
+The merchant republic of **Wakvircu**, on Northstar Bay, holds a contract eighty years old that somebody at the far edge of the world has never paid. Its guilds may send an envoy to collect. [The Stellarix Voyage](Stellarix-Voyage) explains how to outfit the fleet, and why the bosun starts singing.
 
 *See also: [Stellaric](Stellaric), [Luxterra](Luxterra), [Drow](Drow), [Blood-Stained](Blood-Stained), and [Sea Elves](Sea-Elf).*

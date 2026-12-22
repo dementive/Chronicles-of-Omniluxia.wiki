@@ -2,6 +2,10 @@
 
 <!-- primary-category: religions -->
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/omostthanat.jpg" alt="An Omostthanat is proclaimed."><figcaption>An Omostthanat is proclaimed.</figcaption></figure>
+<!-- painting:end -->
+
 An **Omostthanat** is a sacred expedition called by the **Shannah** in the name of **Hellas**. Its summons asks independent [Helluvian](Helluvianism) rulers to support a common war with soldiers or offerings of gold. The new campaign accounts preserve both the clergy's promise of sacred duty and the anxieties of rulers and families whose people must bear the cost.
 
 <aside class="lore-note"><p>Religious explanations reflect the beliefs of their adherents. Future campaigns may take different courses.</p></aside>
@@ -43,4 +47,4 @@ Calling an expedition requires peace, **250 gold**, **50 political influence**, 
 
 [Shahanat Authority](Shannah#shahanat-authority) changes AI willingness to join or donate, from one-quarter of the baseline weight at the lowest tier to twice the baseline at the highest. These weights do not compel a ruler to participate. The [Helluvian Faith window](Shannah#the-faith-window) now provides the campaign controls alongside decrees and councils.
 
-*See also: [Helluvianism](Helluvianism), [Campaign Systems](Campaign-Systems), [Marenica Sea](Marenica-Sea), and [Sources](Sources).*
+*See also: [The Veiled Lamps](Journeys-of-the-Breaking#the-veiled-lamps), [Helluvianism](Helluvianism), [Campaign Systems](Campaign-Systems), [Marenica Sea](Marenica-Sea), and [Sources](Sources).*

@@ -1,5 +1,9 @@
 # High Elven Civil War
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/elven-tent.jpg" alt="An elven war tent. Both sides of the civil war furnished theirs alike."><figcaption>An elven war tent. Both sides of the civil war furnished theirs alike.</figcaption></figure>
+<!-- painting:end -->
+
 The **High Elven Civil War**, also called the **Great High Elven Civil War**, was the struggle that divided the slaver-empire founded by [Atheus the Conqueror](Atheus). It began after **Atheus the Younger** was killed at the Battle of Athlarethere in 635 LC, leaving **Calidriel Atheus** and **Cymeva Atheus** to fight over his inheritance.
 
 ## A divided empire

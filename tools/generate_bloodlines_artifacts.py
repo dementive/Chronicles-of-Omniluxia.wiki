@@ -105,7 +105,13 @@ def effect_text(effects: dict[str, list[str]]) -> str:
     return "<br>".join(pieces) if pieces else "No mechanical effects found."
 
 
+# Icons that were not made for Omniluxia, and so stay off the wiki.
+BORROWED_ICONS = {"blood_of_atheusian_shores"}
+
+
 def icon_for(trait: str) -> str:
+    if trait in BORROWED_ICONS:
+        return ""
     src = MOD / "gfx" / "interface" / "icons" / "traits" / f"{trait}.dds"
     if not src.exists():
         return ""
@@ -114,7 +120,7 @@ def icon_for(trait: str) -> str:
     img = Image.open(src).convert("RGBA")
     img.thumbnail((72, 72))
     img.save(dst)
-    return f'<img class="bloodline-icon" src="assets/icons/bloodlines/{trait}.png" alt="">'
+    return f'<img class="bloodline-icon" src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/icons/bloodlines/{trait}.png" alt="">'
 
 
 def generate_bloodlines() -> None:

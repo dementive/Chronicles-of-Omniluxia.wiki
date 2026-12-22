@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Magic Instructions — Chronicles of Omniluxia</title>
-<meta name="description" content="Opens a short guide explaining how characters learn magic, how formal magic academies work, and how special spells are unlocked.">
+<meta name="description" content="A character may learn magic beneath an academy&#x27;s vaulted roof, or from a widow in a hut at the edge of town who charges fifty gold and disapproves of academies. Both kinds of learn">
 <meta property="og:title" content="Magic Instructions — Chronicles of Omniluxia">
-<meta property="og:description" content="Opens a short guide explaining how characters learn magic, how formal magic academies work, and how special spells are unlocked.">
+<meta property="og:description" content="A character may learn magic beneath an academy&#x27;s vaulted roof, or from a widow in a hut at the edge of town who charges fifty gold and disapproves of academies. Both kinds of learn">
 <meta property="og:image" content="assets/img/sigils-800.jpg">
 <meta property="og:type" content="article">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Magic Instructions — Chronicles of Omniluxia">
-<meta name="twitter:description" content="Opens a short guide explaining how characters learn magic, how formal magic academies work, and how special spells are unlocked.">
+<meta name="twitter:description" content="A character may learn magic beneath an academy&#x27;s vaulted roof, or from a widow in a hut at the edge of town who charges fifty gold and disapproves of academies. Both kinds of learn">
 <meta name="twitter:image" content="assets/img/sigils-800.jpg">
 <meta name="theme-color" content="#0a090e">
 
@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=9ac67d1705">
-<script src="assets/site.js?v=9ac67d1705" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=cd2afb55d3">
+<script src="assets/site.js?v=cd2afb55d3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,8 +51,11 @@
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
           <a href="all.html">All Pages</a>
+          <a class="nav-map" href="world-map.html">World Map</a>
       </nav>
     </details>
+    <script>/* close the menu on small screens before the page is drawn, so nothing below it moves */
+    if (window.matchMedia("(max-width: 1300px)").matches) document.querySelector(".nav-menu").open = false;</script>
   </div>
 </header>
 
@@ -64,27 +67,123 @@
       <a class="eyebrow" href="c-magic.html">Magic</a>
       <h1>Magic Instructions</h1>
 
-      <p class="meta"><span>223 words</span><i>&middot;</i><span>1 min read</span></p>
+      <p class="meta"><span>1,092 words</span><i>&middot;</i><span>5 min read</span></p>
     </div>
+
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#opening-the-magic-menu">Opening the magic menu</a></li><li><a href="#learning-magic">Learning magic</a></li><li><a href="#schools-and-tiers">Schools and tiers</a></li><li><a href="#mana-and-cooldowns">Mana and cooldowns</a></li><li><a href="#cities-and-spellbooks">Cities and spellbooks</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#the-academys-path">The academy's path</a></li><li><a href="#the-spellbook">The Spellbook</a></li><li><a href="#the-great-rites">The Great Rites</a></li><li><a href="#folk-teachers">Folk teachers</a></li><li><a href="#mana-and-cooldowns">Mana and cooldowns</a></li><li><a href="#wards">Wards</a></li><li><a href="#magic-in-war">Magic in war</a></li></ol></nav>
     <div class="prose">
 
-      <p>Opens a short guide explaining how characters learn magic, how formal magic academies work, and how special spells are unlocked.</p>
-<h2 id="opening-the-magic-menu">Opening the magic menu<a class="headerlink" href="#opening-the-magic-menu" title="Permanent link">¶</a></h2>
-<p>Use the Magic button on a character to open that character's spell options. The menu can show personal casting, selecting one of your mages to cast on a target, army empowerment, siege magic, and formal study depending on context.</p>
-<h2 id="learning-magic">Learning magic<a class="headerlink" href="#learning-magic" title="Permanent link">¶</a></h2>
-<p>Characters learn through the Study Magic flow, usually from a Magic Academy. A character chooses a school, learns beginner and intermediate spells through academies, and can later seek advanced or master spellbooks from a Mage Tower.</p>
-<h2 id="schools-and-tiers">Schools and tiers<a class="headerlink" href="#schools-and-tiers" title="Permanent link">¶</a></h2>
-<p>Omniluxia uses <a href="omnic.html">Omnic</a>, <a href="aldic.html">Aldic</a>, <a href="amten.html">Amten</a>, <a href="melodian.html">Melodian</a>, and Folk magic. Spell options only appear when the caster knows the spell, has enough mana, and meets the target conditions. Beginner, intermediate, advanced, and master spell purchases use the costs shown in the city spellbook menus.</p>
+      <!-- primary-category: magic -->
+
+<p>A character may learn magic beneath an academy's vaulted roof, or from a widow in a hut at the edge of town who charges fifty gold and disapproves of academies. Both kinds of learning last for life. Neither passes to an heir.</p>
+<p>This guide explains how characters study, how they choose and cast spells, and how they defend themselves against other people's.</p>
+<h2 id="the-academys-path">The academy's path<a class="headerlink" href="#the-academys-path" title="Permanent link">¶</a></h2>
+<ol>
+<li>Bring the character to a territory with a <strong>Magic Academy</strong>. The character needs more than 33 loyalty.</li>
+<li>Open the character's window and choose <strong>Visit City</strong>, then <strong>Magic Academy</strong>, then <strong>Study Magic</strong>.</li>
+<li>Pick a school, a class, and a tier. Check the cost before you enroll. A ruler's course is paid from the treasury, and everyone else pays from their own purse.</li>
+</ol>
+<p>Study takes time and may bring setbacks as well as rewards. Every completed course raises the character one rank in its class, and the first makes them a <strong>Mage</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Title</th>
+<th>Earned by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mage</strong></td>
+<td>Completing a first course</td>
+</tr>
+<tr>
+<td><strong>Archmage</strong></td>
+<td>Mastering two classes</td>
+</tr>
+<tr>
+<td><strong>Grand Archmage</strong></td>
+<td>Mastering four classes</td>
+</tr>
+<tr>
+<td><strong>Magus Supreme</strong></td>
+<td>Mastering all eight</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Study Spells</strong> is a slower road. It is free to any trained Mage and earns one spell point a year, but only in years when the country owns an academy. It never raises a rank.</p>
+<h2 id="the-spellbook">The Spellbook<a class="headerlink" href="#the-spellbook" title="Permanent link">¶</a></h2>
+<p>Courses teach ranks. <strong>Spell points</strong> buy spells. Completing a class's Tier II or Tier III course earns one point, and mastering it with the Tier IV course earns two.</p>
+<p>Click the gold book seal beside the outliner to open the realm's <strong>Spellbook</strong>, or the same seal in a mage's own window. Choose a name from the Mage Roster to see that mage's points, then spend them in the spell trees. Each of the four families has a tab, and a fifth holds folk spells.</p>
+<p>A <strong>red border</strong> marks a spell the mage knows. A <strong>gold border</strong> marks one the mage can learn now.</p>
+<table>
+<thead>
+<tr>
+<th>Spell tier</th>
+<th>Rank needed</th>
+<th>Known spells needed from the same family</th>
+<th>Point cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>I</strong></td>
+<td>A class at rank II</td>
+<td>None</td>
+<td>1</td>
+</tr>
+<tr>
+<td><strong>II</strong></td>
+<td>A class at rank III</td>
+<td>Two of Tier I</td>
+<td>1 in the mage's own class, 2 in a family the mage has studied, 3 in any other</td>
+</tr>
+<tr>
+<td><strong>III</strong></td>
+<td>A mastered class</td>
+<td>Three of Tier II</td>
+<td>2, 4, or 6 on the same scale</td>
+</tr>
+<tr>
+<td><strong>IV</strong></td>
+<td>A mastered class</td>
+<td>Four of Tier III</td>
+<td>5 within the family, 8 outside it</td>
+</tr>
+</tbody>
+</table>
+<p>A Magus Supreme may claim one Tier IV spell for nothing.</p>
+<p>A <strong>Mage Tower</strong> sells Tier III and Tier IV spellbooks for gold instead: 300 to 900 for Tier III, and 750 to 1,200 for Tier IV. The buyer must still meet the spell's requirements. Each book sold leaves the shelf, and the tower restocks when it is next visited after 90 days.</p>
+<p><a href="melodian.html">Melodian</a> study is allowed only under an open-magic law, or in a culture with a <a href="melodian.html">Melodian</a> tradition of its own.</p>
+<h2 id="the-great-rites">The Great Rites<a class="headerlink" href="#the-great-rites" title="Permanent link">¶</a></h2>
+<p>Four Tier IV spells ask for something more than mana. They cost 350 base mana each. Three of them change the caster for good, and can be cast only once.</p>
+<ul>
+<li><strong>Rite of the Oracle</strong> (<a href="omnic.html">Omnic</a>) opens the caster's eyes. Research improves while an <strong>Oracle</strong> serves at court. Every two years the realm may ask for a vision, of learning, of plenty, or of omens, and it guides the country for two years. An Oracle cannot be consulted while imprisoned, while commanding troops, or while the capital is besieged or occupied.</li>
+<li><strong>Dominion of the Mind</strong> (<a href="aldic.html">Aldic</a>) makes a <strong>Mindlord</strong>, who can bend the will of others. <strong>Enthrall</strong> binds one of your own characters to you, turns a foreign character against their realm, or warms a foreign ruler's opinion of yours. <strong>Sever the Bond</strong> tears an enemy commander's dragon from its master. The two share a three-year cooldown. Mindlords take half damage from direct hostile spells and are immune to several of the worst, but can never hold a personal ward.</li>
+<li><strong>Rite of Lichdom</strong> (<a href="melodian.html">Melodian</a>) stops the caster's heart. See <a href="lichdom.html">Lichdom</a>.</li>
+<li><strong>Summon Dragon</strong> (<a href="amten.html">Amten</a>) calls a <a href="wild-dragons-and-dominions.html#bound-dragons">bound dragon</a> to the capital. It can be cast again, though a realm may keep only one dragon.</li>
+</ul>
+<h2 id="folk-teachers">Folk teachers<a class="headerlink" href="#folk-teachers" title="Permanent link">¶</a></h2>
+<p>Folk magic needs no academy. Switch to the Atlas map mode and open <strong>Wizard Huts</strong> beside the map controls to find a teacher, then bring an adult character to the territory and choose <strong>Visit City</strong>. The land must be yours, controlled by you, or open to you through military access. Mage Towers often have a folk teacher as well.</p>
+<p>Each lesson costs 50 gold from the student's own purse and teaches one spell permanently. A first-time student becomes a <strong>Folk Practitioner</strong>, with a small reserve of mana to practice on. Huts never move, and conquest does not change what they teach. See <a href="folk-magic.html">Folk Magic</a>.</p>
 <h2 id="mana-and-cooldowns">Mana and cooldowns<a class="headerlink" href="#mana-and-cooldowns" title="Permanent link">¶</a></h2>
-<p>Casting spends mana. The spell menu displays mana requirements through tooltips, and spells have cooldowns by tier: beginner spells are quicker, while higher-tier and special magic take longer before they can be used again.</p>
-<h2 id="cities-and-spellbooks">Cities and spellbooks<a class="headerlink" href="#cities-and-spellbooks" title="Permanent link">¶</a></h2>
-<p>Magic Academies unlock study and lower-tier spell purchases. Mage Towers require stronger magical infrastructure and offer advanced or master spellbooks for schools the character already knows.</p>
-<p><em>See also: <a href="spell.html">Spell</a>, <a href="magic.html">Magic</a>, <a href="city-instructions.html">City Instructions</a>, and <a href="items.html">Items</a>.</em></p>
+<p>Hover over a character's mana to see the reserve, the monthly recovery, and the maximum. Harsh terrain beneath a mage's army makes spells cost 50% more, and fertile terrain makes them 15% cheaper. Archmages and Grand Archmages pay 40% less. A Magus Supreme pays half.</p>
+<p>Cooldowns follow the spell. Many battle spells can be cast again the next day, so what limits a battle mage is mana. Summoned armies take a year to call again, and the cooldown is shared by every mage in the realm. A few workings take as long as five years. A spell still resting looks faded in the Spellbook, and one the mage cannot afford is tinted red.</p>
+<h2 id="wards">Wards<a class="headerlink" href="#wards" title="Permanent link">¶</a></h2>
+<p>A ward absorbs one hostile spell of its tier or lower, then breaks.</p>
+<ul>
+<li>A <strong>Personal Ward</strong> protects a single character. An icon in the character's window shows whether it is up or recovering.</li>
+<li><strong>Arcane Aegis</strong>, <strong>Light Shields</strong>, and other troop wards protect an army or a fleet.</li>
+<li><strong>Realm Ward</strong> guards the country against its next curse.</li>
+<li><strong>City wards</strong>, such as Hearthward and Dragonscale Shield, keep hostile siege magic away from a territory.</li>
+</ul>
+<p>A spent personal or troop ward takes 30 days to rearm. <strong>Disrupt Magic</strong> strips a target's wards and makes its spells cost half again as much for 90 days.</p>
+<h2 id="magic-in-war">Magic in war<a class="headerlink" href="#magic-in-war" title="Permanent link">¶</a></h2>
+<p>An army or fleet's spell buttons offer whatever its commander knows. In battle, use the magic icon on your side of the combat window. In a siege, use the one in the siege window. If a spell is missing, the caster may lack the mana, the rank, or a valid target, and the tooltip will say which.</p>
+<p><em>See also: <a href="spellbook.html">The Spellbook</a>, <a href="spell.html">Spell</a>, <a href="magic.html">Magic</a>, <a href="folk-magic.html">Folk Magic</a>, <a href="lichdom.html">Lichdom</a>, <a href="wild-dragons-and-dominions.html">Wild Dragons and Draconic Dominions</a>, and <a href="city-instructions.html">City Instructions</a>.</em></p>
     </div>
   </div>
   <section class="related"><div class="rule" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none">
@@ -92,8 +191,8 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="city-instructions.html"><span class="chip-c">Items</span>City Instructions</a><a class="chip" href="items.html"><span class="chip-c">Items</span>Items</a><a class="chip" href="magic.html"><span class="chip-c">Magic</span>Magic</a><a class="chip" href="spell.html"><span class="chip-c">Magic</span>Spells</a><a class="chip" href="campaign-systems.html"><span class="chip-c">Lore</span>Campaign Systems</a><a class="chip" href="character-interactions.html"><span class="chip-c">Lore</span>Character Interactions</a><a class="chip" href="gameplay-systems.html"><span class="chip-c">Lore</span>Gameplay Systems</a></div></section>
-  <nav class="pagenav"><a class="pn prev" href="folk-magic.html"><span>Previous</span><strong>Folk Magic</strong></a><a class="pn next" href="magic-styles.html"><span>Next</span><strong>Magic Styles</strong></a></nav>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="aldic.html"><span class="chip-c">Magic</span>Aldic</a><a class="chip" href="amten.html"><span class="chip-c">Magic</span>Amten</a><a class="chip" href="city-instructions.html"><span class="chip-c">Items</span>City Instructions</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="lichdom.html"><span class="chip-c">Magic</span>Lichdom</a><a class="chip" href="magic.html"><span class="chip-c">Magic</span>Magic</a><a class="chip" href="melodian.html"><span class="chip-c">Magic</span>Melodian</a><a class="chip" href="omnic.html"><span class="chip-c">Magic</span>Omnic</a><a class="chip" href="spell.html"><span class="chip-c">Magic</span>Spells</a><a class="chip" href="spellbook.html"><span class="chip-c">Magic</span>The Spellbook</a><a class="chip" href="wild-dragons-and-dominions.html"><span class="chip-c">Lore</span>Wild Dragons and Draconic Dominions</a><a class="chip" href="campaign-systems.html"><span class="chip-c">Items</span>Campaign Systems</a></div></section>
+  <nav class="pagenav"><a class="pn prev" href="lichdom.html"><span>Previous</span><strong>Lichdom</strong></a><a class="pn next" href="magic-styles.html"><span>Next</span><strong>Magic Styles</strong></a></nav>
 </article>
 
 
@@ -113,6 +212,7 @@
       </div>
       <div>
         <h4>The Archive</h4>
+        <a href="world-map.html">The World Map</a><a href="journeys.html">Journeys</a><a href="find-your-realm.html">Find Your Realm</a><a href="spellbook.html">The Spellbook</a>
         <a href="history.html">Historical Ages</a>
         <a href="timeline.html">Complete Timeline</a>
         <a href="glossary.html">Glossary</a>

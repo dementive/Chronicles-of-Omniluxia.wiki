@@ -1,5 +1,9 @@
 # Helluvianism
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/shannah-blessing.jpg" alt="A blessing beneath the open hand and the sun."><figcaption>A blessing beneath the open hand and the sun.</figcaption></figure>
+<!-- painting:end -->
+
 **Helluvianism** is one of the great organized, multiethnic faiths of Omniluxia. It is a monotheistic religion centered on **Hellas**, a merciful creator god, and it began among the Kainaxari of northern [Luxterra](Luxterra). Its spread across continents has profoundly destabilized the old Zani religious order.
 
 <aside class="lore-note" data-lore-status="mixed"><p><strong>History and interpretation.</strong> The article combines the faith’s own claims, historical spread, and campaign rules. The sacred history is attributed to its followers. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>

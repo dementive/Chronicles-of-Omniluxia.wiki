@@ -1,5 +1,9 @@
 # Illorians
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/mazos.jpg" alt="The Grand Port of Mazos on a clear morning."><figcaption>The Grand Port of Mazos on a clear morning.</figcaption></figure>
+<!-- painting:end -->
+
 The **Illorians** call themselves the **Aentora-Torr**, the Children or Descendants of [Aentora](Aentora). Their more familiar name comes from the [Zani](Zani-Empire), who associated them with the old Illorian Empire that dominated Intermarenica before its fall and the beginning of the First Illorian Age of Cities.
 
 They are divided into three broad peoples: the western **Aollans** of Ar-Marrenica, the central **Ytollans** of Yr-Marrenica, and the eastern **Ullydians** of Ur-Marrenica. These are related societies, not interchangeable labels; each carries a distinct political memory and relationship to religion and war.

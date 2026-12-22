@@ -1,9 +1,13 @@
 # Alu-saria
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/saousvade.jpg" alt="The gardens at Saousvad&#x27;E, beneath a wall that has been needed more than once."><figcaption>The gardens at Saousvad'E, beneath a wall that has been needed more than once.</figcaption></figure>
+<!-- painting:end -->
+
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="ALS">
   <figure>
-    <img src="assets/flags/alu-saria.png" alt="Flag of Alu-saria">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/alu-saria.png" alt="Flag of Alu-saria">
     <figcaption>Alu-saria flag</figcaption>
   </figure>
   <dl>
@@ -18,7 +22,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/alu-saria.png" alt="Map silhouette of Alu-saria">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/alu-saria.png" alt="Map silhouette of Alu-saria">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
@@ -52,5 +56,17 @@ The levy is built chiefly around **heavy infantry (40%)**, supported by archers 
 
 The levy should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the territorial record shows the communities and resources supporting that force.
 
-*See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
+*See also: [The Boats from Alu-saria](Journeys-of-the-Old-Empire#the-boats-from-alu-saria), [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->
+
+## The Emran Concord
+
+The High Elves of [Arteon](Arteon) have spat the word *Emra* at half-blooded children for centuries. The Alu-sarians answered with arrows from the hills. One day they may answer by carving it above the city gates.
+
+<aside class="lore-note" data-lore-status="campaign"><p><strong>Campaign possibility.</strong> The Concord is a realm that Alu-saria may proclaim, rather than one already standing in 1000 LC. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
+
+An independent Alu-saria that brings eastern Arteon and its neighboring districts under one rule can proclaim the **Emran Concord** from **Saousvad'E**. It is a confederation of elves, humans, and [half-elves](Half-Elf), held together by the plain knowledge of what waits outside the walls for those who stand alone. The city keeps two altars, one Ascendic and one [Artheousan](Artheous). Half-elven arbiters settle the quarrels that neither side would trust the other to judge.
+
+Few citizens of the Concord would call their neighbors friends. The archers still keep watch from the hills. Once the Concord is proclaimed, it holds claims across the rest of the island.
+
+Kinsmen of the Alu-sarians also built the free harbor of [Auravel](Western-Isles#auravel), across the water to the west.

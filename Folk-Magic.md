@@ -85,13 +85,19 @@ The current campaign accounts describe folk knowledge passing from master to app
 
 An eligible adult can visit a teacher through the character's City interaction menu and permanently learn an offered spell. Each lesson costs **50 personal gold**. An ordinary first-time pupil becomes a **Folk Practitioner**, receiving 25 starting mana, a reserve of at least 100 mana, and base regeneration of at least 2 mana per month before other modifiers. Later lessons grant knowledge without refilling mana or granting academy disciplines. Mage-trained characters retain their own magical progression; additional folk lessons do not repeatedly award starting mana. A regional wizard-hut directory helps locate fixed teachers, and visiting still requires ownership, control, or military access.
 
+### Hearthward
+
+**Hearthward** is the household ward, and every folk teacher knows it. Cast where the caster's army stands, it guards one settlement for 180 days, steadies its people a little, and turns aside the simplest siege magic. Teachers tend to offer it first. They say a student who cannot keep a hearth safe has no business learning anything else.
+
+### Emzalian alligators
+
+Some Emzalian teachers will show a pupil how to call three cohorts of alligators out of the swamp. The animals fight best in marshes, and the summoning may be repeated once a year.
+
 ### Kinweaving
 
 **Kinweaving** transforms one local inhabitant into the ruling people's form and primary culture, bypassing normal racial assimilation penalties while preserving religion and social class. In campaign terms, it affects one pop in an owned, controlled territory at the caster's location or that of a commanded army. Its base cost is 100 mana, modified by terrain and caster rank; the same territory cannot receive another ritual for 365 days.
 
 [Everyday Life](Everyday-Life) describes the social relationships around local practitioners, their teachers, and the households that seek their help.
-
-## Teachers in Daily Life
 
 *See also: [Magic](Magic), [Magic Styles](Magic-Styles), [Spell](Spell), [Kino](Kino), [Zainudianism](Zainudianism), and [Stellaric](Stellaric).*
 

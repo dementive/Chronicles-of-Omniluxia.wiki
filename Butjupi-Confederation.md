@@ -3,7 +3,7 @@
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="SA1">
   <figure>
-    <img src="assets/flags/butjupi-confederation.png" alt="Flag of Butjupi Confederation">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/butjupi-confederation.png" alt="Flag of Butjupi Confederation">
     <figcaption>Butjupi Confederation flag</figcaption>
   </figure>
   <dl>
@@ -17,7 +17,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/butjupi-confederation.png" alt="Map silhouette of Butjupi Confederation">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/butjupi-confederation.png" alt="Map silhouette of Butjupi Confederation">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

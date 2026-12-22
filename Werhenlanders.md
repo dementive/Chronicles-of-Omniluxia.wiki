@@ -1,5 +1,9 @@
 # The Werhenlanders
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/werhenlander-court.jpg" alt="A Werhenlander council hall, where the saddles are kept warmer than the guests."><figcaption>A Werhenlander council hall, where the saddles are kept warmer than the guests.</figcaption></figure>
+<!-- painting:end -->
+
 **Greater Werhen** was once the easternmost province of the [Zani Empire](Zani-Empire), producing many famous generals, statesmen, and inventors. Its people became known for independence, suspicion of outside rule, and refusal to remain unified for long.
 
 ## History

@@ -1,9 +1,13 @@
 # Girm
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/droishuilco.jpg" alt="The caravan yards of Boblo, the traders&#x27; district of Droishuilco."><figcaption>The caravan yards of Boblo, the traders' district of Droishuilco.</figcaption></figure>
+<!-- painting:end -->
+
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="HOB">
   <figure>
-    <img src="assets/flags/girm.png" alt="Flag of Girm">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/girm.png" alt="Flag of Girm">
     <figcaption>Girm flag</figcaption>
   </figure>
   <dl>
@@ -17,7 +21,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/girm.png" alt="Map silhouette of Girm">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/girm.png" alt="Map silhouette of Girm">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

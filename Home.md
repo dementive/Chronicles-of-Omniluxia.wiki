@@ -6,13 +6,14 @@ This wiki is both an atlas and a chronicle. Follow a country from its flag and b
 
 ## Where Should I Begin?
 
-* **For the latest additions:** browse [Lore Updates](Lore-Updates) for campaign introductions, stories, and regional lore.
-
+* **For the latest additions:** visit the [Western Isles](Western-Isles), pay your respects to the dragon of [Urzhaketh](Urzhaketh), or see everything new in [Lore Updates](Lore-Updates).
+* **To see it all at once:** open [The World Map](World-Map), where every realm, town, and shore of 1000 LC can be touched, and the years can be set turning.
+* **To choose a throne:** answer five questions in [Find Your Realm](Find-Your-Realm).
 * **For the grand story:** start with the [Timeline](Timeline), then read the [Great Collapse](Great-Collapse), [Great Northern War](Great-Northern-War), and [Recent Events](Recent-Events).
 * **For the world in 1000 LC:** open [Countries](Countries), [Continents](Continents), and [Regions](Regions). Country articles connect their maps and territorial records to the peoples and beliefs behind them.
 * **For the newly populated eastern setting:** begin with the [New World](New-World), its [peoples](Races), and its [faiths](New-World-Faiths).
 * **For people and identity:** compare [Cultures](Cultures) with [Races](Races), then explore [Religions](Religions) and [Important Characters](Important-Characters).
-* **For the strange and wondrous:** enter through [Magic](Magic), [Divine Wells](Divine-Wells), [Great Wonders](Great-Wonders), or [Artifacts and Holy Site Items](Artifacts-and-Holy-Site-Items).
+* **For the strange and wondrous:** enter through [Magic](Magic), [Dragons](Dragon), [Lichdom](Lichdom), [Divine Wells](Divine-Wells), [Great Wonders](Great-Wonders), or [Artifacts and Holy Site Items](Artifacts-and-Holy-Site-Items).
 * **For help navigating the archive:** use the [GitHub wiki search](https://github.com/dementive/Chronicles-of-Omniluxia/search?type=wikis), [Glossary](Glossary), [Realm Register](Realm-Register), or [Historical Sites](Historical-Sites).
 * **For a story inside the story:** read [Tales from the Zanic Age](Tales-from-the-Zanic-Age), Zorgolis's partisan and incomplete account of the world that followed the Collapse.
 
@@ -93,8 +94,10 @@ Search the mapped states of 1000 LC by realm, capital, people, faith, government
 * **Get your bearings:** [The World in 1000 LC](World-in-1000-LC) explains the powers, crises, and unfinished settlements at the campaign threshold.
 * **Explore by place:** [Regions](Regions), [Continents](Continents), and [Countries](Countries) connect the setting’s lands and peoples.
 * **Watch the world change:** [Historical Maps](Historical-Maps) compares 669, 690, 902, and 1000 LC with schematic diagrams and chronological explanations.
+* **Walk the roads:** [Journeys](Journeys) follows nineteen roads across the map and a thousand years, from the messenger who fetched Zanis home to a ship's purser on his way to World's End.
+* **Raise a mage on paper:** the [Spellbook](Spellbook) plans an education and tells you what it will cost.
 * **Meet the people between the wars:** [Everyday Life](Everyday-Life) and [Pilgrimage and Festivals](Pilgrimage-and-Festivals) follow households, work, marriage, mourning, sacred journeys, and communal observances.
-* **Compare what people remember:** [Voices of the Chronicles](Voices-of-the-Chronicles) offers contrasting in-world perspectives; [Reading the Chronicles](Reading-the-Chronicles) explains history, belief, uncertainty, and campaign possibilities.
+* **Compare what people remember:** [Voices of the Chronicles](Voices-of-the-Chronicles) offers contrasting in-world perspectives, and the articles on [Jarenam](Jarenam), the [Great Collapse](Great-Collapse), and the [High Elves](High-Elf) now let rival witnesses speak; [Reading the Chronicles](Reading-the-Chronicles) explains history, belief, uncertainty, and campaign possibilities.
 
 ## Faith, Authority, and Sacred Memory
 

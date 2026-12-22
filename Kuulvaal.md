@@ -1,5 +1,9 @@
 # Kuulvaal
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/iaawu-hearth.jpg" alt="An Iaawu Hearth. The snow stops where its warmth begins."><figcaption>An Iaawu Hearth. The snow stops where its warmth begins.</figcaption></figure>
+<!-- painting:end -->
+
 **Kuulvaal** is the faith of the [Gnomes](Gnome), a devout monolatristic religion centered on [Wielkopan](Wielkopan), their creator god, and on the veneration of his angelic servants.
 
 ## The One God

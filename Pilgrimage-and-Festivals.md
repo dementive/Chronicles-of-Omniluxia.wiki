@@ -2,6 +2,10 @@
 
 <!-- primary-category: religions -->
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/wayside-shrine.jpg" alt="Travelers at a wayside shrine on the road of Helluvius."><figcaption>Travelers at a wayside shrine on the road of Helluvius.</figcaption></figure>
+<!-- painting:end -->
+
 Sacred journeys connect places that politics divides. A road can lead to a prophet's birthplace, an ancestral cave, a ruined palace, or a hill where a revelation was heard. Festivals bring those memories into the year through light, food, work, and public promises.
 
 <aside class="lore-note"><p>Sacred journeys and observances vary between communities.</p></aside>
@@ -52,4 +56,4 @@ A pilgrim still needs provisions, safe passage, time away from work, and someone
 
 The [Gathering of the Ashes](Gathering-of-the-Ashes) traces its origin to Pouirruipa's gathering of survivors in 672 LC. Lamps, bread, welcome for strangers, and care for the sick figure in its sacred memory. The campaign's Third Great Gathering anticipates the 330th anniversary in 1002 LC and invites rulers to a two-year Peace of the Ashes.
 
-*See also: [Everyday Life](Everyday-Life), [Historical Sites](Historical-Sites), [Religions](Religions), [Omostthanat](Omostthanat), and [Sources](Sources).*
+*See also: [Journeys](Journeys-of-the-Present-Age#the-road-of-helluvius), [Everyday Life](Everyday-Life), [Historical Sites](Historical-Sites), [Religions](Religions), [Omostthanat](Omostthanat), [Reading the Chronicles](Reading-the-Chronicles), and [Sources](Sources).*

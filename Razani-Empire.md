@@ -1,9 +1,13 @@
 # Razani Empire
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/durobaeraste.jpg" alt="The Blue Marble Palace at Durobaeraste, with the Great Library beyond the arches."><figcaption>The Blue Marble Palace at Durobaeraste, with the Great Library beyond the arches.</figcaption></figure>
+<!-- painting:end -->
+
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="EGA">
   <figure>
-    <img src="assets/flags/razani-empire.png" alt="Flag of Razani Empire">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/razani-empire.png" alt="Flag of Razani Empire">
     <figcaption>Razani Empire flag</figcaption>
   </figure>
   <dl>
@@ -18,7 +22,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/razani-empire.png" alt="Map silhouette of Razani Empire">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/razani-empire.png" alt="Map silhouette of Razani Empire">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

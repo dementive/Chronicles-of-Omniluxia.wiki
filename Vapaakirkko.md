@@ -3,7 +3,7 @@
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="AU2">
   <figure>
-    <img src="assets/flags/vapaakirkko.png" alt="Flag of Vapaakirkko">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/vapaakirkko.png" alt="Flag of Vapaakirkko">
     <figcaption>Vapaakirkko flag</figcaption>
   </figure>
   <dl>
@@ -17,7 +17,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/vapaakirkko.png" alt="Map silhouette of Vapaakirkko">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/vapaakirkko.png" alt="Map silhouette of Vapaakirkko">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

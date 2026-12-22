@@ -1,5 +1,9 @@
 # Humans
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/lime-court.jpg" alt="A magistrate&#x27;s court. Most of history happens in rooms like this one."><figcaption>A magistrate's court. Most of history happens in rooms like this one.</figcaption></figure>
+<!-- painting:end -->
+
 **Humans** are one of the dominant mortal races of Omniluxia, originating from the Zerywani Plains and spreading across nearly every continent except Polaria by around 7,000 BLC. Their history is tied to the [Zerywani Twins](Zerywani), the struggle against the Old Dragkhans, and the rise of later human states such as the [Eagelian Kingdom](Eagelian-Kingdom), [Zani Empire](Zani-Empire), and [Jarenam Empire](Jarenam-Empire).
 
 ## Origins

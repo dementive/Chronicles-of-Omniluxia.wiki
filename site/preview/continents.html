@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=9ac67d1705">
-<script src="assets/site.js?v=9ac67d1705" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=cd2afb55d3">
+<script src="assets/site.js?v=cd2afb55d3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,8 +51,11 @@
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
           <a href="all.html">All Pages</a>
+          <a class="nav-map" href="world-map.html">World Map</a>
       </nav>
     </details>
+    <script>/* close the menu on small screens before the page is drawn, so nothing below it moves */
+    if (window.matchMedia("(max-width: 1300px)").matches) document.querySelector(".nav-menu").open = false;</script>
   </div>
 </header>
 
@@ -64,8 +67,9 @@
       <a class="eyebrow" href="c-continents.html">Continents</a>
       <h1>Continents</h1>
 
-      <p class="meta"><span>832 words</span><i>&middot;</i><span>4 min read</span></p>
+      <p class="meta"><span>835 words</span><i>&middot;</i><span>4 min read</span></p>
     </div>
+
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
@@ -111,7 +115,7 @@
 </ul>
 <h2 id="explore-the-regions">Explore the Regions<a class="headerlink" href="#explore-the-regions" title="Permanent link">¶</a></h2>
 <p><a href="regions.html">Regions</a> links the lands to countries, peoples, faiths, and historical events. The <a href="historical-maps.html">Historical Maps</a> compare the imperial world at four dates without inventing surveyed borders.</p>
-<p><em>See also: <a href="regions.html">Regions</a>, <a href="countries.html">Countries</a>, <a href="races.html">Races</a>, <a href="timeline.html">Timeline</a>, and <a href="great-collapse.html">Great Collapse</a>.</em></p>
+<p><em>See also: <a href="world-map.html">The World Map</a>, <a href="regions.html">Regions</a>, <a href="countries.html">Countries</a>, <a href="races.html">Races</a>, <a href="timeline.html">Timeline</a>, and <a href="great-collapse.html">Great Collapse</a>.</em></p>
     </div>
   </div>
   <section class="related"><div class="rule" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none">
@@ -140,6 +144,7 @@
       </div>
       <div>
         <h4>The Archive</h4>
+        <a href="world-map.html">The World Map</a><a href="journeys.html">Journeys</a><a href="find-your-realm.html">Find Your Realm</a><a href="spellbook.html">The Spellbook</a>
         <a href="history.html">Historical Ages</a>
         <a href="timeline.html">Complete Timeline</a>
         <a href="glossary.html">Glossary</a>

@@ -1,8 +1,12 @@
 # Eptelon
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/dengolo.jpg" alt="The Standing Stones of Dengolo, in the north of Eptelon."><figcaption>The Standing Stones of Dengolo, in the north of Eptelon.</figcaption></figure>
+<!-- painting:end -->
+
 <!-- continent-atlas:start -->
 <figure class="country-map continent-map">
-  <img src="assets/maps/continents/eptelon.png" alt="Map silhouette of Eptelon">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/continents/eptelon.png" alt="Map silhouette of Eptelon">
   <figcaption>Beleaguered island-continent between Arteon, Austropetolia, High Elven pressure, and Ular-Pria slaving routes.</figcaption>
 </figure>
 <!-- continent-atlas:end -->

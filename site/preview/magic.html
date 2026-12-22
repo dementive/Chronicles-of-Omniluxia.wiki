@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=9ac67d1705">
-<script src="assets/site.js?v=9ac67d1705" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=cd2afb55d3">
+<script src="assets/site.js?v=cd2afb55d3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,8 +51,11 @@
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
           <a href="all.html">All Pages</a>
+          <a class="nav-map" href="world-map.html">World Map</a>
       </nav>
     </details>
+    <script>/* close the menu on small screens before the page is drawn, so nothing below it moves */
+    if (window.matchMedia("(max-width: 1300px)").matches) document.querySelector(".nav-menu").open = false;</script>
   </div>
 </header>
 
@@ -64,13 +67,14 @@
       <a class="eyebrow" href="c-magic.html">Magic</a>
       <h1>Magic</h1>
       <blockquote class="epigraph"><p>Magic at its core is a tool to create reality out of imagination. While Kings try to enforce their dreams on others, Mages choose their own reality.</p><cite><a href="magonis-the-wise.html">Magonis the Wise</a></cite></blockquote>
-      <p class="meta"><span>593 words</span><i>&middot;</i><span>3 min read</span></p>
+      <p class="meta"><span>736 words</span><i>&middot;</i><span>3 min read</span></p>
     </div>
+
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#mana">Mana</a></li><li><a href="#categories-of-magic">Categories of Magic</a></li><li><a href="#folk-and-formal-magic">Folk and Formal Magic</a></li><li><a href="#magic-schools">Magic Schools</a></li><li><a href="#mage-rankings-and-classes">Mage Rankings and Classes</a></li><li><a href="#spell-cadence">Spell Cadence</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#mana">Mana</a></li><li><a href="#categories-of-magic">Categories of Magic</a></li><li><a href="#folk-and-formal-magic">Folk and Formal Magic</a></li><li><a href="#magic-schools">Magic Schools</a></li><li><a href="#mage-rankings-and-classes">Mage Rankings and Classes</a></li><li><a href="#the-great-rites">The Great Rites</a></li><li><a href="#how-often-a-spell-can-be-cast">How Often a Spell Can Be Cast</a></li></ol></nav>
     <div class="prose">
 
       <p><strong>Magic</strong> is the practice of manipulating reality through mana. It exists across Omniluxia, and nearly all sentient races can learn at least some form of spellcasting. Frequent practitioners are called mages, magicians, or wizards.</p>
@@ -100,22 +104,21 @@
 <p>Most formal mages dedicate themselves to one or two styles. Years of training are required to cast complex spells safely, and few practitioners have enough time, strength, or mana to master more than two. The basic three styles contain simpler techniques often used as practice before specialization.</p>
 <p>Magical schools exist across the civilized world. Nearly every school teaches basic spellcasting, but many also preserve a signature style refined by generations of teachers. Outside the schools, guilds and societies of mages pursue knowledge, commerce, secrecy, or political control. The more ruthless guilds helped create the stereotype of mages as conniving and greedy.</p>
 <h2 id="mage-rankings-and-classes">Mage Rankings and Classes<a class="headerlink" href="#mage-rankings-and-classes" title="Permanent link">¶</a></h2>
-<p>Three broad rankings are widely accepted:</p>
+<p>Four titles are widely accepted, and people who hold them tend to mention it:</p>
 <ul>
-<li><strong>Mage</strong> - a trained practitioner.</li>
-<li><strong>Class</strong> - a specialist within a school of magic.</li>
-<li><strong>Archmage</strong> - a master capable of advanced or rare spellcasting.</li>
+<li><strong>Mage</strong> - a trained practitioner who has completed a first course of study.</li>
+<li><strong>Archmage</strong> - a master of two classes.</li>
+<li><strong>Grand Archmage</strong> - a master of four.</li>
+<li><strong>Magus Supreme</strong> - a master of all eight.</li>
 </ul>
 <p>There are roughly two classes for each school of magic, each specializing in particular spells or battlefield roles.</p>
-<h2 id="spell-cadence">Spell Cadence<a class="headerlink" href="#spell-cadence" title="Permanent link">¶</a></h2>
-<p>Current design notes preserve a rough cooldown structure:</p>
-<ul>
-<li>Tier 1 spells - one year.</li>
-<li>Special spells - two years.</li>
-<li>Tier 2 spells - three years.</li>
-<li>Tier 3 spells - four years.</li>
-</ul>
-<p><em>See also: <a href="magic-styles.html">Magic Styles</a>, <a href="spell.html">Spell</a>, <a href="folk-magic.html">Folk Magic</a>, <a href="magic-instructions.html">Magic Instructions</a>, <a href="items.html">Items</a>, <a href="bloodlines.html">Bloodlines</a>, <a href="artifacts-and-holy-site-items.html">Artifacts and Holy Site Items</a>, <a href="development-rankings.html">Development Rankings</a>, and <a href="magonis-the-wise.html">Magonis the Wise</a>.</em></p>
+<h2 id="the-great-rites">The Great Rites<a class="headerlink" href="#the-great-rites" title="Permanent link">¶</a></h2>
+<p>At the top of each style stands a working that costs more than mana. The <strong>Rite of the Oracle</strong> opens a caster's eyes to what lies ahead. <strong>Dominion of the Mind</strong> makes a <strong>Mindlord</strong>, who can bend the will of others. The <strong>Rite of Lichdom</strong> stops the heart and leaves the mage at the council table. <strong>Summon Dragon</strong> calls a creature that no realm should want more than one of.</p>
+<p><a href="magic-instructions.html#the-great-rites">Magic Instructions</a> explains what each Rite asks for, and <a href="lichdom.html">Lichdom</a> follows the third to its end.</p>
+<h2 id="how-often-a-spell-can-be-cast">How Often a Spell Can Be Cast<a class="headerlink" href="#how-often-a-spell-can-be-cast" title="Permanent link">¶</a></h2>
+<p>A battle mage is limited chiefly by mana, and many battle spells can be cast again the next day. Curses need months to recover, and summoned armies need a year. A few of the deepest workings need five. The <a href="spell.html">spell tables</a> list the mana and cooldown of every spell.</p>
+<p><em>See also: <a href="spellbook.html">The Spellbook</a>, <a href="magic-styles.html">Magic Styles</a>, <a href="spell.html">Spell</a>, <a href="folk-magic.html">Folk Magic</a>, <a href="magic-instructions.html">Magic Instructions</a>, <a href="items.html">Items</a>, <a href="bloodlines.html">Bloodlines</a>, <a href="artifacts-and-holy-site-items.html">Artifacts and Holy Site Items</a>, <a href="development-rankings.html">Development Rankings</a>, and <a href="magonis-the-wise.html">Magonis the Wise</a>.</em></p>
+<p><em>See also: <a href="lore-wonders-relics-and-magic.html">Wonders, Relics, and Magic lore</a>.</em></p>
     </div>
   </div>
   <section class="related"><div class="rule" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none">
@@ -123,7 +126,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="aldic.html"><span class="chip-c">Magic</span>Aldic</a><a class="chip" href="amten.html"><span class="chip-c">Magic</span>Amten</a><a class="chip" href="artifacts-and-holy-site-items.html"><span class="chip-c">Items</span>Artifacts and Holy Site Items</a><a class="chip" href="bloodlines.html"><span class="chip-c">Bloodlines</span>Bloodlines</a><a class="chip" href="development-rankings.html"><span class="chip-c">Magic</span>Magical Development Rankings</a><a class="chip" href="fai.html"><span class="chip-c">Races</span>Fai</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="forest-elf.html"><span class="chip-c">Races</span>Forest Elves</a><a class="chip" href="items.html"><span class="chip-c">Items</span>Items</a><a class="chip" href="magic-instructions.html"><span class="chip-c">Magic</span>Magic Instructions</a><a class="chip" href="magic-styles.html"><span class="chip-c">Magic</span>Magic Styles</a><a class="chip" href="magonis-the-wise.html"><span class="chip-c">Magic</span>Magonis the Wise</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="aldic.html"><span class="chip-c">Magic</span>Aldic</a><a class="chip" href="amten.html"><span class="chip-c">Magic</span>Amten</a><a class="chip" href="artifacts-and-holy-site-items.html"><span class="chip-c">Items</span>Artifacts and Holy Site Items</a><a class="chip" href="bloodlines.html"><span class="chip-c">Bloodlines</span>Bloodlines</a><a class="chip" href="development-rankings.html"><span class="chip-c">Magic</span>Magical Development Rankings</a><a class="chip" href="fai.html"><span class="chip-c">Races</span>Fai</a><a class="chip" href="folk-magic.html"><span class="chip-c">Magic</span>Folk Magic</a><a class="chip" href="forest-elf.html"><span class="chip-c">Races</span>Forest Elves</a><a class="chip" href="items.html"><span class="chip-c">Items</span>Items</a><a class="chip" href="lichdom.html"><span class="chip-c">Magic</span>Lichdom</a><a class="chip" href="lore-wonders-relics-and-magic.html"><span class="chip-c">Magic</span>Wonders, Relics, and Magic</a><a class="chip" href="magic-instructions.html"><span class="chip-c">Magic</span>Magic Instructions</a></div></section>
   <nav class="pagenav"><a class="pn next" href="aldic.html"><span>Next</span><strong>Aldic</strong></a></nav>
 </article>
 
@@ -144,6 +147,7 @@
       </div>
       <div>
         <h4>The Archive</h4>
+        <a href="world-map.html">The World Map</a><a href="journeys.html">Journeys</a><a href="find-your-realm.html">Find Your Realm</a><a href="spellbook.html">The Spellbook</a>
         <a href="history.html">Historical Ages</a>
         <a href="timeline.html">Complete Timeline</a>
         <a href="glossary.html">Glossary</a>

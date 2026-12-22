@@ -49,4 +49,4 @@ His political legacy was more contested. Zanic rulers praised him as the source 
 
 Artifacts and traditions associated with him also survived. The **Imperial Zani Regalia** symbolized manpower, learning, and civilization; the reputed **Ashes of Zanis** were treated as a defensive relic despite the tradition that his body vanished; and the **Tales from the Zanic Age** preserved popular memory of the world he created.
 
-*See also: [Timeline](Timeline), [Zani Empire](Zani-Empire), [Zanisite](Zanisite), [Cyrogelos](Cyrogelos), [Eagelian Kingdom](Eagelian-Kingdom), [Kingdom of Ytalia](Kingdom-of-Ytalia), [Baetepian](Baetepian), [Luxterran Calendar](Luxterran-Calendar), [Razani Empire](Razani-Empire), and [Nazani Empire](Nazani-Empire).*
+*See also: [The Man Who Fetched Zanis](Journeys-of-the-Old-Empire#the-man-who-fetched-zanis), [Timeline](Timeline), [Zani Empire](Zani-Empire), [Zanisite](Zanisite), [Cyrogelos](Cyrogelos), [Eagelian Kingdom](Eagelian-Kingdom), [Kingdom of Ytalia](Kingdom-of-Ytalia), [Baetepian](Baetepian), [Luxterran Calendar](Luxterran-Calendar), [Razani Empire](Razani-Empire), and [Nazani Empire](Nazani-Empire).*

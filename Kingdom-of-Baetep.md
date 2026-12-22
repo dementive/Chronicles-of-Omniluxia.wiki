@@ -1,10 +1,13 @@
 # Kingdom of Baetep
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/tariku.jpg" alt="Tariku, in Lower Baetep. The kings beneath the stones never bowed to Zanis."><figcaption>Tariku, in Lower Baetep. The kings beneath the stones never bowed to Zanis.</figcaption></figure>
+<!-- painting:end -->
 
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="EGY">
   <figure>
-    <img src="assets/flags/kingdom-of-baetep.png" alt="Flag of Kingdom of Baetep">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/kingdom-of-baetep.png" alt="Flag of Kingdom of Baetep">
     <figcaption>Kingdom of Baetep flag</figcaption>
   </figure>
   <dl>
@@ -19,14 +22,14 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/kingdom-of-baetep.png" alt="Map silhouette of Kingdom of Baetep">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/kingdom-of-baetep.png" alt="Map silhouette of Kingdom of Baetep">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
 The **Sertemic Kingdom of Baetep** is ruled by the silver-tongued **House of Sertem**. Despite tying themselves to a legacy older than the [Geallians](Geallian), the Sertem are descended from Zanicized Phanicians who rose through imperial administration.
 
 <section class="nation-panel" data-country-tag="EGY">
-  <img src="assets/flags/kingdom-of-baetep.png" alt="Flag of the Kingdom of Baetep">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/kingdom-of-baetep.png" alt="Flag of the Kingdom of Baetep">
   <dl>
     <dt>Tag</dt><dd>EGY</dd>
     <dt>Founded</dt><dd>After Tzondunnan Sertem seized Baetep amid Razani weakness and Jarenamid pressure.</dd>

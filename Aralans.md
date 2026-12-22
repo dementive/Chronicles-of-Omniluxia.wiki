@@ -1,5 +1,9 @@
 # Aralans
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/racgerrac.jpg" alt="Racgerrac, whose houses and ramparts share the same stone."><figcaption>Racgerrac, whose houses and ramparts share the same stone.</figcaption></figure>
+<!-- painting:end -->
+
 The **Aralans** are a militarized but fractured people who live in southern Rohenevia. Their society is competitive, locally autonomous, and shaped by constant military training.
 
 ## Society

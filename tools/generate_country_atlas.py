@@ -8,6 +8,7 @@ import os
 import re
 from pathlib import Path
 
+import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -633,6 +634,76 @@ def make_maps(
         out.save(OUT_MAPS / f"{country['slug'].lower()}.png")
 
 
+# Flags the game composes from parts. Many of those parts belong to the base game or to another mod
+# and may not appear on the wiki, so these are redrawn here: the realm's own colors, plain
+# geometry, and at most one emblem made for Omniluxia. Values: field, second color, shapes, emblem.
+CREAM, GOLD, SILVER = (245, 232, 202), (235, 190, 79), (206, 208, 212)
+GREEN, BONE, BROWN, NAVY, OLD_GOLD, RED = (44, 92, 48), (232, 224, 204), (104, 66, 38), (24, 38, 82), (222, 172, 60), (140, 32, 34)
+COMPOSED_FLAGS = {
+    "SA1": ((29, 72, 63), (39, 44, 49), [("half",), ("diamond", .30, .5, .17, CREAM), ("diamond", .70, .5, .17, GOLD)], None),
+    "SAA": ((87, 29, 66), GOLD, [("ring", .5, .5, .40, GOLD), ("ring", .5, .5, .30, GOLD), ("star", .5, .5, .19, 12, GOLD)], None),
+    "HOB": ((168, 134, 40), RED, [("teeth", 8, RED)], None),
+    "SG5": ((26, 97, 80), GOLD, [("bar", .38, .62, GOLD)], None),
+    "LFB": (GREEN, OLD_GOLD, [], ("ce_forest_elves_07.dds", BONE, GREEN, 1.0, False)),
+    "LFA": (GREEN, OLD_GOLD, [], ("ce_forest_elves_09.dds", OLD_GOLD, BROWN, .82, False)),
+    "JMN": ((86, 40, 191), (238, 236, 228), [("slope",), ("star", .70, .30, .19, 11, SILVER), ("star", .30, .70, .19, 11, (86, 40, 191))], None),
+    "AS3": ((26, 55, 95), (137, 35, 44), [("side",), ("star", .5, .5, .27, 8, GOLD)], None),
+    "VGK": ((48, 141, 87), (192, 12, 14), [], ("ce_bhaxnmrectem_01.dds", (40, 70, 150), BONE, 1.0, False)),
+    "DE3": (NAVY, BONE, [], ("ce_high_elves_09.dds", OLD_GOLD, BONE, 1.0, True)),
+    "ZAK": ((107, 27, 39), (246, 174, 0), [("star", .5, .5, .38, 16, (246, 174, 0)), ("disc", .5, .5, .17, (255, 226, 149))], None),
+}
+
+
+def composed_flag(tag: str) -> Image.Image:
+    field, second, shapes, emblem = COMPOSED_FLAGS[tag]
+    n = 1024
+    img = Image.new("RGBA", (n, n), (*field, 255))
+    draw = ImageDraw.Draw(img)
+
+    def circle(x, y, r):
+        return ((x - r) * n, (y - r) * n, (x + r) * n, (y + r) * n)
+
+    for kind, *a in shapes:
+        if kind == "half":
+            draw.rectangle((0, n / 2, n, n), fill=second)
+        elif kind == "side":
+            draw.rectangle((n / 2, 0, n, n), fill=second)
+        elif kind == "slope":
+            draw.polygon([(0, 0), (0, n), (n, n)], fill=second)
+        elif kind == "bar":
+            draw.rectangle((0, a[0] * n, n, a[1] * n), fill=a[2])
+        elif kind == "ring":
+            draw.ellipse(circle(*a[:3]), outline=a[3], width=26)
+        elif kind == "disc":
+            draw.ellipse(circle(*a[:3]), fill=a[3], outline=field, width=18)
+        elif kind == "diamond":
+            x, y, r, color = a
+            draw.polygon([((x + dx * r) * n, (y + dy * r) * n) for dx, dy in ((0, -1.3), (1, 0), (0, 1.3), (-1, 0))], fill=color)
+        elif kind == "star":
+            x, y, r, points, color = a
+            corners = []
+            for i in range(points * 2):
+                reach, turn = r if i % 2 == 0 else r * .56, math.pi * i / points - math.pi / 2
+                corners.append(((x + math.cos(turn) * reach) * n, (y + math.sin(turn) * reach) * n))
+            draw.polygon(corners, fill=color)
+        elif kind == "teeth":
+            step = n / a[0]
+            for i in range(a[0]):
+                draw.polygon([(i * step, 0), ((i + 1) * step, 0), ((i + .5) * step, step * .8)], fill=a[1])
+                draw.polygon([(i * step, n), ((i + 1) * step, n), ((i + .5) * step, n - step * .8)], fill=a[1])
+    if emblem:
+        name, main, detail, scale, flip = emblem
+        mask = Image.open(MOD / "gfx" / "coat_of_arms" / "colored_emblems" / name).convert("RGBA")
+        size = round(n * scale)
+        mask = np.asarray(mask.resize((size, size), Image.Resampling.LANCZOS), np.float32) / 255
+        mask = mask[:, ::-1] if flip else mask
+        mix = mask[..., 1:2]  # green picks the second color, blue is shading around a neutral half
+        color = (np.array(main) * (1 - mix) + np.array(detail) * mix) * (0.55 + 0.9 * mask[..., 2:3])
+        layer = np.dstack([np.clip(color, 0, 255), mask[..., 3] * 255]).astype(np.uint8)
+        img.alpha_composite(Image.fromarray(layer, "RGBA"), ((n - size) // 2, (n - size) // 2))
+    return img.resize((256, 256), Image.Resampling.LANCZOS)
+
+
 def copy_flags(countries: list[dict], flags: dict[str, dict]) -> None:
     OUT_FLAGS.mkdir(parents=True, exist_ok=True)
     source_dirs = [
@@ -641,6 +712,9 @@ def copy_flags(countries: list[dict], flags: dict[str, dict]) -> None:
         MOD / "gfx" / "coat_of_arms" / "patterns",
     ]
     for country in countries:
+        if country["tag"] in COMPOSED_FLAGS:
+            composed_flag(country["tag"]).save(OUT_FLAGS / f"{country['slug'].lower()}.png")
+            continue
         flag = flags.get(country["tag"], {})
         tex = flag.get("texture")
         src = next((d / tex for d in source_dirs if tex and (d / tex).exists()), None)
@@ -688,7 +762,7 @@ def panel(country: dict) -> str:
     slug = country["slug"].lower()
     return f"""<section class="nation-panel" data-country-tag="{country['tag']}">
   <figure>
-    <img src="assets/flags/{slug}.png" alt="Flag of {country['name']}">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/{slug}.png" alt="Flag of {country['name']}">
     <figcaption>{country['name']} flag</figcaption>
   </figure>
   <dl>
@@ -702,7 +776,7 @@ def panel(country: dict) -> str:
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/{slug}.png" alt="Map silhouette of {country['name']}">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/{slug}.png" alt="Map silhouette of {country['name']}">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>"""
 

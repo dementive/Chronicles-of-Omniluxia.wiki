@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=9ac67d1705">
-<script src="assets/site.js?v=9ac67d1705" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=cd2afb55d3">
+<script src="assets/site.js?v=cd2afb55d3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,8 +51,11 @@
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
           <a href="all.html">All Pages</a>
+          <a class="nav-map" href="world-map.html">World Map</a>
       </nav>
     </details>
+    <script>/* close the menu on small screens before the page is drawn, so nothing below it moves */
+    if (window.matchMedia("(max-width: 1300px)").matches) document.querySelector(".nav-menu").open = false;</script>
   </div>
 </header>
 
@@ -64,7 +67,7 @@
       <span class="eyebrow static">Compendium</span>
       <h1>Regions</h1>
       <p class="lede">Continents, seas, forests, and the storied places between them.</p>
-      <p class="meta"><span>9 entries</span></p>
+      <p class="meta"><span>18 entries</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
@@ -78,7 +81,7 @@
           <span class="card-more">Read Regions &rarr;</span>
         </div>
       </a>
-      <a class="card" href="eldritch-forest.html" style="--tex:url('img/tex-12.jpg')">
+      <a class="card" href="eldritch-forest.html" style="--tex:url('art/deep-wood.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Eldritch Forests</h3>
@@ -86,7 +89,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="green-valley.html" style="--tex:url('img/tex-12.jpg')">
+      <a class="card" href="green-valley.html" style="--tex:url('art/gerrbaen.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Green Valley</h3>
@@ -99,6 +102,46 @@
         <div class="card-in">
           <h3>Historical Sites</h3>
           <p>Across Omniluxia, history is not confined to dusty chronicles or the names of fallen kings. It clings to the stones beneath a city, glimmers in a sacred spring, disappears into the roots of &hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="journeys.html" style="--tex:url('img/tex-02.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Journeys</h3>
+          <p>A map tells you where a place is. It takes a pair of sore feet to tell you how far. These are nineteen roads that people in Omniluxia have traveled, for money, for safety, for God, for reven&hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="journeys-of-the-breaking.html" style="--tex:url('img/tex-11.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Journeys of the Breaking</h3>
+          <p>The land split, the empire followed it, and a great many people had to decide what they could carry.</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="journeys-of-the-new-crowns.html" style="--tex:url('img/tex-04.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Journeys of the New Crowns</h3>
+          <p>New cities, new knights, and new masters, and the people who kept the accounts for them.</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="journeys-of-the-old-empire.html" style="--tex:url('img/tex-04.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Journeys of the Old Empire</h3>
+          <p>Before the sea came in, when a man could walk from one end of the world to the other, and an emperor could own most of it.</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="journeys-of-the-present-age.html" style="--tex:url('img/tex-12.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Journeys of the Present Age</h3>
+          <p>Roads that you could set out on tomorrow, if the weather holds.</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -126,11 +169,19 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="marenica-sea.html" style="--tex:url('img/tex-02.jpg')">
+      <a class="card" href="marenica-sea.html" style="--tex:url('art/mazos.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>The Cities of the Marenica Sea</h3>
           <p>The shores of the Marenica Sea, also called the Great Green Sea, are home to the various Illorian peoples as well as Halflings, Geallians, Werhenlanders, and Phanicians. Its coast is one of &hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="luxterra-offshore-isles.html" style="--tex:url('img/tex-02.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>The Luxterra Offshore Isles</h3>
+          <p>The mainland courts of Luxterra seldom think about the islands off their coast until something arrives from one of them. It may be a toll, or a barrel of cider, or a galley full of armed men&hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -139,6 +190,30 @@
         <div class="card-in">
           <h3>The New World</h3>
           <p>The New World is the broad eastern setting formed by the great mainland, the island realms of Gurin, Dawostir, Ousri Nomas, Yugjigun, and Wuruwijab, and the fungal island chain of Wiishmshoo&hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="passage-isles.html" style="--tex:url('img/tex-00.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>The Passage Isles</h3>
+          <p>Merchants speak of the Inner and Outer Passage as though they were roads. They are chains of small islands, and a crew working through them learns each one by whatever it does best: coffee, &hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="western-isles.html" style="--tex:url('img/tex-11.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>The Western Isles</h3>
+          <p>A captain bound west from Arteon learns to watch the headlands for fire. A steady white light means Therys, where the channel is safe for anyone who has paid. A chain of driftwood fires, eac&hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="world-map.html" style="--tex:url('img/tex-12.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>The World Map</h3>
+          <p>Every shore, realm, and town known to the cartographers of 1000 LC, on one sheet. Color it by crown, by people, by faith, or by the shape of the land. Touch any territory to read what is wri&hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -163,6 +238,7 @@
       </div>
       <div>
         <h4>The Archive</h4>
+        <a href="world-map.html">The World Map</a><a href="journeys.html">Journeys</a><a href="find-your-realm.html">Find Your Realm</a><a href="spellbook.html">The Spellbook</a>
         <a href="history.html">Historical Ages</a>
         <a href="timeline.html">Complete Timeline</a>
         <a href="glossary.html">Glossary</a>

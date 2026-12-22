@@ -3,7 +3,7 @@
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="VT3">
   <figure>
-    <img src="assets/flags/lindum.png" alt="Flag of Lindum">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/lindum.png" alt="Flag of Lindum">
     <figcaption>Lindum flag</figcaption>
   </figure>
   <dl>
@@ -17,7 +17,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/lindum.png" alt="Map silhouette of Lindum">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/lindum.png" alt="Map silhouette of Lindum">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
@@ -43,6 +43,12 @@ Lindute authority did not mean that every district was Lindute. The surviving te
 ## Lindum in 1000 LC
 
 Contemporary notices speak of a **rise of Lindum**, suggesting that the kingdom's regional importance was growing at the opening of the eleventh century LC. The name of the ruler responsible, the dynasty's descent, and the events that produced this ascent have not survived in the present chronicle. What remains is the outline of a substantial western crown: eighteen territories, a culturally divided interior, and a capital looking out from the world's end.
+
+## The last cup in the known world
+
+Newer charts call the realm **Lindom**, and give its great western port the name **Linupom**. It is the same harbor. At the end of the last mole stands a tavern whose sign promises the last cup in the known world, and Stellaric priests who come this far weep to see their star go down into an empty sea. Eighty years ago somebody here signed a contract with the guilds of Wakvircu and never paid it. The collectors have [set out](Stellarix-Voyage).
+
+Danger may come from the sea as well as trade. The coast looks out toward [Urzhaketh](Urzhaketh), where a dragon has begun to study it.
 
 *See also: [Morrigon](Morrigon), [Historical Sites](Historical-Sites), [Zanis](Zanis), [Helluvianism](Helluvianism), [Viktreic](Viktreic), and the [Realm Register](Realm-Register).*
 

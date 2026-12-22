@@ -3,7 +3,7 @@
 
 <!-- continent-atlas:start -->
 <figure class="country-map continent-map">
-  <img src="assets/maps/continents/luxterra.png" alt="Map silhouette of Luxterra">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/continents/luxterra.png" alt="Map silhouette of Luxterra">
   <figcaption>Eastern Old World continent: Zani, Zainudian, Jarenamid, dwarven, human, and elven heartlands.</figcaption>
 </figure>
 <!-- continent-atlas:end -->
@@ -31,4 +31,4 @@ Luxterra's later history is marked by the rise and fall of the Zakara Kephal, th
 
 Important Luxterran powers and regions include the [Razani Empire](Razani-Empire), [Zainudian World](Zainudian-World), [Zarakens](Zarakens), [Kingdom of Dune](Kingdom-of-Dune), [Kingdom of Baetep](Kingdom-of-Baetep), [Jarenam Empire](Jarenam-Empire), [Gold Dwarves](Gold-Dwarf), and [Kinones](Kinones).
 
-*See also: [Morrigon](Morrigon), [Great Collapse](Great-Collapse), [Timeline](Timeline), [Regions](Regions), and [Countries](Countries).*
+*See also: [Luxterra Offshore Isles](Luxterra-Offshore-Isles), [Morrigon](Morrigon), [Great Collapse](Great-Collapse), [Timeline](Timeline), [Regions](Regions), and [Countries](Countries).*

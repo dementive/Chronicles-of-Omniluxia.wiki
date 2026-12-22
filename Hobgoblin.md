@@ -1,5 +1,9 @@
 # Hobgoblins
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/droishuilco.jpg" alt="The caravan yards of Boblo, the traders&#x27; district of Droishuilco."><figcaption>The caravan yards of Boblo, the traders' district of Droishuilco.</figcaption></figure>
+<!-- painting:end -->
+
 The **Hobgoblins** are a warlike and unruly people of the **Dragon's Pass** in [Morrigon](Morrigon), rumored to be a twisted mixture of elven and [goblinic](Goblin) blood. They are remembered as children of [Melodias](Melodias) and have only recently been united under the Zalthu Clan.
 
 ## Origins

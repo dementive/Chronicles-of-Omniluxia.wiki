@@ -3,7 +3,7 @@
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="LFA">
   <figure>
-    <img src="assets/flags/mihuldor.png" alt="Flag of Mihuldor">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/mihuldor.png" alt="Flag of Mihuldor">
     <figcaption>Mihuldor flag</figcaption>
   </figure>
   <dl>
@@ -18,7 +18,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/mihuldor.png" alt="Map silhouette of Mihuldor">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/mihuldor.png" alt="Map silhouette of Mihuldor">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

@@ -1,9 +1,13 @@
 # Malvanie League
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/ascendic-court.jpg" alt="An Ascendic audience hall. The chair is older than most human kingdoms."><figcaption>An Ascendic audience hall. The chair is older than most human kingdoms.</figcaption></figure>
+<!-- painting:end -->
+
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="MAL">
   <figure>
-    <img src="assets/flags/malvanie-league.png" alt="Flag of Malvanie League">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/malvanie-league.png" alt="Flag of Malvanie League">
     <figcaption>Malvanie League flag</figcaption>
   </figure>
   <dl>
@@ -17,7 +21,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/malvanie-league.png" alt="Map silhouette of Malvanie League">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/malvanie-league.png" alt="Map silhouette of Malvanie League">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

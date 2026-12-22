@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=9ac67d1705">
-<script src="assets/site.js?v=9ac67d1705" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=cd2afb55d3">
+<script src="assets/site.js?v=cd2afb55d3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,8 +51,11 @@
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
           <a href="all.html">All Pages</a>
+          <a class="nav-map" href="world-map.html">World Map</a>
       </nav>
     </details>
+    <script>/* close the menu on small screens before the page is drawn, so nothing below it moves */
+    if (window.matchMedia("(max-width: 1300px)").matches) document.querySelector(".nav-menu").open = false;</script>
   </div>
 </header>
 
@@ -64,8 +67,9 @@
       <a class="eyebrow" href="c-continents.html">Continents</a>
       <h1>Morrigon</h1>
 
-      <p class="meta"><span>353 words</span><i>&middot;</i><span>2 min read</span></p>
+      <p class="meta"><span>356 words</span><i>&middot;</i><span>2 min read</span></p>
     </div>
+
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
@@ -75,7 +79,7 @@
 
       <!-- continent-atlas:start -->
 <figure class="country-map continent-map">
-  <img src="assets/maps/continents/morrigon.png" alt="Map silhouette of Morrigon">
+  <img src="assets/maps/continents/morrigon.png" width="900" height="560" alt="Map silhouette of Morrigon">
   <figcaption>Western Old World continent: Silver Dwarves, Dragkhans, Rohenoans, Borderlanders, Orcish colonies, and Nazani heirs.</figcaption>
 </figure>
 <!-- continent-atlas:end -->
@@ -91,7 +95,7 @@
 <p>By the later timeline, southern Morrigon was heavily shaped by Sovenerian rule, Helluvian expansion, orcish trade ports, and conflicts with Borderlanders, Marshlanders, <a href="zarakens.html">Zarakens</a>, and Zani successor states.</p>
 <h2 id="regions-and-nations">Regions and Nations<a class="headerlink" href="#regions-and-nations" title="Permanent link">¶</a></h2>
 <p>Important Morrigon-linked pages include <a href="nazani-empire.html">Nazani Empire</a>, <a href="soventeir-empire.html">Soventeir Empire</a>, <a href="borderlands.html">Borderlands</a>, <a href="werhenlanders.html">Werhenlanders</a>, <a href="dragkhan.html">Dragkhan</a>, <a href="orc.html">Orc</a>, <a href="rohenoa-and-rohevia.html">Rohenoa and Rohevia</a>, and <a href="zani-empire.html">Zani Empire</a>.</p>
-<p><em>See also: <a href="luxterra.html">Luxterra</a>, <a href="great-collapse.html">Great Collapse</a>, <a href="timeline.html">Timeline</a>, <a href="regions.html">Regions</a>, and <a href="countries.html">Countries</a>.</em></p>
+<p><em>See also: <a href="western-isles.html">Western Isles</a>, <a href="urzhaketh.html">Urzhaketh</a>, <a href="luxterra.html">Luxterra</a>, <a href="great-collapse.html">Great Collapse</a>, <a href="timeline.html">Timeline</a>, <a href="regions.html">Regions</a>, and <a href="countries.html">Countries</a>.</em></p>
     </div>
   </div>
   <section class="related"><div class="rule" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none">
@@ -120,6 +124,7 @@
       </div>
       <div>
         <h4>The Archive</h4>
+        <a href="world-map.html">The World Map</a><a href="journeys.html">Journeys</a><a href="find-your-realm.html">Find Your Realm</a><a href="spellbook.html">The Spellbook</a>
         <a href="history.html">Historical Ages</a>
         <a href="timeline.html">Complete Timeline</a>
         <a href="glossary.html">Glossary</a>

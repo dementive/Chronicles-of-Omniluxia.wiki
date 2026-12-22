@@ -4,7 +4,7 @@
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="KAF">
   <figure>
-    <img src="assets/flags/kaffira.png" alt="Flag of Kaffira Kingdom">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/kaffira.png" alt="Flag of Kaffira Kingdom">
     <figcaption>Kaffira Kingdom flag</figcaption>
   </figure>
   <dl>
@@ -18,7 +18,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/kaffira.png" alt="Map silhouette of Kaffira Kingdom">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/kaffira.png" alt="Map silhouette of Kaffira Kingdom">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
@@ -26,7 +26,7 @@ The **Kaffira Kingdom** is an emergent Dunydurceg monarchy in the **Iron Foothil
 
 <section class="nation-panel" data-country-tag="KAF">
   <figure>
-    <img src="assets/flags/kaffira.png" alt="Flag of the Kaffira Kingdom">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/kaffira.png" alt="Flag of the Kaffira Kingdom">
     <figcaption>Kaffira Kingdom flag</figcaption>
   </figure>
   <dl>

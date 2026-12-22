@@ -20,4 +20,4 @@ After the [Great Collapse](Great-Collapse), the legacy of organized magic became
 
 This ban places Magonis at the center of a major historical reversal. What had once symbolized Zanic learning and research became associated with catastrophe, instability, and imperial fear.
 
-*See also: [Magic](Magic), [Magic Styles](Magic-Styles), [Zani Empire](Zani-Empire), [Great Collapse](Great-Collapse), [Razani Empire](Razani-Empire), and [Timeline](Timeline).*
+*See also: [The Handcart](Journeys-of-the-Breaking#the-handcart), [Magic](Magic), [Magic Styles](Magic-Styles), [Zani Empire](Zani-Empire), [Great Collapse](Great-Collapse), [Razani Empire](Razani-Empire), and [Timeline](Timeline).*

@@ -3,7 +3,7 @@
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="DNY">
   <figure>
-    <img src="assets/flags/gokru.png" alt="Flag of Gokruç">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/gokru.png" alt="Flag of Gokruç">
     <figcaption>Gokruç flag</figcaption>
   </figure>
   <dl>
@@ -18,7 +18,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/gokru.png" alt="Map silhouette of Gokruç">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/gokru.png" alt="Map silhouette of Gokruç">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

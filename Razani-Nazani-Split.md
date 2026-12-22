@@ -2,6 +2,10 @@
 
 <!-- primary-category: history -->
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/nazani-forum.jpg" alt="The forum of Bharamuntacho Zani in the days of its splendor."><figcaption>The forum of Bharamuntacho Zani in the days of its splendor.</figcaption></figure>
+<!-- painting:end -->
+
 The **Razani–Nazani Split** was the division of the shattered [Zani Empire](Zani-Empire) into eastern [Razani](Razani-Empire) and western [Nazani](Nazani-Empire) successor states. It began with rival coronations in 670–671 LC and became a formal political break in 690 LC.
 
 ## The Incident and the Empty Throne
@@ -28,4 +32,4 @@ Both successors continued to invoke [Zanis the Great](Zanis), but their historie
 
 The split shaped the next three centuries of war, religious change, and contested legitimacy. Every later emperor inherited not the whole Zani world, but an argument over which fragment represented it.
 
-*See also: [Post-Zanic Age](Post-Zanic-Age), [Great Collapse](Great-Collapse), [Razani Empire](Razani-Empire), [Nazani Empire](Nazani-Empire), [O-Dzunn Razani](O-Dzunn-Razani), [O-Bunn Nazani](O-Bunn-Nazani), and [Rozunse Razani](Rozunse-Razani).*
+*See also: [The Man Who Said No](Journeys-of-the-Breaking#the-man-who-said-no), [Post-Zanic Age](Post-Zanic-Age), [Great Collapse](Great-Collapse), [Razani Empire](Razani-Empire), [Nazani Empire](Nazani-Empire), [O-Dzunn Razani](O-Dzunn-Razani), [O-Bunn Nazani](O-Bunn-Nazani), and [Rozunse Razani](Rozunse-Razani).*

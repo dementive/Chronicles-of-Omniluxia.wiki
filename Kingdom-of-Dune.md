@@ -1,9 +1,13 @@
 # Kingdom of Dune
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/djeba.jpg" alt="The temple of Djeba, seen from the landing across the Tetepen."><figcaption>The temple of Djeba, seen from the landing across the Tetepen.</figcaption></figure>
+<!-- painting:end -->
+
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="DUN">
   <figure>
-    <img src="assets/flags/kingdom-of-dune.png" alt="Flag of Kingdom of Dune">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/kingdom-of-dune.png" alt="Flag of Kingdom of Dune">
     <figcaption>Kingdom of Dune flag</figcaption>
   </figure>
   <dl>
@@ -18,14 +22,14 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/kingdom-of-dune.png" alt="Map silhouette of Kingdom of Dune">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/kingdom-of-dune.png" alt="Map silhouette of Kingdom of Dune">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
 The **Kingdom of Dune** is the realm of the **True Pharon**, the surviving native line of the [Baetepian](Baetepian) people and keepers of the worship of the gods of Djehid. It is the great southern claimant against Zanic and Sertemic rule over Baetep.
 
 <section class="nation-panel" data-country-tag="DUN">
-  <img src="assets/flags/kingdom-of-dune.png" alt="Flag of the Kingdom of Dune">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/kingdom-of-dune.png" alt="Flag of the Kingdom of Dune">
   <dl>
     <dt>Tag</dt><dd>DUN</dd>
     <dt>Founded</dt><dd>After the defeat of Khewer-Sedjet Djedhid and the exile of the native Pharon line.</dd>
@@ -89,6 +93,16 @@ The levy should be read together with the terrain and economy above: it shows wh
 ## The Djedhid Reunification Campaign
 
 The revised campaign joins Dune's and Agaetep's branches of the **House of Djedhid**, descendants of the 31st Dynasty, through royal marriage. Agaetep becomes a feudatory, and a common heir, **Anesr**, can inherit its throne. Reclaiming **Adem** and **Meda** brings the **Freed Tosepian Archers**, six archer cohorts and a supply train, to the capital. This possible restoration of the True Pharons and their claim to the Pomegranate Throne belongs to the mission story, rather than a completed event in the fixed chronology.
+
+### The river answers
+
+When Dune is ready to take back **Ahris**, its heralds go ahead of the army. They carry proclamations folded small enough to fit inside the reed cases that Sertem toll clerks use for their receipts. At every landing they ask the elders to send word before the last ferry crosses.
+
+What comes back depends on the river. The frontier may stay loyal to the [Sertem](Ara-Sertem). **Minya** may declare for the Djedhid and send **5,000 archers**, or **Minya** and **Kuzit** may both rise, with up to **8,000** between them. The volunteers muster as the **Tetepen Volunteers**. Each answer is equally likely, and the war begins whichever one arrives.
+
+### The legion at Adem
+
+One more army is waiting in the dry country. **Gonessionemuzte XVII**, a legion of Razani shock troops, has ignored the orders of its old masters and declared its own independence at **Adem**. Its foot and camel troops know every road through the south, and its commander is in no hurry to say whose side he is on.
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->

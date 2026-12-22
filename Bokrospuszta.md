@@ -3,7 +3,7 @@
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="AU6">
   <figure>
-    <img src="assets/flags/bokrospuszta.png" alt="Flag of Bokrospuszta">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/bokrospuszta.png" alt="Flag of Bokrospuszta">
     <figcaption>Bokrospuszta flag</figcaption>
   </figure>
   <dl>
@@ -17,7 +17,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/bokrospuszta.png" alt="Map silhouette of Bokrospuszta">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/bokrospuszta.png" alt="Map silhouette of Bokrospuszta">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

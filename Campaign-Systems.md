@@ -47,9 +47,48 @@ The contract and route determine what the party faces. Outcomes range from an un
 * **Zorg incursions.** [Void Forges](Void-Forges) muster new armies during war. Defenders can find their locations and interrupt a muster by occupying the site.
 
 
+## The Goblin Invasion of the World's Lungs
+
+Every bowl of soil carried to the Root of First Spring has meant another valley cleared for an elven hearth, and in the western foothills the [goblin](Goblin) elders have kept count. A goblin realm that holds enough of the **Passages of Skyreach** can call the clans together and march on the Root itself.
+
+The keepers of [Wenelru](Wenelru) have about sixty days of warning, usually from herders who come down the foothill road a month early and leave their cheese behind. They can call in the hearths, buy timber and grain for the walls, or decide that the herders have been wrong before. If the host takes **Venerurich**, the Root burns, and every [Aneic](Aneic) realm loses stability and mourns for ten years. If the walls hold, the keepers read every name aloud and pay the levies.
+
+## Dragons, Duels, and the Dead
+
+Several of the stranger parts of a campaign have guides of their own.
+
+* [Wild Dragons and Draconic Dominions](Wild-Dragons-and-Dominions) covers the beasts that raid the countryside, the ones that take thrones, and the ones a mage can bind.
+* [Duels and Tournaments](Duels-and-Tournaments) explains battlefield challenges, trial by combat, and the Royal Tournament.
+* [Lichdom](Lichdom) follows a mage past the point where most careers end.
+* [The Stellarix Voyage](Stellarix-Voyage) sends Wakvircu's envoy to the last port in the known world.
+
+## Slaver Concords and Reaver Hosts
+
+Some island realms live from the chain trade, and their governments are built around it.
+
+* A **Slaver Concord** is a republic of shipmasters, factors, and market guilds who vote on the season's sailings. Its ruler, the **Master of the Chain**, serves a term of twenty years. [Therys](Western-Isles#therys), [Eshqara](Western-Isles#eshqara), [Qaruzhta](Luxterra-Offshore-Isles#qaruzhta), and [Otrar](Luxterra-Offshore-Isles#otrar) are governed this way.
+* A **Reaver Host** is a war-leader and his sworn crews, who raid the coasts and sell what they take. [Yaravun](Western-Isles#yaravun), [Vaerel](Luxterra-Offshore-Isles#vaerel), and [Bazhar](Bazhar) follow this custom.
+
+Their armies can carry out a **Slave Raid**, which seizes one captive from the foreign territory where they stand. It costs tyranny and corruption, and raiding a country in peacetime also adds aggressive expansion. An army must wait 30 days between raids, and a territory can be raided only once a year. Allies, subjects, and truce partners cannot be targeted.
+
+Other realms can take up the trade through the **Chain Companies** invention, which unlocks the raid and allows a government to become a Slaver Concord by decision. The neighbors will remember. [Auravel](Western-Isles#auravel) keeps a list.
+
 ## Piracy and Privateering
 
 Fleets may **Engage in Piracy** against vulnerable foreign coasts. Productive targets include populous ports, marketplaces, cities, and metropolises; larger fleets can extract more value. Privateering increases national commerce income but harms raided ports, creates diplomatic resentment, and can end in rich plunder, costly fighting, or outright repulse.
+
+## Fleets Against the Shore
+
+A fleet lying beside a hostile coast can do more than wait. It must be stationary and out of combat, and its admiral must be loyal enough to follow the order.
+
+| Operation | What it needs | What it does |
+| --- | --- | --- |
+| **Naval Bombardment** | A heavy ship, and a coastal fort your army is already besieging | Opens a breach. The ship loses 30% strength, and the fleet waits 90 days. |
+| **Port Capture** | Two heavy ships, and an undefended port without walls | Seizes the port. Each ship loses 50% strength, and the fleet waits 30 days. |
+| **Port Assault** | A mega galley, and an undefended port | Destroys one level of fortifications. The galley loses 70% strength, and the fleet waits 90 days. |
+| **Sea-Cast Tremor** | An [Amten](Amten) admiral who knows Breaching Tremor, and a besieged coastal fort without a ward | Opens a breach for mana. Admiral and fleet both wait 90 days. |
+
+**Sambuca** siege equipment lightens the losses in captures and assaults.
 
 ## Equipment and Magic
 

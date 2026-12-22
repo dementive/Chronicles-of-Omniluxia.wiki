@@ -2,7 +2,7 @@
 
 <!-- primary-category: items -->
 
-This catalogue gathers **88 recorded character artifacts**. These are carried items rather than ordinary market designs or holy-site holdings.
+This catalogue gathers **89 recorded character artifacts**. These are carried items rather than ordinary market designs or holy-site holdings.
 
 <div class="data-list artifact-list">
 <article class="data-entry"><div><h2>Administrative Census</h2><p>Detailed records of population and resources. +3 Finesse , +5% Tax Income, +5% Commerce</p></div></article>
@@ -84,6 +84,7 @@ This catalogue gathers **88 recorded character artifacts**. These are carried it
 <article class="data-entry"><div><h2>Spear</h2><p>A versatile polearm for both offense and defense. +2 Martial , +5% Heavy Inf. Offense , +5% Heavy Inf. Defense</p></div></article>
 <article class="data-entry"><div><h2>Spirit Essence</h2><p>A vial containing concentrated spiritual energy. +2 Health, +2 Zeal , +10% Pop Conversion Speed</p></div></article>
 <article class="data-entry"><div><h2>Eptelonian Staff of Enslavement</h2><p>A serpentine staff pulsing with dark magic that bends the will of entire populations. +10 Zeal , +6 Martial , +20% Omen Power, +20% Pop Conversion Speed, +20% Pop Assimilation Speed, +0.08 Monthly Character XP</p></div></article>
+<article class="data-entry"><div><h2>Helmet of the Revant</h2><p>The helm of the Revant, which still holds the power that made his spells so deadly. When he falls, the victor may claim it or leave it where it lies. Doubles the damage of the wearer&#x27;s direct spells against units and characters.</p></div></article>
 <article class="data-entry"><div><h2>Statutory Treaty</h2><p>A binding legal agreement between noble houses. +5 Finesse , +2 Diplomatic Reputation, +2 Diplomatic Relations, +0.05 Monthly Legitimacy</p></div></article>
 <article class="data-entry"><div><h2>Statue of Grom</h2><p>A sacred idol carved in the image of the war god. +2 Zeal , +5% Omen Power, +5 Loyalty, -1 Global Unrest</p></div></article>
 <article class="data-entry"><div><h2>Urn of the Eastern Star</h2><p>A priceless urn of Stellaric Stained Glass capturing starlight within crystalline walls. +4 Charisma , +4 Finesse , +12% Political Influence, +2 Diplomatic Reputation, +8% Tax Income, +8% Commerce</p></div></article>

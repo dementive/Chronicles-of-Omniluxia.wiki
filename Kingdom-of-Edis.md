@@ -1,10 +1,13 @@
 # Kingdom of Edis (Qoes)
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/bad-furqorin.jpg" alt="Cinnabar on the mine road below the walls of Bad-Furqorin."><figcaption>Cinnabar on the mine road below the walls of Bad-Furqorin.</figcaption></figure>
+<!-- painting:end -->
 
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="SR4">
   <figure>
-    <img src="assets/flags/kingdom-of-edis.png" alt="Flag of Qoes">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/kingdom-of-edis.png" alt="Flag of Qoes">
     <figcaption>Qoes flag</figcaption>
   </figure>
   <dl>
@@ -19,7 +22,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/kingdom-of-edis.png" alt="Map silhouette of Qoes">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/kingdom-of-edis.png" alt="Map silhouette of Qoes">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

@@ -1,5 +1,9 @@
 # Stellaric (The Fallen Star Pantheon)
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/cuwa.jpg" alt="A guildhouse chamber at Cuwa, above Northstar Bay."><figcaption>A guildhouse chamber at Cuwa, above Northstar Bay.</figcaption></figure>
+<!-- painting:end -->
+
 The **Stellaric** faith is the star-worship of the peoples of **Northstar Bay**, centered on the luminous **Visitors** who fell from the sky. It is the religion of the [Star Lords](Stellarics).
 
 ## The Fallen Stars

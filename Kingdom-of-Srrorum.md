@@ -1,5 +1,9 @@
 # Srrorum
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/veddtunn.jpg" alt="The library of Veddtunn. The stair on the right goes down further than the catalogue does."><figcaption>The library of Veddtunn. The stair on the right goes down further than the catalogue does.</figcaption></figure>
+<!-- painting:end -->
+
 The **Kingdoms of Srrorum** are the united polities of the [Silver Dwarves](Silver-Dwarf) of the [Green Valley](Green-Valley). In Silver Dwarven history, only three rulers have claimed the title **Togg**, or king, of Srrorum: [Htgarth](Htgarth) "to Vernunghaltt," [Hefdarr](Hefdarr) Duggmoggen "to Togg," and Hartbaltt I Talmoggen "to Wieddrmogg."
 
 Srrorum is not merely a state. It is a sacred ideal of Silver Dwarven unity, ancestral legitimacy, and restored Mythic Age grandeur.

@@ -3,7 +3,7 @@
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="FM9">
   <figure>
-    <img src="assets/flags/rilsidhiar.png" alt="Flag of Rilsidhiar">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/rilsidhiar.png" alt="Flag of Rilsidhiar">
     <figcaption>Rilsidhiar flag</figcaption>
   </figure>
   <dl>
@@ -17,7 +17,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/rilsidhiar.png" alt="Map silhouette of Rilsidhiar">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/rilsidhiar.png" alt="Map silhouette of Rilsidhiar">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
@@ -51,5 +51,5 @@ The levy is built chiefly around **light infantry (41%)**, supported by archers 
 
 The levy should be read together with the terrain and economy above: it shows what the state can raise in 1000 LC, while the territorial record shows the communities and resources supporting that force.
 
-*See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
+*See also: [The Seed](Journeys-of-the-Breaking#the-seed), [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->

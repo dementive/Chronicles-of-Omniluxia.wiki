@@ -1,9 +1,13 @@
 # Order of Yvius Balthazar
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/balthazaria.jpg" alt="The chapter hall at Balthazaria, in the season when nobody travels."><figcaption>The chapter hall at Balthazaria, in the season when nobody travels.</figcaption></figure>
+<!-- painting:end -->
+
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="BLZ">
   <figure>
-    <img src="assets/flags/order-of-yvius-balthazar.png" alt="Flag of Order of Yvius Balthazar">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/order-of-yvius-balthazar.png" alt="Flag of Order of Yvius Balthazar">
     <figcaption>Order of Yvius Balthazar flag</figcaption>
   </figure>
   <dl>
@@ -17,7 +21,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/order-of-yvius-balthazar.png" alt="Map silhouette of Order of Yvius Balthazar">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/order-of-yvius-balthazar.png" alt="Map silhouette of Order of Yvius Balthazar">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
@@ -58,8 +62,20 @@ The levy should be read together with the terrain and economy above: it shows wh
 
 The Order's campaign mission begins with a divided brotherhood and rival claimants to Herue. The knights must restore the chapter's strength, settle its leadership, and establish a lasting northern watch.
 
-The mission includes relief for the capital, grain agreements, and preparations for defense. Leadership can be shared between the Sword Master and Faith Master under the Founding Covenant, or vested in a single Lord Protector. The Order's encounters with the Drow and the Bound Herald test how far the chapter will go to keep the north secure.
+The mission includes relief for the capital, grain agreements, and preparations for defense. Leadership can be shared between the Sword Master and Hearth Master under the Founding Covenant, or vested in a single Lord Protector. The Order's encounters with the Drow and the Bound Herald test how far the chapter will go to keep the north secure.
+
+## The Night Landing
+
+Three small isles lie off the northern coast. On **Vilkius**, the largest, the lamp-lords keep a great moon-glass lamp that can be seen for thirty miles, and they will light it for any ship that pays. For the Order's hulls the lamp stays dark and the harbor chain stays up. For certain hooded buyers, who come only at night and pay for their amber in pale silver, it is lit a mile out. The northern watch knows those hoods, because it has been killing the [Drow](Drow) under them for as long as there has been a watch.
+
+<aside class="lore-note" data-lore-status="campaign"><p><strong>Campaign possibility.</strong> This passage follows a task in the Order's mission, whose outcome is not fixed in the chronicle. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
+
+A declaration of war would be heard in every harbor before the herald had finished reading. The Order's oath forbids a lie. It has never said anything about the dark. With **ten ships** and **5,000 men**, the brothers can sail without lanterns and take **Stiprus**, **Vilkius**, and **Pavyzdez** in a single night. They must decide whether to row in under the chain or climb through the sea-caves, how quietly to go up the Moon-Stair past its **Senieji** sentinels, and what to do with a lord who never asked where his customers meant to burn his oil.
+
+When the Order's shield-wall advances it sings the **Psalm of the Three Days**, which tells how Helluvius burned in the sight of everyone and did not cry out. It is sung low in the chest, and it does not hurry. Only the masters of the Order may learn it as a [battle spell](Spell#folk-spells).
+
+The isles are described in [The Passage Isles](Passage-Isles#tikruvas).
 
 *See also [Campaign Systems](Campaign-Systems) and [Kingdom of Herue](Kingdom-of-Herue).*
 
-*See also: [Orders, Covenants, and Courts lore](Lore-Orders-Covenants-and-Courts).*
+*See also: [The Walking Men](Journeys-of-the-New-Crowns#the-walking-men), [Orders, Covenants, and Courts lore](Lore-Orders-Covenants-and-Courts).*

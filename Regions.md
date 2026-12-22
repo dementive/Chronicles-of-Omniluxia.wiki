@@ -49,6 +49,14 @@ Austropetolia is the archipelago of the Snake Isles and Bloody Isles. It include
 
 The Marenica Sea is home to mercantile [Illorian](Illorians) city-states, the Helluvian Shannah, Werhenlander migrants, and old coastal powers competing for trade.
 
+## The Lesser Isles
+
+Between the continents lie three chains of small islands, each with its own trades, feuds, and lamps.
+
+* [The Western Isles](Western-Isles) - also called the Southern Isles, off Arteon and southwestern Morrigon. They take in the Auravel Isles, the Therys Lanterns, the Searvari Beacons, Veyat Sound, and the Outer Westreach.
+* [The Luxterra Offshore Isles](Luxterra-Offshore-Isles) - from Tayngvw Sound and the Skutalik Hearths to the Cafean Shoals, the Lesha Havens, and the Kharaz Roads.
+* [The Passage Isles](Passage-Isles) - the Outer and Inner Passage, including the dragon isles of [Urzhaketh](Urzhaketh) and Targuzh.
+
 ## The New World
 ### [Gurin, Dawostir, and the Arame Islands](New-World)
 
@@ -66,4 +74,4 @@ The mainland now has eighteen named campaign regions, stretching from Valentis a
 
 Start with [The World in 1000 LC](World-in-1000-LC) for an overview of the current setting.
 
-*See also: [Continents](Continents), [New World](New-World), [Luxterra](Luxterra), [Morrigon](Morrigon), and [Countries](Countries).*
+*See also: [The World Map](World-Map), [Journeys](Journeys), [Continents](Continents), [New World](New-World), [Luxterra](Luxterra), [Morrigon](Morrigon), and [Countries](Countries).*

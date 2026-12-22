@@ -22,4 +22,4 @@ Bachin wrote the **Uphin**, the central collection of Zain'ud's teachings. After
 
 Bachin died in 729 LC at the age of 67 and was buried at Nunahnu. Later Zainudian traditions remembered him as both a revealer of divine truth and a lawgiver whose faith changed the balance of power in southern Luxterra.
 
-*See also: [Jaoz](Jaoz), [Zainudianism](Zainudianism), [Zainudian World](Zainudian-World), [Zarakens](Zarakens), [Helluvianism](Helluvianism), and [Timeline](Timeline).*
+*See also: [The Two Prophets](Journeys-of-the-Breaking#the-two-prophets), [Jaoz](Jaoz), [Zainudianism](Zainudianism), [Zainudian World](Zainudian-World), [Zarakens](Zarakens), [Helluvianism](Helluvianism), and [Timeline](Timeline).*

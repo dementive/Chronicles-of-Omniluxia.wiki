@@ -1,5 +1,9 @@
 # Seekism
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/hill-ganara.jpg" alt="Hill Ganara at evening, where Cerwain heard the Seeker Revelation."><figcaption>Hill Ganara at evening, where Cerwain heard the Seeker Revelation.</figcaption></figure>
+<!-- painting:end -->
+
 **Seekism** is a mystical, philosophical faith organized around competing schools of thought, each founded by a revered teacher or saint. It is especially beloved in the **Dragon Valley** and among marginalized mystics of the old [Zani](Zani-Empire) world.
 
 ## Schools and Saints

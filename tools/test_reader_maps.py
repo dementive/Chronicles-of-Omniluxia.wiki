@@ -63,9 +63,9 @@ class ReaderMaps(unittest.TestCase):
         for name in PAGES[:-1]:
             source = (ROOT / f"{name}.md").read_text(encoding="utf-8")
             self.assertIn('class="lore-note"', source)
-            self.assertIn('href="Reading-the-Chronicles"', source)
+            self.assertRegex(source, r'href="Reading-the-Chronicles"|\]\(Reading-the-Chronicles\)')
         voices = (ROOT / "Voices-of-the-Chronicles.md").read_text(encoding="utf-8")
-        self.assertIn("unnamed composite narrators", voices)
+        self.assertIn("loyalties and judgments of their speakers", voices)
         self.assertEqual(voices.count("**Chronological anchor:**"), 3)
 
     def test_live_atlas_removed(self):

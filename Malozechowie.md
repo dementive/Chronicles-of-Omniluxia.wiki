@@ -1,9 +1,13 @@
 # Malozechowie
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/starogod.jpg" alt="Starogod, where the mountain does half the work of the walls."><figcaption>Starogod, where the mountain does half the work of the walls.</figcaption></figure>
+<!-- painting:end -->
+
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="ZC6">
   <figure>
-    <img src="assets/flags/malozechowie.png" alt="Flag of Malozechowie">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/malozechowie.png" alt="Flag of Malozechowie">
     <figcaption>Malozechowie flag</figcaption>
   </figure>
   <dl>
@@ -18,7 +22,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/malozechowie.png" alt="Map silhouette of Malozechowie">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/malozechowie.png" alt="Map silhouette of Malozechowie">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

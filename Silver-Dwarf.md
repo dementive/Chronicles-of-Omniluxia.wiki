@@ -1,5 +1,9 @@
 # Silver Dwarves
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/jarahabi.jpg" alt="A street in Jarahabi, the Dolin hold beneath the Dragon Pass."><figcaption>A street in Jarahabi, the Dolin hold beneath the Dragon Pass.</figcaption></figure>
+<!-- painting:end -->
+
 The **Silver Dwarves** are the oldest of the three major dwarven branches and originate in the [Green Valley](Green-Valley). In their written and oral tradition, they descend from the demi-gods [Htgarth](Htgarth) and [Ferja](Ferja), who emerged from the sacred [Silver Caves](Silver-Caves) during [The Emergence](The-Emergence).
 
 Civilized chroniclers sometimes interpret them instead as descendants of ancient Dwarves who once lived deep beneath Omniluxia, but Silver Dwarven identity is inseparable from the sacred pair, the Silver Caves, and the claim that Htgarth and Ferja were the true successors of the [Stone Father](Stone-Father).

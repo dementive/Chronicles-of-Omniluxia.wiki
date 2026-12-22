@@ -36,4 +36,4 @@ At campaign start Dasrunp is married to **Kassandra Razani**, an Eagelian Helluv
 
 Tsunndomtu's influence comes from the army, shared Nazani blood, and the prestige of recent victories. Their kinship makes the rivalry more dangerous: a challenge from Tsunndomtu can be framed not as rebellion by an outsider, but as a dispute over which Nazani best embodies the future of the empire. In Dasrunp's reign, family has become a battlefield of its own.
 
-*See also: [Tsunndomtu Nazani](Tsunndomtu-Nazani), [Nazani Empire](Nazani-Empire), [Borderlands](Borderlands), [Zani Empire](Zani-Empire), [Soventeir Empire](Soventeir-Empire), and [Timeline](Timeline).*
+*See also: [The Bad Peace](Journeys-of-the-New-Crowns#the-bad-peace), [Tsunndomtu Nazani](Tsunndomtu-Nazani), [Nazani Empire](Nazani-Empire), [Borderlands](Borderlands), [Zani Empire](Zani-Empire), [Soventeir Empire](Soventeir-Empire), and [Timeline](Timeline).*

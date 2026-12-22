@@ -1,5 +1,9 @@
 # Forest Elves
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/senekas.jpg" alt="A camp of wandering Forest Elves in the Dragon Lands, packed to be gone within the hour."><figcaption>A camp of wandering Forest Elves in the Dragon Lands, packed to be gone within the hour.</figcaption></figure>
+<!-- painting:end -->
+
 The **Forest Elves**, also called **Wood Elves**, live in the forests of Omniluxia. They were created by [Mother Earth](Mother-Earth), also remembered as **Mother Cafea** or Mother Nature, to protect the forests and guide younger races.
 
 ## Origins

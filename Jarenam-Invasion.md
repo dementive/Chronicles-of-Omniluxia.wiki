@@ -1,5 +1,9 @@
 # Invasions of Jarenam the Formidable
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/zemmairthia.jpg" alt="Zemmairthia Jarenam, the city its conqueror was once sold in."><figcaption>Zemmairthia Jarenam, the city its conqueror was once sold in.</figcaption></figure>
+<!-- painting:end -->
+
 The **Invasions of Jarenam the Formidable** were among the most important events in western Luxterra since the fall of the Zakara Kephal. The rise of the [Jarenam Empire](Jarenam-Empire) under Qhagan [Jarenam the Formidable](Jarenam) shattered Razani power in the west and transformed the politics of Bhaxnmrechtem, Etaredica, Phanicia, and Baetep.
 
 ## Jazari Influence in Bhaxnmrechtem and the Birth of Jarenam

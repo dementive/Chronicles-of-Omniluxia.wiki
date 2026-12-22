@@ -1,5 +1,9 @@
 # Austropetolians (Naga)
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/snakefolk-tent.jpg" alt="A Snakefolk commander&#x27;s tent. The incense is for the serpent, and the spears are for everybody else."><figcaption>A Snakefolk commander's tent. The incense is for the serpent, and the spears are for everybody else.</figcaption></figure>
+<!-- painting:end -->
+
 The **Austropetolians**, known among themselves as the **Naga**, are the half-serpent people of the Austropetolian Archipelago. They descend from the human slaves of the former [Ular-Pria](Ular-Pria) Empire and occupy a difficult place between human and serpentine worlds.
 
 ## Origins

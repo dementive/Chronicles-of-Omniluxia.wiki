@@ -7,21 +7,21 @@
 <meta name="description" content="Welcome to the Chronicles of Omniluxia wiki. This is the companion reference for the total-conversion fantasy mod for Imperator: Rome: part atlas, part historical chronicle, and pa">
 <meta property="og:title" content="Getting Started — Chronicles of Omniluxia">
 <meta property="og:description" content="Welcome to the Chronicles of Omniluxia wiki. This is the companion reference for the total-conversion fantasy mod for Imperator: Rome: part atlas, part historical chronicle, and pa">
-<meta property="og:image" content="assets/img/sigils-800.jpg">
+<meta property="og:image" content="assets/art/great-hall.jpg">
 <meta property="og:type" content="article">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Getting Started — Chronicles of Omniluxia">
 <meta name="twitter:description" content="Welcome to the Chronicles of Omniluxia wiki. This is the companion reference for the total-conversion fantasy mod for Imperator: Rome: part atlas, part historical chronicle, and pa">
-<meta name="twitter:image" content="assets/img/sigils-800.jpg">
+<meta name="twitter:image" content="assets/art/great-hall.jpg">
 <meta name="theme-color" content="#0a090e">
 
 <link rel="icon" href="assets/img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=9ac67d1705">
-<script src="assets/site.js?v=9ac67d1705" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=cd2afb55d3">
+<script src="assets/site.js?v=cd2afb55d3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,26 +51,30 @@
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
           <a href="all.html">All Pages</a>
+          <a class="nav-map" href="world-map.html">World Map</a>
       </nav>
     </details>
+    <script>/* close the menu on small screens before the page is drawn, so nothing below it moves */
+    if (window.matchMedia("(max-width: 1300px)").matches) document.querySelector(".nav-menu").open = false;</script>
   </div>
 </header>
 
 
 <article class="page">
-  <div class="hero has-toc-hero" style="--plate:url('img/hero-12-1280.jpg');--plate-sm:url('img/hero-12-800.jpg')">
+  <div class="hero has-toc-hero hero-painting" style="--plate:url('art/great-hall.jpg');--plate-sm:var(--plate)">
     <div class="hero-art" aria-hidden="true"></div>
     <div class="hero-in">
       <a class="eyebrow" href="c-lore.html">Lore</a>
       <h1>Getting Started</h1>
 
-      <p class="meta"><span>283 words</span><i>&middot;</i><span>1 min read</span></p>
+      <p class="meta"><span>455 words</span><i>&middot;</i><span>2 min read</span></p>
     </div>
+    <p class="hero-caption">A throne room before the court arrives.</p>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#install-and-play">Install and Play</a></li><li><a href="#where-to-begin-in-the-wiki">Where to Begin in the Wiki</a></li><li><a href="#troubleshooting">Troubleshooting</a></li><li><a href="#explore-the-setting">Explore the Setting</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#install-and-play">Install and Play</a></li><li><a href="#choosing-your-game-rules">Choosing Your Game Rules</a></li><li><a href="#where-to-begin-in-the-wiki">Where to Begin in the Wiki</a></li><li><a href="#troubleshooting">Troubleshooting</a></li><li><a href="#explore-the-setting">Explore the Setting</a></li></ol></nav>
     <div class="prose">
 
       <!-- primary-category: lore -->
@@ -83,7 +87,48 @@
 <li>Begin a new campaign unless the release notes explicitly say that an existing save is compatible. Large map, country, and system changes are not normally safe for an old save.</li>
 <li>If the mod does not appear, restart Steam and the launcher, then confirm that the game and mod are on the same active branch.</li>
 </ol>
-<p>The wiki describes the campaign world at <strong>1000 LC</strong>. Read the <a href="countries.html">Countries</a>, <a href="continents.html">Continents</a>, and <a href="regions.html">Regions</a> hubs for the opening atlas.</p>
+<p>The wiki describes the campaign world at <strong>1000 LC</strong>. Open <a href="world-map.html">The World Map</a> to look around, and answer the five questions in <a href="find-your-realm.html">Find Your Realm</a> if you cannot decide where to begin. The <a href="countries.html">Countries</a>, <a href="continents.html">Continents</a>, and <a href="regions.html">Regions</a> hubs hold the rest of the opening atlas.</p>
+<h2 id="choosing-your-game-rules">Choosing Your Game Rules<a class="headerlink" href="#choosing-your-game-rules" title="Permanent link">¶</a></h2>
+<p>A new campaign can be made calmer or a great deal worse from the Game Rules menu.</p>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Choices</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Battlefield Duels</strong></td>
+<td>Standard gives eligible battles an 8% chance of a challenge. Frequent offers one every time. Off ends them.</td>
+</tr>
+<tr>
+<td><strong>Wild Dragon Frequency</strong></td>
+<td>Standard, Rare, or Off</td>
+</tr>
+<tr>
+<td><strong>AI Aggression</strong></td>
+<td>Standard, chaotic major and great powers, or chaotic everyone</td>
+</tr>
+<tr>
+<td><strong>Disaster and Outbreak Frequency</strong></td>
+<td>Reduced, Standard, or Frequent</td>
+</tr>
+<tr>
+<td><strong>Goblin Invasion</strong></td>
+<td>Standard, started only by players, or disabled</td>
+</tr>
+<tr>
+<td><strong>Drow, Zerywani, Zorg, and Revant invasions</strong></td>
+<td>Each may be left on or disabled</td>
+</tr>
+<tr>
+<td><strong>AI Road Building</strong></td>
+<td>A full network, major roads only, or off</td>
+</tr>
+</tbody>
+</table>
+<p>Further options cover <strong>Seasonal Food</strong>, which raises harvests in summer and lowers them in winter, larger revolts, and how much help the AI receives with mercenaries, investment, pops, and loyalty. For a first campaign, leave everything on Standard.</p>
 <h2 id="where-to-begin-in-the-wiki">Where to Begin in the Wiki<a class="headerlink" href="#where-to-begin-in-the-wiki" title="Permanent link">¶</a></h2>
 <ul>
 <li>Follow the <a href="timeline.html">Timeline</a> for the broad historical spine.</li>
@@ -103,7 +148,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="continents.html"><span class="chip-c">Continents</span>Continents</a><a class="chip" href="countries.html"><span class="chip-c">Countries</span>Countries</a><a class="chip" href="cultures.html"><span class="chip-c">Cultures</span>Cultures</a><a class="chip" href="everyday-life.html"><span class="chip-c">Cultures</span>Everyday Life</a><a class="chip" href="gameplay-systems.html"><span class="chip-c">Lore</span>Gameplay Systems</a><a class="chip" href="historical-maps.html"><span class="chip-c">History</span>Historical Maps</a><a class="chip" href="pilgrimage-and-festivals.html"><span class="chip-c">Religions</span>Pilgrimage and Festivals</a><a class="chip" href="races.html"><span class="chip-c">Races</span>Races</a><a class="chip" href="reading-the-chronicles.html"><span class="chip-c">History</span>Reading the Chronicles</a><a class="chip" href="regions.html"><span class="chip-c">Regions</span>Regions</a><a class="chip" href="sources.html"><span class="chip-c">Lore</span>Sources</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="continents.html"><span class="chip-c">Continents</span>Continents</a><a class="chip" href="countries.html"><span class="chip-c">Countries</span>Countries</a><a class="chip" href="cultures.html"><span class="chip-c">Cultures</span>Cultures</a><a class="chip" href="everyday-life.html"><span class="chip-c">Cultures</span>Everyday Life</a><a class="chip" href="find-your-realm.html"><span class="chip-c">Countries</span>Find Your Realm</a><a class="chip" href="gameplay-systems.html"><span class="chip-c">Lore</span>Gameplay Systems</a><a class="chip" href="historical-maps.html"><span class="chip-c">History</span>Historical Maps</a><a class="chip" href="pilgrimage-and-festivals.html"><span class="chip-c">Religions</span>Pilgrimage and Festivals</a><a class="chip" href="races.html"><span class="chip-c">Races</span>Races</a><a class="chip" href="reading-the-chronicles.html"><span class="chip-c">History</span>Reading the Chronicles</a><a class="chip" href="regions.html"><span class="chip-c">Regions</span>Regions</a><a class="chip" href="sources.html"><span class="chip-c">Lore</span>Sources</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="gameplay-systems.html"><span>Previous</span><strong>Gameplay Systems</strong></a><a class="pn next" href="glossary.html"><span>Next</span><strong>Glossary</strong></a></nav>
 </article>
 
@@ -124,6 +169,7 @@
       </div>
       <div>
         <h4>The Archive</h4>
+        <a href="world-map.html">The World Map</a><a href="journeys.html">Journeys</a><a href="find-your-realm.html">Find Your Realm</a><a href="spellbook.html">The Spellbook</a>
         <a href="history.html">Historical Ages</a>
         <a href="timeline.html">Complete Timeline</a>
         <a href="glossary.html">Glossary</a>

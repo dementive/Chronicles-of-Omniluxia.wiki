@@ -25,6 +25,14 @@ Southern peoples of Baetep, Upper Baetep, and the seafaring Phanician world. The
 
 Werhenssian, Flusenlander, Northlander, Errnorfallian, and Norrfallian peoples of the north and east.
 
+### Kharaz and Nevyriai
+
+Island peoples of the Luxterran coast. The **Kharaz**, Qhariz, Tororo, Tomzhez, and Bamzhek share the quarrelsome harbors of the [Kharaz Roads](Luxterra-Offshore-Isles#the-kharaz-roads). The **Nevyriai** group, which includes the Siaulus of [Lhaegard](Luxterra-Offshore-Isles#lhaegard), belongs to the northern sound.
+
+### Pomeran
+
+The clans of the [Pomeran Confederacy](Pomeran-Confederacy), western Zerywani who gave up the horse for the boat and honor Rosalkaï, goddess of the sea.
+
 ### Borderlander, Marshlander, and Celtican
 
 Native Morrigonian and western peoples including Borderlanders, Celticans, Etaredicans, and [Esquelians](Esquelian), often caught between Nazani, Orcish, and local powers.
@@ -48,7 +56,7 @@ Eastern faithful and steppe peoples, including Zinduidians, [Zarakens](Zarakens)
 * [Sea Elves](Sea-Elf) - oceanic Elven cultures devastated by the Great Collapse.
 * Sunset Elves - solar Elven cultures associated with the [Sun Religion](Sun-Religion).
 * [Drow](Drow) - deep Elven cultures bound to [Blood-Stained](Blood-Stained) and Melodian influence.
-* [Half-Elves](Half-Elf) - the [Aralan](Aralans) Alu-sarian and western Half-Elven peoples.
+* [Half-Elves](Half-Elf) - the [Aralan](Aralans) Alu-sarian and western Half-Elven peoples, and the Emra of [Auravel](Western-Isles#auravel).
 
 ## Dwarven
 
@@ -69,7 +77,8 @@ Eastern faithful and steppe peoples, including Zinduidians, [Zarakens](Zarakens)
 * [Snakefolk](Ular-Pria) - Ular-Pria cultures of the Snake Isles.
 * [Gnomes](Gnome) and [Deep Gnomes](Deep-Gnome) - arctic and subterranean Gnomish cultures, including [Jaam](Jaam) and [Waal](Waal).
 * [Kinones](Kinones) - clans and city-states of the Peaceful Valley.
-* [Dragkhans](Dragkhan) - eastern, western, and Jarenamid Dragkhanic cultures.
+* [Dragkhans](Dragkhan) - eastern, western, and Jarenamid Dragkhanic cultures, along with the island clans of the [Western Isles](Western-Isles): Kholak, Okhazi, Avarzi, Truak, Puyamen, Mimoyan, Kunixi, and Tzangut.
+* [Dragons](Dragon) - the Astheos of [Urzhaketh](Urzhaketh) and the Tritos of Targuzh.
 * [Zorg](Zorg), Dissolved, and other Eldritch peoples - cultures shaped by cosmic or post-Incident transformation.
 
 ## New World Culture Groups

@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=9ac67d1705">
-<script src="assets/site.js?v=9ac67d1705" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=cd2afb55d3">
+<script src="assets/site.js?v=cd2afb55d3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,8 +51,11 @@
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
           <a href="all.html">All Pages</a>
+          <a class="nav-map" href="world-map.html">World Map</a>
       </nav>
     </details>
+    <script>/* close the menu on small screens before the page is drawn, so nothing below it moves */
+    if (window.matchMedia("(max-width: 1300px)").matches) document.querySelector(".nav-menu").open = false;</script>
   </div>
 </header>
 
@@ -64,13 +67,14 @@
       <a class="eyebrow" href="c-regions.html">Regions</a>
       <h1>Regions</h1>
 
-      <p class="meta"><span>518 words</span><i>&middot;</i><span>2 min read</span></p>
+      <p class="meta"><span>611 words</span><i>&middot;</i><span>3 min read</span></p>
     </div>
+
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
   <div class="wrap has-toc" id="main">
-    <nav class="toc"><h4>On this page</h4><ol><li><a href="#the-old-world">The Old World</a></li><li><a href="#luxterra">Luxterra</a></li><li><a href="#morrigon">Morrigon</a></li><li><a href="#arteon">Arteon</a></li><li><a href="#eptelon">Eptelon</a></li><li><a href="#horteon-and-polaria">Horteon and Polaria</a></li><li><a href="#austropetolia">Austropetolia</a></li><li><a href="#marenica-sea">Marenica Sea</a></li><li><a href="#the-new-world">The New World</a></li><li><a href="#gurin-dawostir-and-the-arame-islands">Gurin, Dawostir, and the Arame Islands</a></li><li><a href="#wiishmshoo-and-the-mushroom-isles">Wiishmshoo and the Mushroom Isles</a></li><li><a href="#the-new-world-mainland">The New World Mainland</a></li><li><a href="#an-overview-of-the-setting">An Overview of the Setting</a></li></ol></nav>
+    <nav class="toc"><h4>On this page</h4><ol><li><a href="#the-old-world">The Old World</a></li><li><a href="#luxterra">Luxterra</a></li><li><a href="#morrigon">Morrigon</a></li><li><a href="#arteon">Arteon</a></li><li><a href="#eptelon">Eptelon</a></li><li><a href="#horteon-and-polaria">Horteon and Polaria</a></li><li><a href="#austropetolia">Austropetolia</a></li><li><a href="#marenica-sea">Marenica Sea</a></li><li><a href="#the-lesser-isles">The Lesser Isles</a></li><li><a href="#the-new-world">The New World</a></li><li><a href="#gurin-dawostir-and-the-arame-islands">Gurin, Dawostir, and the Arame Islands</a></li><li><a href="#wiishmshoo-and-the-mushroom-isles">Wiishmshoo and the Mushroom Isles</a></li><li><a href="#the-new-world-mainland">The New World Mainland</a></li><li><a href="#an-overview-of-the-setting">An Overview of the Setting</a></li></ol></nav>
     <div class="prose">
 
       <p>The world of Omniluxia is divided among several great continents, island-worlds, seas, and deep frontiers. This page gives a high-level guide to the major regions. For full continent-scale lore, see <a href="continents.html">Continents</a>. For political powers, see <a href="countries.html">Countries</a>.</p>
@@ -106,6 +110,13 @@
 <p>Austropetolia is the archipelago of the Snake Isles and Bloody Isles. It includes the rebuilt <a href="ular-pria.html">Ular-Pria</a> Snakefolk cities and the Orcish homelands of Rendun and Remun.</p>
 <h3 id="marenica-sea"><a href="marenica-sea.html">Marenica Sea</a><a class="headerlink" href="#marenica-sea" title="Permanent link">¶</a></h3>
 <p>The Marenica Sea is home to mercantile <a href="illorians.html">Illorian</a> city-states, the Helluvian Shannah, Werhenlander migrants, and old coastal powers competing for trade.</p>
+<h2 id="the-lesser-isles">The Lesser Isles<a class="headerlink" href="#the-lesser-isles" title="Permanent link">¶</a></h2>
+<p>Between the continents lie three chains of small islands, each with its own trades, feuds, and lamps.</p>
+<ul>
+<li><a href="western-isles.html">The Western Isles</a> - also called the Southern Isles, off Arteon and southwestern Morrigon. They take in the Auravel Isles, the Therys Lanterns, the Searvari Beacons, Veyat Sound, and the Outer Westreach.</li>
+<li><a href="luxterra-offshore-isles.html">The Luxterra Offshore Isles</a> - from Tayngvw Sound and the Skutalik Hearths to the Cafean Shoals, the Lesha Havens, and the Kharaz Roads.</li>
+<li><a href="passage-isles.html">The Passage Isles</a> - the Outer and Inner Passage, including the dragon isles of <a href="urzhaketh.html">Urzhaketh</a> and Targuzh.</li>
+</ul>
 <h2 id="the-new-world">The New World<a class="headerlink" href="#the-new-world" title="Permanent link">¶</a></h2>
 <h3 id="gurin-dawostir-and-the-arame-islands"><a href="new-world.html">Gurin, Dawostir, and the Arame Islands</a><a class="headerlink" href="#gurin-dawostir-and-the-arame-islands" title="Permanent link">¶</a></h3>
 <p>Gurin is divided into northern, central, and southern regions. Dawostir, formerly labeled the Jade Island in development material, has distinct northern and southern realms. The <a href="arame.html">Arame</a> island complex includes Ousri Nomas, Yugjigun, and Wuruwijab.</p>
@@ -115,7 +126,7 @@
 <p>The mainland now has eighteen named campaign regions, stretching from Valentis and Aurelian to Grimwold and Ulfmark. Its swamp, desert, mountain, forest, and coastal realms support the <a href="saurthi.html">Saurthi</a>, <a href="chivix.html">Chivix</a>, <a href="ayrith.html">Ayrith</a>, <a href="tsaalan.html">Tsaalan</a>, <a href="vothkin.html">Vothkin</a>, <a href="ulvenar.html">Ulvenar</a>, <a href="selkanu.html">Selkanu</a>, <a href="khedrim.html">Khedrim</a>, and <a href="tenmari.html">Tenmari</a>.</p>
 <h2 id="an-overview-of-the-setting">An Overview of the Setting<a class="headerlink" href="#an-overview-of-the-setting" title="Permanent link">¶</a></h2>
 <p>Start with <a href="world-in-1000-lc.html">The World in 1000 LC</a> for an overview of the current setting.</p>
-<p><em>See also: <a href="continents.html">Continents</a>, <a href="new-world.html">New World</a>, <a href="luxterra.html">Luxterra</a>, <a href="morrigon.html">Morrigon</a>, and <a href="countries.html">Countries</a>.</em></p>
+<p><em>See also: <a href="world-map.html">The World Map</a>, <a href="journeys.html">Journeys</a>, <a href="continents.html">Continents</a>, <a href="new-world.html">New World</a>, <a href="luxterra.html">Luxterra</a>, <a href="morrigon.html">Morrigon</a>, and <a href="countries.html">Countries</a>.</em></p>
     </div>
   </div>
   <section class="related"><div class="rule" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none">
@@ -144,6 +155,7 @@
       </div>
       <div>
         <h4>The Archive</h4>
+        <a href="world-map.html">The World Map</a><a href="journeys.html">Journeys</a><a href="find-your-realm.html">Find Your Realm</a><a href="spellbook.html">The Spellbook</a>
         <a href="history.html">Historical Ages</a>
         <a href="timeline.html">Complete Timeline</a>
         <a href="glossary.html">Glossary</a>

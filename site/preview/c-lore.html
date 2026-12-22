@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=9ac67d1705">
-<script src="assets/site.js?v=9ac67d1705" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=cd2afb55d3">
+<script src="assets/site.js?v=cd2afb55d3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,8 +51,11 @@
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
           <a href="all.html">All Pages</a>
+          <a class="nav-map" href="world-map.html">World Map</a>
       </nav>
     </details>
+    <script>/* close the menu on small screens before the page is drawn, so nothing below it moves */
+    if (window.matchMedia("(max-width: 1300px)").matches) document.querySelector(".nav-menu").open = false;</script>
   </div>
 </header>
 
@@ -64,17 +67,17 @@
       <span class="eyebrow static">Compendium</span>
       <h1>Lore</h1>
       <p class="lede">Deeper cuts of the setting: institutions, artefacts, and the odd corners of the world that resist tidy filing.</p>
-      <p class="meta"><span>10 entries</span></p>
+      <p class="meta"><span>17 entries</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
   <div class="wrap wide" id="main">
     <div class="cards">
-      <a class="card" href="campaign-systems.html" style="--tex:url('img/tex-11.jpg')">
+      <a class="card" href="lore-azar-and-the-golden-dwarves.html" style="--tex:url('img/tex-05.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
-          <h3>Campaign Systems</h3>
-          <p>Campaigns bring rulers into contact with libraries, disease, disasters, adventurers, pirates, magical teachers, and religious authorities. These guides explain the choices available to them.</p>
+          <h3>Azar and the Golden Dwarves</h3>
+          <p>Lore Updates · Azar · Gold Dwarf</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -86,6 +89,14 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
+      <a class="card" href="duels-and-tournaments.html" style="--tex:url('img/tex-05.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Duels and Tournaments</h3>
+          <p>There are three respectable ways for a ruler to be hit with something sharp in front of a crowd. On the battlefield it is called a challenge. In a tribal ring it is called justice. At the ca&hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
       <a class="card" href="gameplay-systems.html" style="--tex:url('img/tex-11.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
@@ -94,7 +105,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="getting-started.html" style="--tex:url('img/tex-12.jpg')">
+      <a class="card" href="getting-started.html" style="--tex:url('art/great-hall.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Getting Started</h3>
@@ -107,6 +118,14 @@
         <div class="card-in">
           <h3>Glossary</h3>
           <p>This compact reference defines the calendar, identity, geography, and system terms that recur throughout the wiki. Use it when a page assumes context that the opening sentence does not spell&hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="lore-updates.html" style="--tex:url('img/tex-12.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Lore Updates</h3>
+          <p>New ways in</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -123,6 +142,14 @@
         <div class="card-in">
           <h3>Order of Sennmoggen</h3>
           <p>The Order of Sennmoggen is a Silver Dwarven knightly order based at Srrøvikkabi, the holiest city of the Kingdom of Srrørum. The order guards the approaches to the sacred Silver Caves and is&hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="lore-orders-covenants-and-courts.html" style="--tex:url('art/mount-balthazar.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Orders, Covenants, and Courts</h3>
+          <p>Lore Updates · Order of Yvius Balthazar · Yedidyhan · Shannahs Court · Pastoral Council · Helluvianism</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -150,6 +177,38 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
+      <a class="card" href="stellarix-voyage.html" style="--tex:url('img/tex-00.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>The Stellaric Voyage to World&#x27;s End</h3>
+          <p>The delegation came up from the harbor in a wet line: two wardens in oilskins, and a clerk who would let nobody else carry the box. They had been five hundred days at sea. Inside the box was&hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="void-forges.html" style="--tex:url('img/tex-12.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Void Forges</h3>
+          <p>During a Zorg war, Void Forges muster Void Legions under Void Marshals trained in Fear Hex and Arcane Aegis.</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="lore-wars-missions-and-expeditions.html" style="--tex:url('img/tex-12.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Wars, Missions, and Expeditions</h3>
+          <p>Lore Updates · Zerywani · Jarenam Invasion · Nazani Empire · Razani Empire · Eptelon · Arteon · Ularian Explorer</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="wild-dragons-and-dominions.html" style="--tex:url('art/dragon-roost.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Wild Dragons and Draconic Dominions</h3>
+          <p>The herdsmen usually know first. The sheep crowd together for no reason anyone can see, the birds leave the high ground, and by dusk something has taken two ewes and torn the roof from the b&hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
     </div>
   </div>
 </div>
@@ -171,6 +230,7 @@
       </div>
       <div>
         <h4>The Archive</h4>
+        <a href="world-map.html">The World Map</a><a href="journeys.html">Journeys</a><a href="find-your-realm.html">Find Your Realm</a><a href="spellbook.html">The Spellbook</a>
         <a href="history.html">Historical Ages</a>
         <a href="timeline.html">Complete Timeline</a>
         <a href="glossary.html">Glossary</a>

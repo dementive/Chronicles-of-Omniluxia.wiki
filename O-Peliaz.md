@@ -18,4 +18,4 @@ O-Peliaz was captured and crucified in 745 LC. His death did not end the unrest.
 
 Helluvian memory preserves O-Peliaz as both a mayor and a martyr: a founder who built refuge before he became a symbol of resistance. His story also explains why Kainaxarthos became one of the pressure points where Nazani imperial authority, Helluvian expansion, and local militia politics collided.
 
-*See also: [Helluvianism](Helluvianism), [Nazani Empire](Nazani-Empire), [Soventeir Empire](Soventeir-Empire), [Timeline](Timeline), and [Recent Events](Recent-Events).*
+*See also: [The Veiled Lamps](Journeys-of-the-Breaking#the-veiled-lamps), [Helluvianism](Helluvianism), [Nazani Empire](Nazani-Empire), [Soventeir Empire](Soventeir-Empire), [Timeline](Timeline), and [Recent Events](Recent-Events).*

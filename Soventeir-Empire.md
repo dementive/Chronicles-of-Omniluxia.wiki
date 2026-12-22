@@ -1,10 +1,13 @@
 # Soventeir Empire
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/soveneria.jpg" alt="The great church at Soveneria, raised by horsemen."><figcaption>The great church at Soveneria, raised by horsemen.</figcaption></figure>
+<!-- painting:end -->
 
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="SOV">
   <figure>
-    <img src="assets/flags/soventeir-empire.png" alt="Flag of Soventeir Empire">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/soventeir-empire.png" alt="Flag of Soventeir Empire">
     <figcaption>Soventeir Empire flag</figcaption>
   </figure>
   <dl>
@@ -19,14 +22,14 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/soventeir-empire.png" alt="Map silhouette of Soventeir Empire">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/soventeir-empire.png" alt="Map silhouette of Soventeir Empire">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
 The **Soventeir Empire** is the empire of the Zanic [Dragkhans](Dragkhan), formed from Dragkhanic clans living under the shadow of the **Celica Mountains** in southern [Morrigon](Morrigon). It is one of the clearest examples of a non-Zani power claiming Zanic imperial inheritance.
 
 <section class="nation-panel" data-country-tag="SOV">
-  <img src="assets/flags/soventeir-empire.png" alt="Flag of the Soventeir Empire">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/soventeir-empire.png" alt="Flag of the Soventeir Empire">
   <dl>
     <dt>Tag</dt><dd>SOV</dd>
     <dt>Founded</dt><dd>852-868 LC, as Sovenerian dominance became imperial rule and Uttarasmake was declared Qhagan.</dd>

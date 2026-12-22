@@ -1,5 +1,9 @@
 # Great Northern War
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/northern-tent.jpg" alt="A winter command tent in the far north."><figcaption>A winter command tent in the far north.</figcaption></figure>
+<!-- painting:end -->
+
 The **Great Northern War** was the final conflict between the [Zani Empire](Zani-Empire) and the [Northern Empire](Northern-Empire). Beginning under Emperor **Zzunnon** in 652 LC, the war brought Zani armies through successive Northern capitals and ended in the magical catastrophe known as the Incident.
 
 ## Zani advance

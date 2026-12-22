@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=9ac67d1705">
-<script src="assets/site.js?v=9ac67d1705" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=cd2afb55d3">
+<script src="assets/site.js?v=cd2afb55d3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,8 +51,11 @@
         <a href="c-countries.html" class="on">Countries</a>
         <a href="c-characters.html">Characters</a>
           <a href="all.html">All Pages</a>
+          <a class="nav-map" href="world-map.html">World Map</a>
       </nav>
     </details>
+    <script>/* close the menu on small screens before the page is drawn, so nothing below it moves */
+    if (window.matchMedia("(max-width: 1300px)").matches) document.querySelector(".nav-menu").open = false;</script>
   </div>
 </header>
 
@@ -64,7 +67,7 @@
       <span class="eyebrow static">Compendium</span>
       <h1>Countries</h1>
       <p class="lede">The realms of the world, standing and fallen alike — from the Zani successor states to the ancient dwarven kingdoms.</p>
-      <p class="meta"><span>90 entries</span></p>
+      <p class="meta"><span>94 entries</span></p>
     </div>
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
@@ -94,7 +97,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="alu-saria.html" style="--tex:url('img/tex-03.jpg')">
+      <a class="card" href="alu-saria.html" style="--tex:url('art/saousvade.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Alu-saria</h3>
@@ -134,11 +137,19 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="azar.html" style="--tex:url('img/tex-01.jpg')">
+      <a class="card" href="azar.html" style="--tex:url('art/tiuban.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Azar</h3>
           <p>Azar is the surviving Gold Dwarven kingdom centered on Tiuban, ancient capital of the Mahdad Sho-Tan&#x27;Maat Ma&#x27;Azari. Its seven territories are only a remnant of the old Golden Empire, but the&hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="bazhar.html" style="--tex:url('img/tex-10.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Bazhar</h3>
+          <p>On the night before a voyage, the harbor fires of Bazhar burn in complete silence. The crews sit around them with their eyes closed, tending the Inner Flame. Visitors sometimes mistake this &hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -174,7 +185,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="cymeva-atheus.html" style="--tex:url('img/tex-14.jpg')">
+      <a class="card" href="cymeva-atheus.html" style="--tex:url('art/cymeva-atheus.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Cymeva Atheus</h3>
@@ -214,6 +225,14 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
+      <a class="card" href="find-your-realm.html" style="--tex:url('img/tex-10.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Find Your Realm</h3>
+          <p>There are more than eight hundred crowns in Omniluxia, and one of them is yours. An old chamberlain has been sent to find out which. He has five questions, and he has asked them of worse peo&hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
       <a class="card" href="gadas.html" style="--tex:url('img/tex-03.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
@@ -238,7 +257,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="girm.html" style="--tex:url('img/tex-03.jpg')">
+      <a class="card" href="girm.html" style="--tex:url('art/droishuilco.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Girm</h3>
@@ -278,7 +297,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="jarenam-empire.html" style="--tex:url('img/tex-14.jpg')">
+      <a class="card" href="jarenam-empire.html" style="--tex:url('art/zemmairthia.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Jarenam Empire</h3>
@@ -310,7 +329,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="kingdom-of-baetep.html" style="--tex:url('img/tex-13.jpg')">
+      <a class="card" href="kingdom-of-baetep.html" style="--tex:url('art/tariku.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Kingdom of Baetep</h3>
@@ -318,7 +337,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="duggmannrum.html" style="--tex:url('img/tex-13.jpg')">
+      <a class="card" href="duggmannrum.html" style="--tex:url('art/gerrbaen.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Kingdom of Duggmannrum</h3>
@@ -326,7 +345,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="kingdom-of-dune.html" style="--tex:url('img/tex-14.jpg')">
+      <a class="card" href="kingdom-of-dune.html" style="--tex:url('art/djeba.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Kingdom of Dune</h3>
@@ -334,7 +353,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="kingdom-of-edis.html" style="--tex:url('img/tex-01.jpg')">
+      <a class="card" href="kingdom-of-edis.html" style="--tex:url('art/bad-furqorin.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Kingdom of Edis (Qoes)</h3>
@@ -342,7 +361,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="kingdom-of-herue.html" style="--tex:url('img/tex-10.jpg')">
+      <a class="card" href="kingdom-of-herue.html" style="--tex:url('art/northlander-hall.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Kingdom of Herue</h3>
@@ -398,7 +417,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="malozechowie.html" style="--tex:url('img/tex-10.jpg')">
+      <a class="card" href="malozechowie.html" style="--tex:url('art/starogod.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Malozechowie</h3>
@@ -406,7 +425,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="malvanie-league.html" style="--tex:url('img/tex-13.jpg')">
+      <a class="card" href="malvanie-league.html" style="--tex:url('art/ascendic-court.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Malvanie League</h3>
@@ -414,7 +433,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="mazos-isle-confederacy.html" style="--tex:url('img/tex-10.jpg')">
+      <a class="card" href="mazos-isle-confederacy.html" style="--tex:url('art/mazos.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Mazos Isle Confederacy</h3>
@@ -478,7 +497,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="nazani-empire.html" style="--tex:url('img/tex-13.jpg')">
+      <a class="card" href="nazani-empire.html" style="--tex:url('art/nazani-decline.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Nazani Empire</h3>
@@ -510,7 +529,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="order-of-yvius-balthazar.html" style="--tex:url('img/tex-10.jpg')">
+      <a class="card" href="order-of-yvius-balthazar.html" style="--tex:url('art/balthazaria.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Order of Yvius Balthazar</h3>
@@ -530,7 +549,7 @@
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Phanicia Kingdom</h3>
-          <p>Phanicia Kingdom is recorded from Phrytheria as a Aristocratic Monarchy state led by a Phrytherian political core and professing The First Emperor. The survey below gathers what is known of &hellip;</p>
+          <p>The young kingdom of King Naravas now goes by the name of its capital, Phrytheria, and it is building itself as fast as it can. You can smell the city before you see it: wet clay, wood smoke&hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -550,7 +569,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="razani-empire.html" style="--tex:url('img/tex-14.jpg')">
+      <a class="card" href="razani-empire.html" style="--tex:url('art/durobaeraste.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Razani Empire</h3>
@@ -562,7 +581,7 @@
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Realm Register</h3>
-          <p>This register gathers 76 mapped realms recorded in 1000 LC. Search by realm, capital, people, faith, or government; the filters distinguish political form and territorial scale without repla&hellip;</p>
+          <p>This register gathers 115 mapped realms recorded in 1000 LC. Search by realm, capital, people, faith, or government; the filters distinguish political form and territorial scale without repl&hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -598,7 +617,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="soventeir-empire.html" style="--tex:url('img/tex-01.jpg')">
+      <a class="card" href="soventeir-empire.html" style="--tex:url('art/soveneria.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Soventeir Empire</h3>
@@ -606,7 +625,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="kingdom-of-srrorum.html" style="--tex:url('img/tex-03.jpg')">
+      <a class="card" href="kingdom-of-srrorum.html" style="--tex:url('art/veddtunn.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Srrorum</h3>
@@ -622,7 +641,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="s-asamenn.html" style="--tex:url('img/tex-13.jpg')">
+      <a class="card" href="s-asamenn.html" style="--tex:url('art/asgavskoo.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Såasamenn</h3>
@@ -646,7 +665,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="rohenoa-and-rohevia.html" style="--tex:url('img/tex-13.jpg')">
+      <a class="card" href="rohenoa-and-rohevia.html" style="--tex:url('art/aurezdun.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>The Kingdoms of Rohenoa and Rohevia</h3>
@@ -654,7 +673,15 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="stellarics.html" style="--tex:url('img/tex-13.jpg')">
+      <a class="card" href="pomeran-confederacy.html" style="--tex:url('art/wattle-hall.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>The Pomeran Confederacy</h3>
+          <p>Under the new moon, the chiefs of the Pomerans climb the hill at Wiaalda Garda. Each one leans his spear against the same long wall, and then they swear. Every clan knows the way up that hil&hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="stellarics.html" style="--tex:url('art/cuwa.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>The Star Lords (Stellarics)</h3>
@@ -683,6 +710,14 @@
         <div class="card-in">
           <h3>Uchiktudun Tukin</h3>
           <p>Uchiktudun Tukin is recorded from Cuautitlende as a Nomadic Tribe state led by a Achabascan political core and professing Ancestral Beliefs. The survey below gathers what is known of its rul&hellip;</p>
+          <span class="card-more">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="urzhaketh.html" style="--tex:url('img/tex-03.jpg')">
+        <div class="card-tex" aria-hidden="true"></div>
+        <div class="card-in">
+          <h3>Urzhaketh, Isle of the Silver Dragon</h3>
+          <p>Every silver ingot that leaves Urzhaketh carries two marks, one for the king and one for the queen. A buyer who doubts the weight may have it weighed again on the quay, within earshot of the&hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -718,11 +753,11 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="wenelru.html" style="--tex:url('img/tex-01.jpg')">
+      <a class="card" href="wenelru.html" style="--tex:url('art/deep-wood.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Wenelru</h3>
-          <p>Wenelru is recorded from Venerurich as a Tribal Kingdom state led by a Waldonian political core and professing Mother Earth Pantheon. The survey below gathers what is known of its ruler, peo&hellip;</p>
+          <p>Wenelru is recorded from Venerurich under the Covenant of the First Spring led by a Waldonian political core and professing Mother Earth Pantheon. The survey below gathers what is known of i&hellip;</p>
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
@@ -766,7 +801,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="zarakens.html" style="--tex:url('img/tex-10.jpg')">
+      <a class="card" href="zarakens.html" style="--tex:url('art/kyaxares.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Zarakens</h3>
@@ -774,7 +809,7 @@
           <span class="card-more">Read &rarr;</span>
         </div>
       </a>
-      <a class="card" href="zewggad-republic.html" style="--tex:url('img/tex-13.jpg')">
+      <a class="card" href="zewggad-republic.html" style="--tex:url('art/zewggadmeza.jpg')">
         <div class="card-tex" aria-hidden="true"></div>
         <div class="card-in">
           <h3>Zewggad Republic</h3>
@@ -811,6 +846,7 @@
       </div>
       <div>
         <h4>The Archive</h4>
+        <a href="world-map.html">The World Map</a><a href="journeys.html">Journeys</a><a href="find-your-realm.html">Find Your Realm</a><a href="spellbook.html">The Spellbook</a>
         <a href="history.html">Historical Ages</a>
         <a href="timeline.html">Complete Timeline</a>
         <a href="glossary.html">Glossary</a>

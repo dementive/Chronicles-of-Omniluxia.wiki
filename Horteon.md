@@ -1,9 +1,12 @@
 # Horteon
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/horteon.jpg" alt="A walled town in the snows of Horteon."><figcaption>A walled town in the snows of Horteon.</figcaption></figure>
+<!-- painting:end -->
 
 <!-- continent-atlas:start -->
 <figure class="country-map continent-map">
-  <img src="assets/maps/continents/horteon.png" alt="Map silhouette of Horteon">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/continents/horteon.png" alt="Map silhouette of Horteon">
   <figcaption>Southern Melodian continent of fire, ice, native peoples, Gnomes, Eptelonians, and Atheusian High Elven colonies.</figcaption>
 </figure>
 <!-- continent-atlas:end -->

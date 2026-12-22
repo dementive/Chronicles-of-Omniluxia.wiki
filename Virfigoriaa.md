@@ -3,7 +3,7 @@
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="AR3">
   <figure>
-    <img src="assets/flags/virfigoriaa.png" alt="Flag of Virfigoriaa">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/virfigoriaa.png" alt="Flag of Virfigoriaa">
     <figcaption>Virfigoriaa flag</figcaption>
   </figure>
   <dl>
@@ -19,7 +19,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/virfigoriaa.png" alt="Map silhouette of Virfigoriaa">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/virfigoriaa.png" alt="Map silhouette of Virfigoriaa">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

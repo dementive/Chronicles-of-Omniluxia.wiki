@@ -1,10 +1,13 @@
 # Zarakens
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/kyaxares.jpg" alt="The empty tomb at Kyaxares. Jaoz was carried to Makok in 946 LC."><figcaption>The empty tomb at Kyaxares. Jaoz was carried to Makok in 946 LC.</figcaption></figure>
+<!-- painting:end -->
 
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="ZAK">
   <figure>
-    <img src="assets/flags/zarakens.png" alt="Flag of Zarakens">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/zarakens.png" alt="Flag of Zarakens">
     <figcaption>Zarakens flag</figcaption>
   </figure>
   <dl>
@@ -19,14 +22,14 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/zarakens.png" alt="Map silhouette of Zarakens">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/zarakens.png" alt="Map silhouette of Zarakens">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
 The **Zarakens** of the **Eastern Foothills** are the remnants of the ancient **House of Zakara**, once rulers of mighty empires and now reduced to a shadow of their former glory.
 
 <section class="nation-panel" data-country-tag="ZAK">
-  <img src="assets/flags/zarakens.png" alt="Flag of the Zarakens">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/zarakens.png" alt="Flag of the Zarakens">
   <dl>
     <dt>Tag</dt><dd>ZAK</dd>
     <dt>Founded</dt><dd>Ancient House of Zakara; restored as the Zakara Kephal under Daros Zakara in 771 LC.</dd>

@@ -18,4 +18,4 @@ He bribed a guard with four gold coins sewn into his robe and entrusted the manu
 
 Zorgolis's execution sparked riots and fires in the Razani capital, dividing common people and landed aristocrats. His death became a symbol of the conflict between civic law, senatorial dignity, and imperial violence.
 
-*See also: [Gevanni](Gevanni), [Tales from the Zanic Age](Tales-from-the-Zanic-Age), [Razani Empire](Razani-Empire), [Zani Empire](Zani-Empire), [Recent Events](Recent-Events), and [Important Characters](Important-Characters).*
+*See also: [The Forbidden Book](Journeys-of-the-Present-Age#the-forbidden-book), [Gevanni](Gevanni), [Tales from the Zanic Age](Tales-from-the-Zanic-Age), [Razani Empire](Razani-Empire), [Zani Empire](Zani-Empire), [Recent Events](Recent-Events), and [Important Characters](Important-Characters).*

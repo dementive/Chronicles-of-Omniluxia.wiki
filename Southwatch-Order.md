@@ -3,7 +3,7 @@
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="AS3">
   <figure>
-    <img src="assets/flags/southwatch-order.png" alt="Flag of Southwatch Order">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/southwatch-order.png" alt="Flag of Southwatch Order">
     <figcaption>Southwatch Order flag</figcaption>
   </figure>
   <dl>
@@ -17,7 +17,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/southwatch-order.png" alt="Map silhouette of Southwatch Order">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/southwatch-order.png" alt="Map silhouette of Southwatch Order">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

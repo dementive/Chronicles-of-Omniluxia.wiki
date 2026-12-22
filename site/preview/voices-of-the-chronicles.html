@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=9ac67d1705">
-<script src="assets/site.js?v=9ac67d1705" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=cd2afb55d3">
+<script src="assets/site.js?v=cd2afb55d3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,8 +51,11 @@
         <a href="c-countries.html">Countries</a>
         <a href="c-characters.html">Characters</a>
           <a href="all.html">All Pages</a>
+          <a class="nav-map" href="world-map.html">World Map</a>
       </nav>
     </details>
+    <script>/* close the menu on small screens before the page is drawn, so nothing below it moves */
+    if (window.matchMedia("(max-width: 1300px)").matches) document.querySelector(".nav-menu").open = false;</script>
   </div>
 </header>
 
@@ -66,6 +69,7 @@
 
       <p class="meta"><span>702 words</span><i>&middot;</i><span>3 min read</span></p>
     </div>
+
     <div class="hero-fade" aria-hidden="true"></div>
   </div>
 
@@ -131,7 +135,7 @@
 <path d="M120 2 L128 8 L120 14 L112 8 Z" class="fill"/>
 <path d="M104 8 L112 8 M128 8 L136 8"/>
 <circle cx="100" cy="8" r="2" class="fill"/><circle cx="140" cy="8" r="2" class="fill"/>
-</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="everyday-life.html"><span class="chip-c">Cultures</span>Everyday Life</a><a class="chip" href="great-collapse.html"><span class="chip-c">History</span>The Great Collapse</a><a class="chip" href="omostthanat.html"><span class="chip-c">Religions</span>Omostthanat</a><a class="chip" href="post-zanic-age.html"><span class="chip-c">History</span>Post-Zanic Age</a><a class="chip" href="reading-the-chronicles.html"><span class="chip-c">History</span>Reading the Chronicles</a><a class="chip" href="sources.html"><span class="chip-c">Lore</span>Sources</a><a class="chip" href="tales-from-the-zanic-age.html"><span class="chip-c">History</span>Tales from the Zanic Age</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a><a class="chip" href="marenica-sea.html"><span class="chip-c">Regions</span>The Cities of the Marenica Sea</a><a class="chip" href="world-in-1000-lc.html"><span class="chip-c">History</span>The World in 1000 LC</a></div></section>
+</svg></div><h3>Threads leading elsewhere</h3><div class="chips"><a class="chip" href="everyday-life.html"><span class="chip-c">Cultures</span>Everyday Life</a><a class="chip" href="great-collapse.html"><span class="chip-c">History</span>The Great Collapse</a><a class="chip" href="omostthanat.html"><span class="chip-c">Religions</span>Omostthanat</a><a class="chip" href="post-zanic-age.html"><span class="chip-c">History</span>Post-Zanic Age</a><a class="chip" href="reading-the-chronicles.html"><span class="chip-c">History</span>Reading the Chronicles</a><a class="chip" href="sources.html"><span class="chip-c">Lore</span>Sources</a><a class="chip" href="tales-from-the-zanic-age.html"><span class="chip-c">History</span>Tales from the Zanic Age</a><a class="chip" href="timeline.html"><span class="chip-c">History</span>Timeline</a><a class="chip" href="journeys.html"><span class="chip-c">Regions</span>Journeys</a><a class="chip" href="marenica-sea.html"><span class="chip-c">Regions</span>The Cities of the Marenica Sea</a><a class="chip" href="world-in-1000-lc.html"><span class="chip-c">History</span>The World in 1000 LC</a></div></section>
   <nav class="pagenav"><a class="pn prev" href="timeline.html"><span>Previous</span><strong>Timeline</strong></a><a class="pn next" href="wonder-age.html"><span>Next</span><strong>Wonder Age</strong></a></nav>
 </article>
 
@@ -152,6 +156,7 @@
       </div>
       <div>
         <h4>The Archive</h4>
+        <a href="world-map.html">The World Map</a><a href="journeys.html">Journeys</a><a href="find-your-realm.html">Find Your Realm</a><a href="spellbook.html">The Spellbook</a>
         <a href="history.html">Historical Ages</a>
         <a href="timeline.html">Complete Timeline</a>
         <a href="glossary.html">Glossary</a>

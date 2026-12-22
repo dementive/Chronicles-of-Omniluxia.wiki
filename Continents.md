@@ -68,4 +68,4 @@ The continents are not only geography. They organize the world's major historica
 
 [Regions](Regions) links the lands to countries, peoples, faiths, and historical events. The [Historical Maps](Historical-Maps) compare the imperial world at four dates without inventing surveyed borders.
 
-*See also: [Regions](Regions), [Countries](Countries), [Races](Races), [Timeline](Timeline), and [Great Collapse](Great-Collapse).*
+*See also: [The World Map](World-Map), [Regions](Regions), [Countries](Countries), [Races](Races), [Timeline](Timeline), and [Great Collapse](Great-Collapse).*

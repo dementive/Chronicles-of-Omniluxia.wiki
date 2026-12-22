@@ -4,7 +4,7 @@
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="YGA">
   <figure>
-    <img src="assets/flags/kingdom-of-ytalia.png" alt="Flag of Lisintheon Ytalia">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/kingdom-of-ytalia.png" alt="Flag of Lisintheon Ytalia">
     <figcaption>Lisintheon Ytalia flag</figcaption>
   </figure>
   <dl>
@@ -19,14 +19,14 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/kingdom-of-ytalia.png" alt="Map silhouette of Lisintheon Ytalia">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/kingdom-of-ytalia.png" alt="Map silhouette of Lisintheon Ytalia">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->
 The Kings of **Ytalia** have been faithful subjects of the [Zani Empire](Zani-Empire) ever since the founding of their kingdom by **[Cyrogelos the Loyal](Cyrogelos)**, right hand of [Zanis the Great](Zanis). Located at the southern edge of the Zani world, they are the defenders of the **Golden Pathway**, fighting off nomadic horsemen and goblin hordes.
 
 <section class="nation-panel" data-country-tag="YGA">
-  <img src="assets/flags/ytalia.png" alt="Flag of Ytalia">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/ytalia.png" alt="Flag of Ytalia">
   <dl>
     <dt>Tag</dt><dd>YGA</dd>
     <dt>Founded</dt><dd>75 LC, when Zanis granted Cyrogelos the kingship after Ytalia accepted Zani rule.</dd>

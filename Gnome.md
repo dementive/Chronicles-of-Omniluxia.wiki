@@ -1,5 +1,9 @@
 # Gnome
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/iaawu-hearth.jpg" alt="An Iaawu Hearth. The snow stops where its warmth begins."><figcaption>An Iaawu Hearth. The snow stops where its warmth begins.</figcaption></figure>
+<!-- painting:end -->
+
 **Gnomes** are short, grey-skinned people of [Horteon](Horteon) and [Polaria](Polaria). In Wuskouu they are associated with the [Waal](Waal), and in Kemi with the [Jaam](Jaam). Although they now live in the arctic, Gnomish tradition says they originated in the [Peaceful Valley](Peaceful-Valley), which they call **Jaaltuvesk**.
 
 They are remembered as pious, musical, and communal people whose festivals fill otherwise silent arctic cities with warmth.

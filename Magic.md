@@ -44,23 +44,25 @@ Magical schools exist across the civilized world. Nearly every school teaches ba
 
 ## Mage Rankings and Classes
 
-Three broad rankings are widely accepted:
+Four titles are widely accepted, and people who hold them tend to mention it:
 
-* **Mage** - a trained practitioner.
-* **Class** - a specialist within a school of magic.
-* **Archmage** - a master capable of advanced or rare spellcasting.
+* **Mage** - a trained practitioner who has completed a first course of study.
+* **Archmage** - a master of two classes.
+* **Grand Archmage** - a master of four.
+* **Magus Supreme** - a master of all eight.
 
 There are roughly two classes for each school of magic, each specializing in particular spells or battlefield roles.
 
-## Spell Cadence
+## The Great Rites
 
-Current design notes preserve a rough cooldown structure:
+At the top of each style stands a working that costs more than mana. The **Rite of the Oracle** opens a caster's eyes to what lies ahead. **Dominion of the Mind** makes a **Mindlord**, who can bend the will of others. The **Rite of Lichdom** stops the heart and leaves the mage at the council table. **Summon Dragon** calls a creature that no realm should want more than one of.
 
-* Tier 1 spells - one year.
-* Special spells - two years.
-* Tier 2 spells - three years.
-* Tier 3 spells - four years.
+[Magic Instructions](Magic-Instructions#the-great-rites) explains what each Rite asks for, and [Lichdom](Lichdom) follows the third to its end.
 
-*See also: [Magic Styles](Magic-Styles), [Spell](Spell), [Folk Magic](Folk-Magic), [Magic Instructions](Magic-Instructions), [Items](Items), [Bloodlines](Bloodlines), [Artifacts and Holy Site Items](Artifacts-and-Holy-Site-Items), [Development Rankings](Development-Rankings), and [Magonis the Wise](Magonis-the-Wise).*
+## How Often a Spell Can Be Cast
+
+A battle mage is limited chiefly by mana, and many battle spells can be cast again the next day. Curses need months to recover, and summoned armies need a year. A few of the deepest workings need five. The [spell tables](Spell) list the mana and cooldown of every spell.
+
+*See also: [The Spellbook](Spellbook), [Magic Styles](Magic-Styles), [Spell](Spell), [Folk Magic](Folk-Magic), [Magic Instructions](Magic-Instructions), [Items](Items), [Bloodlines](Bloodlines), [Artifacts and Holy Site Items](Artifacts-and-Holy-Site-Items), [Development Rankings](Development-Rankings), and [Magonis the Wise](Magonis-the-Wise).*
 
 *See also: [Wonders, Relics, and Magic lore](Lore-Wonders-Relics-and-Magic).*

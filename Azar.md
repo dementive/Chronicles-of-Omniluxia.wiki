@@ -1,9 +1,13 @@
 # Azar
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/tiuban.jpg" alt="Tiuban, on the river beneath the Iron Foothills."><figcaption>Tiuban, on the river beneath the Iron Foothills.</figcaption></figure>
+<!-- painting:end -->
+
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="AKK">
   <figure>
-    <img src="assets/flags/azar.png" alt="Flag of Azar">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/azar.png" alt="Flag of Azar">
     <figcaption>Azar flag</figcaption>
   </figure>
   <dl>
@@ -17,7 +21,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/azar.png" alt="Map silhouette of Azar">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/azar.png" alt="Map silhouette of Azar">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

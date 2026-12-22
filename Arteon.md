@@ -3,7 +3,7 @@
 
 <!-- continent-atlas:start -->
 <figure class="country-map continent-map">
-  <img src="assets/maps/continents/arteon.png" alt="Map silhouette of Arteon">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/continents/arteon.png" alt="Map silhouette of Arteon">
   <figcaption>Island of Eternal War, shaped by High Elven invasion, native resistance, half-Elven powers, and hidden mountain pacts.</figcaption>
 </figure>
 <!-- continent-atlas:end -->
@@ -55,6 +55,6 @@ Arteon is most relevant to players as a continent of fractured power and inherit
 * [Eptelon](Eptelon), [Austropetolia](Austropetolia), and maritime raiding
 * the [High Elven Civil War](High-Elven-Civil-War), [Great Collapse](Great-Collapse), and postwar High Elven Peace
 
-*See also: [Continents](Continents), [Regions](Regions), [High Elf](High-Elf), [Aralans](Aralans), [Eptelon](Eptelon), and [Vampire](Vampire).*
+*See also: [Western Isles](Western-Isles), [Continents](Continents), [Regions](Regions), [High Elf](High-Elf), [Aralans](Aralans), [Eptelon](Eptelon), and [Vampire](Vampire).*
 
 *See also: [Wars, Missions, and Expeditions lore](Lore-Wars-Missions-and-Expeditions).*

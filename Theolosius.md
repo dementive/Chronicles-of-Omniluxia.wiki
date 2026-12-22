@@ -22,4 +22,4 @@ Theolosius destroyed the Northern Empire he meant to save. Yet his significance 
 
 In later memory, his madness is inseparable from the end of the Zanic Age, the birth of the Post-Zanic world, and the continuing fear of organized magic.
 
-*See also: [Northern Empire](Northern-Empire), [Great Northern War](Great-Northern-War), [Great Collapse](Great-Collapse), [Melodias](Melodias), [Divine Wells](Divine-Wells), [Magonis the Wise](Magonis-the-Wise), and [Timeline](Timeline).*
+*See also: [The Wave](Journeys-of-the-Breaking#the-wave), [Northern Empire](Northern-Empire), [Great Northern War](Great-Northern-War), [Great Collapse](Great-Collapse), [Melodias](Melodias), [Divine Wells](Divine-Wells), [Magonis the Wise](Magonis-the-Wise), and [Timeline](Timeline).*

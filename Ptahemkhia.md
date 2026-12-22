@@ -3,7 +3,7 @@
 <!-- country-data:start -->
 <section class="nation-panel" data-country-tag="PTH">
   <figure>
-    <img src="assets/flags/ptahemkhia.png" alt="Flag of Ptahemkhia">
+    <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/flags/ptahemkhia.png" alt="Flag of Ptahemkhia">
     <figcaption>Ptahemkhia flag</figcaption>
   </figure>
   <dl>
@@ -17,7 +17,7 @@
 </section>
 
 <figure class="country-map">
-  <img src="assets/maps/countries/ptahemkhia.png" alt="Map silhouette of Ptahemkhia">
+  <img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/countries/ptahemkhia.png" alt="Map silhouette of Ptahemkhia">
   <figcaption>The realm in 1000 LC, with territorial borders, capital, cities, holy sites, neighboring states, locator inset, and mileage scale.</figcaption>
 </figure>
 <!-- country-data:end -->

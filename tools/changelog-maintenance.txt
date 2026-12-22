@@ -4,6 +4,18 @@
 
 This page records public-facing wiki and presentation-layer changes. It is intentionally separate from the mod's full development changelog.
 
+## 2026-12-22 — The World Map, Journeys, and Custom Art
+
+* Added World Map, Journeys, Find Your Realm, and the Spellbook planner, with a still image or plain text for GitHub's wiki.
+* Journeys holds nineteen roads on four pages, one for each era, and a map of all of them. Their dates and places follow the Post-Zanic and Zanic chronicles and the wakvircu_voyage events; the travelers are invented.
+* The map is a new page and separate from the atlas removed on October 25. site/README.txt says how to take it out.
+* Put 61 paintings made for the mod on 78 articles, and replaced the site's fifteen loading-screen backgrounds with paintings.
+* Kept off, for want of proof that they are ours: myahudya_court_v1, targuzh_storm_roost, urzhaketh_silver_roost, wartent_drow, zewggad_island_harbor.
+* Removed the Blood of Atheusian Shores icon, which closely matches an Invictus icon.
+* Redrew eleven flags the game assembles from parts. Most had been published as blank pink squares or uncolored masks.
+* Pointed every image at raw.githubusercontent.com, since GitHub's wiki cannot find paths beginning with assets/.
+* Added rival tellings to Jarenam, Great Collapse, and High Elves, a daily front page, and a hidden trail of four pages (site/hidden).
+
 ## 2026-10-31 — Helluvian Institutions and Development Sync
 
 * Reviewed the local mod through `072abbb2` against the October 24 source snapshot.

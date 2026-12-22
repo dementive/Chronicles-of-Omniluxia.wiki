@@ -1,5 +1,9 @@
 # Drow
 
+<!-- painting:start -->
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/drow-lakeshore.jpg" alt="A Drow village on an underground lake, where no lamp is ever lit by accident."><figcaption>A Drow village on an underground lake, where no lamp is ever lit by accident.</figcaption></figure>
+<!-- painting:end -->
+
 The **Drow**, also known as **Dark Elves**, are descendants of [High Elves](High-Elf) transformed by exile, subterranean life, and the corruption of [Melodias](Melodias). They follow the dark [Blood-Stained](Blood-Stained) faith and are feared across the surface world.
 
 ## Origins

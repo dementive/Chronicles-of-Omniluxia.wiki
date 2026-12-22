@@ -4,6 +4,24 @@ The **Great Collapse** was the global crisis that followed [The Incident](Theolo
 
 <aside class="lore-note" data-lore-status="mixed"><p><strong>History and interpretation.</strong> The catastrophe is dated to 670 LC. Theological explanations and remembered divine motives should be read alongside the physical and political consequences. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
 
+## As they tell it
+
+<!-- tellings:start -->
+### A pilgrim on the road to Ddu-Nuinop
+
+> He burned for three days, and on the third day he died, and in that same hour the world broke. You may talk to me about wells and wizards if you like. I ask only that you look at the calendar.
+
+### A Razani historian, privately
+
+> A frightened old man in a cellar read a book that should have been burned. That is all. I am told I must not publish it, since the Church wants a martyr, the court wants a traitor, and nobody at all wants an old man. But I have read his letters. He asked for more candles. He thought it was going to work.
+
+### A Sea Elf, whose city is under the water
+
+> The mainland speaks of the day the land split. We had no land to split. We had eleven cities, and a warning that lasted as long as it takes the sea to go out farther than you have ever seen it go. My people do not argue over whose fault it was. We remember which way to run.
+
+**What the record holds:** Theolosius opened the Well beneath Petramonis in 670 LC, and the chronicles set the death of Helluvius in the same hour. No surviving account explains why both should be true.
+<!-- tellings:end -->
+
 ## The End of the Great Northern War
 
 As the [Great Northern War](Great-Northern-War) neared its end, a [Zanic](Zani-Empire) victory over the [Northern Empire](Northern-Empire) seemed inevitable. Two northern capitals had already fallen, and Zani armies surrounded Petramonis, the final capital.
@@ -32,4 +50,4 @@ The Great Collapse destroyed the Northern Empire and triggered the Crisis of the
 
 The collapse also opened space for revolts, invasions, and new states. Goblin hordes surged across Luxterra and Morrigon, Illorian and Baetepian regions rebelled, and distant provinces slipped from imperial control. In this sense the Great Collapse was not one disaster but the beginning of a new world.
 
-*See also: [Theolosius](Theolosius), [Melodias](Melodias), [Divine Wells](Divine-Wells), [Northern Empire](Northern-Empire), [Razani Empire](Razani-Empire), and [Nazani Empire](Nazani-Empire).*
+*See also: [The Wave](Journeys-of-the-Breaking#the-wave), [Theolosius](Theolosius), [Melodias](Melodias), [Divine Wells](Divine-Wells), [Northern Empire](Northern-Empire), [Razani Empire](Razani-Empire), and [Nazani Empire](Nazani-Empire).*

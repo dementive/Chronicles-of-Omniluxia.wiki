@@ -2,11 +2,11 @@
 
 There are countless countries throughout Omniluxia, each with its own history, culture, and ambitions. This atlas records the political world of **1000 LC**, three centuries after the [Great Collapse](Great-Collapse) and the [Razani–Nazani Split](Razani-Nazani-Split) shattered the old order. It combines a complete register of mapped realms with guided routes through the world's major regions and rivalries.
 
-For direct comparison across the atlas, use the searchable [Realm Register](Realm-Register), which can be filtered by government and territorial scale.
+Open [The World Map](World-Map) to see every crown beside its neighbors, or let [Find Your Realm](Find-Your-Realm) choose one for you. For direct comparison across the atlas, use the searchable [Realm Register](Realm-Register), which can be filtered by government and territorial scale.
 
 ## Atlas of Realms
 
-The [Realm Register](Realm-Register) is the complete alphabetical atlas of the 76 realms recorded in 1000 LC. It can be searched by country, capital, people, faith, or government and narrowed by political form or territorial scale. The regional sections below offer a second route through the same world, grouping states by shared geography and history rather than by name.
+The [Realm Register](Realm-Register) is the complete alphabetical atlas of the 115 realms recorded in 1000 LC. It can be searched by country, capital, people, faith, or government and narrowed by political form or territorial scale. The regional sections below offer a second route through the same world, grouping states by shared geography and history rather than by name.
 
 ## The New World
 
@@ -28,7 +28,7 @@ The two halves of the fractured [Zani Empire](Zani-Empire) remain the dominant c
 * Jarenam's Heirs and the Totrazi - the crumbling empire built by [Jarenam the Formidable Dragon](Jarenam), stabilized under a cunning new ruler but surrounded by enemies.
 * [Sertemic Kingdom of Baetep](Kingdom-of-Baetep) - Zanicized Phanicians of the House of Sertem, who seized Baetep amid the Jarenamid invasions.
 * [Kingdom of Dune and Upper Baetep](Kingdom-of-Dune) - the True Pharon and his allies, who seek to restore Djehid rule and cast out the false god Zanis.
-* Phanician Kingdoms - rival successor states carved from Jarenam's realm.
+* [Phanician Kingdoms](Phanicia-Kingdom) - rival successor states carved from Jarenam's realm: Phrytheria, Gellazani, Phanuqiyari, and Corcantina.
 * [Gold Dwarves of Azari](Gold-Dwarf) - heirs of the fallen Mahdad Sho-Tan'Maat Ma'Azari, yearning to rebuild Etemenazari and reclaim their Golden Kingdom.
 
 ## The Zainudian and Zaraken East
@@ -54,6 +54,16 @@ The two halves of the fractured [Zani Empire](Zani-Empire) remain the dominant c
 * Horteon and the Gnomes - the Continent of Fire and Ice, where Horteonians, Eptelonians, native [Gnomes](Gnome), and the Atheusian High Elven slaver-empire compete.
 * Polaria - Gnomes of Kemi, united under the Jemskoo king and armed with Projection Magic, poised to retake their homeland from the Northerners.
 
+## The Lesser Isles
+
+The small islands between the continents belong to realms that most mainland courts learned about too late.
+
+* [The Western Isles](Western-Isles) - sixteen realms west of Arteon, where the free half-elven harbor of **Auravel** and the watchfires of **Searvari** face the slave markets of **Eshqara**, the lamps of **Therys**, and the reavers of **Yaravun**.
+* [The Luxterra Offshore Isles](Luxterra-Offshore-Isles) - the toll-jarls of **Lhaegard**, the hidden reef of **Sir-Veylan**, the elven citadel of **Vaerel**, the orchards of **Leshava**, and the three quarreling harbors of **Kharaz**.
+* [The Passage Isles](Passage-Isles) - trading republics of coffee, spice, amber, and timber, along with the dragon court of **Targuzh**.
+* [Urzhaketh](Urzhaketh) - the silver isle ruled for fifty years by the dragon Sarthovar.
+* [Bazhar](Bazhar) - Orcish exiles from Rendun who sell their blades to any king who can pay.
+
 ## The Isles and Waters
 
 * The Snake Isles and [Ular-Pria](Ular-Pria) - rebuilt Snakefolk cities after the Great Collapse devastated their empire.
@@ -67,6 +77,7 @@ The two halves of the fractured [Zani Empire](Zani-Empire) remain the dominant c
 * [Blood-Stained Drow](Drow) - dark-faithed Elves who erupted from the deep to conquer Norrfalian tribes.
 * [Kingdom of Herue](Kingdom-of-Herue) - a Helluvian bastion on the ruins of a Drow kingdom, now torn by four claimants to the Iron Crown.
 * [Zerywani](Zerywanic) - horse-nomads descended from the Three Brothers Zehi, Rossovi, and Lechi.
+* [Pomeran Confederacy](Pomeran-Confederacy) - clans of the Elven Sea, bound by an oath to the hill-fort of Gardowie and close to breaking it.
 * [Five Tribes of Dzunge Duny](Dzunge-Duny) - sky-worshipping steppe raiders on the edge of the Geallian world.
 * [Qoes](Kingdom-of-Edis) - Copper Dwarven descendants of Edis the Grim, holding Bad-Furqorin, the City of Cinnabar, on the Skyreach Steppes.
 * [Kinones](Kinones) - clans and city-states of the Peaceful Valley, bound by faith in Kon.
