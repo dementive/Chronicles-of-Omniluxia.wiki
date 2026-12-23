@@ -58,9 +58,9 @@ The two halves of the fractured [Zani Empire](Zani-Empire) remain the dominant c
 
 The small islands between the continents belong to realms that most mainland courts learned about too late.
 
-* [The Western Isles](Western-Isles) - sixteen realms west of Arteon, where the free half-elven harbor of **Auravel** and the watchfires of **Searvari** face the slave markets of **Eshqara**, the lamps of **Therys**, and the reavers of **Yaravun**.
-* [The Luxterra Offshore Isles](Luxterra-Offshore-Isles) - the toll-jarls of **Lhaegard**, the hidden reef of **Sir-Veylan**, the elven citadel of **Vaerel**, the orchards of **Leshava**, and the three quarreling harbors of **Kharaz**.
-* [The Passage Isles](Passage-Isles) - trading republics of coffee, spice, amber, and timber, along with the dragon court of **Targuzh**.
+* [The Western Isles](Western-Isles) - sixteen realms west of Arteon: [Auravel](Auravel), [Therys](Therys), [Searvari](Searvari), [Eshqara](Eshqara), [Veyat](Veyat), [Saruvai](Saruvai), [Oyeral](Oyeral), [Vaonua](Vaonua), [Avaroa](Avaroa), [Arukava](Arukava), [Hirakava](Hirakava), [Yaravun](Yaravun), [Lushvai](Lushvai), [Huaren](Huaren), [Puyarel](Puyarel), and [Mimoya](Mimoya).
+* [The Luxterra Offshore Isles](Luxterra-Offshore-Isles) - eight coastal island realms: [Lhaegard](Lhaegard), [Skutalik](Skutalik), [Sir-Veylan](Sir-Veylan), [Vaerel](Vaerel), [Leshava](Leshava), [Qaruzhta](Qaruzhta), [Otrar](Otrar), and [Karetxem](Karetxem).
+* [The Passage Isles](Passage-Isles) - trading republics and dragon courts of the Outer and Inner Passage: [Veyravel](Veyravel), [Ilytheon](Ilytheon), [Mairavun](Mairavun), [Targuzh](Targuzh), [Nethqar](Nethqar), [Yardakh](Yardakh), [Vaqara](Vaqara), [Thalkeir](Thalkeir), and [Tikruvas](Tikruvas).
 * [Urzhaketh](Urzhaketh) - the silver isle ruled for fifty years by the dragon Sarthovar.
 * [Bazhar](Bazhar) - Orcish exiles from Rendun who sell their blades to any king who can pay.
 

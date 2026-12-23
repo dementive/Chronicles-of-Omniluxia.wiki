@@ -445,10 +445,24 @@ def draw_locator(out: Image.Image, world_mask: Image.Image, country_mask: Image.
     inset = Image.new("RGBA", (inset_w, inset_h), (16, 13, 20, 232))
     draw = ImageDraw.Draw(inset)
     draw.rounded_rectangle((0, 0, inset_w - 1, inset_h - 1), radius=7, fill=(16, 13, 20, 232), outline=(105, 86, 121, 230))
-    wm = world_mask.copy()
-    wm.thumbnail((inset_w - 20, inset_h - 20), getattr(Image.Resampling, "LANCZOS", Image.LANCZOS))
-    land = Image.new("RGBA", wm.size, (72, 64, 77, 215))
-    land.putalpha(wm.point(lambda p: 150 if p else 0))
+    # Preserve small islands when shrinking 4096x2048 -> ~150x75 via block-max downsampling.
+    tw, th = inset_w - 20, inset_h - 20
+    scale = min(tw / world_mask.width, th / world_mask.height)
+    nw, nh = max(1, round(world_mask.width * scale)), max(1, round(world_mask.height * scale))
+    arr = np.asarray(world_mask)
+    ys = np.linspace(0, arr.shape[0], nh + 1, dtype=int)
+    xs = np.linspace(0, arr.shape[1], nw + 1, dtype=int)
+    small = np.zeros((nh, nw), dtype=np.uint8)
+    for r in range(nh):
+        y1, y2 = ys[r], max(ys[r] + 1, ys[r + 1])
+        row_slice = arr[y1:y2]
+        for c in range(nw):
+            x1, x2 = xs[c], max(xs[c] + 1, xs[c + 1])
+            if row_slice[:, x1:x2].any():
+                small[r, c] = 255
+    wm = Image.fromarray(small, mode="L")
+    land = Image.new("RGBA", wm.size, (84, 76, 92, 225))
+    land.putalpha(wm.point(lambda p: 175 if p else 0))
     ox = (inset_w - wm.width) // 2
     oy = (inset_h - wm.height) // 2 + 3
     inset.alpha_composite(land, (ox, oy))

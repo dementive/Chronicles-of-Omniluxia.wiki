@@ -34,10 +34,10 @@
   function groupOf(r) { var c = D.cultures[r[P.people]]; return c ? c[1] : ""; }
 
   // Each way of coloring the map: which group a territory belongs to, and that group's name, color, and article.
-  var H = window.OMNI_HISTORY || { realms: {}, eras: [] }, eraMaps = [];
+  var HIST = window.OMNI_HISTORY || { realms: {}, eras: [] }, eraMaps = [];
   (function () {
     var acc = {};
-    H.eras.forEach(function (e) {
+    HIST.eras.forEach(function (e) {
       if (e.inherit) { var next = {}; Object.keys(acc).forEach(function (k) { next[k] = acc[k]; }); acc = next; }
       else { acc = {}; }
       Object.keys(e.map).forEach(function (k) { acc[k] = e.map[k]; });
@@ -58,7 +58,7 @@
   }
   var MODES = {
     realm: { label: "Realms", key: function (r) { var e = eraFor(pastYear); if (e) return histKey(r); return r[P.realm] < 0 ? "" : D.tags[r[P.realm]]; },
-      info: function (k) { var e = eraFor(pastYear); if (e && H.realms[k]) { var h = H.realms[k]; return { name: h[0], color: h[1], page: h[2] }; } var x = D.realms[k]; return { name: x[0], color: x[1], page: x[6] }; } },
+      info: function (k) { var e = eraFor(pastYear); if (e && HIST.realms[k]) { var h = HIST.realms[k]; return { name: h[0], color: h[1], page: h[2] }; } var x = D.realms[k]; return { name: x[0], color: x[1], page: x[6] }; } },
     people: { label: "Peoples", key: groupOf, info: function (k) { var g = D.groups[k]; return { name: g[0], color: g[1], page: g[2] }; } },
     faith: { label: "Faiths", key: function (r) { return r[P.faith] < 0 ? "" : String(r[P.faith]); },
       info: function (k) { var f = D.faiths[+k]; return { name: f[0], color: f[1], page: f[2] }; } },
@@ -458,7 +458,8 @@
       var x = realmOf(r), M = MODES[map.mode()], key = M.key(r), dl = [];
       map.choose(key, r[0]); note("place=" + r[0]);
       function line(t, v) { if (v) dl.push("<dt>" + t + "</dt><dd>" + v + "</dd>"); }
-      if (x) line("Realm", '<button type="button" class="lm-link" data-realm="' + D.tags[r[P.realm]] + '">' + esc(x[0]) + "</button>");
+      if (eraFor(pastYear) && key && HIST.realms[key]) line("Historical realm (" + pastYear + " LC)", named({ name: HIST.realms[key][0], page: HIST.realms[key][2] }));
+      else if (x) line("Realm", '<button type="button" class="lm-link" data-realm="' + D.tags[r[P.realm]] + '">' + esc(x[0]) + "</button>");
       if (r[P.people] >= 0) { var c = D.cultures[r[P.people]], g = D.groups[c[1]]; line("People", g ? named({ name: c[0], page: g[2] }) : esc(c[0])); }
       if (r[P.faith] >= 0) line("Faith", named({ name: D.faiths[r[P.faith]][0], page: D.faiths[r[P.faith]][2] }));
       if (r[P.terrain] >= 0) line("Land", esc(D.terrain[r[P.terrain]]));
@@ -475,7 +476,7 @@
       if (map.mode() !== mode) setMode(mode);
       var info = MODES[mode].info(key), rows = rowsFor(mode, key); map.choose(key); if (mode === "realm") note("realm=" + key);
       var extra = "";
-      if (mode === "realm") { var x = D.realms[key], seat = rowOf[x[5]], c = D.groups[seat || rows[0] ? groupOf(seat || rows[0]) : ""];
+      if (mode === "realm" && D.realms[key]) { var x = D.realms[key], seat = rowOf[x[5]], c = D.groups[seat || rows[0] ? groupOf(seat || rows[0]) : ""];
         extra = "<dl><dt>Government</dt><dd>" + esc(D.govs[x[2]]) + "</dd>" + (seat ? "<dt>Seat</dt><dd>" + '<button type="button" class="lm-link" data-place="' + seat[0] + '">' + esc(seat[P.name]) + "</button></dd>" : "") + (c ? "<dt>People of the seat</dt><dd>" + named({ name: c[0], page: c[2] }) + "</dd>" : "") + "</dl>"; }
       var cities = rows.filter(function (r) { return r[P.rank]; }).length;
       open('<p class="lm-where">' + { realm: "Realm", people: "People", faith: "Faith", rule: "Form of rule", land: "Land" }[mode] + "</p><h3>" + swatch(info.exact ? info.color : soften(info.color)) + esc(info.name) + '</h3><p class="lm-marks">' + plural(rows.length, "territory", "territories") + (cities ? " · " + plural(cities, "city", "cities") : "") + "</p>" + extra + (info.page ? '<p><a class="lm-read" href="' + link(info.page) + '">Read about ' + esc(info.name) + "</a></p>" : ""));
