@@ -34,13 +34,16 @@
   function groupOf(r) { var c = D.cultures[r[P.people]]; return c ? c[1] : ""; }
 
   // Each way of coloring the map: which group a territory belongs to, and that group's name, color, and article.
-  var HIST = window.OMNI_HISTORY || { realms: {}, eras: [] }, eraMaps = [];
+  var HIST = window.OMNI_HISTORY || { realms: {}, eras: [] }, eraMaps = [], eraLabelCache = {};
   (function () {
     var acc = {};
     HIST.eras.forEach(function (e) {
       if (e.inherit) { var next = {}; Object.keys(acc).forEach(function (k) { next[k] = acc[k]; }); acc = next; }
       else { acc = {}; }
-      Object.keys(e.map).forEach(function (k) { acc[k] = e.map[k]; });
+      Object.keys(e.map).forEach(function (k) {
+        if (e.map[k] === null) delete acc[k];
+        else acc[k] = e.map[k];
+      });
       eraMaps.push({ year: e.year, title: e.title, map: acc });
     });
   })();
@@ -52,13 +55,47 @@
     return best;
   }
   function histKey(r) {
-    var e = eraFor(pastYear); if (!e) return "";
+    if (r[P.realm] < 0) return "";
+    var e = eraFor(pastYear); if (!e) return D.tags[r[P.realm]];
     var rn = D.regions[r[P.region]] || "";
-    return e.map[rn] || "";
+    return e.map[rn] || D.tags[r[P.realm]];
+  }
+  function labelsForEra(e) {
+    if (eraLabelCache[e.year]) return eraLabelCache[e.year];
+    var buckets = {};
+    D.rows.forEach(function (r) {
+      if (r[P.kind] === 1 || r[P.realm] < 0) return;
+      var rn = D.regions[r[P.region]] || "";
+      var k = e.map[rn] || D.tags[r[P.realm]];
+      if (!k) return;
+      var b = buckets[k];
+      if (!b) b = buckets[k] = { sx: 0, sy: 0, w: 0, minX: 1e9, maxX: -1e9, minY: 1e9, maxY: -1e9, n: 0 };
+      var wt = Math.max(1, r[P.px] || 1);
+      b.sx += r[P.x] * wt; b.sy += r[P.y] * wt; b.w += wt; b.n++;
+      if (r[P.x] < b.minX) b.minX = r[P.x]; if (r[P.x] > b.maxX) b.maxX = r[P.x];
+      if (r[P.y] < b.minY) b.minY = r[P.y]; if (r[P.y] > b.maxY) b.maxY = r[P.y];
+    });
+    var list = [];
+    Object.keys(buckets).forEach(function (k) {
+      var b = buckets[k];
+      var name = HIST.realms[k] ? HIST.realms[k][0] : (D.realms[k] ? D.realms[k][0] : "");
+      if (!name) return;
+      if (!HIST.realms[k] && D.realms[k] && D.realms[k][7][4]) {
+        list.push([k, name, D.realms[k][7]]);
+        return;
+      }
+      var cx = b.sx / b.w, cy = b.sy / b.w;
+      var dx = b.maxX - b.minX, dy = b.maxY - b.minY;
+      var span = Math.max(40, Math.min(Math.max(dx, dy) * 0.82, 420));
+      list.push([k, name, [cx, cy, 0, span, b.w]]);
+    });
+    list.sort(function (a, b) { return b[2][4] - a[2][4]; });
+    eraLabelCache[e.year] = list;
+    return list;
   }
   var MODES = {
     realm: { label: "Realms", key: function (r) { var e = eraFor(pastYear); if (e) return histKey(r); return r[P.realm] < 0 ? "" : D.tags[r[P.realm]]; },
-      info: function (k) { var e = eraFor(pastYear); if (e && HIST.realms[k]) { var h = HIST.realms[k]; return { name: h[0], color: h[1], page: h[2] }; } var x = D.realms[k]; return { name: x[0], color: x[1], page: x[6] }; } },
+      info: function (k) { var e = eraFor(pastYear); if (e && HIST.realms[k]) { var h = HIST.realms[k]; return { name: h[0], color: h[1], page: h[2] }; } var x = D.realms[k]; return x ? { name: x[0], color: x[1], page: x[6] } : { name: k, color: UNKNOWN, page: "" }; } },
     people: { label: "Peoples", key: groupOf, info: function (k) { var g = D.groups[k]; return { name: g[0], color: g[1], page: g[2] }; } },
     faith: { label: "Faiths", key: function (r) { return r[P.faith] < 0 ? "" : String(r[P.faith]); },
       info: function (k) { var f = D.faiths[+k]; return { name: f[0], color: f[1], page: f[2] }; } },
@@ -235,17 +272,19 @@
       if (route) drawRoute(used);
       pins.forEach(function (p) { var q = toScreen(p.x, p.y); used.push([q[0] - 9, q[1] - 9, 18, 18]); });
       ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.lineJoin = "round";
-      // realm names, stretched along the land they rule
-      if (mode === "realm" && !past) {
-        Object.keys(D.realms).map(function (t) { return [t, D.realms[t]]; }).sort(function (a, b) { return b[1][7][4] - a[1][7][4]; }).forEach(function (pair) {
-          var x = pair[1], l = x[7]; if (!l[4]) return;
+      // realm names, stretched along the land they rule (including historical empires in Through the ages)
+      if (mode === "realm") {
+        var curEra = eraFor(pastYear);
+        var labelList = curEra ? labelsForEra(curEra) : Object.keys(D.realms).map(function (t) { return [t, D.realms[t][0], D.realms[t][7]]; }).sort(function (a, b) { return b[2][4] - a[2][4]; });
+        labelList.forEach(function (item) {
+          var l = item[2]; if (!l[4]) return;
           var q = toScreen(l[0], l[1]); if (q[0] < -200 || q[1] < -80 || q[0] > vw + 200 || q[1] > vh + 80) return;
-          var name = x[0].toUpperCase(), room = l[3] * view.z, fs = clamp(room / (name.length * 0.78), 0, 34); if (fs < 8.5 || view.z > 5.2 && room > vw) return;
+          var name = item[1].toUpperCase(), room = l[3] * view.z, fs = clamp(room / (name.length * 0.78), 0, 34); if (fs < 8.5 || view.z > 5.2 && room > vw) return;
           ctx.font = "700 " + fs + "px Cinzel, Georgia, serif";
           var wide = ctx.measureText(name).width, slack = clamp((room - wide) / Math.max(1, name.length - 1), 0, fs * 0.55), total = wide + slack * (name.length - 1);
           var ca = Math.abs(Math.cos(l[2])), sa = Math.abs(Math.sin(l[2])), bw = total * ca + fs * sa, bh = total * sa + fs * ca;
           if (!free(q[0] - bw / 2, q[1] - bh / 2, bw, bh)) return;
-          var fade = pair[0] === chosen || !chosen ? 1 : 0.35;
+          var fade = item[0] === chosen || !chosen ? 1 : 0.35;
           ctx.save(); ctx.translate(q[0], q[1]); ctx.rotate(l[2]); ctx.globalAlpha = fade * clamp((fs - 7.5) / 3, 0.4, 0.96);
           ctx.lineWidth = Math.max(2, fs * 0.2); ctx.strokeStyle = "rgba(14,9,14,.62)"; ctx.fillStyle = "#fff2d4";
           var at = -total / 2; ctx.textAlign = "left";
@@ -502,6 +541,7 @@
       var b = e.target.closest("button"); if (!b) return;
       if (b.dataset.mode) { stopPast(); setMode(b.dataset.mode); if (b.dataset.mode === "realm") shut(); else legend(b.dataset.mode); }
       else if (b.dataset.z) { if (+b.dataset.z) map.zoom(+b.dataset.z); else map.home(); }
+      else if (b.classList.contains("lm-event-toggle")) { var c = told.classList.toggle("is-compact"); b.textContent = c ? "Show" : "Hide"; }
       else if (b.classList.contains("lm-close")) shut();
       else if (b.dataset.realm) showGroup("realm", b.dataset.realm);
       else if (b.dataset.place) showTerritory(rowOf[+b.dataset.place], true);
@@ -539,7 +579,9 @@
       D.events.forEach(function (e) { if (e[0] <= y && y - e[0] < 60 || e[0] === when) e[1].forEach(function (p) { var r = rowOf[p]; pins.push({ x: r[P.x], y: r[P.y], name: r[P.name], age: e[0] === when ? 0 : y - e[0] + 1 }); if (e[0] === when) first.push(r); }); });
       pins.sort(function (a, b) { return b.age - a.age; }); map.setPins(pins);
       if (shown !== when) {
-        shown = when; told.innerHTML = '<p class="lm-when">' + when + " LC</p>" + now.map(function (e) { return "<p>" + esc(e[2]) + "</p>"; }).join("") + '<p class="lm-from"><a href="' + link(now[0][3]) + '">' + esc(now[0][3].replace(/-/g, " ")) + "</a>" + (first.length ? "" : " · The chronicle names no place the cartographers can mark.") + (when < 670 ? " · Before 670 LC, Morrigon and Luxterra were one land." : "") + "</p>"; told.scrollTop = 0;
+        shown = when;
+        var collapsed = told.classList.contains("is-compact");
+        told.innerHTML = '<div class="lm-event-head"><p class="lm-when">' + when + ' LC</p><button type="button" class="lm-event-toggle" aria-label="Toggle chronicle panel">' + (collapsed ? "Show" : "Hide") + '</button></div><div class="lm-event-body">' + now.map(function (e) { return "<p>" + esc(e[2]) + "</p>"; }).join("") + '<p class="lm-from"><a href="' + link(now[0][3]) + '">' + esc(now[0][3].replace(/-/g, " ")) + "</a>" + (first.length ? "" : " · The chronicle names no place the cartographers can mark.") + (when < 670 ? " · Before 670 LC, Morrigon and Luxterra were one land." : "") + "</p></div>"; told.scrollTop = 0;
         if (when === 670) map.quake();
         if (travel && first.length) map.fit(first, 1.7); note("year=" + when);
       }
