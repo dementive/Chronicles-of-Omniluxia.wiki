@@ -34,9 +34,31 @@
   function groupOf(r) { var c = D.cultures[r[P.people]]; return c ? c[1] : ""; }
 
   // Each way of coloring the map: which group a territory belongs to, and that group's name, color, and article.
+  var H = window.OMNI_HISTORY || { realms: {}, eras: [] }, eraMaps = [];
+  (function () {
+    var acc = {};
+    H.eras.forEach(function (e) {
+      if (e.inherit) { var next = {}; Object.keys(acc).forEach(function (k) { next[k] = acc[k]; }); acc = next; }
+      else { acc = {}; }
+      Object.keys(e.map).forEach(function (k) { acc[k] = e.map[k]; });
+      eraMaps.push({ year: e.year, title: e.title, map: acc });
+    });
+  })();
+  var pastYear = null;
+  function eraFor(y) {
+    if (y === null || y >= 1000 || !eraMaps.length) return null;
+    var best = eraMaps[0];
+    for (var i = 0; i < eraMaps.length; i++) if (eraMaps[i].year <= y) best = eraMaps[i];
+    return best;
+  }
+  function histKey(r) {
+    var e = eraFor(pastYear); if (!e) return "";
+    var rn = D.regions[r[P.region]] || "";
+    return e.map[rn] || "";
+  }
   var MODES = {
-    realm: { label: "Realms", key: function (r) { return r[P.realm] < 0 ? "" : D.tags[r[P.realm]]; },
-      info: function (k) { var x = D.realms[k]; return { name: x[0], color: x[1], page: x[6] }; } },
+    realm: { label: "Realms", key: function (r) { var e = eraFor(pastYear); if (e) return histKey(r); return r[P.realm] < 0 ? "" : D.tags[r[P.realm]]; },
+      info: function (k) { var e = eraFor(pastYear); if (e && H.realms[k]) { var h = H.realms[k]; return { name: h[0], color: h[1], page: h[2] }; } var x = D.realms[k]; return { name: x[0], color: x[1], page: x[6] }; } },
     people: { label: "Peoples", key: groupOf, info: function (k) { var g = D.groups[k]; return { name: g[0], color: g[1], page: g[2] }; } },
     faith: { label: "Faiths", key: function (r) { return r[P.faith] < 0 ? "" : String(r[P.faith]); },
       info: function (k) { var f = D.faiths[+k]; return { name: f[0], color: f[1], page: f[2] }; } },
@@ -394,7 +416,8 @@
     this.mode = function () { return mode; };
     this.choose = function (key, id) { chosen = key || ""; territory = id || 0; paint(); };
     this.setPins = function (list) { pins = list; refresh(); };
-    this.setPast = function (on) { past = on; refresh(); };
+    this.setPast = function (on) { past = on; if (!on) { pastYear = null; paint(); } else refresh(); };
+    this.setPastYear = function (y) { pastYear = y; paint(); };
     this.quake = function () { if (!still) { shock = performance.now(); refresh(); } };
     this.setRoute = function (stops, step) { var fresh = !route || route.stops !== stops || step === route.step + 1; route = { stops: stops, step: step, at: fresh && step > 0 && !still ? 0 : 1, start: fresh && step > 0 && !still ? performance.now() + 250 : 0 }; refresh(); };
     this.setRoads = function (list) { roads = list; refresh(); };
@@ -419,7 +442,7 @@
       '<div class="lm-find"><label class="sr-only" for="lm-q">Find a place</label><input id="lm-q" type="search" placeholder="Find a place, realm, or people…" autocomplete="off"><ul hidden></ul></div></div>' +
       '<div class="lm-zoom"><button type="button" data-z="1.6" aria-label="Zoom in">+</button><button type="button" data-z="0.625" aria-label="Zoom out">−</button><button type="button" data-z="0" aria-label="See the whole world">◎</button></div>' +
       '<aside class="lm-card" hidden aria-live="polite"></aside><div class="lm-tip" hidden></div>' +
-      '<div class="lm-time"><button type="button" class="lm-age" aria-pressed="false">Through the ages</button><div class="lm-years" hidden><button type="button" class="lm-play" aria-label="Play the chronicle">▶</button><input type="range" min="1" max="999" value="1" aria-label="Year"><output></output></div><div class="lm-event" hidden aria-live="polite"></div></div>';
+      '<div class="lm-time"><button type="button" class="lm-age" aria-pressed="false">Through the ages</button><div class="lm-years" hidden><button type="button" class="lm-play" aria-label="Play the chronicle">▶</button><input type="range" min="1" max="1000" value="1" aria-label="Year"><output></output></div><div class="lm-event" hidden aria-live="polite"></div></div>';
     var map; try { map = new LivingMap(root.querySelector(".lm-box")); } catch (e) { return false; }
     var card = root.querySelector(".lm-card"), tip = root.querySelector(".lm-tip"), find = root.querySelector("#lm-q"), list = root.querySelector(".lm-find ul");
     var narrow = function () { return map.width() < 720; };
@@ -505,11 +528,11 @@
 
     // the ages
     var age = root.querySelector(".lm-age"), years = root.querySelector(".lm-years"), range = years.querySelector("input"), out = years.querySelector("output"), told = root.querySelector(".lm-event"), play = root.querySelector(".lm-play"), timer = 0, shown = -1;
-    function startPast() { if (!years.hidden) return; shut(); setMode("land"); map.setPast(true); years.hidden = told.hidden = false; age.setAttribute("aria-pressed", "true"); root.classList.add("in-past"); }
+    function startPast() { if (!years.hidden) return; shut(); setMode("realm"); map.setPast(true); years.hidden = told.hidden = false; age.setAttribute("aria-pressed", "true"); root.classList.add("in-past"); }
     function stopPast() { if (years.hidden) return; halt(); map.setPast(false); map.setPins([]); years.hidden = told.hidden = true; age.setAttribute("aria-pressed", "false"); root.classList.remove("in-past"); shown = -1; setMode("realm"); note(""); }
     function halt() { clearTimeout(timer); timer = 0; play.textContent = "▶"; play.setAttribute("aria-label", "Play the chronicle"); }
     function setYear(y, travel) {
-      range.value = y; out.textContent = y + " LC"; var i = -1; D.events.forEach(function (e, n) { if (e[0] <= y) i = n; }); if (i < 0) i = 0;
+      range.value = y; out.textContent = y + " LC"; map.setPastYear(y); var era = eraFor(y); var i = -1; D.events.forEach(function (e, n) { if (e[0] <= y) i = n; }); if (i < 0) i = 0;
       while (i > 0 && D.events[i - 1][0] === D.events[i][0]) i--;
       var when = D.events[i][0], now = D.events.filter(function (e) { return e[0] === when; }), pins = [], first = [];
       D.events.forEach(function (e) { if (e[0] <= y && y - e[0] < 60 || e[0] === when) e[1].forEach(function (p) { var r = rowOf[p]; pins.push({ x: r[P.x], y: r[P.y], name: r[P.name], age: e[0] === when ? 0 : y - e[0] + 1 }); if (e[0] === when) first.push(r); }); });

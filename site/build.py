@@ -262,7 +262,7 @@ ALIASES = {"sumun": "sumun-the-great"}
 # Interactive pages. A page asks for one with <div data-omni-app="map"></div>;
 # whatever is inside that div is what GitHub and readers without scripts see.
 APPS = {
-    "map":       ["data/world-map.js", "data/world-relief.js", "map.js"],
+    "map":       ["data/world-map.js", "data/world-relief.js", "data/world-history.js", "map.js"],
     "journey":   ["data/world-map.js", "data/world-relief.js", "data/journeys.js", "map.js"],
     "roads":     ["data/world-map.js", "data/world-relief.js", "data/journeys.js", "map.js"],
     "spellbook": ["data/spellbook.js", "spellbook.js"],
