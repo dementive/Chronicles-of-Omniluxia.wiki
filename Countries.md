@@ -49,7 +49,7 @@ The two halves of the fractured [Zani Empire](Zani-Empire) remain the dominant c
 
 ## Arteon, Eptelon, and Horteon
 
-* The Island of Eternal War (Arteon) - a fractured island of native Arteonians, [High Elven](High-Elf) colonies, and [Aralan](Aralans) half-elves. Its northern mountain houses hide a secret vampire pact.
+* The Island of Eternal War (Arteon) - a fractured island of native Arteonians, [High Elven](High-Elf) colonies, and [Alu-sarian](Alu-saria) half-elves. Its northern mountain houses hide a secret vampire pact.
 * Eptelon - settled tribes pushed into marshes by Arteonian raiders, High Elves, and Ular-Pria slavers.
 * Horteon and the Gnomes - the Continent of Fire and Ice, where Horteonians, Eptelonians, native [Gnomes](Gnome), and the Atheusian High Elven slaver-empire compete.
 * Polaria - Gnomes of Kemi, united under the Jemskoo king and armed with Projection Magic, poised to retake their homeland from the Northerners.

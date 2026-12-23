@@ -56,7 +56,7 @@ Eastern faithful and steppe peoples, including Zinduidians, [Zarakens](Zarakens)
 * [Sea Elves](Sea-Elf) - oceanic Elven cultures devastated by the Great Collapse.
 * Sunset Elves - solar Elven cultures associated with the [Sun Religion](Sun-Religion).
 * [Drow](Drow) - deep Elven cultures bound to [Blood-Stained](Blood-Stained) and Melodian influence.
-* [Half-Elves](Half-Elf) - the [Aralan](Aralans) Alu-sarian and western Half-Elven peoples, and the Emra of [Auravel](Western-Isles#auravel).
+* [Half-Elves](Half-Elf) - the [Alu-sarian](Alu-saria) and western Half-Elven peoples, and the Emra of [Auravel](Western-Isles#auravel).
 
 ## Dwarven
 

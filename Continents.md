@@ -20,7 +20,7 @@ Morrigon is also the continent where the post-Collapse west most visibly turns u
 
 ### [Arteon](Arteon)
 
-[Arteon](Arteon), the Island of Eternal War, is a continent-scale island scarred by [High Elven](High-Elf) invasion, native rivalries, and half-Elven militarization. It is tied to [Aralans](Aralans), [Half-Elves](Half-Elf), vampire secrecy, and the aftershocks of the [High Elven Civil War](High-Elven-Civil-War).
+[Arteon](Arteon), the Island of Eternal War, is a continent-scale island scarred by [High Elven](High-Elf) invasion, native rivalries, and half-Elven survival struggles. It is tied to [Alu-saria](Alu-saria), [Half-Elves](Half-Elf), vampire secrecy, and the aftershocks of the [High Elven Civil War](High-Elven-Civil-War).
 
 Arteon is one of the clearest places where Omniluxia's colonial, racial, and magical histories become local politics. Citadels, mountain houses, mercenary princes, native powers, and hidden pacts all compete inside a landscape famous for unending conflict.
 

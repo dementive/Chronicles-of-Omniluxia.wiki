@@ -31,7 +31,7 @@ Major subregions include:
 
 ### [Arteon](Arteon)
 
-Arteon is the "Island of Eternal War," ravaged by centuries of [High Elven](High-Elf) invasion, native strife, and half-Elven power struggles. It is also associated with the [Aralans](Aralans) and the Unholy Pact of Arteon.
+Arteon is the "Island of Eternal War," ravaged by centuries of [High Elven](High-Elf) invasion, native strife, and half-Elven power struggles. It is also associated with the [Alu-sarians](Alu-saria) and the secret vampire pact in its northern mountains (the hidden houses of the Arungdirong princes and Virgorria).
 
 ### [Eptelon](Eptelon)
 

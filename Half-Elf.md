@@ -22,4 +22,4 @@ The timeline records the first western Half Elven communities emerging in 708 LC
 
 Half Elves are therefore not merely biological intermediates. They often appear where empire, slavery, exile, or frontier contact has forced humans and elves into shared histories.
 
-*See also: [Alu-saria](Alu-saria), [The Western Isles](Western-Isles), [Human](Human), [High Elf](High-Elf), [Forest Elf](Forest-Elf), [Drow](Drow), [Aralans](Aralans), [Timeline](Timeline), and [Races](Races).*
+*See also: [Alu-saria](Alu-saria), [The Western Isles](Western-Isles), [Human](Human), [High Elf](High-Elf), [Forest Elf](Forest-Elf), [Drow](Drow), [Timeline](Timeline), and [Races](Races).*

@@ -6,7 +6,7 @@ Omniluxia is home to many intelligent races, each with its own cultures, subcult
 
 * [Human](Human) - the dominant mortal race of much of recorded history.
 * [Kinones](Kinones) - an older near-human people of the Peaceful Valley, bound by [Kino](Kino).
-* [Half-Elf](Half-Elf) - mixed descendants of Elves and Humans, including the [Aralans](Aralans).
+* [Half-Elf](Half-Elf) - mixed descendants of Elves and Humans, including the [Alu-sarians](Alu-saria) of Arteon.
 * [Halfling](Halfling) - small, resilient near-humans with several regional branches.
 
 ## Gnomish

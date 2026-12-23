@@ -7,7 +7,7 @@
   <figcaption>Island of Eternal War, shaped by High Elven invasion, native resistance, half-Elven powers, and hidden mountain pacts.</figcaption>
 </figure>
 <!-- continent-atlas:end -->
-**Arteon** is the Island of Eternal War, a continent-scale island west of the old imperial centers and near [Eptelon](Eptelon) and [Austropetolia](Austropetolia). It is best understood as a violent meeting ground: native Arteonian powers, [High Elven](High-Elf) colonies, [Half-Elven](Half-Elf) societies, [Aralan](Aralans) militarists, mountain houses, mercenary princes, and hidden vampire traditions all struggle over the same scarred land.
+**Arteon** is the Island of Eternal War, a continent-scale island west of the old imperial centers and near [Eptelon](Eptelon) and [Austropetolia](Austropetolia). It is best understood as a violent meeting ground: native Arteonian powers, [High Elven](High-Elf) colonies, [Half-Elven](Half-Elf) societies such as the [Alu-sarians](Alu-saria), mountain houses, mercenary princes, and hidden vampire traditions all struggle over the same scarred land.
 
 ## The Island of Eternal War
 
@@ -27,11 +27,11 @@ On Arteon, High Elven power should be read through three linked structures:
 
 The [High Elven Civil War](High-Elven-Civil-War) and the post-Collapse High Elven Peace weakened expansion, but they did not erase colonial structures. Arteon remains a place where a pause in conquest can still leave domination behind.
 
-## Aralans and Half-Elven Power
+## Alu-sarians and Half-Elven Power
 
-Arteon is strongly associated with the [Aralans](Aralans), also called Alu-sarian half-elves in High Elven contexts. Current Aralan lore places many Aralans in southern Rohenevia, but their broader identity belongs to the same frontier world of High Elven pressure, mixed ancestry, and militarized autonomy that defines Arteon.
+Arteon is home to the [Alu-sarians](Alu-saria), Half-Elves born from the union of pacifist Alusian High Elves and the highland Sarian tribes around the great city of Saousvad'E. Hated by the High Elves—who deride them as *Emra*—and ostracized by most Arteonians, they forged a decentralized realm in the middle of the island to defend their freedom.
 
-Aralan society is built around princes who rule locally, train boys for war, and resist both outsiders and overcentralized kings. That makes them natural actors in Arteonian politics: strong in battle, difficult to unify, and dangerous for any empire that assumes a single victory can settle the island.
+Their survival depends on cooperation among elves, humans, and half-elves against the numerous enemies surrounding them, making them a resilient force amid Arteon's endless wars.
 
 ## The Unholy Pact
 
@@ -50,11 +50,11 @@ The island also participates in a larger western oceanic world that includes the
 Arteon is most relevant to players as a continent of fractured power and inherited war. Its likely storylines connect:
 
 * [High Elves](High-Elf), [Atheus](Atheus), and the [Atheus Dominion](Atheus-Dominion)
-* [Half-Elves](Half-Elf) and [Aralans](Aralans)
+* [Half-Elves](Half-Elf) and [Alu-saria](Alu-saria)
 * [Vampires](Vampire) and secret mountain pacts
 * [Eptelon](Eptelon), [Austropetolia](Austropetolia), and maritime raiding
 * the [High Elven Civil War](High-Elven-Civil-War), [Great Collapse](Great-Collapse), and postwar High Elven Peace
 
-*See also: [Western Isles](Western-Isles), [Continents](Continents), [Regions](Regions), [High Elf](High-Elf), [Aralans](Aralans), [Eptelon](Eptelon), and [Vampire](Vampire).*
+*See also: [Western Isles](Western-Isles), [Continents](Continents), [Regions](Regions), [High Elf](High-Elf), [Alu-saria](Alu-saria), [Eptelon](Eptelon), and [Vampire](Vampire).*
 
 *See also: [Wars, Missions, and Expeditions lore](Lore-Wars-Missions-and-Expeditions).*

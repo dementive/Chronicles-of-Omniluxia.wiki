@@ -42,7 +42,7 @@ Even so, High Elven colonial structures remain powerful. Their citadels, slaver 
 
 ## Mixed Peoples and Related Races
 
-Where High Elven and human blood mixed, new peoples emerged. The [Aralans](Aralans), also called Alu-sarian half-elves, are among the most important examples on Arteon.
+Where High Elven and human blood mixed, new peoples emerged. The [Alu-sarians](Alu-saria) are among the most important examples on Arteon.
 
 Related races include:
 
@@ -55,4 +55,4 @@ Related races include:
 
 The current formation tradition names the proposed union **Rhoi-Kuonsvrie Imperium**, the **Imperium of the Three Crowns**. It recalls [Atheus the Conqueror](Atheus)'s ambition to unite the vast northwestern continents into a permanent homeland for his people, an ambition frustrated by division among his descendants. A High Elven lord who brings the three continents under one banner may pursue that union. It is a possible restoration, not an existing empire in 1000 LC.
 
-*See also: [Atheus](Atheus), [Atheus Dominion](Atheus-Dominion), [Cymeva Atheus](Cymeva-Atheus), [High Elven Civil War](High-Elven-Civil-War), [Aralans](Aralans), and [Arteon](Arteon).*
+*See also: [Atheus](Atheus), [Atheus Dominion](Atheus-Dominion), [Cymeva Atheus](Cymeva-Atheus), [High Elven Civil War](High-Elven-Civil-War), [Alu-saria](Alu-saria), and [Arteon](Arteon).*
