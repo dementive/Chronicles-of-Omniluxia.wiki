@@ -1544,5 +1544,5 @@ A humble tile that once saved a city by crushing a siege engineer. Surprisingly 
 
 ### Gift an Item
 
-Select an item from your inventory to gift to <code>[SCOPE.sChar('gift_receiver').GetName|Y]</code>. Gifting an item transfers it to them and increases their loyalty.
+Select an item from your inventory to gift to the envoy. Gifting an item transfers it to them and increases their loyalty.
 

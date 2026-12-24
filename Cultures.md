@@ -92,7 +92,7 @@ Eastern faithful and steppe peoples, including Zinduidians, [Zarakens](Zarakens)
 
 ## Life Within the Cultures
 
-[Everyday Life](Everyday-Life) follows food, households, work, marriage, mourning, and ordinary magical practice. Its regional customs are grounded in the existing setting and identified separately from the development sources. [Pilgrimage and Festivals](Pilgrimage-and-Festivals) connects communities through sacred places and annual observances.
+[Everyday Life](Everyday-Life) follows food, households, work, marriage, mourning, and ordinary magical practice. Its regional customs are grounded in the existing setting and identified separately from the development sources. [Pilgrimage and Festivals](Pilgrimage-and-Festivals) connects communities through sacred places and annual observances, while [Proverbs, Sayings, and Voices of Omniluxia](Proverbs-and-Sayings) gathers 188 in-world proverbs and maxims from across the continents.
 
 *See also: [Peoples and Realms lore](Lore-Peoples-and-Realms).*
 

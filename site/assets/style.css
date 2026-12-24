@@ -1407,7 +1407,10 @@ html[class*="app-"] .hero-slim { min-height: 13rem; padding: 3.2rem 1.5rem 2rem;
 .lm-age:hover { border-color: var(--gold); }
 .lm-age[aria-pressed="true"] { background: var(--gold); color: #17120a; }
 .lm-years { flex: 1 1 18rem; display: flex; align-items: center; gap: .8rem; padding: .35rem .9rem; border: 1px solid rgba(232,185,106,.32); border-radius: 2px; background: rgba(10,8,13,.9); }
-.lm-years[hidden], .lm-event[hidden], .lm-card[hidden], .lm-tip[hidden], .lm-find ul[hidden] { display: none; }
+.lm-years[hidden], .lm-eras[hidden], .lm-event[hidden], .lm-card[hidden], .lm-tip[hidden], .lm-find ul[hidden] { display: none; }
+.lm-eras { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .32rem; }
+.lm-era-btn { border: 1px solid rgba(232,185,106,.32); border-radius: 2px; background: rgba(13,10,17,.84); color: var(--gold-hi); font: 600 .68rem/1 var(--f-display); letter-spacing: .04em; padding: .3rem .52rem; cursor: pointer; }
+.lm-era-btn:hover { background: rgba(232,185,106,.22); border-color: var(--gold); }
 .lm-years input { flex: 1; min-width: 0; accent-color: var(--gold); }
 .lm-years output { min-width: 5.2rem; text-align: right; font: 700 1rem/1 var(--f-display); color: var(--gold-hi); font-variant-numeric: tabular-nums; }
 .lm-play { width: 2.2rem; height: 2.2rem; border: 0; background: none; color: var(--gold-hi); font-size: 1rem; cursor: pointer; }

@@ -481,7 +481,9 @@
       '<div class="lm-find"><label class="sr-only" for="lm-q">Find a place</label><input id="lm-q" type="search" placeholder="Find a place, realm, or people…" autocomplete="off"><ul hidden></ul></div></div>' +
       '<div class="lm-zoom"><button type="button" data-z="1.6" aria-label="Zoom in">+</button><button type="button" data-z="0.625" aria-label="Zoom out">−</button><button type="button" data-z="0" aria-label="See the whole world">◎</button></div>' +
       '<aside class="lm-card" hidden aria-live="polite"></aside><div class="lm-tip" hidden></div>' +
-      '<div class="lm-time"><button type="button" class="lm-age" aria-pressed="false">Through the ages</button><div class="lm-years" hidden><button type="button" class="lm-play" aria-label="Play the chronicle">▶</button><input type="range" min="1" max="1000" value="1" aria-label="Year"><output></output></div><div class="lm-event" hidden aria-live="polite"></div></div>';
+      '<div class="lm-time"><button type="button" class="lm-age" aria-pressed="false">Through the ages</button><div class="lm-years" hidden><button type="button" class="lm-play" aria-label="Play the chronicle">▶</button><input type="range" min="1" max="1000" value="1" aria-label="Year"><output></output></div><div class="lm-eras" hidden>' +
+      [[1,"1 LC"],[60,"60 Zanis"],[353,"353"],[669,"669 Peak"],[690,"690 Split"],[795,"795 Balthazar"],[902,"902 Open Harbors"],[1000,"1000 LC"]].map(function (p) { return '<button type="button" class="lm-era-btn" data-era="' + p[0] + '">' + p[1] + "</button>"; }).join("") +
+      '</div><div class="lm-event" hidden aria-live="polite"></div></div>';
     var map; try { map = new LivingMap(root.querySelector(".lm-box")); } catch (e) { return false; }
     var card = root.querySelector(".lm-card"), tip = root.querySelector(".lm-tip"), find = root.querySelector("#lm-q"), list = root.querySelector(".lm-find ul");
     var narrow = function () { return map.width() < 720; };
@@ -546,6 +548,7 @@
       else if (b.dataset.realm) showGroup("realm", b.dataset.realm);
       else if (b.dataset.place) showTerritory(rowOf[+b.dataset.place], true);
       else if (b.dataset.key) showGroup(map.mode(), b.dataset.key);
+      else if (b.dataset.era) { halt(); setYear(+b.dataset.era, false); }
       else if (b.dataset.year) { startPast(); setYear(+b.dataset.year, true); }
     });
 
@@ -568,9 +571,9 @@
     document.addEventListener("click", function (e) { if (!e.target.closest(".lm-find")) list.hidden = true; });
 
     // the ages
-    var age = root.querySelector(".lm-age"), years = root.querySelector(".lm-years"), range = years.querySelector("input"), out = years.querySelector("output"), told = root.querySelector(".lm-event"), play = root.querySelector(".lm-play"), timer = 0, shown = -1;
-    function startPast() { if (!years.hidden) return; shut(); setMode("realm"); map.setPast(true); years.hidden = told.hidden = false; age.setAttribute("aria-pressed", "true"); root.classList.add("in-past"); }
-    function stopPast() { if (years.hidden) return; halt(); map.setPast(false); map.setPins([]); years.hidden = told.hidden = true; age.setAttribute("aria-pressed", "false"); root.classList.remove("in-past"); shown = -1; setMode("realm"); note(""); }
+    var age = root.querySelector(".lm-age"), years = root.querySelector(".lm-years"), erasBar = root.querySelector(".lm-eras"), range = years.querySelector("input"), out = years.querySelector("output"), told = root.querySelector(".lm-event"), play = root.querySelector(".lm-play"), timer = 0, shown = -1;
+    function startPast() { if (!years.hidden) return; shut(); setMode("realm"); map.setPast(true); years.hidden = erasBar.hidden = told.hidden = false; age.setAttribute("aria-pressed", "true"); root.classList.add("in-past"); }
+    function stopPast() { if (years.hidden) return; halt(); map.setPast(false); map.setPins([]); years.hidden = erasBar.hidden = told.hidden = true; age.setAttribute("aria-pressed", "false"); root.classList.remove("in-past"); shown = -1; setMode("realm"); note(""); }
     function halt() { clearTimeout(timer); timer = 0; play.textContent = "▶"; play.setAttribute("aria-label", "Play the chronicle"); }
     function setYear(y, travel) {
       range.value = y; out.textContent = y + " LC"; map.setPastYear(y); var era = eraFor(y); var i = -1; D.events.forEach(function (e, n) { if (e[0] <= y) i = n; }); if (i < 0) i = 0;

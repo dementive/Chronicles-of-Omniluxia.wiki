@@ -34,6 +34,7 @@ The **History** hub gathers the major chronological pages of Omniluxia, from the
 * [The World in 1000 LC](World-in-1000-LC) — a starting point for the current political and religious landscape.
 * [Historical Maps](Historical-Maps) — four schematic comparisons, with dates and explanatory limits.
 * [Voices of the Chronicles](Voices-of-the-Chronicles) — contrasting perspectives beside their chronological anchors.
+* [Proverbs, Sayings, and Voices of Omniluxia](Proverbs-and-Sayings) — 188 in-world proverbs, battlefield maxims, religious precepts, and sharp observations from across the realms.
 * [Reading the Chronicles](Reading-the-Chronicles) — distinguish recorded history, belief, disputes, local traditions, and campaign possibilities.
 
 *See also: [Zani Empire](Zani-Empire), [Religions](Religions), [Races](Races), and [Countries](Countries).*
