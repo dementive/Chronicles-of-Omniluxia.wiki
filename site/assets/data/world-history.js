@@ -1,7 +1,7 @@
 /* Historical border reconstructions for World-Map "Through the ages" (1-999 LC).
- * Maps verified Old World region names (from world-map.js D.regions) to historical realms.
- * Regions omitted or set to null automatically display their canonical 1000 LC realms,
- * so empires progressively grow and fragment smoothly into the 1000 LC map with zero pop-in.
+ * Grounded in the Chronicles of Omniluxia Timeline (Zanic Age, Post-Zanic Age, Middle Age).
+ * Regions omitted or set to null display their canonical 1000 LC realms so the map
+ * transitions smoothly into 1000 LC with no jarring pop-in or anachronisms.
  */
 window.OMNI_HISTORY = {
   realms: {
@@ -24,79 +24,124 @@ window.OMNI_HISTORY = {
     ARL: ["Aralans", [144, 72, 68], "Aralans"],
     ROH: ["Rohenoan Realms", [76, 104, 164], "Rohenoa-and-Rohevia"],
     BRD: ["Borderlander Tribes", [92, 116, 76], "Borderlands"],
+    WEG: ["Wegalian Tribes", [114, 132, 82], "Borderlands"],
     DRK: ["Dragkhanic Hordes", [158, 62, 44], "Dragkhan"],
+    QHG: ["Great Qhaganate", [172, 74, 52], "Dragkhan"],
     HOB: ["Hobgoblin Tribes", [138, 92, 48], "Hobgoblin"],
     GOB: ["Goblin Raiders", [112, 128, 52], "Goblin"],
     ORC: ["Orcish Clans", [84, 104, 58], "Orc"],
     ART: ["Arteonian Kingdoms", [142, 82, 74], "Arteon"],
     WER: ["Werhenlander Realms", [118, 86, 134], "Werhenlanders"],
+    NOR: ["Norrfalian Kingdoms", [108, 126, 154], "Human"],
+    DRW: ["Drow Incursions", [74, 48, 96], "Drow"],
     ZAI: ["Zainudian Cities", [198, 128, 64], "Zainudian-World"],
-    CEL: ["Celtican Realms", [78, 138, 92], "Human"]
+    CEL: ["Celtican Realms", [78, 138, 92], "Human"],
+    ZER: ["Zerywani Hordes", [184, 140, 76], "Zerywani"],
+    ZEC: ["Zechii Realm", [154, 118, 178], "Zerywani"],
+    LEC: ["Lechii Clans", [188, 78, 72], "Zerywani"],
+    ROS: ["Rossovi Tribes", [86, 146, 112], "Zerywani"],
+    GUR: ["Gurinic Dominion", [74, 152, 138], "New-World"],
+    DAW: ["Dawostiri Jade Realm", [178, 68, 82], "New-World"],
+    MYC: ["Great Mycelium", [134, 86, 148], "Mycelar"],
+    ARM: ["Aramean Confederation", [192, 154, 88], "Arame"]
   },
   eras: [
     {
       year: 1,
-      title: "Dawn of the Luxterran Calendar",
+      title: "Foundation of the Eagelian Kingdom",
       map: {
         // Eagelian Kingdom (Sumun the Great) in central Luxterra
-        "Eagelia": "EAG", "Adanvem": "EAG", "Shawuante": "EAG", "Cyamaza": "EAG", "Enente": "EAG",
+        "Eagelia": "EAG", "Adanvem": "EAG", "Shawuante": "EAG", "Cyamaza": "EAG", "Enente": "EAG", "Ytalia": "EAG",
+        // Wegalia & western frontier owned by Wegalian / Borderlander tribes (NO Nazani yet!)
+        "North Wegalia": "WEG", "Central Wegalia": "WEG", "South Wegalia": "WEG",
+        "Old Frontlines": "BRD", "Gelica": "BRD", "Borderlands": "BRD", "Marshlands": "BRD",
         // Old Kingdom of Baetep
         "Lower Baetep": "BAE", "Upper Baetep": "BAE", "Usire Baetep": "BAE",
-        // Azari Golden Kingdom
+        // Azari Golden Kingdom (Mahdad Sho-Tan'Maat Ma'Azari)
         "The Golden Foothills": "AZR", "The Iron Foothills": "AZR", "The Bronze Foothils": "AZR",
         "Eastern Karksm": "AZR", "Western Karksm": "AZR",
+        // Bhaxnmrechtem & Zainddia (NO Jarenam Empire yet!)
+        "Zainddia": "ZAI", "Northern Bhaxnmrechtem": "ZAI", "Central Bhaxnmrechtem": "ZAI", "Southern Bhaxnmrechtem": "ZAI",
+        // Zerywani Hordes across the eastern plains
+        "Ponoramia": "ZER", "Dochry": "ZER", "Lechia": "ZER", "Eqalugaargaamiut": "ZER",
+        "Polnebowie": "ZER", "Dolny": "ZER", "Mizhykraina": "ZER", "Zarusshovia": "ZER", "Russhovia": "ZER",
         // Dwarven & Elven ancient realms
         "The Dwarven Grandlands": "DWG", "Green Valley": "SRG", "World's Lungs Forest": "WLF",
         // Ular-Pria Imperium across Austropetolia before the Collapse
         "Austropetolian Archipelago": "ULA", "Southern Austropetolian Isles": "ULA", "Northern Austropetolian Isles": "ULA",
-        // Orcs, Hobgoblins, Dragkhans, Borderlanders
+        // Orcs, Hobgoblins, Dragkhans
         "Rendun": "ORC", "Balaria Remun": "ORC",
         "Dragon Pass": "HOB", "The Dragonlands": "DRK", "Kainaxarthos": "DRK",
-        "Borderlands": "BRD", "Marshlands": "BRD",
-        // Arteon & Horteon before High Elven expansion
-        "Northern Arteon": "ART", "Mtslasria": "ART", "Agadzewgmen": "ART", "Nalasahilnava": "ART",
+        // Arteon & Horteon before High Elven slaver colonies
+        "Northern Arteon": "ART", "Mtslasria": "ART", "Agadzewgmen": "ART", "Nalasahilnava": "ART", "Southern Isles": "ART",
         "Nova Atheus": "HEL", "Cymevia": "HEL",
-        // Werhenlanders, Celtica, Illorians, Zainudians
+        // Northern Luxterra (Norrfalians before the Drow emergence & Order of Yvius Balthazar)
+        "Balthazaria": "NOR", "Deep Rift Valley": "NOR", "Norrfalian Highlands": "NOR",
+        // Inner Passage before Razani/Nazani split
+        "Inner Passage Enclaves": "ILL",
+        // Werhenlanders, Celtica, Illorians
         "Northern Werhen": "WER", "Central Werhen": "WER", "Eastern Werhen": "WER", "Werhenssia": "WER",
         "Rohenoa": "CEL", "Rohevia": "CEL", "Celtica": "CEL", "Northern Celtica": "CEL",
+        "Northern Vetalia": "CEL", "Central Vetalia": "CEL", "Western Vetalia": "CEL",
         "Pror-Marrenica": "ILL", "Ar-Marrenica": "ILL", "Yr-Marrenica": "ILL", "Ur-Marrenica": "ILL",
-        "Zainddia": "ZAI", "Northern Bhaxnmrechtem": "ZAI", "Central Bhaxnmrechtem": "ZAI"
+        // New World island civilizations
+        "Northern Gurin": "GUR", "Central Gurin": "GUR", "Southern Gurin": "GUR",
+        "Northern Dawostir": "DAW", "Southern Dawostir": "DAW",
+        "Wiishmshoo": "MYC", "Hebreaden Archipelago": "MYC",
+        "Ousri Nomas": "ARM", "Yugjigun": "ARM", "Wuruwijab": "ARM"
       }
     },
     {
-      year: 200,
-      title: "Rise of the Zani Empire",
+      year: 60,
+      title: "Conquests of Zanis the Great",
       inherit: true,
       map: {
-        // Zanis unites Eagelia and pushes into Marenica & Ytalia
+        // Zanis unites Eagelia, Ytalia, Baetep, Azar, Wegalia, Intermarenica & Bhaxnmrechtem before his death in 97 LC
         "Eagelia": "ZAN", "Adanvem": "ZAN", "Shawuante": "ZAN", "Cyamaza": "ZAN", "Enente": "ZAN", "Ytalia": "ZAN",
-        "Pror-Marrenica": "ZAN", "Ar-Marrenica": "ZAN",
+        "Lower Baetep": "ZAN", "Usire Baetep": "ZAN", "Upper Baetep": "DUN",
+        "The Iron Foothills": "ZAN", "The Bronze Foothils": "ZAN", "The Golden Foothills": "ZAN",
         "North Wegalia": "ZAN", "Central Wegalia": "ZAN", "South Wegalia": "ZAN",
-        "Northern Arteon": "HEL", "Mtslasria": "HEL"
+        "Pror-Marrenica": "ZAN", "Ar-Marrenica": "ZAN", "Yr-Marrenica": "ZAN", "Ur-Marrenica": "ZAN",
+        "Northern Bhaxnmrechtem": "ZAN", "Central Bhaxnmrechtem": "ZAN", "Southern Bhaxnmrechtem": "ZAN"
       }
     },
     {
-      year: 400,
-      title: "Zanic Expansion",
+      year: 95,
+      title: "High Elven Slaver Fleets & Dragkhan Migrations",
       inherit: true,
       map: {
-        "Yr-Marrenica": "ZAN", "Ur-Marrenica": "ZAN",
-        "Lower Baetep": "ZAN", "Usire Baetep": "ZAN", "Upper Baetep": "DUN",
-        "Old Frontlines": "ZAN", "Gelica": "ZAN",
-        "Celtica": "ZAN", "Northern Celtica": "ZAN", "Rohenoa": "ZAN", "Rohevia": "ZAN",
-        "The Iron Foothills": "ZAN", "The Bronze Foothils": "ZAN",
-        "Northern Horteon": "HEL"
+        // 95 LC: High Elven Slaver Fleets establish colonies in Arteon & Western Isles
+        "Northern Arteon": "HEL", "Mtslasria": "HEL", "Southern Isles": "HEL",
+        // Dragkhans settle & first Great Qhagan unites The Dragonlands
+        "The Dragonlands": "QHG", "Kainaxarthos": "QHG",
+        // Zerywani Hordes divide among the descendants of the Three Brothers (Zehi, Lechi, Rossovi)
+        "Dochry": "ZEC", "Polnebowie": "ZEC", "Dolny": "ZEC", "Eqalugaargaamiut": "ZEC",
+        "Lechia": "LEC", "Ponoramia": "LEC",
+        "Mizhykraina": "ROS", "Zarusshovia": "ROS", "Russhovia": "ROS"
+      }
+    },
+    {
+      year: 353,
+      title: "Reunification After the War of the Three Emperors",
+      inherit: true,
+      map: {
+        // Zani western borders consolidated after Ancordica and Cyrogley Zani's reforms
+        "Old Frontlines": "ZAN", "Gelica": "ZAN", "Celtica": "ZAN", "Northern Celtica": "ZAN",
+        "Rohenoa": "ZAN", "Rohevia": "ZAN",
+        "Northern Horteon": "HEL",
+        // New World island shifts
+        "Northern Gurin": null, "Northern Dawostir": null
       }
     },
     {
       year: 578,
-      title: "Aralans & the Zanic Peak",
+      title: "Aralan Mercenaries & Zanic Peak",
       inherit: true,
       map: {
         "Rohevia": "ARL", "Rohenoa": "ROH",
         "Borderlands": "ZAN", "Northern Vetalia": "ZAN", "Central Vetalia": "ZAN", "Western Vetalia": "ZAN",
-        "Northern Bhaxnmrechtem": "ZAN", "Central Bhaxnmrechtem": "ZAN", "Southern Bhaxnmrechtem": "ZAN",
-        "Northern Werhen": "ZAN", "Central Werhen": "ZAN", "Eastern Werhen": "ZAN"
+        "Northern Werhen": "ZAN", "Central Werhen": "ZAN", "Eastern Werhen": "ZAN",
+        "Inner Passage Enclaves": "ZAN"
       }
     },
     {
@@ -104,7 +149,7 @@ window.OMNI_HISTORY = {
       title: "Eve of the Great Collapse",
       inherit: true,
       map: {
-        "The Golden Foothills": "ZAN", "Eastern Karksm": "ZAN", "Western Karksm": "ZAN",
+        "Eastern Karksm": "ZAN", "Western Karksm": "ZAN",
         "Zainddia": "ZAN", "Marshlands": "ZAN"
       }
     },
@@ -113,7 +158,7 @@ window.OMNI_HISTORY = {
       title: "The Razani–Nazani Split",
       inherit: true,
       map: {
-        // Western continent -> Nazani Empire
+        // Western continent -> Nazani Empire (born ONLY after the 670 LC Collapse & 690 LC Split!)
         "North Wegalia": "NAZ", "Central Wegalia": "NAZ", "South Wegalia": "NAZ",
         "Old Frontlines": "NAZ", "Gelica": "NAZ", "Borderlands": "NAZ",
         "Celtica": "NAZ", "Northern Celtica": "NAZ",
@@ -126,9 +171,13 @@ window.OMNI_HISTORY = {
         "The Golden Foothills": "AZR", "The Iron Foothills": "AZR", "The Bronze Foothils": "AZR",
         "Eastern Karksm": "AZR", "Western Karksm": "AZR",
         "Northern Werhen": "WER", "Central Werhen": "WER", "Eastern Werhen": "WER",
-        // Ular-Pria shattered by the Great Collapse -> settles into Austropetolian realms
+        // Ular-Pria shattered by the Great Collapse tsunamis; Drow emerge from the Deep Rift
         "Austropetolian Archipelago": null, "Southern Austropetolian Isles": null, "Northern Austropetolian Isles": null,
-        "Rendun": null, "Balaria Remun": null
+        "Rendun": null, "Balaria Remun": null,
+        "Southern Isles": null, "Inner Passage Enclaves": null,
+        "Deep Rift Valley": "DRW", "Norrfalian Highlands": "DRW",
+        // Great Collapse ripples across the New World isles
+        "Hebreaden Archipelago": null, "Ousri Nomas": null, "Yugjigun": null
       }
     },
     {
@@ -136,26 +185,42 @@ window.OMNI_HISTORY = {
       title: "Post-Collapse Fragmentation",
       inherit: true,
       map: {
-        // Half-elves & outer frontiers break away into 1000 LC realms
         "Northern Vetalia": "RSH", "Central Vetalia": "RSH", "Western Vetalia": null,
         "Northern Arteon": null, "Mtslasria": null, "Agadzewgmen": null, "Nalasahilnava": null,
         "Nova Atheus": "ATH", "Cymevia": "ATH", "Northern Horteon": null,
         "The Dwarven Grandlands": null, "World's Lungs Forest": null,
         "Northern Werhen": null, "Central Werhen": null, "Eastern Werhen": null, "Werhenssia": null,
-        "Rohenoa": null, "Rohevia": null, "Zainddia": null
+        "Deep Rift Valley": null, "Norrfalian Highlands": null,
+        "Rohenoa": null, "Rohevia": null, "Zainddia": null,
+        // Zerywani plains begin fragmenting into regional clans
+        "Ponoramia": null, "Eqalugaargaamiut": null, "Russhovia": null
+      }
+    },
+    {
+      year: 795,
+      title: "Founding of the Order of Yvius Balthazar",
+      inherit: true,
+      map: {
+        // 795 LC: Yvius Balthazar founds the Order in Balthazaria
+        "Balthazaria": null
       }
     },
     {
       year: 850,
-      title: "Rise of the Successor Kingdoms",
+      title: "Soventeir & the Successor Kingdoms",
       inherit: true,
       map: {
         "Northern Vetalia": null, "Central Vetalia": null,
         "Celtica": null, "Northern Celtica": null, "Gelica": null,
         "The Iron Foothills": null, "The Bronze Foothils": null, "Eastern Karksm": null, "Western Karksm": null,
         "Dragon Pass": null, "Green Valley": null, "Borderlands": null, "Marshlands": null,
-        "Northern Bhaxnmrechtem": null, "Southern Bhaxnmrechtem": null, "Central Bhaxnmrechtem": null,
-        "The Dragonlands": "SOV", "Kainaxarthos": "SOV"
+        "Northern Bhaxnmrechtem": null, "Central Bhaxnmrechtem": null, "Southern Bhaxnmrechtem": null,
+        "The Dragonlands": "SOV", "Kainaxarthos": "SOV",
+        // Remaining Zerywani realms settle into their modern 1000 LC borders
+        "Dochry": null, "Polnebowie": null, "Dolny": null,
+        "Lechia": null, "Mizhykraina": null, "Zarusshovia": null,
+        // New World isles fragment toward modern realms
+        "Central Gurin": null, "Wuruwijab": null
       }
     },
     {
@@ -186,7 +251,8 @@ window.OMNI_HISTORY = {
       inherit: true,
       map: {
         "North Wegalia": null, "South Wegalia": null,
-        "Shawuante": null, "Adanvem": null
+        "Shawuante": null, "Adanvem": null,
+        "Southern Gurin": null, "Southern Dawostir": null, "Wiishmshoo": null
       }
     }
   ]

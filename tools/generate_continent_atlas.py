@@ -205,6 +205,21 @@ def draw_continent(
     if box[2] <= box[0] or box[3] <= box[1]:
         raise RuntimeError(f"No map pixels found for {name}")
 
+    # Exclude stray cross-ocean outlier pixels (e.g. misassigned New World provinces)
+    # so the continent stays tightly centered with no wasted ocean space.
+    import numpy as np
+    arr = np.asarray(mask)
+    ys, xs = np.nonzero(arr)
+    if len(xs) > 0:
+        mx, my = float(np.median(xs)), float(np.median(ys))
+        keep = (np.abs(xs - mx) < 750) & (np.abs(ys - my) < 750)
+        if keep.any() and not keep.all():
+            clean = np.zeros_like(arr)
+            clean[ys[keep], xs[keep]] = 255
+            mask = Image.fromarray(clean, mode="L")
+            kxs, kys = xs[keep], ys[keep]
+            box = (int(kxs.min()), int(kys.min()), int(kxs.max()), int(kys.max()))
+
     pad = 40
     crop = (
         max(0, box[0] - pad),
