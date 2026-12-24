@@ -255,7 +255,7 @@ The **Post-Zanic Age** spans **670 LC to 957 LC**. The divided successor world, 
 > [Cymeva Atheus](Cymeva-Atheus) begins establishing Eptelonian colonies.
 
 * 880 LC
-> The Zakara Kephal at its greatest extend, and it begins to create friendly relations with Helluvian traders coming in from the North, upsetting many in the empire; Orcish traders begin to move from Rendum to Mainland Morrigon and found the first opium ports to compete witht eh five major ports
+> The Zakara Kephal at its greatest extent, and it begins to create friendly relations with Helluvian traders coming in from the North, upsetting many in the empire; Orcish traders begin to move from Rendum to Mainland Morrigon and found the first opium ports to compete with the five major ports
 
 * 894 LC
 > Myahudyan Kingdom at greatest extent; Herue at it's greatest extent

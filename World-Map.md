@@ -2,7 +2,7 @@
 
 <!-- primary-category: regions -->
 
-Every shore, realm, and town known to the cartographers of 1000 LC, on one sheet. Color it by crown, by people, by faith, or by the shape of the land. Touch any territory to read what is written there, or set the years turning and watch the chronicle happen where it happened.
+Every shore, realm, and town known to the cartographers of 1000 LC, on one sheet. Color it by crown, by people, by faith, or by the shape of the land. Touch any territory to read what is written there, or set the years turning and watch the chronicle happen where it happened, from the first year of Sumun's kingdom to the present.
 
 <div data-omni-app="map"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/maps/world.jpg" alt="The world of Omniluxia in 1000 LC, with every realm in its own color. Arteon and Horteon lie in the northwest, Morrigon in the southwest, Luxterra at the center, Polaria in the north, and the New World across the eastern ocean."></div>
 
@@ -23,5 +23,7 @@ Every shore, realm, and town known to the cartographers of 1000 LC, on one sheet
 | [The New World](New-World) | An outline, mostly |
 
 Shipmasters should note that the map shows where the crowns stood at the start of 1000 LC. Crowns move.
+
+Those who turn back the years should note something else. Where the chronicle gives a date, the borders keep it. Between the dates, and for old realms such as the [Zaraken Empire](Zarakens) that the chronicle never dates at all, the line is the cartographers' best judgment. Muted country is land where a people lived under no crown the cartographers could name.
 
 *See also: [Journeys](Journeys), [Regions](Regions), [Continents](Continents), [Realm Register](Realm-Register), and [Historical Maps](Historical-Maps).*
