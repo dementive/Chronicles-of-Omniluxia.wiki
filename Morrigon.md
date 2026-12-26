@@ -19,7 +19,7 @@ Old Dragkhan and elven invasions shaped the early continent. Around 18,000 BLC, 
 
 Morrigon later became a major frontier of the [Zani Empire](Zani-Empire). Zani power fought Dragkhanic peoples, settled colonies, and ruled through provinces and client systems. After the Incident in 670 LC split Omniluxia, the western imperial core could no longer rely on eastern aid.
 
-In 671 LC, [O-Bunn](O-Bunn-Nazani) of the Nazani branch declared himself Emperor of the Zani in Bharamuntacho Zani, beginning the [Razani–Nazani Split](Razani-Nazani-Split). By 690 LC, the empire had formally divided into the [Razani](Razani-Empire) and [Nazani](Nazani-Empire) successor states.
+In 671 LC, [O-Bunn](O-Bunn-Nazani) of the Nazani branch declared himself Emperor of the Zani in Bharamunta, beginning the [Razani–Nazani Split](Razani-Nazani-Split). By 690 LC, the empire had formally divided into the [Razani](Razani-Empire) and [Nazani](Nazani-Empire) successor states.
 
 ## Later Powers
 

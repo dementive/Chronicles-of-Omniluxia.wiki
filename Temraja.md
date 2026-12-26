@@ -44,7 +44,7 @@ It shared Valentis with the **Princes of Nuunxil** for three hundred years, and 
 | **People** | Soluun |
 | **Faith** | [Xilmaluun](New-World-Faiths#xilmaluun) |
 | **Territories** | 51 |
-| **Other cities** | Nuunspire |
+| **Other cities** | Nuunyohel |
 | **Land** | farmland, jungle, forest |
 | **Known for** | grain, livestock, precious metals, silk |
 | **Landmarks** | [The Jade Measures](New-World-Landmarks#the-jade-measures) |

@@ -31,7 +31,7 @@ The Verdhan belonged to the Rootbound Concord until about 440 LC, and sent their
 | **People** | Verdhan |
 | **Faith** | [Hundred Schools of Kagayamashko](New-World-Faiths#the-mycelar-canons) |
 | **Territories** | 26 |
-| **Other cities** | Gloomroot |
+| **Other cities** | Roovidhal |
 | **Land** | mushroom forest, spore mire |
 | **Known for** | woad, hardwood, honey, fish |
 | **Relics** | Iron-Cap Banner of the Host |

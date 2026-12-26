@@ -32,7 +32,7 @@ The **Razani Empire** is a [Geallian](Geallian) empire and one of the two princi
 
 The [Razani–Nazani Split](Razani-Nazani-Split) began after [The Incident](Theolosius) in 670 LC shattered the old imperial order. Emperor Zzunnon and his heir died in the destruction of Petramonis, and the Imperial Council declared [O-Dzunn](O-Dzunn-Razani) of the Razani branch emperor in Durobaeste.
 
-In 671 LC, [O-Bunn](O-Bunn-Nazani) of the Nazani branch declared himself emperor in Bharamuntacho Zani. The formal division hardened in 690 LC, when [Rozunse Razani](Rozunse-Razani) purged the Imperial Council and was declared Emperor of the Razani while Obsrubtu married into the Nazani line and claimed the Zani throne. From that point, the old empire existed as competing eastern and western inheritances.
+In 671 LC, [O-Bunn](O-Bunn-Nazani) of the Nazani branch declared himself emperor in Bharamunta. The formal division hardened in 690 LC, when [Rozunse Razani](Rozunse-Razani) purged the Imperial Council and was declared Emperor of the Razani while Obsrubtu married into the Nazani line and claimed the Zani throne. From that point, the old empire existed as competing eastern and western inheritances.
 
 ## Society and Government
 

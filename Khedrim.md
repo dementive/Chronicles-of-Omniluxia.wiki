@@ -31,7 +31,7 @@ Under the **Quench Oaths** every blade is still tested before witnesses, and eve
 | **People** | Khedrim |
 | **Faith** | [Drakhuzan](New-World-Faiths#drakhuzan) |
 | **Territories** | 24 |
-| **Other cities** | Tamniron |
+| **Other cities** | Tamnivol |
 | **Land** | ashlands, mountain, hills |
 | **Known for** | iron, livestock, soulgems, stone |
 | **Heritage** | *The Quench Oaths*: +5% heavy infantry offense, +5% manpower recovery, +5% army upkeep |

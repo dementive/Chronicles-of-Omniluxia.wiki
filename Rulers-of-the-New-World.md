@@ -22,7 +22,7 @@ The [Mycelar](Mycelar) of the west have five courts, and until lately they had a
 * **Mushlorthal** of [Morvenna](Morvenna), 53. A careful gardener, who has never cared for the spear and has always been able to count on the swamp. She receives the envoys of the Purple Emperor with tea, and lets them find their own way out.
 * **Myllthallor** of [Verenis](Verenis), 47. Loved for her open granaries, and dreaded for her refusal to change her mind. Three villages on the wrong side of the border would like to join her.
 * **Spordhan** of [Velmora](Velmora), 45. Chosen by the great houses because he believed in nothing that could not be weighed. He sells salt, to which his people are mortally allergic, and wears very good gloves.
-* **Vyrspore** of [Glaenis](Glaenis), 60. Has paid his tribute on time for his whole life, and can see no reason to upset anybody.
+* **Vyrdhimol** of [Glaenis](Glaenis), 60. Has paid his tribute on time for his whole life, and can see no reason to upset anybody.
 * **Fungdhan** of [Thalvor](Thalvor), 30. Grew up on the story of a commonwealth that talked until it was dead, and has no patience for long meetings. Refugees may have land from him if they will keep their opinions.
 
 ## The courts of the four winds

@@ -31,7 +31,7 @@ The city dries peppers and barks on hot stone, and trades them across the whole 
 | **People** | Mantheen |
 | **Faith** | [Hive Concord](New-World-Faiths#hive-concord) |
 | **Territories** | 21 |
-| **Other cities** | Chivcourt |
+| **Other cities** | Kthennikri |
 | **Land** | desert, mountain, hills |
 | **Known for** | gemstones, marble, stone, iron |
 | **Relics** | Iron Mandible of the First Guard, Chitin Battle-Drum |

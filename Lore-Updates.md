@@ -31,6 +31,10 @@
 * [Jaraharum and Saptarum](Silver-Dwarf#jaraharum-and-the-treaty-of-the-two-friends) — the Treaty of the Two Friends and the Empty Throne
 * [The Slaver Formicary](Chivix#the-slaver-formicary) — the mother-hive’s government and succession
 
+* [Starting relations in the New World](New-World#starting-relations) and [the Old World](Historical-Sites#old-world-ties-at-the-campaign-start)
+* Campaign premises for [Eternal Yadja](Eternal-Yadja#the-sleep-of-tutkamud), [Manuskim](Kingdom-of-Manuskim#the-price-of-a-collar), and [Southwatch](Southwatch-Order#the-second-rank)
+* [The Revant's southern-isles campaign](Age-of-Invasions#the-revant-and-the-southern-isles) and [the Phanician response to Jarenam's collapse](Phanicia-Kingdom#jarenams-collapse)
+
 **Relics**
 
 * [Holy-Site Treasures](Holy-Site-Treasures) — two hundred and forty-five of them, each with its story and its keeper

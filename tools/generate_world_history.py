@@ -405,7 +405,7 @@ def drift():
 
 
 # ---------------------------------------------------------------- places
-DUROBAERASTE, GEVANNI, BHARAMUNTACHO, TIUBAN, RUZEL, KYAXARES, MAKOX, NUNAHNU = 2478, 2470, 2720, 4262, 4293, 4662, 4790, 4702
+DUROBAERASTE, GEVANNI, BHARAMUNTA, TIUBAN, RUZEL, KYAXARES, MAKOX, NUNAHNU = 2478, 2470, 2720, 4262, 4293, 4662, 4790, 4702
 ZEMMAIRTHIA, SAPTABI, GORGERRABI, HLIVIKKABI, JARAHABI, SAOUSVAD, YEZA, OUSRED = 4588, 2559, 3883, 4048, 5562, 662, 888, 142
 USSON, SHALL, SOVENERIA, ZTANNE, BUBDONNO, DAWAON, BALTHAZARIA, RIDONNORR, BADFURQORIN = 345, 1253, 4864, 4675, 4557, 1199, 870, 877, 3816
 ADEM, TARIKU, DJEBA, TELAMON, CUWA, WIAALDA, LINUPOM, APMLD, SIZNL, IPRNK, SHOPLOTAN = 3466, 2805, 3735, 4012, 1849, 5143, 3808, 5601, 5607, 5694, 4187
@@ -480,7 +480,7 @@ def zani_and_the_south():
     # ---- 328-353: War of the Three Emperors [C]; sides by region [R]
     west = held("ZAN", 327, reg(f"{WEGALIA}|Borderlands|Marshlands|Old Frontlines|Rohenoa|Rohevia|Northern Vetalia|Gelica|Kainaxarthos"))
     south = held("ZAN", 327, reg(f"Lower Baetep|Upper Baetep|Cyamaza|{BHAX}|The Iron Foothills"))
-    take(328, 330, "Z3C", west, BHARAMUNTACHO)
+    take(328, 330, "Z3C", west, BHARAMUNTA)
     take(328, 330, "Z3B", south, TARIKU)
     take(334, 339, "Z3B", near((1210, 1125), 42, reg("Lower Baetep|Eagelia")) | near((1330, 1240), 45, reg("Enente")), TARIKU)
     take(331, 344, "ZRE", held("Z3B", 330, reg("The Iron Foothills")), (1230, 1400))           # [R] their high-water mark
@@ -557,7 +557,7 @@ def zani_and_the_south():
 def after_the_collapse():
     free(670, 670, group("dissolved") | {1167, 1198})
     # ---- 670-690: the crisis [C]
-    take(671, 671, "WGA", held("ZAN", 670, reg(f"{WEGALIA}|Borderlands|Old Frontlines|Gelica|Marshlands")), BHARAMUNTACHO)
+    take(671, 671, "WGA", held("ZAN", 670, reg(f"{WEGALIA}|Borderlands|Old Frontlines|Gelica|Marshlands")), BHARAMUNTA)
     take(671, 671, "KRK", held("ZAN", 670, reg("Western Karksm|Eastern Karksm")))
     take(671, 672, "ULE", held("UL2", 670, reg(BHAX)), ZEMMAIRTHIA)
     free(673, 676, held("UL2", 672, reg("The Dragonlands|Dragon Pass|The Farlands")), ZTANNE, True)
@@ -677,7 +677,7 @@ def morrigon():
     # Borderlands and Marshlands [C]
     free(697, 698, held("WGA", 696, reg("Borderlands|Marshlands")))
     take(698, 700, "GOB", near((820, 1290), 48, reg("Marshlands|Kainaxarthos")) | near((900, 1235), 34, reg("South Wegalia")) | near((850, 1190), 26, reg("Old Frontlines")), 5551)  # the O'ohune raid
-    take(703, 706, "WGA", held("GOB", 702, reg("South Wegalia|Kainaxarthos")), BHARAMUNTACHO)
+    take(703, 706, "WGA", held("GOB", 702, reg("South Wegalia|Kainaxarthos")), BHARAMUNTA)
     free(704, 707, held("GOB", 702) - reg("South Wegalia|Kainaxarthos"), (850, 1190))
     take(712, 712, "SV2", near(SAPTABI, 14, reg("Borderlands")))
     take(708, 709, "WGA", reg("Marshlands"), RANTATOTUM)
@@ -960,10 +960,10 @@ CHECKS = [
     (706, KYAXARES, "ZRK"), (707, KYAXARES, "ZHD"), (945, KYAXARES, "ZKK"), (946, KYAXARES, "ZNC"), (951, KYAXARES, "ZNC"), (965, KYAXARES, "ZAK"), (972, KYAXARES, "ZAK"), (985, KYAXARES, "ZAK"),
     (60, TIUBAN, "AZE"), (57, TARIKU, "BAE"), (58, TARIKU, "ZAN"), (618, SAPTABI, "SAP"), (976, ZEMMAIRTHIA, "EGA"), (977, ZEMMAIRTHIA, "JRE"), (986, TARIKU, "EGA"), (992, TARIKU, "EGA"), (993, TARIKU, "EGY"),
     (1, DUROBAERASTE, "EAG"), (43, DUROBAERASTE, "EAG"), (44, DUROBAERASTE, "ZAN"), (57, DJEBA, "BAE"), (60, DJEBA, "DUN"), (59, TARIKU, "ZAN"),
-    (50, TIUBAN, "AZE"), (61, TIUBAN, "ZAN"), (60, BHARAMUNTACHO, None), (66, BHARAMUNTACHO, "ZAN"), (92, ZEMMAIRTHIA, "ZAN"), (100, KYAXARES, "SHZ"), (300, KYAXARES, "ZRE"), (300, MAKOX, "ZRE"),
-    (335, BHARAMUNTACHO, "Z3C"), (354, BHARAMUNTACHO, "ZAN"), (400, PETRAMONIS, "UNE"), (470, ZEMMAIRTHIA, "UL1"), (493, ZEMMAIRTHIA, "ZAN"), (478, ZTANNE, "UL1"), (550, SAPTABI, "SAP"), (619, SAPTABI, "ZAN"),
-    (611, GORGERRABI, "SR2D"), (622, HLIVIKKABI, "SR2D"), (606, JARAHABI, "SV0"), (643, ZEMMAIRTHIA, "UL2"), (669, PETRAMONIS, "UNE"), (669, KYAXARES, None), (671, BHARAMUNTACHO, "WGA"), (672, NUNAHNU, "KRK"),
-    (675, ADEM, "SEZ"), (679, RANTATOTUM, "GOB"), (678, ERDUTEGH, "WER"), (689, BHARAMUNTACHO, "WGA"), (690, DUROBAERASTE, "EGA"), (690, RANTATOTUM, "WGA"), (690, SOVENERIA, "WGA"),
+    (50, TIUBAN, "AZE"), (61, TIUBAN, "ZAN"), (60, BHARAMUNTA, None), (66, BHARAMUNTA, "ZAN"), (92, ZEMMAIRTHIA, "ZAN"), (100, KYAXARES, "SHZ"), (300, KYAXARES, "ZRE"), (300, MAKOX, "ZRE"),
+    (335, BHARAMUNTA, "Z3C"), (354, BHARAMUNTA, "ZAN"), (400, PETRAMONIS, "UNE"), (470, ZEMMAIRTHIA, "UL1"), (493, ZEMMAIRTHIA, "ZAN"), (478, ZTANNE, "UL1"), (550, SAPTABI, "SAP"), (619, SAPTABI, "ZAN"),
+    (611, GORGERRABI, "SR2D"), (622, HLIVIKKABI, "SR2D"), (606, JARAHABI, "SV0"), (643, ZEMMAIRTHIA, "UL2"), (669, PETRAMONIS, "UNE"), (669, KYAXARES, None), (671, BHARAMUNTA, "WGA"), (672, NUNAHNU, "KRK"),
+    (675, ADEM, "SEZ"), (679, RANTATOTUM, "GOB"), (678, ERDUTEGH, "WER"), (689, BHARAMUNTA, "WGA"), (690, DUROBAERASTE, "EGA"), (690, RANTATOTUM, "WGA"), (690, SOVENERIA, "WGA"),
     (699, TIUBAN, "GDK"), (703, KYAXARES, "ZRK"), (705, MAKOX, "ZHD"), (708, KYAXARES, "ZHD"), (711, NUNAHNU, "ZHD"), (709, TTEBUZPO, "KUN"), (720, TIUBAN, "ZHD"), (726, ZEMMAIRTHIA, "ZHD"), (713, SAPTABI, "SV2"),
     (715, TELAMON, "WGA"), (751, TELAMON, None), (742, BUBDONNO, "HMI"), (758, SOVENERIA, "SOT"), (771, KYAXARES, "ZKK"), (783, MAKOX, "ZKK"), (775, BADFURQORIN, "SR4"), (789, 1078, "DRW"), (789, BALTHAZARIA, "DRW"),
     (796, BALTHAZARIA, "BLZ"), (796, SOVENERIA, "SOT"), (802, ZEMMAIRTHIA, "ZKK"), (813, TTEBUZPO, "EGA"), (822, DAWAON, "IOL"), (823, DAWAON, "HRU"), (828, TELAMON, "WGA"), (869, SOVENERIA, "SOV"),

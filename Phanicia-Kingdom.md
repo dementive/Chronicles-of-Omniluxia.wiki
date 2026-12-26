@@ -109,3 +109,7 @@ The levy should be read together with the terrain and economy above: it shows wh
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->
+
+## Jarenam's collapse
+
+**Campaign possibility.** Eligible independent Phanician kingdoms can decide for themselves whether to attack the [Jarenam Empire](Jarenam-Empire) during its collapse. A kingdom must be within diplomatic range and free to go to war with Jarenam.

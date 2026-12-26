@@ -230,6 +230,12 @@ The golems of Skarvokh were ordered to hold the northern pass until relieved. Th
 
 Dunes come down almost to the tide at Safhurin, and the only firm ground between them is the white crust of the salt pans. The Tsaalan know where it will bear a loaded camel. Strangers are welcome to hire a guide at the gate, or to find out for themselves.
 
+## Old World ties at the campaign start
+
+* **The Dragon's Pass.** Jaraharum and Ko'ohanue share the [Treaty of the Two Friends](Silver-Dwarf#jaraharum-and-the-treaty-of-the-two-friends).
+* **Rohenoa and the Snake Isles.** The Aralans Kingdom and Aurezdun begin as rivals, as do Mignadg and the Euryalid Kingdom over the Snake Isles.
+* **The Western Isles.** Auravel resents Eshqara over its kin in chains. Eshqara and Thersme remember the sale of the castellans and their former masters. Eshqara and Bazhar begin with the Sea-Blades of Bazhar tie.
+
 ## Visiting and Remembering
 
 [Pilgrimage and Festivals](Pilgrimage-and-Festivals) traces journeys between these places and explains their associations. Use [Regions](Regions) for regional context and [Reading the Chronicles](Reading-the-Chronicles) for the distinction between sacred tradition and physical evidence.

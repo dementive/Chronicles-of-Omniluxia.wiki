@@ -26,6 +26,12 @@ The **Age of Invasions** is the uncertain final division of the surviving chrono
 * 1050 LC
 > A tentative chronicle places the Revant Invasion in this year.
 
+## The Revant and the southern isles
+
+**Campaign possibility.** Before moving on the mainland, the Revant sends a fleet from the Dissolved Lands against the southern islands. Island rulers can resist or swear fealty. Mainland powers with garrisons on the islands can defend their holdings or withdraw and surrender them. Nearby shores may receive refugees from the fighting.
+
+The island campaign reaches Zewggad, Veyravel, and the approaches to Vaqara and Thalkeir. See the [Passage Isles](Passage-Isles) and the [Luxterra Offshore Isles](Luxterra-Offshore-Isles) for the wider setting.
+
 ## Undated Later Developments
 
 The remaining notices are preserved without firm dates or a settled sequence:

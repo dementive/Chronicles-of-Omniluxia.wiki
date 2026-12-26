@@ -34,7 +34,7 @@ The chronicles preserve several major but unevenly documented imperial phases:
 
 ## The Great Division
 
-The Incident killed Emperor Zzunnon and his appointed heir, starting the Crisis of the 7th Century. O-Dzunn of the Razani branch was declared emperor in Durobaeste, while O-Bunn of the Nazani branch later declared himself emperor in Bharamuntacho Zani.
+The Incident killed Emperor Zzunnon and his appointed heir, starting the Crisis of the 7th Century. O-Dzunn of the Razani branch was declared emperor in Durobaeste, while O-Bunn of the Nazani branch later declared himself emperor in Bharamunta.
 
 In 690 LC, the empire formally divided. Rozunse established the [Razani](Razani-Empire) line in the east after purging the Imperial Council, while Obsrubtu's marriage into the Nazani line supported the western [Nazani](Nazani-Empire) claim. From this point, the Zani legacy became a contested inheritance rather than a single state.
 

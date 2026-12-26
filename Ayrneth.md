@@ -29,7 +29,7 @@ There are several theories about it. The Ayrith court believes that it was an in
 | **People** | Ayrithi |
 | **Faith** | [Vaelisyr](New-World-Faiths#vaelisyr) |
 | **Territories** | 20 |
-| **Other cities** | Aerreach |
+| **Other cities** | Vaerieth |
 | **Land** | taiga, mountain, hills |
 | **Known for** | iron, amber, honey, stone |
 | **Heritage** | *The Stormholds*: +5% archer offense, +5% naval morale, +10% fort upkeep |

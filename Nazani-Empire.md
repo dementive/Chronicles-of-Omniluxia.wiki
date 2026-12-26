@@ -1,7 +1,7 @@
 # Nazani Empire
 
 <!-- painting:start -->
-<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/nazani-decline.jpg" alt="The forum of Bharamuntacho Zani in 1000 LC. Grass has come up between the stones."><figcaption>The forum of Bharamuntacho Zani in 1000 LC. Grass has come up between the stones.</figcaption></figure>
+<figure class="painting"><img src="https://raw.githubusercontent.com/wiki/dementive/Chronicles-of-Omniluxia/site/assets/art/nazani-decline.jpg" alt="The forum of Bharamunta in 1000 LC. Grass has come up between the stones."><figcaption>The forum of Bharamunta in 1000 LC. Grass has come up between the stones.</figcaption></figure>
 <!-- painting:end -->
 
 <!-- country-data:start -->
@@ -11,7 +11,7 @@
     <figcaption>Nazani Empire flag</figcaption>
   </figure>
   <dl>
-    <dt>Capital</dt><dd>Bharamuntacho Zani</dd>
+    <dt>Capital</dt><dd>Bharamunta</dd>
     <dt>Ruler</dt><dd>Dasrunp Nazani</dd>
     <dt>Government</dt><dd>Imperium</dd>
     <dt>Primary Culture</dt><dd>Weagelian</dd>
@@ -53,7 +53,7 @@ His unpopularity at court is mirrored by the army. Many soldiers in the praesent
 <!-- campaign-profile:start -->
 ## The Realm in 1000 LC
 
-**Nazani Empire** is recorded from **Bharamuntacho Zani** as a **Imperium** state led by a **Weagelian** political core and professing [The First Emperor](Zanisite). The survey below gathers what is known of its ruler, people, land, and institutions in 1000 LC.
+**Nazani Empire** is recorded from **Bharamunta** as a **Imperium** state led by a **Weagelian** political core and professing [The First Emperor](Zanisite). The survey below gathers what is known of its ruler, people, land, and institutions in 1000 LC.
 
 ### Recorded Ruler
 
@@ -69,7 +69,7 @@ The state faith is [The First Emperor](Zanisite). The territorial record attribu
 
 ### Land, Settlements, and Livelihood
 
-In 1000 LC it controls **63 recorded territories**, making it a great territorial power. From **Bharamuntacho Zani**, its government must administer distant communities as well as defend a long frontier. Territorial extent describes political reach, not the number or worth of its people. The recorded territories contain **10 cities or metropolises**. Their population-weighted terrain is plains (35%), farmland (28%), forest (27%), and hills (5%); their leading trade goods are cloth (19%), grain (12%), stone (10%), wood (9%), fish (8%), and wine (5%). These records give the country's culture a material setting without inventing unsupported customs.
+In 1000 LC it controls **63 recorded territories**, making it a great territorial power. From **Bharamunta**, its government must administer distant communities as well as defend a long frontier. Territorial extent describes political reach, not the number or worth of its people. The recorded territories contain **10 cities or metropolises**. Their population-weighted terrain is plains (35%), farmland (28%), forest (27%), and hills (5%); their leading trade goods are cloth (19%), grain (12%), stone (10%), wood (9%), fish (8%), and wine (5%). These records give the country's culture a material setting without inventing unsupported customs.
 
 ### Government and Army
 

@@ -227,4 +227,4 @@ UNDATED = [
 
 # Towns that did not stand, or did not carry their present name, for the whole story.
 FOUNDED = {2651: 996, BUB: 734, BAD: 775, JAR: 605, BAL: 795, 3808: 705}
-RENAMED = {DAW: ["Minerik", 823], ZEM: ["Zemmairthia", 977], ZTA: ["Kharaquarum", 673], BHA: ["Bharamuntacho", 65]}
+RENAMED = {DAW: ["Minerik", 823], ZEM: ["Zemmairthia", 977], ZTA: ["Kharaquarum", 673], BHA: ["Bharamunta", 65]}

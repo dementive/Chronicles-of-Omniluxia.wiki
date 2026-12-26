@@ -101,8 +101,8 @@ Great Wonders are the completed ancient monuments known to stand in 1000 LC. Eac
 </article>
 <article class="data-entry">
 <h2>Temple of the Unconquered Zani</h2>
-<p class="data-key">Building · Bharamuntacho Zani · Nazani Empire</p>
-<p>An ancient Great Wonder standing in Bharamuntacho Zani. Its recorded architectural form is Wonder Temple Of Jupiter.</p>
+<p class="data-key">Building · Bharamunta · Nazani Empire</p>
+<p>An ancient Great Wonder standing in Bharamunta. Its recorded architectural form is Wonder Temple Of Jupiter.</p>
 <p class="mechanics"><strong>Military Education</strong> (Tier 2)</p>
 </article>
 <article class="data-entry">

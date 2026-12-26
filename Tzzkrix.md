@@ -34,7 +34,7 @@ In [the Hollowing](The-Hollowing) the hive walled up its own spires and sent out
 * **Absorb the [Hkkru](Hkkru).** They send their tribute when they remember to. The clerks would like to do the remembering for them.
 * **Break [Tsaalan](Tsaalan)'s gates.** The oracles walk the dunes each morning and announce that the city will not fall that day. The sappers are underneath it.
 * **The Amber Diadem.** A crown cut from a single lump of fossilized amber with an ancient fly at its heart, by an artisan who asked only for a quiet room and a tax-collector who knocks.
-* **The Great Spire.** So tall that a traveler three days out in the desert can steer by its amber lantern.
+* **The Great Spire of Kthitha.** So tall that a traveler three days out in the desert can steer by its amber lantern.
 * **The Chitin Compact.** One law for drone, soldier, and subject, and an awkward question about whether it applies to the great houses.
 * **The Stinger Domain.** The homeland and the wells of Tsaalan entered in one book, under one seal, and beyond them Mantheen and the **Greathive** that the old songs promise.
 
@@ -48,7 +48,7 @@ In [the Hollowing](The-Hollowing) the hive walled up its own spires and sent out
 | **People** | Chivix |
 | **Faith** | [Hive Concord](New-World-Faiths#hive-concord) |
 | **Territories** | 17 |
-| **Other cities** | Stingspire |
+| **Other cities** | Zztikkarn |
 | **Land** | salt flats, desert, marsh |
 | **Known for** | cloth, grain, dyes, salt |
 | **Relics** | Resonating Amber Comb |

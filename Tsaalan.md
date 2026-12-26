@@ -31,7 +31,7 @@ What came after was worse. The [Chimera King](Chimera-King) took the wells betwe
 | **People** | Tsaalan |
 | **Faith** | [Sahlaqiir](New-World-Faiths#sahlaqiir) |
 | **Territories** | 27 |
-| **Other cities** | Qadoasis |
+| **Other cities** | Yadhamir |
 | **Land** | salt flats, badlands, desert |
 | **Known for** | incense, dates, camels, spices |
 | **Relics** | Sunscale Astrolabe of Morxiln |

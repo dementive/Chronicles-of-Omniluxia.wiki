@@ -32,7 +32,7 @@ The eastern Razani and western Nazani houses trace their ancestry to a shared Za
 | 18 | **Zzunnon Zani "the Northern Hammer"** | 607-670 | Emperor | Began the Great Northern War in 652; died in the Incident with his appointed heir. |
 | 18b | **Pzenne Razani "the Uncle"** | 617-682 | Eastern emperor | Younger brother or close agnatic kinsman of Zzunnon; gives the direct Razani line a clean route back to Zanis. |
 | 19E | **O-Dzunn Razani "the Council's Emperor"** | 641-672 | Eastern claimant | Declared emperor in Durobaeste in 670, puppet of the Imperial Council, assassinated; important named kinsman, but not the direct ancestor of Rhuzemes in this genealogy. |
-| 19W | **O-Bunn Nazani "the Sea-Cut"** | 638-678 | Western claimant | Declared emperor in Bharamuntacho Zani in 671; killed and eaten by goblins at Rantatotum. |
+| 19W | **O-Bunn Nazani "the Sea-Cut"** | 638-678 | Western claimant | Declared emperor in Bharamunta in 671; killed and eaten by goblins at Rantatotum. |
 
 The Razani line begins as the eastern, council-backed imperial line in 670-671 LC, then becomes formally distinct in 690 under Rozunse Razani. This genealogy traces the 1000 LC ruler **Rhuzemes Razani** as a direct descendant of Rozunse and, through him, Pzenne and Zanis. O-Dzunn begins the eastern claim, while this genealogy places Pzenne in the direct ancestral line.
 
@@ -71,9 +71,9 @@ The Nazani line begins as O-Bunn's western claim in 671, suffers its first disas
 
 | Generation | Character | Life | Role | Notes |
 |---|---:|---:|---|---|
-| N1 | **O-Bunn Nazani "the Western Claimant"** | 638-678 | Emperor of the Zani in Bharamuntacho Zani | Declared in 671; killed at Rantatotum. |
+| N1 | **O-Bunn Nazani "the Western Claimant"** | 638-678 | Emperor of the Zani in Bharamunta | Declared in 671; killed at Rantatotum. |
 | N2 | **Obsrubtu Nazani "the Survivor"** | 659-724 | Emperor of the Zani in the West | O-punnz's subordinate; marries into the Nazani line in 690 and claims the throne. Married O-Bunn's daughter to consolidate dynastic legitimacy for the western line. |
-| N3 | **Ok-dzubunn Nazani "the Bastion"** | 692-761 | Emperor | Son of Obsrubtu and O-Bunn's daughter; rebuilds Bharamuntacho Zani after goblinic devastation. |
+| N3 | **Ok-dzubunn Nazani "the Bastion"** | 692-761 | Emperor | Son of Obsrubtu and O-Bunn's daughter; rebuilds Bharamunta after goblinic devastation. |
 | N4 | **Onbenn Nazani "the Lantern"** | 721-789 | Emperor | Patron of cities and farmland. |
 | N5 | **O-anutebu Nazani "the Marsh-Binder"** | 751-819 | Emperor | Repeatedly pacifies Marshlands, never permanently. |
 | N6 | **Rhezemrun Nazani "the Veiled"** | 781-846 | Emperor | Spymaster-emperor, funds border proxies. |

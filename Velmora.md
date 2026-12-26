@@ -31,7 +31,7 @@ The great houses choose the ruler here, and they chose **Spordhan** because he b
 | **People** | Mycelar |
 | **Faith** | [Hundred Schools of Kagayamashko](New-World-Faiths#the-mycelar-canons) |
 | **Territories** | 29 |
-| **Other cities** | Morgrove |
+| **Other cities** | Moruvyl |
 | **Land** | mushroom forest, spore mire, hills |
 | **Known for** | vegetables, woad, dyes, wild game |
 | **Landmarks** | [The Shared Spore Beds](New-World-Landmarks#the-shared-spore-beds) |

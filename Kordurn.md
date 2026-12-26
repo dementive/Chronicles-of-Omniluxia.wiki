@@ -31,7 +31,7 @@ Between 648 and 668 LC the [Chimera King](Chimera-King) took the southern shafts
 | **People** | Volthari |
 | **Faith** | [Drommokh](New-World-Faiths#drommokh) |
 | **Territories** | 34 |
-| **Other cities** | Thromdeep |
+| **Other cities** | Tholdakar |
 | **Land** | forest, mountain, marsh |
 | **Known for** | livestock, base metals, leather, salt |
 | **Heritage** | *Heritage of the Opaque Truce*: −1 slaves needed for a surplus, +10% fort defense, −1 diplomatic reputation |

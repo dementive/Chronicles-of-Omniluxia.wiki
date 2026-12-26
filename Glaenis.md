@@ -17,7 +17,7 @@ Glaenis has been a small country since 521 LC and has seldom wished to be anythi
 
 ## The old elder
 
-**Vyrspore**, who is sixty, has kept up the harvest-share through the last forty years of [the Hollowing](The-Hollowing), on time and in full. He pays partly out of loyalty, and partly because he can see no reason to upset anybody. The western coast beyond his groves is empty now, and it has been suggested in Morvenna that Glaenis might like some of it, for a slightly larger share.
+**Vyrdhimol**, who is sixty, has kept up the harvest-share through the last forty years of [the Hollowing](The-Hollowing), on time and in full. He pays partly out of loyalty, and partly because he can see no reason to upset anybody. The western coast beyond his groves is empty now, and it has been suggested in Morvenna that Glaenis might like some of it, for a slightly larger share.
 
 ## Glaenis in 1000 LC
 

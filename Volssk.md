@@ -31,7 +31,7 @@ In 645 LC the swarm of the [Chimera King](Chimera-King) poured out of the desert
 | **People** | Vol'ssk |
 | **Faith** | [Zsskethu](New-World-Faiths#zsskethu) |
 | **Territories** | 29 |
-| **Other cities** | Zurmarsh |
+| **Other cities** | Zurkhessa |
 | **Land** | marsh, spore mire |
 | **Known for** | fish, wood, vegetables, hardwood |
 | **Relics** | Ambergris Jar of Vexra |

@@ -29,7 +29,7 @@ Their ruler **Sulrcinder** is a proud commander with little patience for the anc
 | **People** | Pyrran |
 | **Faith** | [Drakhuzan](New-World-Faiths#drakhuzan) |
 | **Territories** | 34 |
-| **Other cities** | Magcaldera |
+| **Other cities** | Magduran |
 | **Land** | jungle, ashlands, steppes |
 | **Known for** | grain, livestock, iron, base metals |
 | **Relics** | Basalt Chronicle of Vaelor, Cinder-Scribe Stylus |

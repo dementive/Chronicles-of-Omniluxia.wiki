@@ -31,7 +31,7 @@ The patient **Mushlorthal** has bound the groves of [Glaenis](Glaenis) to her co
 | **People** | Mycelar |
 | **Faith** | [Hundred Schools of Kagayamashko](New-World-Faiths#the-mycelar-canons) |
 | **Territories** | 40 |
-| **Other cities** | Lorhollow |
+| **Other cities** | Lorowyn |
 | **Land** | spore mire, hills, mushroom forest |
 | **Known for** | vegetables, honey, wood, woad |
 | **Relics** | Fossilized Thread-Stone, Violet Inkhorn of the Elders |

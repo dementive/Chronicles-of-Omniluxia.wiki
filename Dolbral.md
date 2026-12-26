@@ -31,7 +31,7 @@ Dolbral left the Underholds in 645 LC after an argument with [Vothkin](Vothkin) 
 | **People** | Vothkin |
 | **Faith** | [Drommokh](New-World-Faiths#drommokh) |
 | **Territories** | 35 |
-| **Other cities** | Grungate |
+| **Other cities** | Grondakh |
 | **Land** | forest, mushroom forest, farmland |
 | **Known for** | iron, grain, wood, livestock |
 | **Landmarks** | [The Common Assay Bench](New-World-Landmarks#the-common-assay-bench) |

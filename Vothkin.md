@@ -29,7 +29,7 @@ The oldest oaths are kept in the **Runehall of Deepstone**, beside the **Runeham
 | **People** | Vothkin |
 | **Faith** | [Drommokh](New-World-Faiths#drommokh) |
 | **Territories** | 51 |
-| **Other cities** | Borvault, Thromdur |
+| **Other cities** | Borukaz, Thromdur |
 | **Land** | forest, mountain, hills |
 | **Known for** | wood, livestock, grain, cedar |
 | **Relics** | Runehammer of the First Delve, Living-Rune Stele of Grimma, Iron Chisel of the First Oath |

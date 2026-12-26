@@ -31,7 +31,7 @@ The singers of Ulvenar like to tell how [the First Alpha](First-Alpha) united th
 | **People** | Garruk |
 | **Faith** | [Hrovengar](New-World-Faiths#hrovengar) |
 | **Territories** | 30 |
-| **Other cities** | Gnarden |
+| **Other cities** | Gnardrukk |
 | **Land** | glacier, tundra |
 | **Known for** | amber, iron, fish, furs |
 | **Relics** | Carved Bear-Hearth of Bjorha |

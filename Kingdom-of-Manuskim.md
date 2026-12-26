@@ -53,3 +53,7 @@ The levy should be read together with the terrain and economy above: it shows wh
 
 *See also: [Countries](Countries), [Cultures](Cultures), [Races](Races), [Religions](Religions), and [Timeline](Timeline).*
 <!-- campaign-profile:end -->
+
+## The Price of a Collar
+
+**Campaign premise.** At Kulshem, the smiths of the Manu still use the weight of a slave collar as a measure of iron. The kingdom opens with a reckoning over the legacy of bondage and the power that the old winged houses still hold.

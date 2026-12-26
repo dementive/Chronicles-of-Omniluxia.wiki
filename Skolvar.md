@@ -31,7 +31,7 @@ When the pack of [the First Alpha](First-Alpha) fell apart, these were the famil
 | **People** | Garruk |
 | **Faith** | [Hrovengar](New-World-Faiths#hrovengar) |
 | **Territories** | 21 |
-| **Other cities** | Bjorfjord |
+| **Other cities** | Bjordukk |
 | **Land** | taiga, tundra |
 | **Known for** | meat, iron, furs, whales |
 | **Heritage** | *The Winter Shares*: +10% fort defense, +5% manpower recovery, −5% tax income |

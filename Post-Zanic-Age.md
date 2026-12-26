@@ -12,7 +12,7 @@ The **Post-Zanic Age** spans **670 LC to 957 LC**. The divided successor world, 
 > The Incident; [Theolosius](Theolosius) the Mad tempted by [Melodias](Melodias) to open her well to save his people, but the release of her power destroys Petramonis (final capital) in a large magical explosion as well as surrounding lands; the explosion splits the continent of Omniluxia; clouds cool climate, widespread famine; Eldritch Forest’s mana weakens, allowing for widespread raids and invasions of the World’s Lungs, Western World Lung’s, and Southern World’s Lungs forests; tsunamis and hurricanes submerge the Ular-Pria and Sea Elves; Helluvius is burned at the stake by the Zani at Ddu-Nuinop, when he finally burns on the third day the Incident occurs and his followers store his ashes; Pouirruipa becomes the spiritual head of the new religion, known as the Shannah, leading the Helluvian faithful; Unshackled, [Melodias](Melodias) re-awakens the Goblins, beginning the Great Goblin Awakening, reawakens (empowers) the Drow, and brings life to Yedidyhan, the First Vampire; High Elven kingdoms stop fighting to recover; The Kinones Fifth Age begins; Emperor Zzunnon Zani "the Northern Hammer" dies in the explosion alongside his appointed heir, starting the Crisis of the 7th Century; [O-Dzunn Razani](O-Dzunn-Razani) "the Council's Emperor" of the Razani branch is declared Emperor of the Zani in Durobaeste by the Imperial Council and ruled as a puppet emperor, but with a grand portion of the royal legions lost in the explosion and chaos erupting across the empire local governors hold more control
 
 * 671 LC
-> With a new ocean stopping imperial aid and attention to the west, [O-Bunn](O-Bunn-Nazani) of the Nazani branch declares himself Emperor of the Zani in Bharamuntacho Zani, beginning the [Razani–Nazani Split](Razani-Nazani-Split); The remaining Dragkhans in Luxterra declare themselves the true Second Great Ulus and continue to terrorize the region; general O-Tunnon, recieving no help from the Imperial core, is declared Emperor of the Karksmi Empire by his southern legion
+> With a new ocean stopping imperial aid and attention to the west, [O-Bunn](O-Bunn-Nazani) of the Nazani branch declares himself Emperor of the Zani in Bharamunta, beginning the [Razani–Nazani Split](Razani-Nazani-Split); The remaining Dragkhans in Luxterra declare themselves the true Second Great Ulus and continue to terrorize the region; general O-Tunnon, recieving no help from the Imperial core, is declared Emperor of the Karksmi Empire by his southern legion
 
 * 672 LC
 > Northern United Empire collapses; survivors flee to Polaria; Joaz the Bold is born in Dui-Ttaushu; O-Dzunn is assasinated and his uncle Pzenne is crowned Emperor of the Zani is Durobaeste; unrest brews in the Baetep and Intermarenica, small revolts of hungry or neglected villages are common
@@ -30,7 +30,7 @@ The **Post-Zanic Age** spans **670 LC to 957 LC**. The divided successor world, 
 > Werhenlanders, recieving no support from the Imperial core and still expected to pay taxes while being attacked from northern Northlanders and Wildlanders begin small regional revolts that spiral into a larger movement
 
 * 678 LC
-> The Great Werhenlander Revolt is at its peak and destabilizes the Zani Empire as 2 Gonessionem are lost; Western Emperor [O-Bunn Nazani](O-Bunn-Nazani) "the Sea-Cut" rushes to face the goblins before they arrive in core Nazani lands and is killed and eaten at the Battle of Rantatotum; with the Western Empire now in chaos, Bharamuntacho Zani pillaged by goblinic invaders due to a disorganized defense; The Drow Re-emerge from their caves due to overpopulation and lack of food caused by partial destruction of some cave systems, beginning the Drow Invasions of the North (Great Ierlandior); O-Punnzen Razani "the Western Shield" is sent to Werhen
+> The Great Werhenlander Revolt is at its peak and destabilizes the Zani Empire as 2 Gonessionem are lost; Western Emperor [O-Bunn Nazani](O-Bunn-Nazani) "the Sea-Cut" rushes to face the goblins before they arrive in core Nazani lands and is killed and eaten at the Battle of Rantatotum; with the Western Empire now in chaos, Bharamunta pillaged by goblinic invaders due to a disorganized defense; The Drow Re-emerge from their caves due to overpopulation and lack of food caused by partial destruction of some cave systems, beginning the Drow Invasions of the North (Great Ierlandior); O-Punnzen Razani "the Western Shield" is sent to Werhen
 
 * 680 LC
 > O-Punnzen puts down the revolt, but ultimately retreats west due to lack of soldiers and supplies and sets up a line of defensive outposts in a more defendable region
@@ -159,7 +159,7 @@ The **Post-Zanic Age** spans **670 LC to 957 LC**. The divided successor world, 
 > Victory Goddess allows Zornakyan family to win various battles that leads to the rize of the Yeza Kingdom
 
 * 761 LC
-> Ok-dzubunn Nazani "the Bastion" dies, having successfully rebuilt Bharamuntacho Zani after the goblinic devastation.
+> Ok-dzubunn Nazani "the Bastion" dies, having successfully rebuilt Bharamunta after the goblinic devastation.
 
 * 771 LC
 > The Saptan Council of Elders is usurped by wealthy merchant families who establish their own council; The Zarakens unite once again and declare the Zakara Kephal under Daros Zakara

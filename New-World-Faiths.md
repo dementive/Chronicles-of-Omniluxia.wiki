@@ -72,7 +72,7 @@ The coastal and island peoples of Gurin follow several related Mothers tradition
 | High Aerie of the First Wind, above Saelvael in [Ayrith](Ayrith) | **Vaelisyr**: the sky-watch listens for storms and for whatever comes behind them. | **Silver-Winged Chime of Serenthia**: a wind-harp of pale alpine silver. |
 | Runehall of Deepstone, beneath Thromdur in [Vothkin](Vothkin) | **Drommokh**: the names of extinct clans are read here every winter. | **Runehammer of the First Delve**: a granite maul inlaid with runes of meteoric silver. |
 | First Spawning Pool, beside Zssnar in [Zsskarath](Zsskarath) | **Zsskethu**: the first of the Saurthi crawled out of these waters. | **Shed Crest of the First Scale**: a petrified, emerald-scaled crest that grants a cold patience. |
-| Crystal Vault, beneath Maravault in [Tenmari](Tenmari) | **Xilmaluun**: the spirits of the crystals attend the secret councils of the Throne. | **Luminescent Lantern of Tenmar**: a jade-and-gold reliquary that burns with cool violet fire. Beside it stands the **Twilight Throne** itself, a seat of dark jade and veined crystal in which the first lords are said to have heard the spirits speak. |
+| Crystal Vault, beneath Maraxtok in [Tenmari](Tenmari) | **Xilmaluun**: the spirits of the crystals attend the secret councils of the Throne. | **Luminescent Lantern of Tenmar**: a jade-and-gold reliquary that burns with cool violet fire. Beside it stands the **Twilight Throne** itself, a seat of dark jade and veined crystal in which the first lords are said to have heard the spirits speak. |
 
 ## The Lesser Shrines
 
@@ -88,8 +88,8 @@ Every god of the mainland has at least one town to himself, or herself, and most
 | [Drakhuzan](#drakhuzan) | **Pyrran**: Basalt Chronicle of Vaelor, Cinder-Scribe Stylus. **Oznar**: Gilded Slag Ingot of Kharzul |
 | [Sahlaqiir](#sahlaqiir) | **Qasaf**: Glass Tablet of Safiira, Reed-Pen of the Shifting Dunes. **Qadiir**: Bronze Balance of Zulhar |
 | [Xilmaluun](#xilmaluun) | **Tenmari**: Mask of Maraluun, Violet Seal-Ring of the Council. **Cozitz**: Jade Blossom-Ewer of Yaxmara |
-| [The Hundred Schools](#the-mycelar-canons) | **Gloomroot**: Iron-Cap Banner of the Host. **Mycelar**: Fossilized Thread-Stone, Violet Inkhorn of the Elders. **Sporlor**: Rich-Loam Offering Bowl. **Myllstem**: First-Bloom Reliquary |
-| [Gorwunai](#the-mothers-cults) | **Pelanai**: Coral-Tipped Harpoon of the Tide. **Mehlnai**: Conch Horn of the First Chorus, Nacre Song-Tablet. **Waveshoal**: Silver-Strung Pearl Net. **Coraltide**: Sea-Glass Amphora of the Reef |
+| [The Hundred Schools](#the-mycelar-canons) | **Roovidhal**: Iron-Cap Banner of the Host. **Mycelar**: Fossilized Thread-Stone, Violet Inkhorn of the Elders. **Mormulk**: Rich-Loam Offering Bowl. **Myllumgor**: First-Bloom Reliquary |
+| [Gorwunai](#the-mothers-cults) | **Pelanai**: Coral-Tipped Harpoon of the Tide. **Mehlnai**: Conch Horn of the First Chorus, Nacre Song-Tablet. **Waenussa**: Silver-Strung Pearl Net. **Corwelune**: Sea-Glass Amphora of the Reef |
 
 The associated monuments are indexed in [Great Wonders](Great-Wonders) and [Landmarks of the New World](New-World-Landmarks), and the relics in [Holy-Site Treasures](Holy-Site-Treasures).
 

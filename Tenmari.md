@@ -33,7 +33,7 @@ In the city of Tenmari it is considered rude to leave a room without wondering w
 | **People** | Tenmari |
 | **Faith** | [Xilmaluun](New-World-Faiths#xilmaluun) |
 | **Territories** | 41 |
-| **Other cities** | Maravault, Cozraja |
+| **Other cities** | Maraxtok, Cozpahal |
 | **Land** | jungle, hills, mountain |
 | **Known for** | grain, jade, porcelain, tea |
 | **Relics** | Luminescent Lantern of Tenmar, The Twilight Throne, Mask of Maraluun, Violet Seal-Ring of the Council |

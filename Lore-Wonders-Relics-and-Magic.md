@@ -444,7 +444,7 @@ This magical map, which shows the secret roads through the mountains used by our
 
 ### Obelisk of Kerlingfell
 
-This obelisk has a curious history; originally from Muno in Baetep, stolen by Zanis the Great and brought to Bharamuntacho, then stolen by the Kana'i in the wake of the Great Collapse.
+This obelisk has a curious history; originally from Muno in Baetep, stolen by Zanis the Great and brought to Bharamunta, then stolen by the Kana'i in the wake of the Great Collapse.
 
 ### Thrice-Headed Serpentine Staff
 

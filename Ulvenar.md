@@ -41,7 +41,7 @@ This is the country of the **[First Alpha](First-Alpha)**, who between 519 and 5
 | **People** | Ulvenar |
 | **Faith** | [Hrovengar](New-World-Faiths#hrovengar) |
 | **Territories** | 30 |
-| **Other cities** | Ulvgnar, Graeskal |
+| **Other cities** | Ulvgnar, Kaelaskog |
 | **Land** | taiga, tundra, glacier |
 | **Known for** | whales, furs, meat, iron |
 | **Relics** | Silver Fang of the First Alpha, Pale Rune-Totem of Skolva, Winter-Wolf Collar |

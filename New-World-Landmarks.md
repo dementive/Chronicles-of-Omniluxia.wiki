@@ -34,17 +34,17 @@ Deep blue hollows chipped into the glacier wall beside Garruk keep salted meat f
 
 ### The Winter Racks
 
-*Kaelfell, in [Garruk](Garruk)*
+*Kaelgutt, in [Garruk](Garruk)*
 
-The families of Kaelfell keep a row of covered drying racks above the snow line. Each hunter leaves a share for households whose hunters have not returned, and the keepers remember who supplied it when the next winter stores are divided.
+The families of Kaelgutt keep a row of covered drying racks above the snow line. Each hunter leaves a share for households whose hunters have not returned, and the keepers remember who supplied it when the next winter stores are divided.
 
 **Its gift:** +5% food.
 
 ### The Witness Stone
 
-*Drakden, in [Kaelvarn](Kaelvarn)*
+*Sornavey, in [Kaelvarn](Kaelvarn)*
 
-At Drakden, agreements between hunting parties are spoken beside a worn stone, with a witness from each household listening. The names are repeated at the next gathering, and even an absent hunter has someone there to speak for his share.
+At Sornavey, agreements between hunting parties are spoken beside a worn stone, with a witness from each household listening. The names are repeated at the next gathering, and even an absent hunter has someone there to speak for his share.
 
 **Its gift:** +3% happiness of the local faith.
 
@@ -60,25 +60,25 @@ In the shaded troughs of Mycelar, pale violet fungus steeps into glowing ink and
 
 ### The Listening Timber
 
-*Gloomroot, in [Verenis](Verenis)*
+*Roovidhal, in [Verenis](Verenis)*
 
-The carpenters of Gloomroot peg iron-cap trunks laced with living fungal threads into their palisades without a single nail. Verdhan wardens swear the wall remembers every ax-blow and knits itself faster than outsiders expect.
+The carpenters of Roovidhal peg iron-cap trunks laced with living fungal threads into their palisades without a single nail. Verdhan wardens swear the wall remembers every ax-blow and knits itself faster than outsiders expect.
 
 **Its gift:** +6% defense, +4% output of goods.
 
 ### The Shared Spore Beds
 
-*Sporroot, in [Velmora](Velmora)*
+*Lorvethyl, in [Velmora](Velmora)*
 
-The growers of Sporroot reserve a shaded bed for cuttings brought by neighboring settlements. When a household loses its crop, the keepers supply a fresh planting from these beds and ask for a share back after the next good harvest.
+The growers of Lorvethyl reserve a shaded bed for cuttings brought by neighboring settlements. When a household loses its crop, the keepers supply a fresh planting from these beds and ask for a share back after the next good harvest.
 
 **Its gift:** +5% food.
 
 ### The Root-Bell Circle
 
-*Sporlor, in [Thalvor](Thalvor)*
+*Mormulk, in [Thalvor](Thalvor)*
 
-A ring of hollow toadstool caps around Sporlor thrums softly whenever feet press the mycelial mat beneath the moss. Elders say they can tell a returning hunter's stride from a tax collector's long before either reaches the gate.
+A ring of hollow toadstool caps around Mormulk thrums softly whenever feet press the mycelial mat beneath the moss. Elders say they can tell a returning hunter's stride from a tax collector's long before either reaches the gate.
 
 **Its gift:** +0.5 migration attraction, +4% happiness of the local faith.
 
@@ -128,9 +128,9 @@ Deep beneath Thromdur stretches a granite gallery whose walls preserve the carve
 
 ### The Guest Hearth
 
-*Kragdelve, in [Vothkin](Vothkin)*
+*Kurdrin, in [Vothkin](Vothkin)*
 
-The guest hearth at Kragdelve is kept alight even when no travelers are expected. A newcomer may sleep beside it for three nights while seeking work, though the keeper will soon find a broom for anyone who mistakes the custom for a holiday.
+The guest hearth at Kurdrin is kept alight even when no travelers are expected. A newcomer may sleep beside it for three nights while seeking work, though the keeper will soon find a broom for anyone who mistakes the custom for a holiday.
 
 **Its gift:** +0.5 migration attraction.
 
@@ -144,9 +144,9 @@ A semicircle of flat-sawn stumps in Vothkin holds the carved terms of local quar
 
 ### The Common Assay Bench
 
-*Drumgate, in [Dolbral](Dolbral)*
+*Dromakh, in [Dolbral](Dolbral)*
 
-A low bench at Drumgate holds the balances used to settle quarrels over ore. Both parties bring a sample and watch it tested; the keeper takes his fee only after they have agreed on the weight, a custom the local collectors have found useful.
+A low bench at Dromakh holds the balances used to settle quarrels over ore. Both parties bring a sample and watch it tested; the keeper takes his fee only after they have agreed on the weight, a custom the local collectors have found useful.
 
 **Its gift:** +5% tax income.
 
@@ -186,17 +186,17 @@ Twin volcanic vents feed stone flues that pump the great bellows of Oznar withou
 
 ### The Ash Tablets
 
-*Pyrrim, in [Oznar](Oznar)*
+*Sulravya, in [Oznar](Oznar)*
 
-At Pyrrim, a failed casting is recorded on a clay tablet before the metal is melted down again. The oldest shelves have sagged beneath the weight, but apprentices still come to ask which mixture broke and how the fire was tended.
+At Sulravya, a failed casting is recorded on a clay tablet before the metal is melted down again. The oldest shelves have sagged beneath the weight, but apprentices still come to ask which mixture broke and how the fire was tended.
 
 **Its gift:** +5% research.
 
 ### The Cooling Channels
 
-*Charmaw, in [Sulravan](Sulravan)*
+*Hurmagesh, in [Sulravan](Sulravan)*
 
-The smiths of Charmaw lead warm water away from their quenching pits through shallow stone channels. Farmers mend the channels each spring, for the narrow plots beside them are the first to thaw and the last to lose their greens.
+The smiths of Hurmagesh lead warm water away from their quenching pits through shallow stone channels. Farmers mend the channels each spring, for the narrow plots beside them are the first to thaw and the last to lose their greens.
 
 **Its gift:** +5% food.
 
@@ -204,17 +204,17 @@ The smiths of Charmaw lead warm water away from their quenching pits through sha
 
 ### The Caravan Stones
 
-*Sibcanyon, in [Tsaalan](Tsaalan)*
+*Sibuthar, in [Tsaalan](Tsaalan)*
 
-Travelers reaching Sibcanyon leave a stone beside the road when the next well is open, and turn one over when the passage is unsafe. The caravan masters pay a small fee to keep the markers in order, which is cheaper than sending a laden train down the wrong track.
+Travelers reaching Sibuthar leave a stone beside the road when the next well is open, and turn one over when the passage is unsafe. The caravan masters pay a small fee to keep the markers in order, which is cheaper than sending a laden train down the wrong track.
 
 **Its gift:** +5% tax income.
 
 ### The Singing Cisterns
 
-*Qadoasis, in [Tsaalan](Tsaalan)*
+*Yadhamir, in [Tsaalan](Tsaalan)*
 
-Vaulted pools dug beneath Qadoasis by the old Dragon Emperors' engineers draw cool, incense-scented air up narrow stone shafts. Passing caravans tie a cloth ribbon to the well-rope in thanks, and the oldest ropes are mostly ribbon now.
+Vaulted pools dug beneath Yadhamir by the old Dragon Emperors' engineers draw cool, incense-scented air up narrow stone shafts. Passing caravans tie a cloth ribbon to the well-rope in thanks, and the oldest ropes are mostly ribbon now.
 
 **Its gift:** +6% food, +400 food capacity.
 
@@ -312,9 +312,9 @@ The Volssk fishers of Volssk hang split-reed traps between mangrove roots that c
 
 ### The Reed Gates
 
-*Mosskarath, in [Volssk](Volssk)*
+*Mosskhura, in [Volssk](Volssk)*
 
-At Mosskarath, woven gates hold the spring silt in shallow beds while the river falls. The households repair their allotted lengths together, and the first planting waits until the oldest keeper has walked the banks and found no breach.
+At Mosskhura, woven gates hold the spring silt in shallow beds while the river falls. The households repair their allotted lengths together, and the first planting waits until the oldest keeper has walked the banks and found no breach.
 
 **Its gift:** +5% food.
 
@@ -322,9 +322,9 @@ At Mosskarath, woven gates hold the spring silt in shallow beds while the river 
 
 ### The Crystal Vault of the Twilight Throne
 
-*Maravault, in [Tenmari](Tenmari)*
+*Maraxtok, in [Tenmari](Tenmari)*
 
-Beneath the terraces of Maravault lies the Crystal Vault, a cavern-hall lit by cool violet crystals where the priests of Xilmaluun guard the Twilight Throne. Within its shadowed chambers, scribes weigh each district's tribute beside the relics of the first lords, and the secret councils of the realm are convened far from the light of the sun.
+Beneath the terraces of Maraxtok lies the Crystal Vault, a cavern-hall lit by cool violet crystals where the priests of Xilmaluun guard the Twilight Throne. Within its shadowed chambers, scribes weigh each district's tribute beside the relics of the first lords, and the secret councils of the realm are convened far from the light of the sun.
 
 **Its gift:** +5% research, +5% tax income.
 
@@ -338,17 +338,17 @@ Along the jungle causeway of Tenluun, steep-roofed teahouses trade in roasted le
 
 ### The Jade Slipways
 
-*Jadebay, in [Tenmari](Tenmari)*
+*Akumbalan, in [Tenmari](Tenmari)*
 
-Dark hardwood rollers inlaid with green river-stone ease flat-bottomed barges down into the surf at Jadebay. Captains leave a lump of wax for the rollers and a promise to bring the tide-keeper back salt from the outer coast.
+Dark hardwood rollers inlaid with green river-stone ease flat-bottomed barges down into the surf at Akumbalan. Captains leave a lump of wax for the rollers and a promise to bring the tide-keeper back salt from the outer coast.
 
 **Its gift:** +8% ship recruitment speed, +4% commerce.
 
 ### The Jade Measures
 
-*Acangold, in [Temraja](Temraja)*
+*Acanyol, in [Temraja](Temraja)*
 
-Merchants at Acangold compare their measures against a set of green stones kept in the market court. A disputed stone is weighed again before the stalls open, while the waiting traders offer the clerk advice he has heard many times before.
+Merchants at Acanyol compare their measures against a set of green stones kept in the market court. A disputed stone is weighed again before the stalls open, while the waiting traders offer the clerk advice he has heard many times before.
 
 **Its gift:** +5% tax income.
 
@@ -364,9 +364,9 @@ The porcelain kilns of Cozitz fire unblinking court masks for Tenmari diplomats 
 
 ### The Tide Steps
 
-*Waveshoal, in [Mehlnai](Mehlnai)*
+*Waenussa, in [Mehlnai](Mehlnai)*
 
-Boat crews at Waveshoal have cut a series of narrow steps into the landing rock. The lowest dry step tells them where a hull can be worked on before the water returns, and apprentices are expected to know the marks before they are handed a tool.
+Boat crews at Waenussa have cut a series of narrow steps into the landing rock. The lowest dry step tells them where a hull can be worked on before the water returns, and apprentices are expected to know the marks before they are handed a tool.
 
 **Its gift:** +5% ship recruitment speed.
 

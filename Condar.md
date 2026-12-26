@@ -13,7 +13,7 @@
 
 ## The king who would listen
 
-In 431 LC the cliff settlements elected a king, since the regent in Serenthia had not heard a claim of theirs in thirty years. When the empire ended in 455 LC they saw no reason to go back. At [Skraeaerie](New-World-Faiths#vaelisyr) they keep a shrine to Serenis of the High Song, muse of poetry and the sky-spires, and petitioners are advised that a claim set to music is heard sooner.
+In 431 LC the cliff settlements elected a king, since the regent in Serenthia had not heard a claim of theirs in thirty years. When the empire ended in 455 LC they saw no reason to go back. At [Nimarielle](New-World-Faiths#vaelisyr) they keep a shrine to Serenis of the High Song, muse of poetry and the sky-spires, and petitioners are advised that a claim set to music is heard sooner.
 
 ## Quarrels with the archive
 
@@ -31,7 +31,7 @@ Condar and [Correnael](Correnael) are the same people with different filing. The
 | **People** | Condar |
 | **Faith** | [Vaelisyr](New-World-Faiths#vaelisyr) |
 | **Territories** | 25 |
-| **Other cities** | Skraeaerie |
+| **Other cities** | Nimarielle |
 | **Land** | forest, mountain, farmland |
 | **Known for** | livestock, leather, vegetables, grain |
 | **Heritage** | *Heritage of the Harvest Aeries*: +10% food, +5% tax income, −5% discipline |

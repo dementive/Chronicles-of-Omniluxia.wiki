@@ -79,7 +79,7 @@ New cities, new knights, and new masters, and the people who kept the accounts f
 
 *A legionary and a ferryman, 991–994 LC*
 
-<span data-stop="2720"></span>The legionary marched out of **Bharamuntacho Zani** in 991 LC, behind a band. The war with the Marshlanders was as good as won. Everybody said so. His mother had packed two clean shirts for him, because it would all be over before he could want a third.
+<span data-stop="2720"></span>The legionary marched out of **Bharamunta** in 991 LC, behind a band. The war with the Marshlanders was as good as won. Everybody said so. His mother had packed two clean shirts for him, because it would all be over before he could want a third.
 
 <span data-stop="4012" data-by="land"></span>The ferryman poled the wounded across the water at **Telamon** afterward. Somebody had to do it, and he had the boat. He was a Marshlander, and that morning his people had destroyed the finest army in the west. One of the men lying in the bottom of the boat was wearing a very clean shirt. Neither of them had a word of the other's language. The ferryman gave him an eel.
 

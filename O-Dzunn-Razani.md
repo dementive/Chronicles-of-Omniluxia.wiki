@@ -6,7 +6,7 @@
 
 The Incident killed Emperor Zzunnon Zani and his appointed heir while destroying the final imperial capital. In Durobaeste, the Imperial Council responded by declaring O-Dzunn emperor. The surviving record describes him as the council's puppet: much of the royal army had been lost, the empire was in chaos, and distant governors possessed more practical power than the new court.
 
-O-Dzunn's claim did not reunite the realm. In 671 LC, [O-Bunn Nazani](O-Bunn-Nazani) declared himself emperor in Bharamuntacho Zani, beginning the eastern-western division that later hardened into separate Razani and Nazani inheritances.
+O-Dzunn's claim did not reunite the realm. In 671 LC, [O-Bunn Nazani](O-Bunn-Nazani) declared himself emperor in Bharamunta, beginning the eastern-western division that later hardened into separate Razani and Nazani inheritances.
 
 ## Conflicting Accounts of His Death
 

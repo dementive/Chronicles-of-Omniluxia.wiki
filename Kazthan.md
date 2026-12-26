@@ -13,7 +13,7 @@
 
 ## Salt and stone houses
 
-The [Saurthi](Saurthi) of Kazthan set up on their own in 243 LC, when the kingdom of the First Scale had withdrawn into its last pool. They grew wealthy on their salt-flats, and they alone among the lizardfolk have taken to stone houses and family portraits. At **Ssafen** they keep a warm shrine to Thassa, who guards the nesting grounds.
+The [Saurthi](Saurthi) of Kazthan set up on their own in 243 LC, when the kingdom of the First Scale had withdrawn into its last pool. They grew wealthy on their salt-flats, and they alone among the lizardfolk have taken to stone houses and family portraits. At **Zssazkhun** they keep a warm shrine to Thassa, who guards the nesting grounds.
 
 When the swarm swallowed [Volssk](Volssk) in 645 LC, Kazthan pulled up its causeways and watched the lights burn on the other side of the water. The Vol'ssk have never forgiven it. In Kazthan they prefer to mention the runaways from the vats who reached the reeds in the century afterward, and were not sent back. No treaty says so, and it was noticed merely that the overseers had stopped going in to look.
 
@@ -31,7 +31,7 @@ The careful **Tzatza** insists that he has only ever wanted peace and a fair pri
 | **People** | Kazthan |
 | **Faith** | [Zsskethu](New-World-Faiths#zsskethu) |
 | **Territories** | 15 |
-| **Other cities** | Ssafen |
+| **Other cities** | Zssazkhun |
 | **Land** | marsh, mountain |
 | **Known for** | salt, hardwood, dyes, fish |
 | **Heritage** | *Heritage of the Raised Causeways*: +5% commerce income, −10% fort upkeep, −5% land morale |

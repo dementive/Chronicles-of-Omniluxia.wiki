@@ -33,7 +33,7 @@ A golem cannot catch the [Hollowing](The-Hollowing). For forty years the council
 | **People** | Jadeheart |
 | **Faith** | [Drommokh](New-World-Faiths#drommokh) |
 | **Territories** | 29 |
-| **Other cities** | Stalgate |
+| **Other cities** | Kolgremmin |
 | **Land** | mountain, forest, hills |
 | **Known for** | iron, livestock, stone, wood |
 | **Relics** | Granite Hearth-Urn of Haldra |

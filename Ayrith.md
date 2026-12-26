@@ -29,7 +29,7 @@ The proud **Nimren** intends to remind them all whom they serve. [The Hollowing]
 | **People** | Ayrithi |
 | **Faith** | [Vaelisyr](New-World-Faiths#vaelisyr) |
 | **Territories** | 39 |
-| **Other cities** | Lyrpeak, Saelvael |
+| **Other cities** | Lyrienna, Saelvael |
 | **Land** | taiga, farmland, mountain |
 | **Known for** | iron, wood, amber, marble |
 | **Relics** | Silver-Winged Chime of Serenthia, Wind-Vane of Correlon, Feather-Weight Standard |

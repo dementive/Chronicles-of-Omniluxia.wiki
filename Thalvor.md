@@ -13,7 +13,7 @@ No one expects to meet mushrooms in the snow. The Sporn of **Thalvor** have hear
 
 ## Growing slowly
 
-Their ancestors walked north from the warm mires until the ground was too hard to dig, and learned to grow slowly among the pines. Around **Sporlor**, their seat, a ring of hollow caps thrums whenever anybody steps on the moss, and the elders can tell a hunter coming home from a tax-collector. They dress their caps in furs, burn whale oil through the long nights, and sleep for so much of the winter that their tax year has only seven months in it. It was Grimwold that first walked out of the Rootbound Concord, in 284 LC, having decided that the Great Mycelium is a crowd rather than a person.
+Their ancestors walked north from the warm mires until the ground was too hard to dig, and learned to grow slowly among the pines. Around **Mormulk**, their seat, a ring of hollow caps thrums whenever anybody steps on the moss, and the elders can tell a hunter coming home from a tax-collector. They dress their caps in furs, burn whale oil through the long nights, and sleep for so much of the winter that their tax year has only seven months in it. It was Grimwold that first walked out of the Rootbound Concord, in 284 LC, having decided that the Great Mycelium is a crowd rather than a person.
 
 For five hundred years Thalvor was hemmed in on every side by the **Commonwealth of the Open Caps**, a league of free towns with no king, where any traveler could speak in council, and most of them did. Its yearly assembly seated nine hundred delegates and very rarely agreed on lunch.
 
@@ -27,13 +27,13 @@ Thalvor survived because its chiefs did not wait to be asked. The proud young **
 
 | Record | In brief |
 | --- | --- |
-| **Seat** | Sporlor |
+| **Seat** | Mormulk |
 | **Country** | Grimwold |
 | **Government** | Settled Tribe |
 | **People** | Sporn |
 | **Faith** | [Hundred Schools of Kagayamashko](New-World-Faiths#the-mycelar-canons) |
 | **Territories** | 25 |
-| **Other cities** | Myllstem |
+| **Other cities** | Myllumgor |
 | **Land** | taiga, mountain, plains |
 | **Known for** | hardwood, whales, amber, marble |
 | **Relics** | Rich-Loam Offering Bowl, First-Bloom Reliquary |

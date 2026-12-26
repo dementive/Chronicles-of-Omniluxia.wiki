@@ -33,7 +33,7 @@ It was the [Skrael](Skrael) who made friends of them. The winged folk have pushe
 | **People** | Ulvenar |
 | **Faith** | [Hrovengar](New-World-Faiths#hrovengar) |
 | **Territories** | 31 |
-| **Other cities** | Gnarhold |
+| **Other cities** | Gnarlund |
 | **Land** | tundra, taiga |
 | **Known for** | amber, iron, meat, whales |
 | **Landmarks** | [The Witness Stone](New-World-Landmarks#the-witness-stone) |

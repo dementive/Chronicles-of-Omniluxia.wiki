@@ -46,6 +46,19 @@ Twenty-four countries run from the glaciers of Ulfmark to the cape of Gorislav.
 * **Wiishmshoo**, the Great Mushroom Island, belongs entirely to the Purple Emperors of the [Kyoshii](Mycelar). It closed its harbors in 940 LC, and is the only land in the New World that the Hollowing did not empty.
 * The **Hebreaden Archipelago** shelters the free Muyohoshii Republic, and the captains of Bolbao, who believe that an ocean is the same thing as a wall.
 
+## Starting relations
+
+These rivalries and ties are in place when the campaign opens.
+
+| Realms | Relations at the start |
+| --- | --- |
+| [Khedrim](Khedrim) and [Oznar](Oznar) | A disputed coronation divides the two realms. Khedrim claims Drakhsol if Oznar holds it. |
+| [Tenmari](Tenmari) and [Temraja](Temraja) | The Tenmari court resents Temraja over unpaid tribute. |
+| [Chivarra](Chivarra) and [Tzzkrix](Tzzkrix) | Chivarra remembers the mother-hive's unanswered bell. Tzzkrix regards it as a distant brood. |
+| Rish and Oush Monyo, Shush and Vush Monyo | The two pairs compete for [imperial favor](Mycelar). |
+| [Pelanai](Pelanai) and [Mehlnai](Mehlnai) | Rival heirs to the Tide Compact. |
+| Muyohoshii Republic and [Morvenna](Morvenna) | The two realms recognize each other as keepers of the Hundred Schools. |
+
 ## Landmarks and relics
 
 Fifty-six [landmarks](New-World-Landmarks) and forty-five [relics](Holy-Site-Treasures#treasures-of-the-mainland) are scattered over the mainland, from the Singing Salt-Wall of the Hkkru to a throne in which the first lords of Tenmari are supposed to have heard voices.

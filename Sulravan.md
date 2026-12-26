@@ -29,7 +29,7 @@ Far from the great volcanoes of their kin, the **Foundry Houses** of Valdheim ha
 | **People** | Pyrran |
 | **Faith** | [Drakhuzan](New-World-Faiths#drakhuzan) |
 | **Territories** | 28 |
-| **Other cities** | Tamncrag |
+| **Other cities** | Tamnezzur |
 | **Land** | farmland, forest, plains |
 | **Known for** | grain, livestock, vegetables, wine |
 | **Landmarks** | [The Cooling Channels](New-World-Landmarks#the-cooling-channels) |

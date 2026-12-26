@@ -31,7 +31,7 @@ The old and stubborn **Solcindersol** has turned away three coronation parties s
 | **People** | Khedrim |
 | **Faith** | [Drakhuzan](New-World-Faiths#drakhuzan) |
 | **Territories** | 25 |
-| **Other cities** | Drakhsol, Ashslag |
+| **Other cities** | Drakhsol, Rassenya |
 | **Land** | ashlands, mountain, forest |
 | **Known for** | iron, grain, hardwood, cinnabar |
 | **Relics** | Anvil of the First Ember, Gilded Slag Ingot of Kharzul |

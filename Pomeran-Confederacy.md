@@ -56,6 +56,6 @@ A few travelers from much farther away have also seen the wall of spears. They a
 
 **Campaign possibility.** After reuniting the clans, Gardowie can take the war across the Elven Sea. The mission opens with the annual reading of the names of people taken by the raiders. At Abelk, lanterns reveal that the pirate havens have been guiding High Elven galleys through the reefs. Some of the crews flee to the Flusen coast.
 
-The clans gather a fleet under one admiral and seize the Cafean Shoals, where Waldonian oak supplies the raiders' shipyards. The shoals become a base for the landing on the Bloody Peninsula. The campaign also brings the Pomerans into contact with the Kosrfalie and Adhmhuchi halls, which have long fought the High Elves themselves.
+The reunited clans must decide whether they have the ships and the will to carry the war to the raiders' harbors on the Cafean Shoals and the Bloody Peninsula.
 
 *See also: [Zerywanic](Zerywanic), [Zerywani](Zerywani), [High Elf](High-Elf), [Zyhovie](Zyhovie), [Malozechowie](Malozechowie), and [Countries](Countries).*

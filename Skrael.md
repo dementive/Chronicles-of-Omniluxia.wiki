@@ -29,7 +29,7 @@ The Western Aeries were the largest realm in Cassandre until [the Hollowing](The
 | **People** | Skrael |
 | **Faith** | [Vaelisyr](New-World-Faiths#vaelisyr) |
 | **Territories** | 37 |
-| **Other cities** | Galespire |
+| **Other cities** | Aeskariel |
 | **Land** | taiga, tundra, mountain |
 | **Known for** | hardwood, honey, amber, iron |
 | **Relics** | Alpine Rain-Chalice of Vaelia |
