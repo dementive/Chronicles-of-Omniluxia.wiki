@@ -25,7 +25,7 @@ The hill country between [Tsaalan](Tsaalan) and [Mantheen](Mantheen) is wanted b
 | --- | --- |
 | **Seat** | Talsafdah |
 | **Country** | Briannon |
-| **Government** | Settled Tribe |
+| **Government** | Migratory Tribe |
 | **People** | Qadiir |
 | **Faith** | [Sahlaqiir](New-World-Faiths#sahlaqiir) |
 | **Territories** | 5 |

@@ -7,7 +7,7 @@ This reference separates two distinct collections: artifacts carried by notable 
 | Collection | Entries | What it records |
 | --- | ---: | --- |
 | [Character Artifacts](Character-Artifacts) | 89 | Named carried items, descriptions, and personal bonuses. |
-| [Holy-Site Treasures](Holy-Site-Treasures) | 207 | Sacred treasures, their stories, their keepers, and the qualities attributed to their provinces. |
+| [Holy-Site Treasures](Holy-Site-Treasures) | 245 | Sacred treasures, their stories, their keepers, and the qualities attributed to their provinces. |
 
 Each catalogue preserves the available descriptions and powers in text form.
 

@@ -32,6 +32,7 @@ Far from the great volcanoes of their kin, the **Foundry Houses** of Valdheim ha
 | **Other cities** | Tamncrag |
 | **Land** | farmland, forest, plains |
 | **Known for** | grain, livestock, vegetables, wine |
+| **Landmarks** | [The Cooling Channels](New-World-Landmarks#the-cooling-channels) |
 | **Heritage** | *The Foundry Scales*: +5% commerce income, +5% tax income, −5% land morale |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*

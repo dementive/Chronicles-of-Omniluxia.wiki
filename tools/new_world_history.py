@@ -380,7 +380,7 @@ PLACES = {
     (655, "Pyrran"): [934, 6626], (667, "walls of Tenmari"): [50, 6148], (668, "Chimera King"): [6531, "k:CHE"], (670, "sun turns red"): [6531, "r:Morvenlaith|Gorislav|Aurelian"],
     (690, "Yokoshkyo"): [4673], (693, "Kordurn"): [6488], (698, "Komshike"): [4673], (702, "Ayrneth"): [6566, 6318], (710, "Krrael"): [6531, "k:CHE"],
     (711, "bell"): [6531, 6148, 508, 6361, 6788], (712, "Law of Daughters"): [6531], (731, "Kordurn"): [6488], (741, "Tsaalan"): [6748],
-    (742, "Qadiir"): [6805, 6788], (746, "Volssk"): [6210], (757, "Glaenis"): [6490, 864], (788, "queens of Chivix"): [6531], (801, "Monyo"): [3476, 4733],
+    (742, "Qadiir"): [6805, 6788], (746, "Volssk"): [6210], (757, "Glaenis"): [6490, 864], (788, "queens of Tzzkrix"): [6531], (801, "Monyo"): [3476, 4733],
     (881, "salt flats"): [6531], (908, "Cozcoz"): [1834], (888, "Yawurrung"): [5292], (910, "Garruk"): [1476, 3335],
     (915, "unclaimed valley"): ["r:Gorislav|Ulfmark|Caerthon|Valentis"], (917, "pearl-boat"): [1643, "r:Gorislav"], (922, "jade roads"): [50, 6724, "r:Aurelian|Valentis"],
     (926, "Hyoshin"): [4673, 4127], (931, "hives"): [6531, "r:Morvenlaith|Dobrovia|Meridian"], (940, "Purple Emperor"): [4673, "r:Wiishmshoo"],

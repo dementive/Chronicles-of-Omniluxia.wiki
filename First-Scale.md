@@ -46,7 +46,7 @@ A king who has only lain down does not need to be replaced, and so for a very lo
 
 The kingdom has two heirs in 1000 LC, and each regards the other as a misunderstanding. **Draknar** of Zsskarath has sat beside the pool for most of his life, waiting for a sign. Across the river mouth, **Sartza** of [Sarkhussh](Sarkhussh) has told her clans that the First Scale did not become king by sitting still. The priests of Zsskarath have pointed out that this is exactly how he became king.
 
-She has something that they do not, however. In the landing at Sarkhussh there is a carved chair, made for somebody so big that no chief since has been able to get both feet to the floor. Her clans say that it was his. Zsskarath says that he never used one.
+She has something that they do not, however. In the landing at Sarkhan there is a carved chair, made for somebody so big that no chief since has been able to get both feet to the floor. Her clans say that it was his. Zsskarath says that he never used one.
 
 Lately the water at the bottom of the pool has begun to move. It is a slow, warm movement, like that of someone turning over in bed. Both courts have felt it, and both have started to sweep the floors.
 

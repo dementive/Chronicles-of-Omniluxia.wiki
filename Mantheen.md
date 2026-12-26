@@ -19,7 +19,7 @@ They are careful never to speak of their old master in front of foreigners, who 
 
 ## The desert spires
 
-The city dries peppers and barks on hot stone, and trades them across the whole of Briannon. A Mantheen spice merchant will stand without moving for an hour while a customer makes up his mind, which has a way of raising the final price. **Krrnin** is proud of his lineage, and never uses the word 'king', since the neighbors tend to reach for their weapons. He is a male on a Chivix throne, and has had it explained that the **Law of Daughters** was passed in Chivix, by Chivix, and does not bind anyone in Mantheen. The [Stinger Domain](Chivix) and the Greathive are both spoken of as things that will need Mantheen in them. He has stood without moving through several conversations on the subject.
+The city dries peppers and barks on hot stone, and trades them across the whole of Briannon. A Mantheen spice merchant will stand without moving for an hour while a customer makes up his mind, which has a way of raising the final price. **Krrnin** is proud of his lineage, and never uses the word 'king', since the neighbors tend to reach for their weapons. He is a male on a Chivix throne, and has had it explained that the **Law of Daughters** was passed in [Tzzkrix](Tzzkrix), by Tzzkrix, and does not bind anyone in Mantheen. The [Stinger Domain](Chivix#formable-realms) and the Greathive are both spoken of as things that will need Mantheen in them. He has stood without moving through several conversations on the subject.
 
 ## Mantheen in 1000 LC
 
@@ -34,6 +34,8 @@ The city dries peppers and barks on hot stone, and trades them across the whole 
 | **Other cities** | Chivcourt |
 | **Land** | desert, mountain, hills |
 | **Known for** | gemstones, marble, stone, iron |
+| **Relics** | Iron Mandible of the First Guard, Chitin Battle-Drum |
+| **Landmarks** | [The Resin Seals](New-World-Landmarks#the-resin-seals), [The Chitin Granaries](New-World-Landmarks#the-chitin-granaries) |
 | **Heritage** | *Heritage of the King's Guard*: +5% heavy infantry discipline, +10% fort defense, −1 diplomatic reputation |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*

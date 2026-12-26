@@ -29,9 +29,11 @@ The proud **Nimren** intends to remind them all whom they serve. [The Hollowing]
 | **People** | Ayrithi |
 | **Faith** | [Vaelisyr](New-World-Faiths#vaelisyr) |
 | **Territories** | 39 |
-| **Other cities** | Lyrpeak, High Aerie of the First Wind |
+| **Other cities** | Lyrpeak, Saelvael |
 | **Land** | taiga, farmland, mountain |
 | **Known for** | iron, wood, amber, marble |
+| **Relics** | Silver-Winged Chime of Serenthia, Wind-Vane of Correlon, Feather-Weight Standard |
+| **Landmarks** | [The High Aerie of the First Wind](New-World-Landmarks#the-high-aerie-of-the-first-wind), [The Wind Notches](New-World-Landmarks#the-wind-notches), [The Perch Vineyards](New-World-Landmarks#the-perch-vineyards) |
 | **Heritage** | *Crown of the Skyrealm*: +10% archer offense, +10% movement speed off the roads, +10% fort upkeep |
 
 ## Formable Realms

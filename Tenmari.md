@@ -33,9 +33,11 @@ In the city of Tenmari it is considered rude to leave a room without wondering w
 | **People** | Tenmari |
 | **Faith** | [Xilmaluun](New-World-Faiths#xilmaluun) |
 | **Territories** | 41 |
-| **Other cities** | Crystal Vault of the Twilight Throne, Cozraja |
+| **Other cities** | Maravault, Cozraja |
 | **Land** | jungle, hills, mountain |
 | **Known for** | grain, jade, porcelain, tea |
+| **Relics** | Luminescent Lantern of Tenmar, The Twilight Throne, Mask of Maraluun, Violet Seal-Ring of the Council |
+| **Landmarks** | [The Crystal Vault of the Twilight Throne](New-World-Landmarks#the-crystal-vault-of-the-twilight-throne), [The Whispering Teahouses](New-World-Landmarks#the-whispering-teahouses), [The Jade Slipways](New-World-Landmarks#the-jade-slipways) |
 | **Heritage** | *Splendor of the Jade Throne*: +1 capital import route, +5% manpower recovery, +5% army upkeep |
 
 ## Formable Realms

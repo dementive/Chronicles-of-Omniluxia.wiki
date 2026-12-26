@@ -2,9 +2,9 @@
 
 <!-- primary-category: characters -->
 
-> "Ask him who comes after." — *said to have been on the lips of every brood-steward in Chivix, and never once spoken in his hearing*
+> "Ask him who comes after." — *said to have been on the lips of every brood-steward in Kthitha, and never once spoken in his hearing*
 
-**Krrael**, called the **Chimera King**, was the first and only king in the memory of the [Chivix](Chivix). He took the throne of the hive in 560 LC, enslaved nearly every people within a month's march of it, and died in 710 LC without an heir. His empire did not outlast the year.
+**Krrael**, called the **Chimera King**, was the first and only king in the memory of the [Chivix](Chivix). He took the throne of [Tzzkrix](Tzzkrix) in 560 LC, enslaved nearly every people within a month's march of it, and died in 710 LC without an heir. His empire did not outlast the year.
 
 ## The queen who was hungry
 
@@ -35,11 +35,11 @@ The empire was held together by one long memory. Krrael had appointed every over
 
 The year without a harvest in 670 LC showed the strain. The granaries fed the hives and not the galleries, and what had been obedience was only patience from then on. The miners of Kordurn rose in 693 LC. By then the King was old even for an elf, and it was noticed that he had never named a successor. The brood-stewards discussed at length who ought to raise the matter with him.
 
-He died in 710 LC. A hive passes from mother to daughter, and a king has neither to leave behind. In every garrison from the marshes of [Volssk](Volssk) to the jungle the swarm waited for the bell to ring and tell it what to do, and the bell did not ring. The queens of Chivix gathered up as much of the brood as they could reach, and closed the gates. The rest have been deciding for themselves ever since.
+He died in 710 LC. A hive passes from mother to daughter, and a king has neither to leave behind. In every garrison from the marshes of [Volssk](Volssk) to the jungle the swarm waited for the bell to ring and tell it what to do, and the bell did not ring. The queens of Tzzkrix gathered up as much of the brood as they could reach, and closed the gates. The rest have been deciding for themselves ever since.
 
 ## What is left of it
 
-Look at the map of 1000 LC and the pieces are still lying where they fell. [Chivix](Chivix) holds the coast it began with. [Hkkru](Hkkru) hunts in the dry hills and sends tribute when it remembers to. [Zztnin](Zztnin) sits among the marsh-folk it once overseered, [Mantheen](Mantheen) still stands guard in its desert spires, and [Chivarra](Chivarra) guards four territories at the far end of a road that used to run through nothing but Chivix land.
+Look at the map of 1000 LC and the pieces are still lying where they fell. [Tzzkrix](Tzzkrix) holds the coast it began with. [Hkkru](Hkkru) hunts in the dry hills and sends tribute when it remembers to. [Zztnin](Zztnin) sits among the marsh-folk it once overseered, [Mantheen](Mantheen) still stands guard in its desert spires, and [Chivarra](Chivarra) guards four territories at the far end of a road that used to run through nothing but Chivix land.
 
 Everyone around them remembers. The desert peoples use his name to frighten children and tax-collectors. In Talasara they mend their roofs with him. Kordurn keeps one of the King's tally-boards nailed to its gate. The free cities of Qadiir keep the receipt for their own freedom. In Tsaalan the horses are still watered before the riders, because of an old man who refused to drink.
 

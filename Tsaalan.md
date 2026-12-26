@@ -19,21 +19,23 @@ Their fortress and oasis cities treat the desert as both homeland and archive: s
 
 In 214 LC a chieftain of Tsaalan bound the well roads of Meridian together, put on a crown of gilded scales, and called himself **Dragon Emperor**. For nearly two centuries his line ruled everything between the salt flats and the jungle. The last of them was laid in the gray barrows of Morxiln in 398 LC, and his seven sons rode away in seven directions.
 
-What came after was worse. The [Chimera King](Chimera-King) took the wells between 560 and 582 LC and marched the dragon-kin to the vats of [Chivix](Chivix), and it was 741 LC before the last well was won back. The oldest of the freed captives was asked to drink first, and would not until the horses had. In Tsaalan the horses are still watered before the riders.
+What came after was worse. The [Chimera King](Chimera-King) took the wells between 560 and 582 LC and marched the dragon-kin to the vats of [Tzzkrix](Tzzkrix), and it was 741 LC before the last well was won back. The oldest of the freed captives was asked to drink first, and would not until the horses had. In Tsaalan the horses are still watered before the riders.
 
-**Safzulzul** rules from the well roads, as his ancestors did, and across the dunes the hives have begun to count again. His seers are studying the sand. [The Hollowing](The-Hollowing) has blown a good deal of it over the old roads.
+**Safzulzul** rules from the well roads, as his ancestors did. His court moves with the seasons, from one well to the next, and his word is law wherever its tents happen to be standing. His riders are feared, his people are fond of him, and nobody has ever found a good way to tax a realm that will be somewhere else by the end of the month. Now across the dunes the hives have begun to count again. His seers are studying the sand. [The Hollowing](The-Hollowing) has blown a good deal of it over the old roads.
 
 | Record | In brief |
 | --- | --- |
 | **Seat** | Tsaalan |
 | **Country** | Meridian |
-| **Government** | Autocratic Monarchy |
+| **Government** | Migratory Tribe |
 | **People** | Tsaalan |
 | **Faith** | [Sahlaqiir](New-World-Faiths#sahlaqiir) |
 | **Territories** | 27 |
 | **Other cities** | Qadoasis |
 | **Land** | salt flats, badlands, desert |
 | **Known for** | incense, dates, camels, spices |
+| **Relics** | Sunscale Astrolabe of Morxiln |
+| **Landmarks** | [The Well Rota](New-World-Landmarks#the-well-rota), [The Caravan Stones](New-World-Landmarks#the-caravan-stones), [The Sun-Glass Kilns](New-World-Landmarks#the-sun-glass-kilns), [The Singing Cisterns](New-World-Landmarks#the-singing-cisterns) |
 | **Heritage** | *Throne of the Shifting Sands*: +5% light cavalry offense, +5% ruler popularity gain, −5% tax income |
 
 ## Formable Realms

@@ -1,6 +1,6 @@
 THE NEW WORLD: MAINTENANCE NOTES
 
-Added 25 December 2026, from the mod at commit 1abadb63 together with the uncommitted work of 25 December 2026 (lorestarts 71-86, country heritages, terrain, Ursarka).
+Added 25 December 2026, from the mod at commit 1abadb63, and brought up to e41071ab the same night (names, landmarks, relics 217-254, lorestarts, heritages, Chivix lifespans).
 
 To redraw the map after the mod changes:
   python3 tools/generate_new_world.py       use this in place of generate_living_map.py

@@ -33,6 +33,8 @@ The pilots of [Pelanai](Pelanai) went in 702 LC, over the price of guiding a shi
 | **Territories** | 19 |
 | **Land** | marsh, jungle, plains |
 | **Known for** | grain, spices, silk, hardwood |
+| **Relics** | Conch Horn of the First Chorus, Nacre Song-Tablet, Silver-Strung Pearl Net |
+| **Landmarks** | [The Tide Steps](New-World-Landmarks#the-tide-steps), [The Sea-Silk Looms](New-World-Landmarks#the-sea-silk-looms) |
 | **Heritage** | *Heritage of the Seamless Sail*: +10% ship recruitment speed, +5% commerce income, +5% army upkeep |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*

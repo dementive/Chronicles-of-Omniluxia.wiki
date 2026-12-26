@@ -66,14 +66,31 @@ The coastal and island peoples of Gurin follow several related Mothers tradition
 | Eresteria — Shrine of the Unbroken Watch | **The Beacon That Waits**: harbor-wardens maintain a sea light for Na'athran's promised return and guide ships through the shoals. | **Lantern of the Last Watch**: custodians say its inner flame has passed between generations without going out. |
 | Yokoshkyo — Sanctuary of the First Spore | **The First Spore**: imperial priest-gardeners believe their living archive preserves a lineage reaching back to Kagayamashko's first awakening. | **Amber of the First Bloom**: an enclosed filament and living fungus used in granary blessings and magical teaching. |
 | Mimgong — Steps of the Everywhen | **The Sleeper Between Ages**: dream-keepers seek a figure in Ijminga who remembers the first ancestor and last descendant; witnesses disagree about its face. | **Mask of the Unborn Ancestor**: an elder's face on one side and an uncarved face on the other, used when seeking guidance from ancestors and future generations. |
-| Crucible of Mount Drakhya, in [Oznar](Oznar) | **Drakhuzan**: no pyre-king may truly claim his crown until he has sworn here. | **Anvil of the First Ember**: quenched obsidian and iron, forged in the mountain's first eruption, with veins that still glow. |
+| Crucible of Mount Drakhya, at Drakhsol in [Oznar](Oznar) | **Drakhuzan**: no pyre-king may truly claim his crown until he has sworn here. | **Anvil of the First Ember**: quenched obsidian and iron, forged in the mountain's first eruption, with veins that still glow. |
 | [Tsaalan](Tsaalan) | **Sahlaqiir**: the seers chart oasis routes and imperial omens. | **Sunscale Astrolabe of Morxiln**: a gilded desert-wheel engraved with star-charts that nobody can now read in full. |
-| Howling Stone of Frostfang, in [Ulvenar](Ulvenar) | **Hrovengar**: when the relic is raised at midwinter, rival clans must hold a truce. | **Silver Fang of the First Alpha**: a pale Ursarka skull, as heavy as a great bear's and fanged like a dire wolf's. |
-| High Aerie of the First Wind, in [Ayrith](Ayrith) | **Vaelisyr**: the sky-watch listens for storms and for whatever comes behind them. | **Silver-Winged Chime of Serenthia**: a wind-harp of pale alpine silver. |
-| Runehall of Deepstone, in [Vothkin](Vothkin) | **Drommokh**: the names of extinct clans are read here every winter. | **Runehammer of the First Delve**: a granite maul inlaid with runes of meteoric silver. |
-| First Spawning Pool, in [Zsskarath](Zsskarath) | **Zsskethu**: the first of the Saurthi crawled out of these waters. | **Shed Crest of the First Scale**: a petrified, emerald-scaled crest that grants a cold patience. |
-| Crystal Vault, in [Tenmari](Tenmari) | **Xilmaluun**: the spirits of the crystals attend the secret councils of the Throne. | **Luminescent Lantern of Tenmar**: a jade-and-gold reliquary that burns with cool violet fire. |
+| Howling Stone of Frostfang, above Ulvgnar in [Ulvenar](Ulvenar) | **Hrovengar**: when the relic is raised at midwinter, rival clans must hold a truce. | **Silver Fang of the First Alpha**: a pale Ursarka skull, as heavy as a great bear's and fanged like a dire wolf's. |
+| High Aerie of the First Wind, above Saelvael in [Ayrith](Ayrith) | **Vaelisyr**: the sky-watch listens for storms and for whatever comes behind them. | **Silver-Winged Chime of Serenthia**: a wind-harp of pale alpine silver. |
+| Runehall of Deepstone, beneath Thromdur in [Vothkin](Vothkin) | **Drommokh**: the names of extinct clans are read here every winter. | **Runehammer of the First Delve**: a granite maul inlaid with runes of meteoric silver. |
+| First Spawning Pool, beside Zssnar in [Zsskarath](Zsskarath) | **Zsskethu**: the first of the Saurthi crawled out of these waters. | **Shed Crest of the First Scale**: a petrified, emerald-scaled crest that grants a cold patience. |
+| Crystal Vault, beneath Maravault in [Tenmari](Tenmari) | **Xilmaluun**: the spirits of the crystals attend the secret councils of the Throne. | **Luminescent Lantern of Tenmar**: a jade-and-gold reliquary that burns with cool violet fire. Beside it stands the **Twilight Throne** itself, a seat of dark jade and veined crystal in which the first lords are said to have heard the spirits speak. |
 
-The associated monuments are indexed in [Great Wonders](Great-Wonders), and the relics in [Holy-Site Treasures](Holy-Site-Treasures).
+## The Lesser Shrines
+
+Every god of the mainland has at least one town to himself, or herself, and most have something kept there under a cloth. Their stories are told among the [Holy-Site Treasures](Holy-Site-Treasures).
+
+| Faith | What is kept, and where |
+| --- | --- |
+| [Hive Concord](#hive-concord) | **Mantheen**: Iron Mandible of the First Guard, Chitin Battle-Drum. **Kthitha**: Resonating Amber Comb. **Vikkru**: Wax-Sealed Ledger of the Hive, Gilded Pollen-Jar. **Mantikri**: Warm-Stone Brood Vessel |
+| [Zsskethu](#zsskethu) | **Zsskarath**: Petrified Crown of Sarkhu, Marsh-King's Reed Scepter. **Volssk**: Ambergris Jar of Vexra |
+| [Vaelisyr](#vaelisyr) | **Ayrith**: Wind-Vane of Correlon, Feather-Weight Standard. **Skrael**: Alpine Rain-Chalice of Vaelia |
+| [Drommokh](#drommokh) | **Vothkin**: Living-Rune Stele of Grimma, Iron Chisel of the First Oath. **Braldurn**: Granite Hearth-Urn of Haldra |
+| [Hrovengar](#hrovengar) | **Ulvenar**: Pale Rune-Totem of Skolva, Winter-Wolf Collar. **Garruk**: Carved Bear-Hearth of Bjorha |
+| [Drakhuzan](#drakhuzan) | **Pyrran**: Basalt Chronicle of Vaelor, Cinder-Scribe Stylus. **Oznar**: Gilded Slag Ingot of Kharzul |
+| [Sahlaqiir](#sahlaqiir) | **Qasaf**: Glass Tablet of Safiira, Reed-Pen of the Shifting Dunes. **Qadiir**: Bronze Balance of Zulhar |
+| [Xilmaluun](#xilmaluun) | **Tenmari**: Mask of Maraluun, Violet Seal-Ring of the Council. **Cozitz**: Jade Blossom-Ewer of Yaxmara |
+| [The Hundred Schools](#the-mycelar-canons) | **Gloomroot**: Iron-Cap Banner of the Host. **Mycelar**: Fossilized Thread-Stone, Violet Inkhorn of the Elders. **Sporlor**: Rich-Loam Offering Bowl. **Myllstem**: First-Bloom Reliquary |
+| [Gorwunai](#the-mothers-cults) | **Pelanai**: Coral-Tipped Harpoon of the Tide. **Mehlnai**: Conch Horn of the First Chorus, Nacre Song-Tablet. **Waveshoal**: Silver-Strung Pearl Net. **Coraltide**: Sea-Glass Amphora of the Reef |
+
+The associated monuments are indexed in [Great Wonders](Great-Wonders) and [Landmarks of the New World](New-World-Landmarks), and the relics in [Holy-Site Treasures](Holy-Site-Treasures).
 
 *See also: [New World](New-World), [Religions](Religions), [Four Great Gods](Four-Great-Gods), [Old Father](Old-Father), [Chivix](Chivix), and [Mycelar](Mycelar).*

@@ -31,6 +31,8 @@ The young **Zulkhal** pours for every caravan-master at his own expense, and it 
 | **Territories** | 4 |
 | **Land** | badlands, desert, salt flats |
 | **Known for** | salt, glass, wine, fish |
+| **Relics** | Glass Tablet of Safiira, Reed-Pen of the Shifting Dunes |
+| **Landmarks** | [The Dune Mirrors](New-World-Landmarks#the-dune-mirrors) |
 | **Heritage** | *Heritage of the Glass-Scar*: +10% export income, +5% ruler popularity gain, −5% tax income |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*

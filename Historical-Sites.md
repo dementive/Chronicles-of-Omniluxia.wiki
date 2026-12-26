@@ -4,6 +4,8 @@
 
 Across Omniluxia, history is not confined to dusty chronicles or the names of fallen kings. It clings to the stones beneath a city, glimmers in a sacred spring, disappears into the roots of an ancient forest, and waits in the dark below the mountains. The provinces below are marked by places of memory, faith, scholarship, tragedy, and astonishing craft. The country links identify the realm holding each province in the political record of 1000 LC.
 
+*For the other side of the ocean, see [Landmarks of the New World](New-World-Landmarks).*
+
 ## Azar and the Golden Dwarves
 
 ### Great Ziggurat of Tiuban — [Azar](Azar)

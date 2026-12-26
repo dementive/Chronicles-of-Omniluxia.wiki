@@ -34,6 +34,8 @@ In 645 LC the swarm of the [Chimera King](Chimera-King) poured out of the desert
 | **Other cities** | Zurmarsh |
 | **Land** | marsh, spore mire |
 | **Known for** | fish, wood, vegetables, hardwood |
+| **Relics** | Ambergris Jar of Vexra |
+| **Landmarks** | [The Reed Gates](New-World-Landmarks#the-reed-gates), [The Amber Cages](New-World-Landmarks#the-amber-cages) |
 | **Heritage** | *Heritage of the Drowned Nests*: +10% fort defense, +5% light infantry offense, −1 diplomatic reputation |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*

@@ -32,6 +32,8 @@ The Western Aeries were the largest realm in Cassandre until [the Hollowing](The
 | **Other cities** | Galespire |
 | **Land** | taiga, tundra, mountain |
 | **Known for** | hardwood, honey, amber, iron |
+| **Relics** | Alpine Rain-Chalice of Vaelia |
+| **Landmarks** | [The Frost-Pinion Quench](New-World-Landmarks#the-frost-pinion-quench) |
 | **Heritage** | *Heritage of the Pine Watch*: +10% archer offense, +10% movement speed off the roads, −1 diplomatic relations |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*

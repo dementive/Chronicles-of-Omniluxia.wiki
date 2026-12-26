@@ -33,6 +33,8 @@ The generous **Naiossnai** knows the name of every sailor on the waterfront, alo
 | **Territories** | 15 |
 | **Land** | jungle, plains, farmland |
 | **Known for** | grain, gemstones, wine, fish |
+| **Relics** | Coral-Tipped Harpoon of the Tide |
+| **Landmarks** | [The Pearl-Bell Pier](New-World-Landmarks#the-pearl-bell-pier) |
 | **Heritage** | *The Pilots of Pelanai*: +5% naval morale, +10% export income, −5% manpower |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*

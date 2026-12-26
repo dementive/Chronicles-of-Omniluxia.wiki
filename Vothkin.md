@@ -29,9 +29,11 @@ The oldest oaths are kept in the **Runehall of Deepstone**, beside the **Runeham
 | **People** | Vothkin |
 | **Faith** | [Drommokh](New-World-Faiths#drommokh) |
 | **Territories** | 51 |
-| **Other cities** | Borvault, Runehall of Deepstone |
+| **Other cities** | Borvault, Thromdur |
 | **Land** | forest, mountain, hills |
 | **Known for** | wood, livestock, grain, cedar |
+| **Relics** | Runehammer of the First Delve, Living-Rune Stele of Grimma, Iron Chisel of the First Oath |
+| **Landmarks** | [The Runehall of Deepstone](New-World-Landmarks#the-runehall-of-deepstone), [The Guest Hearth](New-World-Landmarks#the-guest-hearth), [The Oath-Stumps](New-World-Landmarks#the-oath-stumps) |
 | **Heritage** | *Vaults of the Underholds*: +15% fort defense, +5% tax income, −10% movement speed off the roads |
 
 ## Formable Realms

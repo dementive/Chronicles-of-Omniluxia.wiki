@@ -9,7 +9,7 @@
 </figure>
 <!-- realm-map:cozcoz:end -->
 
-The potters of **Cozcoz** glaze their vessels in the green of sacred jade, and fire them only when the sun stands directly above the kiln. In Cozcoz nothing on earth interrupts the firing.
+The potters of **Cozcoz** keep their kilns at **Cozitz**, where they glaze their vessels in the green of sacred jade, and fire them only when the sun stands directly above the kiln. In Cozcoz nothing on earth interrupts the firing.
 
 ## Noon
 
@@ -23,7 +23,7 @@ Until 908 LC the kilns belonged to the Shadowed Throne of [Tenmari](Tenmari). Th
 
 | Record | In brief |
 | --- | --- |
-| **Seat** | Cozcoz |
+| **Seat** | Cozitz |
 | **Country** | Valentis and Aurelian |
 | **Government** | Aristocratic Monarchy |
 | **People** | Tenmari |
@@ -31,6 +31,8 @@ Until 908 LC the kilns belonged to the Shadowed Throne of [Tenmari](Tenmari). Th
 | **Territories** | 14 |
 | **Land** | jungle, hills, mountain |
 | **Known for** | hardwood, gemstones, grain, silk |
+| **Relics** | Jade Blossom-Ewer of Yaxmara |
+| **Landmarks** | [The Kiln of Masks](New-World-Landmarks#the-kiln-of-masks) |
 | **Heritage** | *Heritage of the Noon Firing*: +10% export income, +5% discipline, −10% import income |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*

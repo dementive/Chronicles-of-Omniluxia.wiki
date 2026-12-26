@@ -47,6 +47,7 @@ It shared Valentis with the **Princes of Nuunxil** for three hundred years, and 
 | **Other cities** | Nuunspire |
 | **Land** | farmland, jungle, forest |
 | **Known for** | grain, livestock, precious metals, silk |
+| **Landmarks** | [The Jade Measures](New-World-Landmarks#the-jade-measures) |
 | **Heritage** | *Heritage of the Lake-Ledgers*: +5% commerce income, −10% mercenary recruitment cost, −5% manpower |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*

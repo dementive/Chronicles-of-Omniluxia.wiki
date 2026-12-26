@@ -17,7 +17,7 @@ The principal cultures are the **Ulvenari** and **Garruk**. Their warriors are f
 </figure>
 <!-- realm-map:ulvenar:end -->
 
-Along the glacier-coast of Bjornhald a chief is judged by how much is left hanging in the smokehouse when the ice breaks. On clear nights the moon-singers climb to the **Howling Stone** and howl the old lineages from the beginning. The hearth-elders, who have to feed the singers afterward, say that it takes longer every year.
+Along the glacier-coast of Bjornhald a chief is judged by how much is left hanging in the smokehouse when the ice breaks. On clear nights the moon-singers climb to the **Howling Stone**, above Ulvgnar, and howl the old lineages from the beginning. The hearth-elders, who have to feed the singers afterward, say that it takes longer every year.
 
 This is the country of the **[First Alpha](First-Alpha)**, who between 519 and 556 LC brought every pack in the north beneath one horn and the **Moonhowl Pact**. The peace did not outlive him by long. Each of his war-leaders believed himself the strongest, and by the time the question was settled, in 584 LC, there was no longer one pack to lead. He left behind the Pact, which nobody ever wrote down, and a pale skull that is still raised at midwinter, so that rival clans may sit at one fire for a single night. [Garruk](Garruk), [Kaelvarn](Kaelvarn), and the rest have been arguing about him since.
 
@@ -41,9 +41,11 @@ This is the country of the **[First Alpha](First-Alpha)**, who between 519 and 5
 | **People** | Ulvenar |
 | **Faith** | [Hrovengar](New-World-Faiths#hrovengar) |
 | **Territories** | 30 |
-| **Other cities** | Howling Stone of Frostfang, Graeskal |
+| **Other cities** | Ulvgnar, Graeskal |
 | **Land** | taiga, tundra, glacier |
 | **Known for** | whales, furs, meat, iron |
+| **Relics** | Silver Fang of the First Alpha, Pale Rune-Totem of Skolva, Winter-Wolf Collar |
+| **Landmarks** | [The Howling Stone of Frostfang](New-World-Landmarks#the-howling-stone-of-frostfang), [The Bone-Ribbed Slipways](New-World-Landmarks#the-bone-ribbed-slipways) |
 | **Heritage** | *Law of the Packlands*: +5% light infantry offense, +5% land morale, −3 general loyalty |
 
 ## Formable Realms

@@ -42,9 +42,11 @@ They have never been a people to hurry. A question put to their priests may not 
 | **People** | Saurthi |
 | **Faith** | [Zsskethu](New-World-Faiths#zsskethu) |
 | **Territories** | 10 |
-| **Other cities** | First Spawning Pool of Zsskarath |
+| **Other cities** | Zssnar |
 | **Land** | spore mire, desert, marsh |
 | **Known for** | hemp, glass, steppe horses, fish |
+| **Relics** | Shed Crest of the First Scale, Petrified Crown of Sarkhu, Marsh-King's Reed Scepter |
+| **Landmarks** | [The First Spawning Pool of Zsskarath](New-World-Landmarks#the-first-spawning-pool-of-zsskarath), [The Scale-Ledger Pool](New-World-Landmarks#the-scale-ledger-pool) |
 | **Heritage** | *Legions of Zss'Karath*: +5% heavy infantry offense, +5% discipline, −5% conversion speed |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*

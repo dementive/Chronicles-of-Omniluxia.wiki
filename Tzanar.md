@@ -27,7 +27,7 @@ Its people judge a claim to a river by asking the oldest household on it. As Sau
 | --- | --- |
 | **Seat** | Tzanar |
 | **Country** | Dobrovia |
-| **Government** | Settled Tribe |
+| **Government** | Migratory Tribe |
 | **People** | Saurthi |
 | **Faith** | [Zsskethu](New-World-Faiths#zsskethu) |
 | **Territories** | 12 |

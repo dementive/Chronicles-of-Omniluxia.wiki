@@ -34,6 +34,7 @@ The great houses choose the ruler here, and they chose **Spordhan** because he b
 | **Other cities** | Morgrove |
 | **Land** | mushroom forest, spore mire, hills |
 | **Known for** | vegetables, woad, dyes, wild game |
+| **Landmarks** | [The Shared Spore Beds](New-World-Landmarks#the-shared-spore-beds) |
 | **Heritage** | *Heritage of the Salt Wall*: +10% export income, +10% food capacity, −5% population growth |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*

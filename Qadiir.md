@@ -31,6 +31,7 @@ The **Blood of the Dune Brokers** runs in the merchant princes, and shows itself
 | **Territories** | 18 |
 | **Land** | badlands, plains, jungle |
 | **Known for** | lapis lazuli, salt, grain, gemstones |
+| **Relics** | Bronze Balance of Zulhar |
 | **Heritage** | *The Qadiir Compact*: +10% commerce income, +10% export income, −5% land morale |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*

@@ -34,6 +34,8 @@ The patient **Mushlorthal** has bound the groves of [Glaenis](Glaenis) to her co
 | **Other cities** | Lorhollow |
 | **Land** | spore mire, hills, mushroom forest |
 | **Known for** | vegetables, honey, wood, woad |
+| **Relics** | Fossilized Thread-Stone, Violet Inkhorn of the Elders |
+| **Landmarks** | [The Lantern Vats](New-World-Landmarks#the-lantern-vats) |
 | **Heritage** | *The Green Verdance*: +5% population growth, +10% omen duration, −10% heavy infantry offense |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*

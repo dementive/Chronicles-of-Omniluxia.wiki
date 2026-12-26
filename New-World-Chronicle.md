@@ -104,7 +104,7 @@ Every entry below can be watched on [The World Map](World-Map). Set the years tu
 > Tzikkra lays her clutch. A queen of the Chivix bears only daughters, and the brood-stewards have to count the hatchlings three times before anybody will write down that one of them is a son. He is given the name of Krrael.
 
 * 560 LC
-> Krrael takes the throne of the hive. He has no successor to bear and an Angel Elf's years to spend, and so he asks a question that no ruler of the Chivix has ever had the leisure to ask, which is what lies on the other side of the salt flats.
+> Krrael takes the throne of Tzzkrix. He has no successor to bear and an Angel Elf's years to spend, and so he asks a question that no ruler of the Chivix has ever had the leisure to ask, which is what lies on the other side of the salt flats.
 
 * 582 LC
 > The Chimera King holds every well in Meridian. The dragon-kin of Tsaalan are marched to the resin-vats of Morvenlaith in columns of a hundred, and a clerk walks beside each column with a tablet.
@@ -161,7 +161,7 @@ Every entry below can be watched on [The World Map](World-Map). Set the years tu
 > The aeries of Ayrneth decline to attend the coronation of a new Ayrith sovereign, and then decline to explain. In the south the pilots of Pelanai leave Mehlnai over a quarrel about the price of guiding a ship.
 
 * 710 LC
-> Krrael, the Chimera King, dies at Chivix in the hundred and eighty-second year of his life and the hundred and fiftieth of his reign. A king of the Chivix bears no heir, and in all that time it had not occurred to anyone to ask him about it.
+> Krrael, the Chimera King, dies at Kthitha in the hundred and eighty-second year of his life and the hundred and fiftieth of his reign. A king of the Chivix bears no heir, and in all that time it had not occurred to anyone to ask him about it.
 
 ## The Breaking of the Hives
 
@@ -169,7 +169,7 @@ Every entry below can be watched on [The World Map](World-Map). Set the years tu
 > In every garrison from the marshes to the jungle the swarm waits for the bell to ring and tell it what to do, and the bell does not ring. Mantheen, Zztnin, Hkkru, and Chivarra begin, one after another, to decide for themselves, which the priests of the Hive Concord consider the loneliest thing that can happen to anybody.
 
 * 712 LC
-> The queens of Chivix gather up as much of the brood as they can reach, and close the gates. Behind them the brood-stewards proclaim the Law of Daughters. Only a queen shall rule the hive, and should a man ever come to the throne again, the eldest woman of his house is to be seated in his place before he has had time to form a plan.
+> The queens of Tzzkrix gather up as much of the brood as they can reach, and close the gates. Behind them the brood-stewards proclaim the Law of Daughters. Only a queen shall rule the hive, and should a man ever come to the throne again, the eldest woman of his house is to be seated in his place before he has had time to form a plan.
 
 * 731 LC
 > The dwarves of Kordurn take back the last of their galleries. They leave one of the King's tally-boards nailed to the gate, with the count filled in.
@@ -187,7 +187,7 @@ Every entry below can be watched on [The World Map](World-Map). Set the years tu
 > The groves of Glaenis agree to send Morvenna a share of each harvest in return for protection. It is described at the time as a temporary arrangement.
 
 * 788 LC
-> The queens of Chivix win back a little of what the brood-war cost them. It is the last time that the hive's borders will grow.
+> The queens of Tzzkrix win back a little of what the brood-war cost them. It is the last time that the hive's borders will grow.
 
 * 801 LC
 > The Monyo lords of Wiishmshoo are ashore on Dawostir and Gurin, conquering for the emperor and quarreling for themselves.

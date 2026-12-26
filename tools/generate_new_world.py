@@ -26,12 +26,12 @@ import generate_realm_maps as realm_maps
 PAGES = {
     "Garruk": "Q16", "Kaelvarn": "Q39", "Skolvar": "K06", "Morvenna": "Q09", "Thalvor": "Q10", "Verenis": "Q24", "Velmora": "X01", "Glaenis": "X03",
     "Skrael": "Q07", "Condar": "Q08", "Ayrneth": "Q26", "Correnael": "X02", "Braldurn": "Q14", "Kordurn": "Q32", "Khazvor": "Q33", "Dolbral": "Q35",
-    "Pyrran": "K02", "Oznar": "K03", "Sulravan": "K04", "Qadiir": "Q12", "Qasaf": "Q37", "Talasara": "X19", "Mantheen": "Q04", "Hkkru": "Q05",
+    "Pyrran": "K02", "Oznar": "K03", "Sulravan": "K04", "Qadiir": "Q12", "Qasaf": "Q37", "Tzzkrix": "Q03", "Talasara": "X19", "Mantheen": "Q04", "Hkkru": "Q05",
     "Chivarra": "Q25", "Zztnin": "Q31", "Zsskarath": "Q00", "Volssk": "Q01", "Kazthan": "Q02", "Sarkhussh": "Q38", "Tzanar": "X00", "Temraja": "Q29",
     "Cozcoz": "X10", "Mehlnai": "X17", "Pelanai": "K05",
 }
 # Realms that share their people's name, and so their page: page -> tag. The heading is "The Realm of <name>".
-SHARED = {"Ulvenar": "Q15", "Ayrith": "Q06", "Vothkin": "Q13", "Khedrim": "K01", "Tsaalan": "Q11", "Chivix": "Q03", "Tenmari": "Q17"}
+SHARED = {"Ulvenar": "Q15", "Ayrith": "Q06", "Vothkin": "Q13", "Khedrim": "K01", "Tsaalan": "Q11", "Tenmari": "Q17"}
 
 PEOPLE = {
     "saurthi": "Saurthi", "chivix": "Chivix", "angel_elves": "Ayrith", "ayrith": "Ayrith", "mycelar": "Mycelar", "islander_mycelar": "Mycelar",

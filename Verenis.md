@@ -34,6 +34,8 @@ The Verdhan belonged to the Rootbound Concord until about 440 LC, and sent their
 | **Other cities** | Gloomroot |
 | **Land** | mushroom forest, spore mire |
 | **Known for** | woad, hardwood, honey, fish |
+| **Relics** | Iron-Cap Banner of the Host |
+| **Landmarks** | [The Listening Timber](New-World-Landmarks#the-listening-timber) |
 | **Heritage** | *The Spore-Court*: +10% food capacity, +5% assimilation speed, −5% discipline |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*

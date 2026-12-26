@@ -32,6 +32,8 @@ Their ruler **Sulrcinder** is a proud commander with little patience for the anc
 | **Other cities** | Magcaldera |
 | **Land** | jungle, ashlands, steppes |
 | **Known for** | grain, livestock, iron, base metals |
+| **Relics** | Basalt Chronicle of Vaelor, Cinder-Scribe Stylus |
+| **Landmarks** | [The Cinder-Pan Works](New-World-Landmarks#the-cinder-pan-works) |
 | **Heritage** | *The Furnace Muster*: +5% land morale, +5% manpower, −5% commerce income |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*

@@ -67,11 +67,11 @@ The [Tsaalan](Tsaalan) remember an empire. Their neighbors remember it too, and 
 
 The [Chivix](Chivix) used to answer to one bell. Their five rulers have spent almost three centuries getting used to the quiet.
 
-* **Kikkrukri** of [Chivix](Chivix#the-realm-of-chivix), 49. Devout, tireless, and certain that the scattered hives were meant to be one voice. Her clerks are drawing maps again.
+* **Kikkrukri** of [Tzzkrix](Tzzkrix), 49. Devout, tireless, and certain that the scattered hives were meant to be one voice. Few Chivix see fifty, and she would like to hear it first. Her clerks are drawing maps again.
 * **Krrnin** of [Mantheen](Mantheen), 37. Commands the descendants of [the Chimera King](Chimera-King)'s own guard. He is proud of this, and never uses the word "king".
-* **Kthikri** of [Hkkru](Hkkru), 27. Sends tribute to Chivix when she remembers to. She has an excellent memory for most other things.
+* **Kthikri** of [Hkkru](Hkkru), 27. Sends tribute to Tzzkrix when she remembers to. She has an excellent memory for most other things.
 * **Bzzzztix** of [Chivarra](Chivarra), 46. Rings a bell of his own every day at noon, and listens afterward, in case there is an answer.
-* **Mantvex** of [Zztnin](Zztnin), 58. Pays her drones a wage, and has made a fortune by it. When Kikkrukri called her city a heresy she asked for that in writing, so that it could be filed.
+* **Mantvex** of [Zztnin](Zztnin), 58. Pays her drones a wage, and has made a fortune by it. She is older than any of the others can hope to be, and puts it down to minding her own business. When Kikkrukri called her city a heresy she asked for that in writing, so that it could be filed.
 
 ## The marshes
 

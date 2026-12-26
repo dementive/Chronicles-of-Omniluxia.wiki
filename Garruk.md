@@ -27,13 +27,15 @@ The singers of Ulvenar like to tell how [the First Alpha](First-Alpha) united th
 | --- | --- |
 | **Seat** | Garruk |
 | **Country** | Ulfmark |
-| **Government** | Federated Tribe |
+| **Government** | Migratory Tribe |
 | **People** | Garruk |
 | **Faith** | [Hrovengar](New-World-Faiths#hrovengar) |
 | **Territories** | 30 |
 | **Other cities** | Gnarden |
 | **Land** | glacier, tundra |
 | **Known for** | amber, iron, fish, furs |
+| **Relics** | Carved Bear-Hearth of Bjorha |
+| **Landmarks** | [The Winter Racks](New-World-Landmarks#the-winter-racks), [The Ice-Pit Caches](New-World-Landmarks#the-ice-pit-caches) |
 | **Heritage** | *The Raidholds*: +5% light infantry offense, −0.02 war exhaustion a month, −5% commerce income |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*

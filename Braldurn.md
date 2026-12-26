@@ -36,6 +36,8 @@ A golem cannot catch the [Hollowing](The-Hollowing). For forty years the council
 | **Other cities** | Stalgate |
 | **Land** | mountain, forest, hills |
 | **Known for** | iron, livestock, stone, wood |
+| **Relics** | Granite Hearth-Urn of Haldra |
+| **Landmarks** | [The Quartz Lifts](New-World-Landmarks#the-quartz-lifts) |
 | **Heritage** | *Heritage of the Unbound Jade*: +5% heavy infantry discipline, −10% build cost, −5% population growth |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*

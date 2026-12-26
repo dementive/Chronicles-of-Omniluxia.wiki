@@ -18,7 +18,7 @@ The [New World](New-World) lost half its people to [the Hollowing](The-Hollowing
 * **The holds** - [Vothkin](Vothkin), [Kordurn](Kordurn), and [Dolbral](Dolbral), and the golem courts of [Braldurn](Braldurn) and [Khazvor](Khazvor).
 * **The pyre-lands** - [Khedrim](Khedrim), [Pyrran](Pyrran), [Oznar](Oznar), and [Sulravan](Sulravan).
 * **The well roads** - [Tsaalan](Tsaalan), [Qadiir](Qadiir), [Qasaf](Qasaf), and [Talasara](Talasara).
-* **The hives** - [Chivix](Chivix), [Mantheen](Mantheen), [Hkkru](Hkkru), [Chivarra](Chivarra), and [Zztnin](Zztnin), all pieces of the empire of [the Chimera King](Chimera-King).
+* **The hives** - [Tzzkrix](Tzzkrix), [Mantheen](Mantheen), [Hkkru](Hkkru), [Chivarra](Chivarra), and [Zztnin](Zztnin), all pieces of the empire of [the Chimera King](Chimera-King).
 * **The marshes** - [Zsskarath](Zsskarath), [Volssk](Volssk), [Kazthan](Kazthan), [Sarkhussh](Sarkhussh), and [Tzanar](Tzanar).
 * **The jade courts** - [Tenmari](Tenmari), [Temraja](Temraja), and [Cozcoz](Cozcoz).
 * **The tide-folk** - [Mehlnai](Mehlnai) and [Pelanai](Pelanai).

@@ -31,9 +31,11 @@ The old and stubborn **Solcindersol** has turned away three coronation parties s
 | **People** | Khedrim |
 | **Faith** | [Drakhuzan](New-World-Faiths#drakhuzan) |
 | **Territories** | 25 |
-| **Other cities** | Crucible of Mount Drakhya, Ashslag |
+| **Other cities** | Drakhsol, Ashslag |
 | **Land** | ashlands, mountain, forest |
 | **Known for** | iron, grain, hardwood, cinnabar |
+| **Relics** | Anvil of the First Ember, Gilded Slag Ingot of Kharzul |
+| **Landmarks** | [The Crucible of Mount Drakhya](New-World-Landmarks#the-crucible-of-mount-drakhya), [The Ash Tablets](New-World-Landmarks#the-ash-tablets), [The Obsidian Bellows](New-World-Landmarks#the-obsidian-bellows) |
 | **Heritage** | *The Hearthward Compact*: +10% fort defense, +3% happiness of the state faith, +5% army upkeep |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*

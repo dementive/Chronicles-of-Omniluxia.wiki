@@ -13,7 +13,7 @@ The scale-clans of **Sarkhussh** hold the marsh-coast of western Gorislav, and h
 
 ## The high chair
 
-The Kazharii drifted back to the lost shore of the old kingdom in 505 LC, and began to take tribute from every boat that passed. In the landing at Sarkhussh stands the carved chair of a chief of enormous age and size. [Saurthi](Saurthi) never stop growing, and he had lived a very long time. None of his successors has been able to get both feet to the floor.
+The Kazharii drifted back to the lost shore of the old kingdom in 505 LC, and began to take tribute from every boat that passed. In the landing at **Sarkhan** stands the carved chair of a chief of enormous age and size. [Saurthi](Saurthi) never stop growing, and he had lived a very long time. None of his successors has been able to get both feet to the floor.
 
 They have been squeezed between [Mehlnai](Mehlnai) and the old **Marunai Shores** for as long as there has been anyone to squeeze them. Since 950 LC the Marunai have been gone, and the beaches to the north are lined with pearl-boats that nobody comes for.
 
@@ -25,7 +25,7 @@ They have been squeezed between [Mehlnai](Mehlnai) and the old **Marunai Shores*
 
 | Record | In brief |
 | --- | --- |
-| **Seat** | Sarkhussh |
+| **Seat** | Sarkhan |
 | **Country** | Gorislav |
 | **Government** | Migratory Tribe |
 | **People** | Kazharii |
@@ -33,6 +33,7 @@ They have been squeezed between [Mehlnai](Mehlnai) and the old **Marunai Shores*
 | **Territories** | 8 |
 | **Land** | marsh, forest, mountain |
 | **Known for** | fish, livestock, gemstones, elixirs |
+| **Landmarks** | [The Warm Salt Pans](New-World-Landmarks#the-warm-salt-pans) |
 | **Heritage** | *Heritage of the Restless Scale*: +5% light infantry offense, −10% cost of claims, −10% omen duration |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*

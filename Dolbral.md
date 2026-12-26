@@ -34,6 +34,7 @@ Dolbral left the Underholds in 645 LC after an argument with [Vothkin](Vothkin) 
 | **Other cities** | Grungate |
 | **Land** | forest, mushroom forest, farmland |
 | **Known for** | iron, grain, wood, livestock |
+| **Landmarks** | [The Common Assay Bench](New-World-Landmarks#the-common-assay-bench) |
 | **Heritage** | *Heritage of the Adamantine Border*: +5% heavy infantry offense, −10% fort upkeep, −5% food |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*

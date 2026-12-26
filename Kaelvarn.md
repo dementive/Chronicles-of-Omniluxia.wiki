@@ -36,6 +36,7 @@ It was the [Skrael](Skrael) who made friends of them. The winged folk have pushe
 | **Other cities** | Gnarhold |
 | **Land** | tundra, taiga |
 | **Known for** | amber, iron, meat, whales |
+| **Landmarks** | [The Witness Stone](New-World-Landmarks#the-witness-stone) |
 | **Heritage** | *Heritage of the Kaelvarn Marches*: +5% light infantry offense, +5% manpower recovery, +0.02 tyranny a month |
 
 *See also: [New World](New-World), [The New World Chronicle](New-World-Chronicle), [Countries](Countries), and [The World Map](World-Map).*
