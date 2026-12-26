@@ -8,7 +8,7 @@ The **Hive Concord** is the communal faith of the [Chivix](Chivix). It venerates
 
 ## Zsskethu
 
-The swamp-faith of the [Saurthi](Saurthi), also called the **First Scale Creed**, is held by its priests to be the oldest in the world. It reveres the First Scale, the spawning pools of the southern wetlands, and the Great Serpent whose coils shaped the rivers. A question put to its priests may not be answered for a generation. Its powers are **Zsskar the Great Serpent**, **Sarkhu the Oldest Scale**, **Vexra of the River Silt**, and **Thassa of the Warm Pool**.
+The swamp-faith of the [Saurthi](Saurthi), also called the **First Scale Creed**, is held by its priests to be the oldest in the world. It reveres the First Scale, the spawning pools of the southern wetlands, and the Great Serpent whose coils shaped the rivers. A question put to its priests may not be answered for a generation. Its powers are **Zsskar the Great Serpent**, **[Sarkhu the Oldest Scale](First-Scale)**, **Vexra of the River Silt**, and **Thassa of the Warm Pool**.
 
 ## Vaelisyr
 

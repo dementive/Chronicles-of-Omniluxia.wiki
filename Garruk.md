@@ -15,7 +15,7 @@ A traveler who reaches the ice of Ulfmark will be robbed, and then very likely a
 
 The [Ulvenar](Ulvenar) of Garruk count wealth in plunder and scars. The hall was founded in 131 LC by a chief named for the noise he made. Amber lies beneath the shore-ice and can be dug out at low tide, a job so miserable that it is given to whoever loses the draw, and until recently the finest pieces were used as prizes for wrestling. Then somebody learned what a southerner will pay for a single bead. The older chiefs now wonder aloud whether a people might live by selling things.
 
-The singers of Ulvenar like to tell how the First Alpha united the northern packs. In Garruk the story has a different ending. Their ancestors followed him because he was strong, and when he died they stopped, which is exactly what the Moonhowl Pact asks of a wolf. It was the lords of the glacier-coast who tried to go on giving orders in a dead chief's name. At a midwinter feast in 910 LC a Garruk chief made a remark on the subject of an Ulvenar chief's mother, and the two peoples have been burning each other's fish-racks for three generations.
+The singers of Ulvenar like to tell how [the First Alpha](First-Alpha) united the northern packs. In Garruk the story has a different ending. Their ancestors followed him because he was strong, and when he died they stopped, which is exactly what the Moonhowl Pact asks of a wolf. It was the lords of the glacier-coast who tried to go on giving orders in a dead chief's name. At a midwinter feast in 910 LC a Garruk chief made a remark on the subject of an Ulvenar chief's mother, and the two peoples have been burning each other's fish-racks for three generations.
 
 ## After the Hollowing
 

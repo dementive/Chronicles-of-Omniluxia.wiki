@@ -21,4 +21,10 @@ What was written for the wiki, on the author's decisions of 25 December 2026
   * A plague of about eighty years that ended three years before the game begins. Its name, the Hollowing, is new.
   * Every other date, the seven realms the plague erased, and the realms before the present ones (Rootbound Concord, Underholds, Pyre Kingdom, Tide Compact).
 
+The character pages (First-Alpha, First-Scale, Komshike, Serestheria, Aelwatai-and-Wuvujen, Rulers-of-the-New-World, and the New World half of Naathran)
+  From the mod: who they were, the Pact, the skull, the Shed Crest, Sarkhu's name, the purges, mind-strain, the Monyo and the eight years, Caosrathia and its
+  outcome, the Decree, Njaringa, Eresteria, the Spring of Na'athran and the Visitors, and the name, age, sex, and temper of all forty-two rulers.
+  Written for the wiki: every quotation and witness, Sarkhu's three judgments, the archive's three entries on Serestheria, the eyebrow, the golem's answer,
+  Komshike's symptoms and his garden, Aelwatai being a farmer, how the battle went, and the First Alpha's habits.
+
 generate_realm_register.py lists only pages made by generate_country_atlas.py, so rerunning it drops the island and New World rows.

@@ -15,6 +15,8 @@
 * [The New World](New-World) — twenty-four countries and forty-two realms, charted at last, each with its own page and map
 * [The New World Chronicle](New-World-Chronicle) — a thousand years of rising and falling borders, all of which can be watched on [the map](World-Map)
 * [The Chimera King](Chimera-King) — the slave empire of the only king the Chivix ever had
+* [Rulers of the New World](Rulers-of-the-New-World) — forty-two people looking at the same empty valleys
+* [Na'athran](Naathran), [Serestheria](Serestheria), [the First Scale](First-Scale), [the First Alpha](First-Alpha), [Aelwatai and Wuvujen](Aelwatai-and-Wuvujen), and [Emperor Komshike](Komshike) — the people behind the maps
 * [The Hollowing](The-Hollowing) — the plague of eighty years, and the seven kingdoms it erased
 * [New World Faiths](New-World-Faiths) — seven more faiths and seven more relics
 

@@ -13,7 +13,7 @@ On the glaciers of **Skolvar**, winter kills more warriors than any enemy does. 
 
 ## The Winter Stores
 
-When the pack of the First Alpha fell apart, these were the families who followed the reindeer out onto the frost-plains and answered to no hall. [Kaelvarn](Kaelvarn) called them beggars. They hunted on its sufferance until 694 LC, when one of its chiefs tried to put a lock on a storehouse, and they raised a banner of their own. Beyond the one law, they respect only strength, and a chief who loses the faith of the pack seldom lives to see the thaw.
+When the pack of [the First Alpha](First-Alpha) fell apart, these were the families who followed the reindeer out onto the frost-plains and answered to no hall. [Kaelvarn](Kaelvarn) called them beggars. They hunted on its sufferance until 694 LC, when one of its chiefs tried to put a lock on a storehouse, and they raised a banner of their own. Beyond the one law, they respect only strength, and a chief who loses the faith of the pack seldom lives to see the thaw.
 
 [The Hollowing](The-Hollowing) crossed the snow in 956 LC. The shares went on being carried to every door, including doors that nobody had opened for some time, and the households that did open them had something to eat. It is generally agreed to be the reason that there still is a Skolvar.
 

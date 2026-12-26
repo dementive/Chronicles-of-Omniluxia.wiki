@@ -87,13 +87,13 @@ Every entry below can be watched on [The World Map](World-Map). Set the years tu
 > The Pyre Kingdom reaches the sea. From Ormgard to the Thurvod jungle every forge is lit from the same mountain.
 
 * 505 LC
-> On Ousri, Emperor Wuvujen of the Arame gathers a host to drive out the last wardens of Na'athran, and is killed at Caosrathia when Aelwatai brings the Ettin into the battle on the wardens' side. The wardens grant the Ettin equal standing by decree. The purists among them have been complaining about it ever since.
+> On Ousri, Emperor Wuvujen of the Arame gathers a host to drive out the last wardens of Na'athran, and is killed at Caosrathia when [Aelwatai](Aelwatai-and-Wuvujen) brings the Ettin into the battle on the wardens' side. The wardens grant the Ettin equal standing by decree. The purists among them have been complaining about it ever since.
 
 * 512 LC
 > The holds of Tynwyllt leave the Underholds and raise Kordurn, taking with them the truce that their miners keep with the Opaque Cairnborn.
 
 * 519 LC
-> The First Alpha brings the packs of Bjornhald under one horn, and swears them to the Moonhowl Pact. Ulfmark and Stenvik will follow, and by 556 LC no clan in the north crosses another's hunting ground without asking.
+> [The First Alpha](First-Alpha) brings the packs of Bjornhald under one horn, and swears them to the Moonhowl Pact. Ulfmark and Stenvik will follow, and by 556 LC no clan in the north crosses another's hunting ground without asking.
 
 ## The Chimera King
 
@@ -155,7 +155,7 @@ Every entry below can be watched on [The World Map](World-Map). Set the years tu
 > The miners of Kordurn collapse their own shafts onto the overseers and hold the northern galleries for six years.
 
 * 698 LC
-> Emperor Komshike of the Mycelar, whose head aches, establishes the Monyo: lords who will conquer distant shores in his name and do some of the thinking for him.
+> Emperor [Komshike](Komshike) of the Mycelar, whose head aches, establishes the Monyo: lords who will conquer distant shores in his name and do some of the thinking for him.
 
 * 702 LC
 > The aeries of Ayrneth decline to attend the coronation of a new Ayrith sovereign, and then decline to explain. In the south the pilots of Pelanai leave Mehlnai over a quarrel about the price of guiding a ship.

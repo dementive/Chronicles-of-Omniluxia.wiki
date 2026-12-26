@@ -9,7 +9,7 @@
 </figure>
 <!-- realm-map:sarkhussh:end -->
 
-The scale-clans of **Sarkhussh** hold the marsh-coast of western Gorislav, and have their own ideas about who inherited the First Scale.
+The scale-clans of **Sarkhussh** hold the marsh-coast of western Gorislav, and have their own ideas about who inherited [the First Scale](First-Scale).
 
 ## The high chair
 

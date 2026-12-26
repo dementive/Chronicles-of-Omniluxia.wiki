@@ -13,7 +13,7 @@ In **Braldurn** the council does not sleep. Its members are **Jade-Heart** golem
 
 ## The Unbound Vessels
 
-Na'athran made the first soulbound constructs in the likeness of his lost queen, **Serestheria**. When he marched west in his grief and did not come back, the regents ordered the Jade-Hearts returned to their silent vaults. The constructs read the order carefully, and found that it was not in the interest of the hold.
+Na'athran made the first soulbound constructs in the likeness of his lost queen, **[Serestheria](Serestheria)**. When he marched west in his grief and did not come back, the regents ordered the Jade-Hearts returned to their silent vaults. The constructs read the order carefully, and found that it was not in the interest of the hold.
 
 Their rule rests on a bargain. The constructs supply command that does not tire, and the smiths and rune-wrights of the Grimmel maintain their bodies and keep the soulbind from fraying. Neither could last long without the other, and both of them know the date on which the next maintenance falls due.
 

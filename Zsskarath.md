@@ -9,7 +9,7 @@
 </figure>
 <!-- realm-map:zsskarath:end -->
 
-The holiest water of the [Saurthi](Saurthi) lies in the marshes of **Zsskarath**. This is the **First Spawning Pool**, where the first of their kind crawled out of the pools that Zsskar, the Great Serpent, left behind him. Above its altars hangs the **Shed Crest of the First Scale**, the Lizard King who once united every tribe of the swamps.
+The holiest water of the [Saurthi](Saurthi) lies in the marshes of **Zsskarath**. This is the **First Spawning Pool**, where the first of their kind crawled out of the pools that Zsskar, the Great Serpent, left behind him. Above its altars hangs the **Shed Crest** of [the First Scale](First-Scale), the Lizard King who once united every tribe of the swamps.
 
 ## A kingdom that withered
 

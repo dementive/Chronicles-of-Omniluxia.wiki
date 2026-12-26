@@ -35,9 +35,19 @@ This section collects the named figures who shape the history, religions, and le
 * [Tsunndomtu Nazani](Tsunndomtu-Nazani) - commander of the Gonessionem VII "Weagalia" and charismatic rival of Dasrunp.
 * [Aonghullean Soveneria](Aonghullean-Soveneria) — young Soventeir ruler whose reform program is opposed by his brother's court faction.
 * [Sarthovar, the Silver Wyrm](Urzhaketh) — dragon king of Urzhaketh, who took a mining city fifty years ago and never left.
-* [Krrael, the Chimera King](Chimera-King) — the only king the Chivix ever had, who enslaved the south of the New World for a hundred and fifty years.
 * [Balkar Zalthu](Balkar-Zalthu) — Droishu warlord who united the Hobgoblins and founded the realm of Girm.
 * [Krstoff Aspatta](Krstoff-Aspatta) — final claimant of the War of the Empty Throne.
+
+## Across the Eastern Ocean
+
+* [Na'athran](Naathran) — Great God of the East and emperor of the New World, who marched into the west in his grief and has not been back.
+* [Serestheria](Serestheria) — his lost queen, whose face is still worn by golems, and about whom almost nothing else is known.
+* [Sarkhu, the First Scale](First-Scale) — the first king in the world, who never raised his voice, and may not have finished.
+* [The First Alpha](First-Alpha) — who made every pack in the north ask before crossing, for one lifetime.
+* [Aelwatai and Wuvujen](Aelwatai-and-Wuvujen) — a farmer, an emperor, and the battle of Caosrathia.
+* [Krrael, the Chimera King](Chimera-King) — the only king the Chivix ever had, who enslaved the south of the New World for a hundred and fifty years.
+* [Emperor Komshike](Komshike) — who was very nearly everybody on Wiishmshoo, and found that it gave him a headache.
+* [Rulers of the New World](Rulers-of-the-New-World) — the forty-two who hold the mainland in 1000 LC.
 
 ## Prophets and saints
 

@@ -13,7 +13,7 @@
 
 ## Between the road and the snow
 
-When the imperial watchtowers went dark in 52 LC, the packs of Stenvik moved into them the same evening. Kaelvarn grew up around the biggest one, and learned early to strike first and argue over the spoils later. Twice it has pushed south into Cassandre, and twice the winged clans have pushed it home. When the pack of the First Alpha broke apart, Kaelvarn came away with the south of the ridge and a claim to all of it. The families who would become [Skolvar](Skolvar) followed the reindeer out onto the frost-plains instead. For generations the settled wolves called the wandering ones beggars, and were called fat in return.
+When the imperial watchtowers went dark in 52 LC, the packs of Stenvik moved into them the same evening. Kaelvarn grew up around the biggest one, and learned early to strike first and argue over the spoils later. Twice it has pushed south into Cassandre, and twice the winged clans have pushed it home. When the pack of [the First Alpha](First-Alpha) broke apart, Kaelvarn came away with the south of the ridge and a claim to all of it. The families who would become [Skolvar](Skolvar) followed the reindeer out onto the frost-plains instead. For generations the settled wolves called the wandering ones beggars, and were called fat in return.
 
 Its warbands recover from a battle quickly. No chief has ever held their obedience for long.
 

@@ -35,11 +35,13 @@ Twenty-four countries run from the glaciers of Ulfmark to the cape of Gorislav.
 | [Tenmari](Tenmari), shadow-dwellers | Aurelian, Valentis | [Tenmari](Tenmari#the-realm-of-tenmari), [Temraja](Temraja), [Cozcoz](Cozcoz) |
 | [Selkanu](Selkanu) and Maru, tide-folk | Gorislav | [Mehlnai](Mehlnai), [Pelanai](Pelanai) |
 
+[Rulers of the New World](Rulers-of-the-New-World) introduces the forty-two people who hold them.
+
 ## The Islands
 
 * **Gurin** is divided into northern, central, and southern regions. The marble city of **Eresteria** keeps a beacon lit there for [Na'athran](Naathran), among Chivix, sea-giants, and the Mycelar lords who have lately landed on its shores.
 * **Dawostir** is shared, unwillingly, by the **Eastwatch Order**, the Jade Dwarves it was sent to pacify, and the Rish Monyo pressing up from the south.
-* **Ousri Nomas** still flies the standard of the [Southwatch Order](Southwatch-Order), whose Angel Elves held it at the battle of Caosrathia with the help of the Ettin. Beside them the freed slaves of the [Kingdom of Manuskim](Kingdom-of-Manuskim) are ready for the next tyrant.
+* **Ousri Nomas** still flies the standard of the [Southwatch Order](Southwatch-Order), whose Angel Elves held it at [the battle of Caosrathia](Aelwatai-and-Wuvujen) with the help of the Ettin. Beside them the freed slaves of the [Kingdom of Manuskim](Kingdom-of-Manuskim) are ready for the next tyrant.
 * **Wuruwijab** and **Yugjigun** are the last country of the [Arame](Arame). The [Kadjka kings](Eternal-Yadja) guard the dragon Tutkamud, and the [Butjupi](Butjupi-Confederation) cities share a dream of horses.
 * **Wiishmshoo**, the Great Mushroom Island, belongs entirely to the Purple Emperors of the [Kyoshii](Mycelar). It closed its harbors in 940 LC, and is the only land in the New World that the Hollowing did not empty.
 * The **Hebreaden Archipelago** shelters the free Muyohoshii Republic, and the captains of Bolbao, who believe that an ocean is the same thing as a wall.
