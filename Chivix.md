@@ -20,6 +20,10 @@ The mother-hive is [Tzzkrix](Tzzkrix), in the salt flats of Morvenlaith, where t
 | [Hkkru](Hkkru) | Hunters, and wagons that go missing |
 | [Chivarra](Chivarra) | A bell of its own, rung every day at noon |
 
+## The Slaver Formicary
+
+[Tzzkrix](Tzzkrix) begins the campaign as a **Slaver Formicary**, a hereditary hive monarchy that raids by land and sea and has access to the Slaver Concord's inventions and slave-trade law. When a man inherits, the Law of Daughters passes the throne to the eldest eligible adult woman of the ruling family. If the family has no eligible woman, the hive looks outside it.
+
 ## A short life
 
 A Chivix is grown at an age when an elf has hardly learned to be bored, and most of them begin to fail at forty. To reach fifty is unusual enough to be mentioned in introductions. They have a great many children in the meantime. It makes for a people who are never idle, who finish each other's work as a matter of course, and who find the rest of the world slow to come to the point.

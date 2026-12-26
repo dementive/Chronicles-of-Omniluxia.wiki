@@ -116,6 +116,120 @@ Across Omniluxia, history is not confined to dusty chronicles or the names of fa
 
 **Province:** the Dragonscale Academy. Founded in 707 LC by fleeing Zani mages and local Zanicized Dragkhan mages, the Dragonscale School of Defensive Magic specializes in the Zare Jad Style. Its facilities rank among the finest in Morrigon, and its libraries preserve centuries of magical records. Here, wards are studied with the same seriousness other cities reserve for armies, and knowledge is treated as the first line of defense.
 
+## Local landmarks
+
+### The Lower Channels
+
+The high arches of the old Zani aqueduct at Razenrzum have long since fallen. Each spring the olive growers clear the lower channels of silt and take turns drawing water for their groves. The last family on the line keeps the key to the sluice.
+
+### The Potter's Quarter
+
+After a hard rain, the children of Tralsos hunt for blue potsherds among the fallen walls. The Coriti-sir potters pay well for a piece that still bears a kiln mark. Three of the old glazes have already been made anew.
+
+### The Hillstone Fair
+
+Each spring the herders of Cyasaril drive their cattle up to the old stones. The elders settle disputes over brands before the first beast changes hands, and the toll keeper takes a copper for every head led back down the hill.
+
+## Halls, courts, and meeting places
+
+### Hall of the Two Friends
+
+Two seats of equal height stand beneath the silver vaults of Jarahabi. One bears the name of Dolln, the other that of Mahinaua. Whenever the pass closes for winter, their descendants meet here to settle the price of grain and divide the watches.
+
+### The Northern Estates
+
+Few of the Elven families who own the fields around Nalsredesbri have ever seen them. At harvest their overseers weigh the grain under guard, keeping a wary eye on the hills where the free Mazran still gather.
+
+### The Council Hill of Wiaalda Garda
+
+Under the new moon, the chiefs leave their spears at the foot of the hill and climb to the stronghold of Wiaalda Garda. By dawn each has sworn how many warriors he will send when the Unfallen City calls.
+
+### The Empty Throne
+
+No king has sat upon the throne of the Aspatta since the sack of Saptabi. Yet the merchants still open each council with a bow to the vacant seat. The younger houses have taken to making theirs very brief.
+
+### Court of the Exiled Pharons
+
+Each morning the heralds of the Djedhid recite the names of the provinces of old Baetep. For every city lost to the dynasty a courtier steps forward, bows to the Pharon, and answers in the name of its absent governor.
+
+### The Dispossessed of Leslesium
+
+The Leslesi who arrive at Aspatabi carry copies of the deed by which their chiefs sold this land to the Silver Dwarves. They point to the seals of the witnesses and ask which of the old friends of their fathers still live here.
+
+### The Eighty-Seven Standards
+
+The keepers of the lodge at Iprnk teach their children the names of the eighty-seven peoples once subject to Old Mignadg. At the raising of each standard a descendant answers for a homeland now beneath the waters of Managalpau.
+
+### Courts of the Last Prophet
+
+The interpreters of Siznl record every judgment beside the words of the Last Prophet that inspired it. They insist that the law has never changed. The petitioners waiting outside can remember when the records filled a single room.
+
+## Gates, passes, and causeways
+
+### The Western Gate
+
+At Hlivikkabi the valley narrows until two wagons cannot pass abreast. The Khundavl hold the walls on both sides of the road, and the Droi quarried the stone. No army has entered the Green Valley from the west without first asking leave of the one and paying the other.
+
+### The Eastern Causeway
+
+The road beneath the Rohanoa Range comes down to the sea at Numraxtraxt, and there is no other way south along the eastern shore. The merchants of the city built the first wall to collect a toll on cloth. It was their grandsons who thought to put soldiers on it.
+
+### The Shelf Road
+
+West of the Rohanoa Range the cliffs leave a single shelf of rock above the surf, and Gailaththar was built across it. Fishermen haul their boats up beside the gate each evening. When the winter storms close the shelf, the Thiorais let travelers sleep in the net lofts and charge them for the fish.
+
+### The Marble Door
+
+The passage at Kolmluainnikkill runs between two mountain ranges, and the quarrymen have been cutting it a little wider for six generations. The chiefs let them take the marble on one condition. Enough must be left standing by the road to shut it.
+
+### The Narrow Shore
+
+Below Teud-I the mountains stand so near the water that the road is lost at high tide. The Shallashim post the hours of the tide on the city gate for honest travelers. In wartime the board is taken down.
+
+### The Gates of Nesvaenel
+
+The great road south from the Alu-sarian heartland passes through Vaousna, with the heights of Nesvaenel above it. The tanners hang their hides along the ramparts to dry, and the garrison has long since stopped complaining about the smell.
+
+### The Pass of the Duny
+
+Zani, Selaskusian, and Goblin armies have all come through the pass at Qaatat. The Duny keep a broken spear from each of them above the gate. The horsemen who ride out beneath it are told as children which clan stood in the road that day, and how many came home.
+
+### The Resin Gates
+
+Three roads meet at Rren where the Resin Mountains leave a gap, and the spice trains of Egalia must take one of them. The legion that holds the gates weighs every load. Its officers have become surprisingly good judges of pepper.
+
+### The Prophet's Road
+
+The coast road climbs into Dui-Ttaushu beneath the mountain where Bachin received the First Revelation. Jaoz the Bold was born within sight of the gate. Pilgrims may enter at any hour, and the watchmen have learned to tell a pilgrim from a spy by asking what he ate on the climb.
+
+### The Eastern Door
+
+The deep road beneath the mountains comes up into daylight at Var-Du. The Dureban hung a door of iron there, and it takes forty dwarves to close. They practice on the first day of every month, whatever the merchants waiting outside may say about it.
+
+### The Gap of Dobrawica
+
+Between the heights of Dobrawica and Bozydar lies one road fit for herds, and Segesd stands in the middle of it. The Samoyi chiefs once came here only to count cattle through the gap. A few of them stayed to build a wall, and the others now pay to pass it.
+
+### The Mouth of the Deep Road
+
+Caravans that enter the caverns at Tipuka Aka come out blinking at Pza some weeks later. The Yeshizi keep the tunnel mouth walled and sell the travelers bread at the gate. The price is the same for everyone, and it is outrageous.
+
+### The Salt Gate
+
+The western hold road runs between the mountains and the sea at Khazmorn, where the spray leaves salt on the walls. The Vothkin scrape it off each autumn and count it toward the toll of the garrison. South of the gate the clans of Dolbral have asked more than once to see the accounts.
+
+### The Mouth of the Caldera
+
+A single gap opens in the burned wall around the high basin, and Oznirath fills it. Gems from the slopes beyond leave by the same road the miners used to go in. The Khedrim guards search each cart with care, and each miner with a good deal more.
+
+### The Unrelieved Watch
+
+The golems of Skarvokh were ordered to hold the northern pass until relieved. The empire that gave the order is long gone. Each dawn the Ice-Heart sentries call for the relief by name, wait a little while, and go back to their posts.
+
+### The Salt Shelf
+
+Dunes come down almost to the tide at Safhurin, and the only firm ground between them is the white crust of the salt pans. The Tsaalan know where it will bear a loaded camel. Strangers are welcome to hire a guide at the gate, or to find out for themselves.
+
 ## Visiting and Remembering
 
 [Pilgrimage and Festivals](Pilgrimage-and-Festivals) traces journeys between these places and explains their associations. Use [Regions](Regions) for regional context and [Reading the Chronicles](Reading-the-Chronicles) for the distinction between sacred tradition and physical evidence.

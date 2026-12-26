@@ -67,6 +67,18 @@ Once they accept an outsider, Silver Dwarves can be warm and treat friends as fa
 
 Silver Dwarves inherit the dwarven suspicion of magic and have relatively low mana stores. Chroniclers place them at **Level 2** in [Development Rankings](Development-Rankings), with a 7.5 total and a 2/2/1/2 profile.
 
+## Jaraharum and the Treaty of the Two Friends
+
+The Dolin refugees of the Green Valley's Unification Wars founded the silver-walled hold of **Jarahabi** in the Dragon's Pass. In **606 LC**, Dolln 'to Fildigh' and the Kana'i high chieftain Mahinaua signed the **Treaty of the Two Friends**. The pact brought mutual defense, trade, and intermarriage. Their descendants still have two equal seats in the [Hall of the Two Friends](Historical-Sites#hall-of-the-two-friends), where they divide the winter watches.
+
+At the campaign opening, the young king of House Hrunn faces opposition to his taxes, levies, and reliance on Kana'i advisers. Dissident nobles seek help from Kana'i chiefs, even as Hobgoblin and Soventeir power bear on the pass.
+
+## Saptarum and the Empty Throne
+
+When the Zani sacked **Saptabi** in **619 LC**, they broke the Aspatta line, dissolved the Forrj Guard, and carried off the twenty silver tablets of *To Sorrgann*. The recovered city is governed by a merchant council. The Kvaran defend the old forms, the Otensonn hold influence among the officers, and the Segurrvelk want to end the monarchy. All three still open council before the [empty throne](Historical-Sites#the-empty-throne).
+
+Saptarum's colony of **Aspata** was founded on land purchased from the Leslesi. Their kin now face pressure from rival tribes, while Acliuram Orcs dominate trade on the Orcish Sea.
+
 ## Magical Affinity
 
 The Anvindr and Dolin have very limited magical development, with only a few sorcerers living as hermits in the Green Valley's mountains. The Galmar are somewhat more receptive to magic because of their wider contact with outsiders.

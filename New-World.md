@@ -48,7 +48,7 @@ Twenty-four countries run from the glaciers of Ulfmark to the cape of Gorislav.
 
 ## Landmarks and relics
 
-Forty-five [landmarks](New-World-Landmarks) and forty-five [relics](Holy-Site-Treasures#treasures-of-the-mainland) are scattered over the mainland, from the Singing Salt-Wall of the Hkkru to a throne in which the first lords of Tenmari are supposed to have heard voices.
+Fifty-six [landmarks](New-World-Landmarks) and forty-five [relics](Holy-Site-Treasures#treasures-of-the-mainland) are scattered over the mainland, from the Singing Salt-Wall of the Hkkru to a throne in which the first lords of Tenmari are supposed to have heard voices.
 
 ## Faiths
 

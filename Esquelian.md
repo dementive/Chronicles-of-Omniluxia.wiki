@@ -20,4 +20,8 @@ The Esquelians were deeply affected by [Jarenam](Jarenam)'s revolt. In 977 LC, J
 
 Their history therefore sits between tribal autonomy, Zanic political imitation, and the violence of later imperial collapse.
 
+## The Esquelian League
+
+**Campaign possibility.** An independent Esquelian realm can unite the merchant kingdoms and highland clans as the **Esquelian League**, a tier 2 formable. It must control Quibaijlez, Iquelantgorar, Zeun, and Dunentren, either directly or through its subjects. Founding the League grants claims across northern, central, and southern Etaredica.
+
 *See also: [Jarenam Invasion](Jarenam-Invasion), [Razani Empire](Razani-Empire), [Geallian](Geallian), [Rohenoa and Rohevia](Rohenoa-and-Rohevia), and [Timeline](Timeline).*

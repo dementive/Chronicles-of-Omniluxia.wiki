@@ -2,7 +2,7 @@
 
 <!-- primary-category: regions -->
 
-A map will tell a traveler where the capitals are. It will not mention that the salt sings at Vikkru, or that there is one bench in the mountains where an argument about ore can be settled for good. These are the forty-five places on the mainland of the [New World](New-World) that people give directions by.
+A map will tell a traveler where the capitals are. It will not mention that the salt sings at Vikkru, or that there is one bench in the mountains where an argument about ore can be settled for good. These are places on the mainland of the [New World](New-World) that people give directions by.
 
 Each lends a little of its character to the country around it, for as long as anybody looks after it. Six of them are holy ground, and keep relics that are listed with the [Holy-Site Treasures](Holy-Site-Treasures).
 
@@ -387,3 +387,49 @@ Strings of hollow shells and polished nacre hang beneath the harbor arches of Pe
 **Its gift:** +6% ship recruitment speed, +5% commerce.
 
 *See also: [New World](New-World), [New World Faiths](New-World-Faiths), [Holy-Site Treasures](Holy-Site-Treasures), [Great Wonders](Great-Wonders), and [Historical Sites](Historical-Sites).*
+
+## Courts, roads, and local customs
+
+### The Aelwatain Decree
+
+At the changing of the guard, an Ettin officer reads the names of those who marched with Aelwatai. By decree, their descendants may sit in the council chambers of Corynthia and command its winged wardens.
+
+### The Field of Caosrathia
+
+Among the stones where Emperor Wuvujen fell, young Ettin swear the oath their ancestors gave to Aelwatai. From the walls above, the wardens sound their horns in answer.
+
+### The Broken Yoke
+
+The first free smiths of Kulshem hammered the chains of their former masters into a great bell. At every coronation its voice reminds the new king that no Manu shall ever wear those chains again.
+
+### Plains of the Horse Dreaming
+
+On these plains the lords of Tjibarr and Gunnagal dreamed the same dream. A hundred riders pursued a herd of wild horses, yet while the herd ran together no rider could cast a rope around a single neck.
+
+### The Surviving Schools
+
+The refugees who reached Hyoshin carried little of the Hundred Schools beyond what they could recite. In the squares of New Umshyo, pupils still learn each lost text twice, once from a master and once from a rival who disputes every word.
+
+### Scales of the Foundry Houses
+
+Merchants of Sulravan bring their quarrels before the Foundry Houses. Once the scales balance, both parties press their seals into the same ingot, and the city takes its fee in the shavings.
+
+### The Winter Stores
+
+Before the first snows, every hunter of Skolvar brings a share of the kill to the common shelters. When the herds wander too far for the hunters to follow, even the chief must wait in line for a cut of dried meat.
+
+### The Black Lake Counting Houses
+
+The oldest ledgers in Temraja record the grain once owed to the Shadowed Throne. Turn a few pages and the debts run the other way, beginning with the signatures of the officers sent to subdue the city.
+
+### The Deep-Shaft Compacts
+
+At the deepest workings of Grunmel, two hands have carved each boundary stone. The miners leave a share of the silver beside the marks of the Cairnborn. By morning the silver is gone and the flooded galleries run dry.
+
+### The First Imperial Synapse
+
+Beneath Yokoshkyo the oldest strands of the imperial mycelium still carry the voices of the Monyo. Novices spend years learning to pick out the mind of a single distant lord from the murmuring of the court.
+
+### The Darkened Beacon
+
+Each harbor of the Tide Compact once sent oil to the keepers of Marukahe. The last flame died generations ago, but pilots still line up the broken crown of the tower with the headland to find a safe passage through the reefs.

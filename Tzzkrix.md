@@ -15,7 +15,7 @@ From the warm resin-towers of Kthitha, the hive of **Tzzkrix** counts every spea
 
 It has been a great deal larger. Between 560 and 710 LC [the Chimera King](Chimera-King), the only king the Chivix have ever had, ruled from Kthitha and enslaved nearly everyone within a month's march. When he died without an heir, every garrison waited for the bell to ring and tell it what to do, and the bell did not ring. The queens of Tzzkrix gathered up as much of the brood as they could reach, and closed the gates. Four hives were left outside, and [Mantheen](Mantheen), [Zztnin](Zztnin), [Hkkru](Hkkru), and [Chivarra](Chivarra) have been deciding for themselves ever since. Tzzkrix went on shrinking until 881 LC.
 
-The **Law of Daughters** has since seen to it that only a queen may rule. Should a man ever come to the throne, the eldest woman of his house takes his place.
+The **Law of Daughters** has since seen to it that only a queen may rule. Should a man come to the throne, the eldest eligible adult woman of his house takes his place. If none is eligible, the hive looks outside the ruling family.
 
 ## Salt and cactus wine
 

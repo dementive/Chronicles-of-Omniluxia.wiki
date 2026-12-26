@@ -66,7 +66,7 @@ The mission includes relief for the capital, grain agreements, and preparations 
 
 ## The Night Landing
 
-Three small isles lie off the northern coast. On **Vilkius**, the largest, the lamp-lords keep a great moon-glass lamp that can be seen for thirty miles, and they will light it for any ship that pays. For the Order's hulls the lamp stays dark and the harbor chain stays up. For certain hooded buyers, who come only at night and pay for their amber in pale silver, it is lit a mile out. The northern watch knows those hoods, because it has been killing the [Drow](Drow) under them for as long as there has been a watch.
+The three **Saltas Isles** lie off the northern coast. On **Vilkius**, the largest, the lamp-lords keep a great moon-glass lamp that can be seen for thirty miles, and they will light it for any ship that pays. For the Order's hulls the lamp stays dark and the harbor chain stays up. For certain hooded buyers, who come only at night and pay for their amber in pale silver, it is lit a mile out. The northern watch knows those hoods, because it has been killing the [Drow](Drow) under them for as long as there has been a watch.
 
 <aside class="lore-note" data-lore-status="campaign"><p><strong>Campaign possibility.</strong> This passage follows a task in the Order's mission, whose outcome is not fixed in the chronicle. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
 

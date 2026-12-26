@@ -15,12 +15,21 @@
 * [The New World](New-World) — twenty-four countries and forty-two realms, charted at last, each with its own page and map
 * [The New World Chronicle](New-World-Chronicle) — a thousand years of rising and falling borders, all of which can be watched on [the map](World-Map)
 * [The Chimera King](Chimera-King) — the slave empire of the only king the Chivix ever had
-* [Landmarks of the New World](New-World-Landmarks) — forty-five places that people give directions by
+* [Landmarks of the New World](New-World-Landmarks) — the mainland’s local landmarks and customs
 * [Tzzkrix](Tzzkrix) — the mother-hive, its cellars, and an old queen in a hurry
 * [Rulers of the New World](Rulers-of-the-New-World) — forty-two people looking at the same empty valleys
 * [Na'athran](Naathran), [Serestheria](Serestheria), [the First Scale](First-Scale), [the First Alpha](First-Alpha), [Aelwatai and Wuvujen](Aelwatai-and-Wuvujen), and [Emperor Komshike](Komshike) — the people behind the maps
 * [The Hollowing](The-Hollowing) — the plague of eighty years, and the seven kingdoms it erased
 * [New World Faiths](New-World-Faiths) — seven more faiths and seven more relics
+
+**New from the development branch**
+
+* [Local landmarks and gate cities](Historical-Sites#local-landmarks) — the Lower Channels, the Council Hill of Wiaalda Garda, and settlements that guard the roads
+* [Courts, roads, and local customs of the New World](New-World-Landmarks#courts-roads-and-local-customs) — from the Field of Caosrathia to the Darkened Beacon
+* [Ancestral Threat](Pomeran-Confederacy#ancestral-threat) — Gardowie’s campaign across the Elven Sea
+* [The Esquelian League](Esquelian#the-esquelian-league) — a campaign formable for the merchant kingdoms and highland clans
+* [Jaraharum and Saptarum](Silver-Dwarf#jaraharum-and-the-treaty-of-the-two-friends) — the Treaty of the Two Friends and the Empty Throne
+* [The Slaver Formicary](Chivix#the-slaver-formicary) — the mother-hive’s government and succession
 
 **Relics**
 
