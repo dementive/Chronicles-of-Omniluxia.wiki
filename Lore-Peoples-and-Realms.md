@@ -1512,7 +1512,7 @@ The Vothkin have always been at home in the darkness beneath the mountains, thei
 
 ### Form the Frosthowl
 
-When the winter winds howl through the northern wilds, the Ulvenar answer with their own voices raised to the moon. The Frosthowl Pack would unite the scattered wolf-kin under a single alpha, creating a hunting ground that stretches from the frozen tundra to the boreal forests.
+When the winter winds howl through the northern wilds, the Ulvenar answer with their own voices raised to the twin moons. The Frosthowl Pack would unite the scattered Ursarka—both wolf-blooded hunters and bear-backed berserkers—under a single alpha, forging a hunting ground that stretches from the northern glaciers and tundra to the deep taiga forests.
 
 ### Form the Saltmere
 

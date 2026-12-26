@@ -1,42 +1,55 @@
 # The New World
 
-The **New World** is the broad eastern setting formed by the great mainland, the island realms of **Gurin**, **Dawostir**, **Ousri Nomas**, **Yugjigun**, and **Wuruwijab**, and the fungal island chain of **Wiishmshoo** and the **Hebreaden Archipelago**. Its campaign setup is now populated with nations, cultures, religions, bloodlines, and regional formables.
+Across the eastern ocean lies a continent that stopped dying three years ago. The **New World** is the great eastern mainland together with the island realms of **Gurin**, **Dawostir**, **Ousri Nomas**, **Yugjigun**, **Wuruwijab**, **Wiishmshoo**, and the **Hebreaden Archipelago**. Between 917 and 997 LC a plague called [the Hollowing](The-Hollowing) crossed all of it. In 1000 LC a third of the mainland has no ruler and very few people, and its forty-two surviving realms are looking at the empty third with great interest.
 
-<aside class="lore-note" data-lore-status="mixed"><p><strong>History and interpretation.</strong> The peoples and faiths are described from the current setup; larger formations and unification goals remain possible campaign developments. <a href="Reading-the-Chronicles">How to read the archive</a>.</p></aside>
+## Watch it happen
 
-## Lands and Island Realms
+Open [The World Map](World-Map), look east, and set the years turning from 1 LC.
 
-* **Gurin**, once labeled Ant Island in development files, is divided into northern, central, and southern regions and is home to Chivix and coastal civilizations.
-* **Dawostir**, the Jade Island, is divided between northern and southern realms and preserves distinctive dwarven, Manu, and island traditions.
-* **Ousri Nomas**, **Yugjigun**, and **Wuruwijab** make up the Arame island complex, with Heaven's Landing, Esma, Manuski, Yiggun, and other regional centers.
-* **Wiishmshoo** is the Great Mushroom Island, surrounded by the Inner and Outer Hebreades. It is the center of the Purplecap and Imperial Mycelar worlds.
-* The continental interior is divided into eighteen named regions, from Valentis and Aurelian through Ulfmark, with additional mountain and steppe areas still under development.
+| Years | What to look for |
+| --- | --- |
+| 1–455 LC | The empire of [Na'athran](Naathran), without Na'athran, losing one province after another |
+| 214–398 LC | The Dragon Emperors of [Tsaalan](Tsaalan) |
+| 519–584 LC | A single [Ulvenar](Ulvenar) pack across the whole of the north |
+| 560–710 LC | [The Chimera King](Chimera-King), who enslaves the south and leaves no heir |
+| 711–881 LC | The hives breaking up, and shrinking, and shrinking again |
+| 917–997 LC | [The Hollowing](The-Hollowing) |
 
-## Peoples
+[The New World Chronicle](New-World-Chronicle) tells it in words.
 
-The current setup introduces ten major New World peoples:
+## The Mainland
 
-* [Saurthi](Saurthi) — ancient lizardfolk of swamp, forest, nesting ground, and spawning pool.
-* [Chivix](Chivix) — insectoid hive peoples whose communities place collective survival above the individual.
-* [Ayrith](Ayrith) — winged Elves who rule mountain aeries and sky-realms.
-* [Mycelar](Mycelar) — fungus-folk connected through subterranean networks and competing schools of thought.
-* [Tsaalan](Tsaalan) — desert dragon-kin who read fate in the dunes.
-* [Vothkin](Vothkin) — deep-dwelling dwarves of mountain holds, runes, and stone oaths.
-* [Ulvenar](Ulvenar) — wolf-kin hunters organized into moon-bound packs.
-* [Selkanu](Selkanu) — maritime tide-folk of coral cities and island trade routes.
-* [Khedrim](Khedrim) — ember-forged smiths and warriors of the volcanic ranges.
-* [Tenmari](Tenmari) — shadow-dwellers, merchants, and empire-builders of jade and gold.
+Twenty-four countries run from the glaciers of Ulfmark to the cape of Gorislav.
+
+| People | Country | Realms |
+| --- | --- | --- |
+| [Ulvenar](Ulvenar), children of the [Ursarka](Ursarka) | Bjornhald, Ulfmark, Stenvik | [Ulvenar](Ulvenar#the-realm-of-ulvenar), [Garruk](Garruk), [Kaelvarn](Kaelvarn), [Skolvar](Skolvar) |
+| [Mycelar](Mycelar), fungus-folk | Caerthon, Cwmderi, Grimwold | [Morvenna](Morvenna), [Thalvor](Thalvor), [Verenis](Verenis), [Velmora](Velmora), [Glaenis](Glaenis) |
+| [Ayrith](Ayrith), winged elves | Cassandre, Serenthia, Drasillon | [Ayrith](Ayrith#the-realm-of-ayrith), [Skrael](Skrael), [Condar](Condar), [Ayrneth](Ayrneth), [Correnael](Correnael) |
+| [Vothkin](Vothkin), deep dwarves | Darroch, Tynwyllt | [Vothkin](Vothkin#the-realm-of-vothkin), [Kordurn](Kordurn), [Dolbral](Dolbral) |
+| [Golems](Golem) and the Grimmel | Glenmorven, eastern Darroch | [Braldurn](Braldurn), [Khazvor](Khazvor) |
+| [Khedrim](Khedrim), ember-folk | Ormgard, Thurvod, Valdheim | [Khedrim](Khedrim#the-realm-of-khedrim), [Pyrran](Pyrran), [Oznar](Oznar), [Sulravan](Sulravan) |
+| [Tsaalan](Tsaalan), dragon-kin | Meridian, Palentor | [Tsaalan](Tsaalan#the-realm-of-tsaalan), [Qadiir](Qadiir), [Qasaf](Qasaf), [Talasara](Talasara) |
+| [Chivix](Chivix), insect-folk | Morvenlaith, Briannon | [Chivix](Chivix#the-realm-of-chivix), [Mantheen](Mantheen), [Hkkru](Hkkru), [Chivarra](Chivarra), [Zztnin](Zztnin) |
+| [Saurthi](Saurthi), lizardfolk | Dobrovia, Mirograd, western Gorislav | [Zsskarath](Zsskarath), [Volssk](Volssk), [Kazthan](Kazthan), [Sarkhussh](Sarkhussh), [Tzanar](Tzanar) |
+| [Tenmari](Tenmari), shadow-dwellers | Aurelian, Valentis | [Tenmari](Tenmari#the-realm-of-tenmari), [Temraja](Temraja), [Cozcoz](Cozcoz) |
+| [Selkanu](Selkanu) and Maru, tide-folk | Gorislav | [Mehlnai](Mehlnai), [Pelanai](Pelanai) |
+
+## The Islands
+
+* **Gurin** is divided into northern, central, and southern regions. The marble city of **Eresteria** keeps a beacon lit there for [Na'athran](Naathran), among Chivix, sea-giants, and the Mycelar lords who have lately landed on its shores.
+* **Dawostir** is shared, unwillingly, by the **Eastwatch Order**, the Jade Dwarves it was sent to pacify, and the Rish Monyo pressing up from the south.
+* **Ousri Nomas** still flies the standard of the [Southwatch Order](Southwatch-Order), whose Angel Elves held it at the battle of Caosrathia with the help of the Ettin. Beside them the freed slaves of the [Kingdom of Manuskim](Kingdom-of-Manuskim) are ready for the next tyrant.
+* **Wuruwijab** and **Yugjigun** are the last country of the [Arame](Arame). The [Kadjka kings](Eternal-Yadja) guard the dragon Tutkamud, and the [Butjupi](Butjupi-Confederation) cities share a dream of horses.
+* **Wiishmshoo**, the Great Mushroom Island, belongs entirely to the Purple Emperors of the [Kyoshii](Mycelar). It closed its harbors in 940 LC, and is the only land in the New World that the Hollowing did not empty.
+* The **Hebreaden Archipelago** shelters the free Muyohoshii Republic, and the captains of Bolbao, who believe that an ocean is the same thing as a wall.
 
 ## Faiths
 
-The region supports several faiths unique to its political and racial history. The [New World Faiths](New-World-Faiths) include the Chivix **Hive Concord**, the **Wardenite Pact** of Na'athran's old outposts, the Mycelar **Hundred Schools of Kagayamashko** and imperial **Kyoshii Kagayamashko**, the Arame dream-faith of **Ijminga**, the sea-giant Mothers cults, the Jade Dwarven **Destwa Hebred**, and the anti-tyrannical **Maenuskartli** tradition.
+Every people of the mainland has a faith of its own, from the patient **Zsskethu** of the Saurthi to the crystal-lit **Xilmaluun** of the Tenmari. [New World Faiths](New-World-Faiths) describes them all, with their holy places and relics.
 
-The New World contains dozens of realms, including Zsskarath, Volssk, Kazthan, Chivix, Mantheen, Hkkru, Ayrith, Skrael, Condar, Mycelar, Sporn, Tsaalan, Qadiir, Vothkin, Grimmel, Ulvenar, Garruk, Tenmari, Maru, Mycvera, Chivarra, Ayrneth, Temraja, Tzanar, Mushroot, Correnael, Roothal, Aerosros, Tidewaenai, and other regional states.
+## Realms That May Yet Be
 
-## Nations and Formables
+Most of the realms remember being part of something larger. The hives dream of the **Stinger Domain** and the **Greathive**, the Saurthi of the **Scale March** and the **Great Serpent Kingdom**, and the Ayrith of the **Wind Empire**. The Vothkin would have a **Mountain Realm**, the Khedrim a **Magma Kingdom**, the Ulvenar a **Howling Kingdom**, the Mycelar a **Fungal Empire**, and the Tsaalan a **Dust Empire**. The Tenmari have a prophecy about a **Jade Empire**, from sea to sea.
 
-The formation system gives these peoples local kingdoms and larger unification goals. Examples include the **Mosshide Dominion** and **Great Serpent Kingdom**, **Amberhive** and **Greathive Dominion**, **Cloudwatch** and the **Wind Empire**, **Sporewood** and the **Fungal Empire**, **Dunescar** and the **Dust Empire**, **Deepstone** and the **Mountain Realm**, **Frosthowl** and the **Howling Kingdom**, **Saltmere** and the **Tide Empire**, **Emberpeak** and the **Magma Kingdom**, and the **Jade Kingdom**, **Obsidian Throne**, and **Jade Empire**.
-
-## Development Status
-
-*See also: [Races](Races), [Cultures](Cultures), [Religions](Religions), [Countries](Countries), [Regions](Regions), and [Recent Events](Recent-Events).*
+*See also: [The New World Chronicle](New-World-Chronicle), [The Hollowing](The-Hollowing), [The Chimera King](Chimera-King), [Races](Races), and [New World Faiths](New-World-Faiths).*

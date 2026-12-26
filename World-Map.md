@@ -20,9 +20,11 @@ Every shore, realm, and town known to the cartographers of 1000 LC, on one sheet
 | [The Western Isles](Western-Isles) | Lanterns, watchfires, and the largest slave market in the western sea |
 | [The Luxterra Offshore Isles](Luxterra-Offshore-Isles) | Amber tolls, hidden reefs, and three harbors at war with each other |
 | [The Passage Isles](Passage-Isles) | Two dragons, a shrine lamp, and very good coffee |
-| [The New World](New-World) | An outline, mostly |
+| [The New World](New-World) | Slave-hives, golem courts, wolf-kin on the ice, and a third of a continent of good land with nobody left on it |
 
 Shipmasters should note that the map shows where the crowns stood at the start of 1000 LC. Crowns move.
+
+While the years turn, the button beside **Follow** chooses which side of the ocean to watch: the whole world, the New World, or the Old.
 
 Those who turn back the years should note something else. Where the chronicle gives a date, the borders keep it. Between the dates, and for old realms such as the [Zaraken Empire](Zarakens) that the chronicle never dates at all, the line is the cartographers' best judgment. Muted country is land where a people lived under no crown the cartographers could name.
 

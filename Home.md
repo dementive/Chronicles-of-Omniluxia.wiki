@@ -11,7 +11,7 @@ This wiki is both an atlas and a chronicle. Follow a country from its flag and b
 * **To choose a throne:** answer five questions in [Find Your Realm](Find-Your-Realm).
 * **For the grand story:** start with the [Timeline](Timeline), then read the [Great Collapse](Great-Collapse), [Great Northern War](Great-Northern-War), and [Recent Events](Recent-Events).
 * **For the world in 1000 LC:** open [Countries](Countries), [Continents](Continents), and [Regions](Regions). Country articles connect their maps and territorial records to the peoples and beliefs behind them.
-* **For the newly populated eastern setting:** begin with the [New World](New-World), its [peoples](Races), and its [faiths](New-World-Faiths).
+* **For the far side of the ocean:** begin with the [New World](New-World), then [the Chimera King](Chimera-King), [the Hollowing](The-Hollowing), and [a thousand years of its chronicle](New-World-Chronicle).
 * **For people and identity:** compare [Cultures](Cultures) with [Races](Races), then explore [Religions](Religions) and [Important Characters](Important-Characters).
 * **For the strange and wondrous:** enter through [Magic](Magic), [Dragons](Dragon), [Lichdom](Lichdom), [Divine Wells](Divine-Wells), [Great Wonders](Great-Wonders), or [Artifacts and Holy Site Items](Artifacts-and-Holy-Site-Items).
 * **For help navigating the archive:** use the [GitHub wiki search](https://github.com/dementive/Chronicles-of-Omniluxia/search?type=wikis), [Glossary](Glossary), [Realm Register](Realm-Register), or [Historical Sites](Historical-Sites).

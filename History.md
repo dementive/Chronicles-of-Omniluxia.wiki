@@ -17,6 +17,8 @@ The **History** hub gathers the major chronological pages of Omniluxia, from the
 * [Razani–Nazani Split](Razani-Nazani-Split) - the rival coronations and dynastic break that divided the Zani inheritance after the Collapse.
 * [Great Northern War](Great-Northern-War) - the final war between the [Zani Empire](Zani-Empire) and the [Northern Empire](Northern-Empire).
 * [High Elven Civil War](High-Elven-Civil-War) - the destructive conflict among the High Elven kingdoms.
+* [The New World Chronicle](New-World-Chronicle) - a thousand years on the far side of the ocean, from [Na'athran](Naathran)'s last regents to the empty lands of 1000 LC.
+* [The Hollowing](The-Hollowing) - the plague of eighty years that emptied a third of the New World.
 * [Jarenam Invasion](Jarenam-Invasion) - the slave revolt and conquests of [Jarenam the Formidable](Jarenam).
 
 ## Recent and Source Material

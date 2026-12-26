@@ -47,4 +47,11 @@ This page gathers the major events that define Omniluxian history. For exact dat
 * **Jarenam Invasion** - [Jarenam the Formidable](Jarenam) leads a Yarenamian slave revolt into one of western Luxterra's largest conquests.
 * **War of the Empty Throne** - the early Age of Invasions opens with conflict over Nazani succession.
 
+## [The New World](New-World-Chronicle)
+
+* **The end of Na'athran's empire** - the last regent dies in 455 LC, some centuries after everyone else had stopped listening.
+* **[The Chimera King](Chimera-King)** - between 560 and 710 LC the only king of the [Chivix](Chivix) enslaves nearly every people of the southern mainland.
+* **The breaking of the hives** - the bell does not ring in 711 LC, five hives divide what is left of his empire, and nearly all of it is lost by 881 LC.
+* **[The Hollowing](The-Hollowing)** - a plague of eighty years, from 917 to 997 LC, empties a third of the continent and ends seven kingdoms.
+
 *See also: [History](History), [Recent Events](Recent-Events), [Sources](Sources), and [Countries](Countries).*

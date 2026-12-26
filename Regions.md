@@ -60,7 +60,7 @@ Between the continents lie three chains of small islands, each with its own trad
 ## The New World
 ### [Gurin, Dawostir, and the Arame Islands](New-World)
 
-Gurin is divided into northern, central, and southern regions. Dawostir, formerly labeled the Jade Island in development material, has distinct northern and southern realms. The Arame island complex includes Ousri Nomas, Yugjigun, and Wuruwijab.
+Gurin is divided into northern, central, and southern regions. Dawostir has distinct northern and southern realms. The Arame island complex includes Ousri Nomas, Yugjigun, and Wuruwijab.
 
 ### [Wiishmshoo and the Mushroom Isles](New-World)
 
@@ -68,7 +68,7 @@ Wiishmshoo is the Great Mushroom Island and contains Shomoshir, Kamushir, Aimosh
 
 ### [The New World Mainland](New-World)
 
-The mainland now has eighteen named campaign regions, stretching from Valentis and Aurelian to Grimwold and Ulfmark. Its swamp, desert, mountain, forest, and coastal realms support the [Saurthi](Saurthi), [Chivix](Chivix), [Ayrith](Ayrith), [Tsaalan](Tsaalan), [Vothkin](Vothkin), [Ulvenar](Ulvenar), [Selkanu](Selkanu), [Khedrim](Khedrim), and [Tenmari](Tenmari).
+The mainland has twenty-four countries. In the north are the glaciers of Ulfmark, Bjornhald, and Stenvik. Caerthon, Cwmderi, and Grimwold make up the mushroom west. The winged folk hold the heights of Cassandre, Serenthia, and Drasillon, with Valdheim's farmland beneath them. Darroch, Glenmorven, and Tynwyllt are dwarf country, and Ormgard and Thurvod burn beside it. The dry south is Meridian, Palentor, Morvenlaith, and Briannon, the marshes are Dobrovia and Mirograd, and the jungles are Aurelian and Valentis. Gorislav is the southern cape, where [the Hollowing](The-Hollowing) came ashore. The [New World](New-World) page lists who rules in each.
 
 ## An Overview of the Setting
 

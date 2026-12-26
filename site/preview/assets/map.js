@@ -545,8 +545,8 @@
       '<div class="lm-find"><label class="sr-only" for="lm-q">Find a place</label><input id="lm-q" type="search" placeholder="Find a place, realm, or people…" autocomplete="off"><ul hidden></ul></div></div>' +
       '<div class="lm-zoom"><button type="button" class="lm-full" aria-pressed="false" aria-label="Fill the whole screen" title="Full screen (F)"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button><button type="button" data-z="1.6" aria-label="Zoom in">+</button><button type="button" data-z="0.625" aria-label="Zoom out">−</button><button type="button" data-z="0" aria-label="See the whole world">◎</button></div>' +
       '<aside class="lm-card" hidden aria-live="polite"></aside><div class="lm-tip" hidden></div>' +
-      '<div class="lm-time"><button type="button" class="lm-age" aria-pressed="false">Through the ages</button><div class="lm-years" hidden><button type="button" class="lm-play" aria-label="Play the chronicle">▶</button><input type="range" min="1" max="1000" value="1" aria-label="Year"><output></output><button type="button" class="lm-pace" aria-label="Playing speed">1×</button><button type="button" class="lm-follow" aria-pressed="true" title="Fly to the place each entry of the chronicle names">Follow</button></div><div class="lm-eras" hidden>' +
-      [[1, "1 Sumun"], [61, "61 Zanis"], [300, "300 Zaraken Empire"], [331, "331 Three Emperors"], [470, "470 Great Ulus"], [500, "500 Pax Zanica"], [643, "643 Second Ulus"], [670, "670 Collapse"], [690, "690 Split"], [725, "725 Zi'had"], [789, "789 Drow"], [880, "880 Zakara Kephal"], [902, "902 Open Harbors"], [946, "946 Kyaxares"], [985, "985 Jarenam"], [1000, "1000 LC"]].map(function (p) { return '<button type="button" class="lm-era-btn" data-era="' + p[0] + '">' + p[1] + "</button>"; }).join("") +
+      '<div class="lm-time"><button type="button" class="lm-age" aria-pressed="false">Through the ages</button><div class="lm-years" hidden><button type="button" class="lm-play" aria-label="Play the chronicle">▶</button><input type="range" min="1" max="1000" value="1" aria-label="Year"><output></output><button type="button" class="lm-pace" aria-label="Playing speed">1×</button><button type="button" class="lm-follow" aria-pressed="true" title="Fly to the place each entry of the chronicle names">Follow</button><button type="button" class="lm-world" title="Which side of the ocean to watch">Whole world</button></div><div class="lm-eras" hidden>' +
+      [[1, "1 Sumun"], [61, "61 Zanis"], [214, "214 Dragon Emperors", "new"], [300, "300 Zaraken Empire"], [331, "331 Three Emperors"], [470, "470 Great Ulus"], [500, "500 Pax Zanica"], [560, "560 Chimera King", "new"], [643, "643 Second Ulus"], [670, "670 Collapse"], [690, "690 Split"], [711, "711 Broken Hives", "new"], [725, "725 Zi'had"], [789, "789 Drow"], [880, "880 Zakara Kephal"], [902, "902 Open Harbors"], [917, "917 The Hollowing", "new"], [946, "946 Kyaxares"], [985, "985 Jarenam"], [1000, "1000 LC"]].map(function (p) { return '<button type="button" class="lm-era-btn' + (p[2] ? " is-new" : "") + '" data-era="' + p[0] + '" data-side="' + (p[2] || (p[0] === 1000 ? "" : "old")) + '">' + p[1] + "</button>"; }).join("") +
       '</div><div class="lm-event" hidden aria-live="polite"></div></div>';
     var map; try { map = new LivingMap(root.querySelector(".lm-box")); } catch (e) { return false; }
     var card = root.querySelector(".lm-card"), tip = root.querySelector(".lm-tip"), find = root.querySelector("#lm-q"), list = root.querySelector(".lm-find ul");
@@ -614,7 +614,8 @@
       else if (b.dataset.realm) showGroup("realm", b.dataset.realm);
       else if (b.dataset.place) showTerritory(rowOf[+b.dataset.place], true);
       else if (b.dataset.key) showGroup(map.mode(), b.dataset.key);
-      else if (b.dataset.era) { halt(); sweep(+b.dataset.era); }
+      else if (b.dataset.era) { halt(); if (b.dataset.side && side !== "all" || b.dataset.side === "new") watch(b.dataset.side); sweep(+b.dataset.era); }
+      else if (b.classList.contains("lm-world")) { var going = !!(timer || ticking); halt(); watch(side === "all" ? "new" : side === "new" ? "old" : "all"); setYear(+range.value); wide(700); if (going) { play.textContent = "❚❚"; play.setAttribute("aria-label", "Pause"); timer = setTimeout(next, 1100); } }
       else if (b.classList.contains("lm-follow")) { follow = !follow; b.setAttribute("aria-pressed", String(follow)); if (follow) visit(true); }
       else if (b.classList.contains("lm-pace")) { pace = pace === 1 ? 2 : pace === 2 ? 4 : 1; b.textContent = pace + "×"; }
       else if (b.dataset.year) { shut(); startPast(); halt(); setYear(+b.dataset.year); visit(true); }
@@ -664,10 +665,15 @@
     var follow = true, pace = 1, ticking = 0, visited = -1, settling = 0;
     function halt() { clearTimeout(timer); clearTimeout(settling); cancelAnimationFrame(ticking); timer = ticking = 0; play.textContent = "▶"; play.setAttribute("aria-label", "Play the chronicle"); }
     function entryAt(y) { // the entries of the latest dated year
-      var i = -1; EVENTS.forEach(function (e, n) { if (e[0] <= y) i = n; }); if (i < 0) i = 0;
-      var when = EVENTS[i][0]; return EVENTS.filter(function (e) { return e[0] === when; });
+      var here = watched(), i = -1; here.forEach(function (e, n) { if (e[0] <= y) i = n; }); if (i < 0) i = 0;
+      var when = here[i][0]; return here.filter(function (e) { return e[0] === when; });
     }
-    function wide(slow) { map.frame([400, 190, 2300, 1740], 1, 0, narrow() ? 190 : 110, slow); } // draw back to watch the borders
+    // which side of the ocean is being watched: its entries, and the view that shows its borders
+    var SIDES = { all: ["Whole world", [400, 170, 4090, 1800]], old: ["Old World", [400, 190, 2300, 1740]], "new": ["New World", [2890, 170, 4090, 1800]] }, side = "all";
+    function eastern(e) { return e[3] === "New-World-Chronicle"; }
+    function watched() { return side === "all" ? EVENTS : EVENTS.filter(function (e) { return eastern(e) === (side === "new"); }); }
+    function watch(to) { if (to === side) return; side = to; root.querySelector(".lm-world").textContent = SIDES[side][0]; shown = visited = -1; }
+    function wide(slow) { map.frame(SIDES[side][1], 1, 0, narrow() ? 190 : 110, slow); } // draw back to watch the borders
     function visit(again) { // fly to the place the chronicle is speaking of
       var now = entryAt(+range.value), when = now[0][0]; if (!again && (!follow || visited === when)) return; visited = when;
       var spots = [], box = null; if (+range.value >= 1000) { wide(); return; }
@@ -682,13 +688,13 @@
     function setYear(y) {
       y = clamp(Math.round(y), 1, 1000); range.value = y; out.textContent = y + " LC"; map.setPastYear(y);
       var now = entryAt(y), when = now[0][0], pins = [];
-      EVENTS.forEach(function (e) { if (e[0] <= y && y - e[0] < 24 && y < 1000) e[1].forEach(function (p) { var r = rowOf[p]; if (r) pins.push({ x: r[P.x], y: r[P.y], name: nameOf(r), age: e[0] === when ? y - when < 6 ? 0 : 1 : y - e[0] + 1 }); }); });
+      watched().forEach(function (e) { if (e[0] <= y && y - e[0] < 24 && y < 1000) e[1].forEach(function (p) { var r = rowOf[p]; if (r) pins.push({ x: r[P.x], y: r[P.y], name: nameOf(r), age: e[0] === when ? y - when < 6 ? 0 : 1 : y - e[0] + 1 }); }); });
       pins.sort(function (a, b) { return b.age - a.age; }); map.setPins(pins);
-      var here = null; root.querySelectorAll("[data-era]").forEach(function (b) { b.removeAttribute("aria-current"); if (+b.dataset.era <= y) here = b; }); if (here) here.setAttribute("aria-current", "true");
+      var here = null; root.querySelectorAll("[data-era]").forEach(function (b) { b.removeAttribute("aria-current"); if (+b.dataset.era <= y && (side === "all" || !b.dataset.side || b.dataset.side === side)) here = b; }); if (here) here.setAttribute("aria-current", "true");
       if (shown !== when) {
         shown = when; var placed = now.some(function (e) { return e[1].length || e[4]; });
         var collapsed = told.classList.contains("is-compact");
-        told.innerHTML = '<div class="lm-event-head"><p class="lm-when">' + (now[0][5] ? "c. " : "") + when + ' LC</p><button type="button" class="lm-event-toggle" aria-label="Toggle chronicle panel">' + (collapsed ? "Show" : "Hide") + '</button></div><div class="lm-event-body">' + now.map(function (e) { return "<p>" + esc(e[2]) + "</p>"; }).join("") + '<p class="lm-from"><a href="' + link(now[0][3]) + '">' + esc(now[0][3].replace(/-/g, " ")) + "</a>" + (placed ? "" : " · The chronicle names no place the cartographers can mark.") + (when < 670 ? " · Before 670 LC, Morrigon and Luxterra were one land." : "") + "</p></div>"; told.scrollTop = 0;
+        told.innerHTML = '<div class="lm-event-head"><p class="lm-when">' + (now[0][5] ? "c. " : "") + when + ' LC</p><button type="button" class="lm-event-toggle" aria-label="Toggle chronicle panel">' + (collapsed ? "Show" : "Hide") + '</button></div><div class="lm-event-body">' + now.map(function (e) { return "<p>" + esc(e[2]) + "</p>"; }).join("") + '<p class="lm-from">' + now.map(function (e) { return e[3]; }).filter(function (page, n, all) { return all.indexOf(page) === n; }).map(function (page) { return '<a href="' + link(page) + '">' + esc(page.replace(/-/g, " ")) + "</a>"; }).join(" · ") + (placed ? "" : " · The chronicle names no place the cartographers can mark.") + (when < 670 && !now.every(eastern) ? " · Before 670 LC, Morrigon and Luxterra were one land." : "") + "</p></div>"; told.scrollTop = 0;
         if (when === 670) map.quake(); note("year=" + when);
       }
     }
@@ -705,7 +711,7 @@
       else { setYear(to); visit(true); }
     }
     function next() {
-      var cur = +range.value, to = 0; EVENTS.some(function (e) { if (e[0] > cur) { to = e[0]; return true; } return false; });
+      var cur = +range.value, to = 0; watched().some(function (e) { if (e[0] > cur) { to = e[0]; return true; } return false; });
       if (!to) { if (cur < 1000) { wide(); run(1000, 1400, halt); } else halt(); return; }
       var gap = to - cur, long = gap > 9; if (long && follow) wide(900 / pace);
       run(to, clamp(gap * (long ? 62 : 90), 160, 5600) / pace, function () {

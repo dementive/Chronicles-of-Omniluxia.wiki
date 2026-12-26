@@ -1,10 +1,38 @@
 # New World Faiths
 
-The New World contains faiths shaped by hive society, vanished empires, fungal consciousness, island geography, and resistance to divine tyranny. These traditions are defined in the current campaign setup and have their own deity or omen cycles where the source provides them.
+The New World contains faiths shaped by hive society, vanished empires, fungal consciousness, island geography, and resistance to divine tyranny. The faiths of the mainland are each bound to a people, and most of them to a relic.
 
 ## Hive Concord
 
 The **Hive Concord** is the communal faith of the [Chivix](Chivix). It venerates the Queen and the hive and teaches that the well-being of the community outweighs the pride or comfort of any single life. Its sacred aspects include the Iron Mandible, Shared Thought, Honeyed Ledger, and Brood Womb.
+
+## Zsskethu
+
+The swamp-faith of the [Saurthi](Saurthi), also called the **First Scale Creed**, is held by its priests to be the oldest in the world. It reveres the First Scale, the spawning pools of the southern wetlands, and the Great Serpent whose coils shaped the rivers. A question put to its priests may not be answered for a generation. Its powers are **Zsskar the Great Serpent**, **Sarkhu the Oldest Scale**, **Vexra of the River Silt**, and **Thassa of the Warm Pool**.
+
+## Vaelisyr
+
+The **Sky Covenant** of the winged [Ayrith](Ayrith) honors the pact sworn between the First Winged Lords and the four great winds above the Aerie Crest. It calls upon **Aelion the Storm-Pinion**, **Serenis of the High Song**, **Correlon the Trade-Wind**, and **Vaelia the Cloud-Bringer**.
+
+## Drommokh
+
+The **Stoneblood Rite** of the [Vothkin](Vothkin) teaches that their ancestors were hewn from living granite and bound forever to the deep veins of the continent. An oath is not considered to have been sworn until somebody has carved it. Its powers are **Thromgar the Bulwark**, **Grimma the Oath-Carver**, **Braldur the Vein-Finder**, and **Haldra of the Hearthstone**.
+
+## Hrovengar
+
+The **Moonhowl Pact** binds the [Ulvenar](Ulvenar) hunters, their alphas, and the frost-spirits of the Ursarka curse beneath the twin moons. The packs swear by **Fengrak the Blood-Moon**, **Skolva the Pale Witness**, **Ulvorn the Fur-Taker**, and **Bjorha the Den-Mother**, who is half snow-bear and half she-wolf and shelters cubs through the polar night.
+
+## Drakhuzan
+
+The smith-faith of the [Khedrim](Khedrim) reveres the living fire beneath Mount Drakhya as forge, crucible, and eternal judge of steel and oath. Its powers are **Drakhya the Crucible**, **Vaelor the Ash-Keeper**, **Kharzul the Furnace**, and **Sindra of the Warm Ash**.
+
+## Sahlaqiir
+
+The **Dust Oracles** of the [Tsaalan](Tsaalan) read destiny in wind-carved ridges, oasis stars, and the barrows of the ancient Dragon Emperors. They call upon **Qadimir the Sandstorm**, **Safiira the Fate-Scribe**, **Zulhar of the Caravans**, and **Nura of the Hidden Well**.
+
+## Xilmaluun
+
+The **Twilight Throne** is the court-faith of the [Tenmari](Tenmari). It venerates the luminous spirits of the crystals alongside jade, statecraft, and the prophesied Jade Empire to which every people of the East will one day pay tribute. Its powers are **Kaanxil the Veiled Blade**, **Maraluun the Whisperer**, **Teocoz the Jade-Weigher**, and **Yaxmara of the Glow-Mist**.
 
 ## Wardenite Pact
 
@@ -38,6 +66,13 @@ The coastal and island peoples of Gurin follow several related Mothers tradition
 | Eresteria — Shrine of the Unbroken Watch | **The Beacon That Waits**: harbor-wardens maintain a sea light for Na'athran's promised return and guide ships through the shoals. | **Lantern of the Last Watch**: custodians say its inner flame has passed between generations without going out. |
 | Yokoshkyo — Sanctuary of the First Spore | **The First Spore**: imperial priest-gardeners believe their living archive preserves a lineage reaching back to Kagayamashko's first awakening. | **Amber of the First Bloom**: an enclosed filament and living fungus used in granary blessings and magical teaching. |
 | Mimgong — Steps of the Everywhen | **The Sleeper Between Ages**: dream-keepers seek a figure in Ijminga who remembers the first ancestor and last descendant; witnesses disagree about its face. | **Mask of the Unborn Ancestor**: an elder's face on one side and an uncarved face on the other, used when seeking guidance from ancestors and future generations. |
+| Crucible of Mount Drakhya, in [Oznar](Oznar) | **Drakhuzan**: no pyre-king may truly claim his crown until he has sworn here. | **Anvil of the First Ember**: quenched obsidian and iron, forged in the mountain's first eruption, with veins that still glow. |
+| [Tsaalan](Tsaalan) | **Sahlaqiir**: the seers chart oasis routes and imperial omens. | **Sunscale Astrolabe of Morxiln**: a gilded desert-wheel engraved with star-charts that nobody can now read in full. |
+| Howling Stone of Frostfang, in [Ulvenar](Ulvenar) | **Hrovengar**: when the relic is raised at midwinter, rival clans must hold a truce. | **Silver Fang of the First Alpha**: a pale Ursarka skull, as heavy as a great bear's and fanged like a dire wolf's. |
+| High Aerie of the First Wind, in [Ayrith](Ayrith) | **Vaelisyr**: the sky-watch listens for storms and for whatever comes behind them. | **Silver-Winged Chime of Serenthia**: a wind-harp of pale alpine silver. |
+| Runehall of Deepstone, in [Vothkin](Vothkin) | **Drommokh**: the names of extinct clans are read here every winter. | **Runehammer of the First Delve**: a granite maul inlaid with runes of meteoric silver. |
+| First Spawning Pool, in [Zsskarath](Zsskarath) | **Zsskethu**: the first of the Saurthi crawled out of these waters. | **Shed Crest of the First Scale**: a petrified, emerald-scaled crest that grants a cold patience. |
+| Crystal Vault, in [Tenmari](Tenmari) | **Xilmaluun**: the spirits of the crystals attend the secret councils of the Throne. | **Luminescent Lantern of Tenmar**: a jade-and-gold reliquary that burns with cool violet fire. |
 
 The associated monuments are indexed in [Great Wonders](Great-Wonders), and the relics in [Holy-Site Treasures](Holy-Site-Treasures).
 

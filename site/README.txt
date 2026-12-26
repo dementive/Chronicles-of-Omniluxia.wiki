@@ -70,7 +70,8 @@ also reads OMNI_MOD). The second puts each painting on its article.
 
 When the mod's map, realms, faiths, or spells change:
 
-  python3 tools/generate_living_map.py      the World Map, Journeys, and world.jpg
+  python3 tools/generate_new_world.py       the World Map, Journeys, world.jpg, and the New World realm maps
+                                            (it runs generate_living_map.py; do not run that one alone)
   python3 tools/generate_world_history.py   the map's "Through the ages"; run it after the line above
   python3 tools/generate_spellbook.py       the Spellbook planner
 
@@ -80,6 +81,7 @@ When a dated entry in the chronologies changes, or a border in the past should m
   tools/world_history_places.py (where each entry happened, so the map can fly
   there), then run tools/generate_world_history.py. Each block says whether its
   dates come from the chronicle, from the mod's text, or are a reconstruction.
+  The New World has files of its own: tools/new_world_history.py and New-World-Chronicle.md.
   The script checks key cities against the chronicle and stops if a new entry
   has no place.
 

@@ -64,7 +64,7 @@ Omniluxia is home to many intelligent races, each with its own cultures, subcult
 * [Mycelar](Mycelar) - fungus-folk connected through subterranean living networks.
 * [Tsaalan](Tsaalan) - desert dragon-kin descended from Dragon Emperors.
 * [Vothkin](Vothkin) - New World dwarves of deep holds and stone oaths.
-* [Ulvenar](Ulvenar) - wolf-kin hunters of the twin moons.
+* [Ulvenar](Ulvenar) - hunters of the twin moons, born of the [Ursarka](Ursarka) curse, half wolf and half great bear.
 * [Selkanu](Selkanu) - tide-folk and sea-giant peoples of the coasts.
 * [Khedrim](Khedrim) - ember-forged smiths of the volcanic ranges.
 * [Tenmari](Tenmari) - shadow-dwellers and builders of jade empires.

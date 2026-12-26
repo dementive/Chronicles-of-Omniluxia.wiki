@@ -114,6 +114,37 @@ The [Zerywani](Zerywani) campaign now connects the First Gathering's successes o
 
 If the founder holds the promised city and its foothold for half a year, he can establish the **Jelenian Dominion**. Sworn Chiefdoms preserve local rulers while serving his wars; defeated realms can become Banner Tributaries. His personal supremacy can later collapse, dispersing hosts and leaving chiefs to return home or compete over the inheritance. These branches do not establish a predetermined conquest in the timeline.
 
+## Giving to the Treasury
+
+A ruler with more gold than the state may open their own coffers to it. Choose **Donate to Treasury** in the ruler's window, and the clerks arrive with empty chests and wait to be told how much.
+
+| Given | Reaches the vaults | Popularity |
+| ---: | ---: | ---: |
+| 100 gold | 80 gold | +2 |
+| 250 gold | 200 gold | +4 |
+| 1,000 gold | 800 gold | +8 |
+
+The rest goes on escorts, tallies, and the customary fees. The giver is known for a year as a **Patron of the State**. Thirty days must pass between gifts, and a ruler may give no more in one year than the realm itself earns in it, though never less than 300 gold and never more than 6,000.
+
+It is not always taken well. A senate may ask what is being bought, a zealot may be found on the steps with a knife, the elders of a tribe may consider that a gift is a debt, and a priest may want to know how much of it was won at [dice](The-Tavern).
+
+## Monsters on the Road
+
+When an expedition meets something that has to be fought, one of the company steps forward and fights it. The foe has already chosen a weapon, and the rest is as on the [sand of the arena](The-Arena#fighting-on-the-sand), with momentum in place of the crowd.
+
+| Foe | For winning | Worth knowing |
+| --- | --- | --- |
+| **Goblin raider** | 30 gold, +3 popularity | Sometimes goblin gear |
+| **Risen soldier** | 40 gold, +4 popularity | Sometimes old grave gear |
+| **Orc raider** | 50 gold, +4 popularity | Sometimes orcish gear |
+| **The contract's monster** | 60 gold, +6 popularity | Only a spear has the better of it |
+| **Drow raider** | 70 gold, +5 popularity | Often drow gear |
+| **Lich** | 120 gold, +10 popularity | Rare grave gear, and sometimes a relic |
+| **Dragon** | 250 gold, +15 popularity | Only a spear has the better of it. Leaves the Dragon Slayer Spear |
+| **Dracolich** | 400 gold, +20 popularity | A spear goes between the bones. Use an axe |
+
+The company matters. A warrior goes in first and wears the foe down by a tenth, a scout calls out what is coming, a scholar can cast a spell twice, and a diplomat steadies everybody. If the fighter falls, companions halve the risk of death by carrying them out.
+
 ## Trade Ventures and Vampire Dominion
 
 Sea convoys and overland caravans follow an outbound journey, acquire cargo, return, and settle accounts. Foreign markets can offer knowledge as well as goods, and a venture may establish a permanent overseas presence. Storms, raiders, and an envoy's illness threaten its return.

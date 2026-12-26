@@ -76,6 +76,31 @@ A ward absorbs one hostile spell of its tier or lower, then breaks.
 
 A spent personal or troop ward takes 30 days to rearm. **Disrupt Magic** strips a target's wards and makes its spells cost half again as much for 90 days.
 
+## Counterspells
+
+A mage who commands an army or a fleet will try to answer hostile magic cast at the place where they stand. They can only use a spell they know: the enemy's own spell, or a ward of the same tier or higher. No ward stops a Tier IV spell.
+
+A counter costs half the spell's base mana, and only if it succeeds. Zeal, mastered schools, and knowing the enemy's spell all improve the odds. When the spell is a dangerous one you are asked first, and have two days to choose. **Pouring** extra power into the attempt adds 25 to its strength, but part of the mana is spent even if it fails.
+
+A mage who has run dry may **overchannel** for 75 mana at once. It always costs health, and may bring wounds, a year of mana sickness, or death. To do it twice within 90 days is a great deal worse.
+
+## Mage duels
+
+When two armies meet and each has a mage, one may walk out in front of the line and call for the other. **Strike** beats **Hex**, Hex beats **Ward**, and Ward beats Strike, although a spell of a much higher tier can win regardless. Finesse helps in reading the opponent.
+
+The loser is left without mana, and may be wounded, fall to mana sickness, or die. The more one-sided the defeat, the worse it goes. A mage who yields is spared.
+
+## Places of power
+
+Magic runs close to the surface in nine places. While a realm holds one, its mages trained in that family gain **5 mana a month** and **25 maximum mana**, and they are stronger in duels and counterspells fought on the spot.
+
+| Family | Places |
+| --- | --- |
+| **[Omnic](Omnic)** | Durobaeraste in Eagelia, and Ddu-Nuinop in Ur-Marrenica |
+| **[Aldic](Aldic)** | Gellazani in Cyamaza, and the Crystal Vault of the Twilight Throne in Aurelian |
+| **[Amten](Amten)** | Tuar-Antlada in the Central Omniluxian Isles, Venerurich in the World's Lungs Forest, and [Velmora](Velmora) in Cwmderi |
+| **[Melodian](Melodian)** | Shoplotan in the Dragon Pass, and Iesrr in Western Arzocan |
+
 ## Magic in war
 
 An army or fleet's spell buttons offer whatever its commander knows. In battle, use the magic icon on your side of the combat window. In a siege, use the one in the siege window. If a spell is missing, the caster may lack the mana, the rank, or a valid target, and the tooltip will say which.

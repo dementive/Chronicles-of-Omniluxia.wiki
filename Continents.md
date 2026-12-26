@@ -52,7 +52,7 @@ Its geography makes it a continent of water, caves, trade, sugarcane, diamonds, 
 
 ### [The New World](New-World)
 
-The New World contains a great mainland and the island realms of Gurin, Dawostir, the Arame island complex, Wiishmshoo, and the Hebreaden Archipelago. Its peoples include the [Saurthi](Saurthi), [Chivix](Chivix), [Ayrith](Ayrith), [Mycelar](Mycelar), [Tsaalan](Tsaalan), [Vothkin](Vothkin), [Ulvenar](Ulvenar), [Selkanu](Selkanu), [Khedrim](Khedrim), and [Tenmari](Tenmari).
+The New World is a great mainland and the island realms of Gurin, Dawostir, the Arame islands, Wiishmshoo, and the Hebreaden Archipelago. It was the seat of [Na'athran](Naathran)'s empire, and later of [the Chimera King](Chimera-King)'s. [The Hollowing](The-Hollowing), a plague of eighty years, ended there in 997 LC and left a third of the mainland without a ruler. Its peoples include the [Saurthi](Saurthi), [Chivix](Chivix), [Ayrith](Ayrith), [Mycelar](Mycelar), [Tsaalan](Tsaalan), [Vothkin](Vothkin), [Ulvenar](Ulvenar), [Selkanu](Selkanu), [Khedrim](Khedrim), and [Tenmari](Tenmari).
 
 ## Continental Themes
 

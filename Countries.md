@@ -6,13 +6,22 @@ Open [The World Map](World-Map) to see every crown beside its neighbors, or let 
 
 ## Atlas of Realms
 
-The [Realm Register](Realm-Register) is the complete alphabetical atlas of the 115 realms recorded in 1000 LC. It can be searched by country, capital, people, faith, or government and narrowed by political form or territorial scale. The regional sections below offer a second route through the same world, grouping states by shared geography and history rather than by name.
+The [Realm Register](Realm-Register) is the complete alphabetical atlas of the 157 realms recorded in 1000 LC. It can be searched by country, capital, people, faith, or government and narrowed by political form or territorial scale. The regional sections below offer a second route through the same world, grouping states by shared geography and history rather than by name.
 
 ## The New World
 
-The [New World](New-World) contains dozens of states across the mainland and the island realms of Gurin, Dawostir, the Arame islands, Wiishmshoo, and the Hebreaden Archipelago. Recorded polities include Zsskarath, Volssk, Kazthan, Chivix, Mantheen, Hkkru, Ayrith, Skrael, Condar, Mycelar, Sporn, Tsaalan, Qadiir, Vothkin, Grimmel, Ulvenar, Garruk, Tenmari, Maru, Tzanar, Mushroot, Correnael, and Roothal.
+The [New World](New-World) lost half its people to [the Hollowing](The-Hollowing), which ended in 997 LC. Forty-two realms survive on the mainland, with a great deal of empty country between them.
 
-Many of their individual political histories remain fragmentary. The archive therefore gathers them through the [New World](New-World), [Races](Races), [Cultures](Cultures), and [New World Faiths](New-World-Faiths) pages rather than inventing narratives where the record is silent.
+* **The packs of the north** - [Ulvenar](Ulvenar), [Garruk](Garruk), [Kaelvarn](Kaelvarn), and [Skolvar](Skolvar).
+* **The groves of the west** - [Morvenna](Morvenna), [Thalvor](Thalvor), [Verenis](Verenis), [Velmora](Velmora), and [Glaenis](Glaenis).
+* **The winged realms** - [Ayrith](Ayrith), [Skrael](Skrael), [Condar](Condar), [Ayrneth](Ayrneth), and [Correnael](Correnael), which still collects taxes for an empire that ended in 455 LC.
+* **The holds** - [Vothkin](Vothkin), [Kordurn](Kordurn), and [Dolbral](Dolbral), and the golem courts of [Braldurn](Braldurn) and [Khazvor](Khazvor).
+* **The pyre-lands** - [Khedrim](Khedrim), [Pyrran](Pyrran), [Oznar](Oznar), and [Sulravan](Sulravan).
+* **The well roads** - [Tsaalan](Tsaalan), [Qadiir](Qadiir), [Qasaf](Qasaf), and [Talasara](Talasara).
+* **The hives** - [Chivix](Chivix), [Mantheen](Mantheen), [Hkkru](Hkkru), [Chivarra](Chivarra), and [Zztnin](Zztnin), all pieces of the empire of [the Chimera King](Chimera-King).
+* **The marshes** - [Zsskarath](Zsskarath), [Volssk](Volssk), [Kazthan](Kazthan), [Sarkhussh](Sarkhussh), and [Tzanar](Tzanar).
+* **The jade courts** - [Tenmari](Tenmari), [Temraja](Temraja), and [Cozcoz](Cozcoz).
+* **The tide-folk** - [Mehlnai](Mehlnai) and [Pelanai](Pelanai).
 
 ## The Zani Successor States
 

@@ -40,7 +40,7 @@ The lesser isles have quarrels that owe little to emperors. In the [Western Isle
 
 ## Beyond the Old Imperial Story
 
-The [New World](New-World) has its own dynasties, ancestral claims, hive societies, fungal philosophies, and contested island realms. Its peoples are not waiting for an Old World explorer to begin their history. The current archive gives stronger coverage to their setup and traditions than to a continuous dated chronology; larger formation paths remain campaign possibilities.
+Across the eastern ocean, the [New World](New-World) is three years out of [the Hollowing](The-Hollowing), a plague that lasted for eighty. A third of the mainland is empty. Forty-two realms survive on it, and most of them remember what they lost to [the Chimera King](Chimera-King), whose hives lie scattered through the south like the pieces of a dropped plate. Everybody there is short of people, and everybody can see how much good land there is. [The New World Chronicle](New-World-Chronicle) follows the thousand years that led to it.
 
 ## Choose a Route Through the Archive
 

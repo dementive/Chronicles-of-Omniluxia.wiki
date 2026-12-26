@@ -19,6 +19,10 @@ The late Zanic period is also summarized in the [Visual History of the Zani Empi
 | [Middle Age](Middle-Age) | 957–999 LC | The immediate prelude to the modern world and the crises following the Zani successor order. |
 | [Age of Invasions](Age-of-Invasions) | 1002 LC onward; boundary disputed | Later invasions, succession wars, and undated notices whose final sequence remains uncertain. |
 
+## Across the Eastern Ocean
+
+The ages above are the Old World's. [The New World Chronicle](New-World-Chronicle) covers the same years, 1–999 LC, on the other side of the ocean: the last regents of [Na'athran](Naathran), the Dragon Emperors, [the Chimera King](Chimera-King), and [the Hollowing](The-Hollowing).
+
 ## Historical Omostthanats
 
 Two [Omostthanats](Omostthanat), or Helluvian crusades, illustrate the growing reach and limits of the Shannah's authority after the [Great Collapse](Great-Collapse). Their full entries appear in the [Post-Zanic Age chronology](Post-Zanic-Age).

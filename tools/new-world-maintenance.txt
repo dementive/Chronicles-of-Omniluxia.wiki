@@ -1,0 +1,24 @@
+THE NEW WORLD: MAINTENANCE NOTES
+
+Added 25 December 2026, from the mod at commit 1abadb63 together with the uncommitted work of 25 December 2026 (lorestarts 71-86, country heritages, terrain, Ursarka).
+
+To redraw the map after the mod changes:
+  python3 tools/generate_new_world.py       use this in place of generate_living_map.py
+  python3 tools/generate_world_history.py
+
+Where things are
+  tools/generate_new_world.py    mainland markers, faith and people links, realm maps. Holds the list of realm pages.
+  tools/new_world_history.py     who held what and when, the dates of the plague, and where each chronicle entry happened.
+  New-World-Chronicle.md         the same history in words. It must agree with new_world_history.py.
+
+What comes from the mod: every people, realm, ruler, capital, faith, relic, treasure, bloodline, and mission; Na'athran, Serestheria,
+the golems, and the Cairnborn; the Chimera Queen and her son; the Monyo and Komshike; the Republic; Caosrathia, Wuvujen, and Aelwatai;
+Yawurrung; the Manu revolt; Oznar and the Anvil.
+
+What was written for the wiki, on the author's decisions of 25 December 2026
+  * Na'athran's empire decays from 1 to 455 LC. The mod says both "generations ago" and "Millennia of Decay".
+  * The Chimera King's slave empire, 560 to 710 LC, with himself as its only ruler and no heir. His name, Krrael, and his mother's, Tzikkra, are new.
+  * A plague of about eighty years that ended three years before the game begins. Its name, the Hollowing, is new.
+  * Every other date, the seven realms the plague erased, and the realms before the present ones (Rootbound Concord, Underholds, Pyre Kingdom, Tide Compact).
+
+generate_realm_register.py lists only pages made by generate_country_atlas.py, so rerunning it drops the island and New World rows.

@@ -1418,9 +1418,11 @@ html.map-filling { overflow: hidden; }
 .lm-years input { flex: 1; min-width: 0; accent-color: var(--gold); }
 .lm-years output { min-width: 5.2rem; text-align: right; font: 700 1rem/1 var(--f-display); color: var(--gold-hi); font-variant-numeric: tabular-nums; }
 .lm-era-btn[aria-current="true"] { background: rgba(232,185,106,.3); border-color: var(--gold); color: #fff0d2; }
-.lm-pace, .lm-follow { padding: .42rem .6rem; border: 1px solid rgba(232,185,106,.35); border-radius: 2px; background: none; color: var(--gold-hi); font: 600 .72rem/1 var(--f-display); letter-spacing: .04em; cursor: pointer; }
+.lm-pace, .lm-follow, .lm-world { padding: .42rem .6rem; border: 1px solid rgba(232,185,106,.35); border-radius: 2px; background: none; color: var(--gold-hi); font: 600 .72rem/1 var(--f-display); letter-spacing: .04em; cursor: pointer; }
 .lm-pace { min-width: 2.5rem; }
-.lm-pace:hover, .lm-follow:hover { border-color: var(--gold); }
+.lm-world { min-width: 6.4rem; white-space: nowrap; }
+.lm-era-btn.is-new { font-style: italic; }
+.lm-pace:hover, .lm-follow:hover, .lm-world:hover { border-color: var(--gold); }
 .lm-follow[aria-pressed="true"] { background: rgba(232,185,106,.24); border-color: var(--gold); }
 .lm-crowns { margin: 0; padding: 0; list-style: none; }
 .lm-crowns li { margin: 0 0 .25rem; padding: 0; }

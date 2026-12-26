@@ -10,6 +10,18 @@
 * [The Spellbook](Spellbook) — plan a mage before paying for one
 * Rival witnesses on [Jarenam](Jarenam#as-they-tell-it), [the Great Collapse](Great-Collapse#as-they-tell-it), and [the High Elves](High-Elf#as-they-tell-it)
 
+**The New World**
+
+* [The New World](New-World) — twenty-four countries and forty-two realms, charted at last, each with its own page and map
+* [The New World Chronicle](New-World-Chronicle) — a thousand years of rising and falling borders, all of which can be watched on [the map](World-Map)
+* [The Chimera King](Chimera-King) — the slave empire of the only king the Chivix ever had
+* [The Hollowing](The-Hollowing) — the plague of eighty years, and the seven kingdoms it erased
+* [New World Faiths](New-World-Faiths) — seven more faiths and seven more relics
+
+**Relics**
+
+* [Holy-Site Treasures](Holy-Site-Treasures) — two hundred and seven of them, each with its story and its keeper
+
 **Lands and peoples**
 
 * [The Western Isles](Western-Isles) — watchfires, slave markets, and the harbor of the Emra
@@ -24,6 +36,11 @@
 
 * [Wild Dragons and Draconic Dominions](Wild-Dragons-and-Dominions)
 * [Lichdom](Lichdom)
+* [The Arena](The-Arena) — fights, gladiators, jousts, and races
+* [The Tavern](The-Tavern) — rooms, dice, cards, and a seer who charges extra for the other half of the truth
+* [The Ursarka](Ursarka) — half wolf, half great bear, and two years between changes
+* [Counterspells, mage duels, and places of power](Magic-Instructions#counterspells)
+* [Giving to the treasury and monsters on the road](Campaign-Systems#giving-to-the-treasury)
 * [Duels and Tournaments](Duels-and-Tournaments)
 * [The Stellarix Voyage to World's End](Stellarix-Voyage)
 * [Magic Instructions](Magic-Instructions) and the [spell tables](Spell), rewritten for the Spellbook

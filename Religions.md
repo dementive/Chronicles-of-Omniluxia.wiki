@@ -31,7 +31,7 @@ Other regional and folk pantheons include Lupinite variants, Yedidyhan, Dragkhan
 
 ## New World Faiths
 
-The [New World Faiths](New-World-Faiths) include the communal **Hive Concord**, the Naathran-loyal **Wardenite Pact**, the competing Mycelar canons of the **Hundred Schools of Kagayamashko** and **Kyoshii Kagayamashko**, the Arame dream-faith of **Ijminga**, the coastal Mothers cults, the anti-tyrannical **Maenuskartli**, and the Jade Dwarven **Destwa Hebred**.
+The [New World Faiths](New-World-Faiths) include the patient **Zsskethu** of the Saurthi, the winged **Vaelisyr**, the dwarven **Drommokh**, the moon-howling **Hrovengar**, the volcanic **Drakhuzan**, the sand-reading **Sahlaqiir**, the crystal court-faith of **Xilmaluun**, the communal **Hive Concord**, the Naathran-loyal **Wardenite Pact**, the competing Mycelar canons of the **Hundred Schools of Kagayamashko** and **Kyoshii Kagayamashko**, the Arame dream-faith of **Ijminga**, the coastal Mothers cults, the anti-tyrannical **Maenuskartli**, and the Jade Dwarven **Destwa Hebred**.
 
 ## Cults and Divergent Faiths
 

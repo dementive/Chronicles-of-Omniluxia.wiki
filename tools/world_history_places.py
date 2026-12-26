@@ -51,7 +51,7 @@ PLACES = {
     (328, "War of the Three Emperors begins"): [DUR, "k:ZAN Z3B Z3C"],
     (353, "End of the War"): [DUR, "k:ZAN"],
     (361, "PROVINCIAL REFORMS"): [DUR, "r:Enente|Eagelia"],
-    (363, "United Northern Empire"): [PET, "r:Dissolved Lands"],
+    (363, "United Northern Empire"): [PET, "r:Outer Zemadija Islands"],
     (370, "seizes minor lands"): [PET, "k:UNE"],
     (372, "takes power from his uncle"): [DUR],
     (377, "Legate-Nobles"): [DUR, "r:Enente|Eagelia"],

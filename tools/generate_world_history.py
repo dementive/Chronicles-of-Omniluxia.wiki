@@ -12,6 +12,7 @@ How it works
     empty years are never filled in with a country from 1000 LC. The CROWNS layer is laid over it.
   * take(first, last, crown, territories, start) moves a border outward from `start` over those years,
     one territory at a time. Later calls override earlier ones. free() gives land back to its people.
+  * The New World is told in new_world_history.py.
   * The realms of 1000 LC form in the last decades (MODERN), growing from their capitals.
 Sources are marked beside each block:
   [C] dated in the chronicle   [M] the mod's own text, undated or loosely dated   [R] reconstruction:
@@ -24,6 +25,8 @@ import math
 import pathlib
 import re
 import unicodedata
+
+import new_world_history as new_world
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "site" / "assets" / "data"
@@ -54,8 +57,6 @@ def noise(*key) -> float:  # steady pseudo-random 0..1, the same on every run
 # ---------------------------------------------------------------- choosing territories
 BY = {"region": {}, "area": {}, "group": {}, "culture": {}, "tag": {}}
 for p, r in ROWS.items():
-    if r[2] == 2:  # the New World mainland is not charted
-        continue
     if r[11] >= 0:
         BY["region"].setdefault(plain(MAP["regions"][r[11]]), set()).add(p)
     if r[10] >= 0:
@@ -247,6 +248,11 @@ OF_GROUP = {
 }
 
 
+CROWNS.update(new_world.CROWNS)
+PEOPLES.update(new_world.PEOPLES)
+OF_GROUP.update(new_world.OF_GROUP)
+
+
 def first_peoples():
     """Homelands at 1 LC: the peoples of 1000 LC with every later migration undone, then replayed."""
     for p, r in ROWS.items():
@@ -300,7 +306,7 @@ def first_peoples():
     settle(1, 1, "arteonian", reg("Agadzewgmen") - group("middleonian"))
     settle(1, 1, "eptelonian", reg("Southern Eptelon|Northern Eptelon") - group("arteonian|horteonian"))
     settle(1, 1, "eptelonian", group("high_elves") & reg("Northern Eptelon"))
-    settle(1, 1, "westarteon", (group("high_half_elves|high_elves") & reg("Southern Isles")))
+    settle(1, 1, "westarteon", (group("high_half_elves|high_elves") & reg("Infernal Isles|Arteon Islands Region|Aganum Ring")))
     settle(1, 1, "deepelf", tag("CFW"))
     settle(1, 1, "", tag("CFW"))
     settle(1, 1, "", group("dissolved"))
@@ -852,6 +858,22 @@ MODERN = {
 }
 
 
+def kings_of_eptelon():
+    """The thirty-one petty kings of the interior [M]: clans divided for generations. Every date [R]."""
+    inner = reg("Southern Eptelon|Northern Eptelon")
+    kings = sorted(t for t in REALMS if t.startswith("ZL"))
+    taken_now = {p for p in inner if ROWS[p][3] >= 0}
+    for t in kings:
+        seat, mine, n = REALMS[t][5], set(BY["tag"][t]), noise("king", t)
+        first = 540 + int(n * 330)
+        open_land = lambda year: {p for p in inner - taken_now if all(k is None for _, k in crowns[p])} | mine
+        take(first, first + 24, t, mine, seat)
+        spread = first + 60 + int(noise("spread", t) * 50)      # a good generation...
+        gained = closest(seat, len(mine) + 2 + int(noise("reach", t) * 4), open_land(spread)) - mine
+        take(spread, spread + 30, t, gained, seat)
+        free(spread + 70, min(985, spread + 70 + int(noise("fall", t) * 60)), gained, seat, True)   # ...and the raiders after it
+
+
 def realms_of_the_present():
     """The borders of 1000 LC, reached only in the final decades."""
     for t, lands in BY["tag"].items():
@@ -894,6 +916,8 @@ def exact():
 # (year, words that begin or appear in the entry) -> places to mark, and optionally a wider view:
 #   ints are territories and are marked with a pin; "r:Region", "a:Area", and "k:CROWN" widen the view without a pin.
 from world_history_places import FOUNDED, PLACES, RENAMED, UNDATED  # noqa: E402
+
+PLACES = PLACES | new_world.PLACES
 
 
 NAMED = {r[0]: r[5] for r in REALMS.values()} | {r[1]: p for p, r in reversed(list(ROWS.items()))}
@@ -956,6 +980,8 @@ def main() -> None:
     morrigon()
     north()
     arteon_and_the_isles()
+    kings_of_eptelon()
+    new_world.write(globals())
     realms_of_the_present()
     exact()
 
@@ -977,7 +1003,7 @@ def main() -> None:
         for y in years:
             crown = at(crowns, p, y)
             folk = at(peoples, p, y)
-            if ROWS[p][3] < 0 and y > 955 and crown is None:
+            if ROWS[p][3] < 0 and y > 955 and crown is None and folk != "hollowed":
                 folk = folk if y < 955 + int(noise("fade", p) * 40) else ""
             key = crown if crown is not None else ("~" + folk if folk else "")
             if key != last:

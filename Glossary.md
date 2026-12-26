@@ -31,7 +31,9 @@ This compact reference defines the calendar, identity, geography, and system ter
 * **Old World** — the established continents and regions known to the main historical record.
 * **Western Isles** — the islands off Arteon and southwestern Morrigon, also called the Southern Isles. See [The Western Isles](Western-Isles).
 * **World's End** — the port of Linupom, called Branrhylvilelli on older charts, beyond which no land is known. See [Lindum](Lindum).
-* **New World** — the broad eastern setting of the mainland, Gurin, Dawostir, the Arame islands, Wiishmshoo, and the Hebreaden Archipelago. Its campaign setup now includes nations, peoples, faiths, bloodlines, and regional formables; individual political histories remain in development. See [The New World](New-World).
+* **New World** — the broad eastern setting of the mainland, Gurin, Dawostir, the Arame islands, Wiishmshoo, and the Hebreaden Archipelago. See [The New World](New-World).
+* **The Hollowing** — the plague that crossed the New World between 917 and 997 LC. See [The Hollowing](The-Hollowing).
+* **Millennia of Decay** — the long decline of the empire of [Na'athran](Naathran) after he marched into the west.
 
 ## Systems
 
